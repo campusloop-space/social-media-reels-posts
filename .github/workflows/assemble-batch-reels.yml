@@ -1,0 +1,42 @@
+name: Assemble batch reels
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'batch-*/reels/.parts/.ready'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts into MP4s
+        run: |
+          set -euo pipefail
+          for batch_parts in batch-*/reels/.parts; do
+            [ -d "$batch_parts" ] || continue
+            reels_dir=$(dirname "$batch_parts")
+            for d in "$batch_parts"/*/; do
+              [ -d "$d" ] || continue
+              name=$(basename "$d")
+              cat "$d"/"${name}".part* > "$reels_dir/${name}.mp4"
+              ls -l "$reels_dir/${name}.mp4"
+            done
+          done
+      - name: Commit assembled MP4s and drop parts
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add batch-*/reels/*.mp4
+          for batch_parts in batch-*/reels/.parts; do
+            [ -d "$batch_parts" ] && git rm -r -q "$batch_parts"
+          done
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Assemble batch reel MP4s from parts"
+          git push origin HEAD:main
