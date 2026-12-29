@@ -24,9 +24,16 @@ with open(script_path, encoding="utf-8") as f:
 os.makedirs(out_dir, exist_ok=True)
 kokoro = Kokoro(os.path.join(models, "kokoro-v1.0.int8.onnx"), os.path.join(models, "voices-v1.0.bin"))
 
+
+
+def blend(name):
+    """`am_puck+hm_psi` is the average of two voices."""
+    return np.mean([kokoro.get_voice_style(part) for part in name.split("+")], axis=0, dtype=np.float32) if "+" in name else name
+
+
 for line in script["lines"]:
     voice = script["voices"][line["who"]]
-    audio, rate = kokoro.create(line.get("ipa") or line["text"], voice=voice["voice"], speed=voice["speed"], lang=voice.get("lang", "en-us"), is_phonemes="ipa" in line)
+    audio, rate = kokoro.create(line.get("ipa") or line["text"], voice=blend(voice["voice"]), speed=line.get("speed", voice["speed"]), lang=voice.get("lang", "en-us"), is_phonemes="ipa" in line)
     loud = np.where(np.abs(audio) > SILENCE)[0]
     trimmed = np.concatenate([audio[max(0, loud[0] - LEAD_IN):loud[-1] + TAIL], np.zeros(PAD, dtype=audio.dtype)])
     sf.write(os.path.join(out_dir, line["id"] + ".wav"), trimmed, rate)

@@ -1,0 +1,6 @@
+# Podcast armchair for a seated student: seat top at z=0.46, front to -y.
+_f = (0.38,0.17,0.62)
+seat = box(0.86, 0.8, 0.26, at=(0,0,0.33)) | bevel(all, 0.07, segs=3) | smooth() | mat("velvet", color=_f, roughness=0.9)
+back = box(0.86, 0.2, 0.95, at=(0,0.4,0.72)) | bevel(all, 0.08, segs=3) | rot(-6,0,0) | smooth() | mat("velvet", color=_f, roughness=0.9)
+arms = union([box(0.17, 0.78, 0.5, at=(x,0.02,0.42)) | bevel(all, 0.07, segs=3) for x in [-0.5, 0.5]]) | smooth() | mat("velvet", color=_f, roughness=0.9)
+legs = union([cone(0.03, 0.022, 0.2, at=(x,y,0.1)) for (x,y) in [(-0.4,-0.3),(0.4,-0.3),(-0.4,0.34),(0.4,0.34)]]) | mat("oak", color=(0.72,0.48,0.27), roughness=0.5)

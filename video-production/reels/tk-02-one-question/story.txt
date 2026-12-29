@@ -1,0 +1,26 @@
+slug: one-question
+title: What did you learn this semester?
+hook: WHAT DID YOU LEARN / THIS SEMESTER?
+mood: funny
+style: talk
+overlay: rec
+amb: quad
+music: 0.42
+voices: her2=af_bella+hf_alpha/1.12 topper=am_eric+hm_psi/1.1 gamer=am_liam+hm_omega/1.1 fresher=am_puck+hm_psi/1.15 senior=am_michael+hm_omega/1.0 prof=bm_george+hm_omega/0.98 guard=bm_lewis+hm_omega/0.95 cook=am_onyx+hm_psi/1.05
+caption: One question. Seven people. The last one hurt.
+ What did YOU learn this semester? One line, no lying.
+ Send it to the friend who will say "nothing".
+ Ask your whole campus: campusloop.space
+ #streetinterview #collegelife #engineeringstudents #hostellife #collegememes #campuslife #campusloop
+---
+quad.day | two her2 topper x1.02 in | her2@-0.55,0,55:offer topper@0.55,0.05,-45 | mic=x@her2 ; fx=cover | her2: One thing you *learned* this semester? // topper: Thermo*dynamics.*
+. | cu topper 8 | . | mic=x@her2 ; tag=TOPPER/9.8 CGPA | her2: Really? // topper: *No.*
+. | cu gamer 6 whip | her2@7.0,-3.9,70:offer gamer@8.1,-3.7,-40 | mic=x@her2 ; tag=GAMER/3rd attempt | gamer: I can sleep *standing* now.
+mess.tube | cu cook -8 whip | her2@-1.0,-3.2,120:offer cook@0,-3.5,-40 | mic=x@her2 ; tag=MESS COOK/22 years here | cook: That you people will eat *anything.*
+quad.day | cu fresher 6 whip | her2@-8.6,-2.6,100:offer fresher@-7.6,-2.8,-30 | mic=x@her2 ; tag=FRESHER/week 14 | fresher: How to *spell* syllabus. // her2: And? // fresher: Two *L's.* I think.
+gate.dusk | cu guard -6 whip | her2@-0.55,-1.5,55:offer guard@0.55,-1.45,-45 | mic=x@her2 ; tag=GATE UNCLE/night shift | guard: All *four hundred* of your excuses.
+quad.dusk | cu senior 6 whip | her2@-0.6,-26.2,55:offer senior@0.5,-26.1,-45 | mic=x@her2 ; tag=SENIOR/last semester | senior: {0.9} That "we'll meet after college"... is a *lie.*
+class.tube | two her2 prof x1.1 | her2@-0.7,-4.1,60:offer prof@0.45,-4.2,-40 fresher@s1:phone x1@s2:sleep x2@s3:phone x4@s4:sleep | mic=x@her2 ; tag=PROFESSOR/31 years | her2: And *you,* sir?
+. | cu prof 6 in | . | mic=x@her2 | prof: {0.9} Honestly? That nobody was *listening.*
+. | cu fresher 0 snap | fresher@s1:sit:o prof@front her2@-0.7,-4.1,60:offer | sfx=pop | fresher: Sorry sir... *what?*
+. | cu prof 0 in | prof@front:_:flat her2@-0.7,-4.1,60:offer fresher@s1:sit:o | mic=x@her2 ; fx=drop | [0.9]

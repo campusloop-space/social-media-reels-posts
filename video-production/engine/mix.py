@@ -36,7 +36,7 @@ def reverb(x, secs, wet, seed=1):
 
 music = load(music_path)[:N]; music = np.vstack([music, np.zeros((max(0, N - len(music)), 2))])
 if S.get("mood"):  # composed tracks: bring every mood to the same level under the voice
-    windows = np.sqrt((music[: N // SR * SR] ** 2).mean(1).reshape(-1, SR).mean(1)); music *= MUSIC_RMS / max(1e-6, np.percentile(windows, 80))
+    windows = np.sqrt((music[: N // SR * SR] ** 2).mean(1).reshape(-1, SR).mean(1)); music *= MUSIC_RMS / max(1e-6, np.percentile(windows, 80)) * S.get("music", 1)
 voice = np.zeros((N + SR * 3, 2)); duck = np.zeros(N)
 for l in S["lines"]:
     v = S["voices"][l["who"]]; src = os.path.join(vo_dir, l["id"] + ".wav"); info = sf.info(src)
@@ -45,6 +45,8 @@ for l in S["lines"]:
         chain += ",bass=g=4:f=110,equalizer=f=2600:t=q:w=1:g=4,acompressor=threshold=-18dB:ratio=4:makeup=3"
     else:
         chain += ",highpass=f=85,equalizer=f=3200:t=q:w=1:g=3,acompressor=threshold=-18dB:ratio=3:makeup=2"
+    if l.get("phone"):  # the other end of a call
+        chain += ",highpass=f=420,lowpass=f=3100,acompressor=threshold=-22dB:ratio=6:makeup=2"
     x = load(src, chain); x /= np.sqrt((x[np.abs(x).max(1) > 0.02] ** 2).mean()) / 0.17
     if v.get("giant"):
         x = np.tanh(x * 1.15) * 0.95; x = reverb(x, 1.4 if l["who"].startswith("giant") else 0.5, 0.32 if l["who"].startswith("giant") else 0.14)

@@ -1,12 +1,28 @@
 // Canvas-drawn faces. One texture per expression, cached.
 import { canvasTex } from './lib.js';
 
-const S = 512, cache = new Map();
+const S = 512, KEEP = 220, cache = new Map();
+// Talking makes many faces: the ones not used for longest are dropped.
+const keep = (key, t) => { cache.set(key, t); if (cache.size > KEEP) { const [old, tex] = cache.entries().next().value; cache.delete(old); tex.dispose(); } return t; };
+const recall = (key) => { const t = cache.get(key); if (t) { cache.delete(key); cache.set(key, t); } return t; };
 const ell = (g, x, y, a, b) => { g.beginPath(); g.ellipse(x, y, a, b, 0, 0, 7); };
 
-export function studentFace({ skin, eyes = 1, lookX = 0, lookY = 0, brow = 0, browY = 0, mouth = 'smirk', iris = '#5b3a8c', blush = 0.35, glasses = false, stubble = false, lash = false }) {
-  const key = 'S' + JSON.stringify([skin, eyes, lookX, lookY, brow, browY, mouth, iris, blush, glasses, stubble, lash]);
-  if (cache.has(key)) return cache.get(key);
+// Mouth shapes for lip-sync, see mouth.py: [half width, opening up, opening down, teeth, tongue]. `mood` lifts (+) or drops (-) the corners.
+const SHAPES = { M: [36, 0, 0, 0, 0], s: [25, 4, 8, 0, 0], a: [33, 10, 24, 1, 1], A: [40, 15, 46, 1, 1], E: [50, 9, 18, 1, 0], O: [21, 19, 25, 0, 0], S: [40, 9, 11, 2, 0] };
+function speakingMouth(g, shape, mood) {
+  const [w, up, down, teeth, tongue] = SHAPES[shape], x = 256, y = 386, c = y - mood * 13;
+  if (!down) { g.beginPath(); g.moveTo(x - w, c); g.quadraticCurveTo(x, y + mood * 13, x + w, c); g.stroke(); return; }
+  const path = () => { g.beginPath(); g.moveTo(x - w, c); g.bezierCurveTo(x - w * 0.6, y - up * 1.3, x + w * 0.6, y - up * 1.3, x + w, c); g.bezierCurveTo(x + w * 0.85, y + down * 1.3, x - w * 0.85, y + down * 1.3, x - w, c); g.closePath(); };
+  g.save(); path(); g.fill(); g.clip();
+  if (tongue) { g.fillStyle = '#c9545c'; ell(g, x, y + down * 0.95, w * 0.62, down * 0.42); g.fill(); }
+  if (teeth) { g.fillStyle = '#fffaf2'; g.fillRect(x - w, y - up * 1.3, w * 2, up * 0.95 + 6); }
+  if (teeth === 2) { g.fillRect(x - w, y + 3, w * 2, down); }
+  g.restore(); g.lineWidth = 7; path(); g.stroke();
+}
+
+export function studentFace({ skin, eyes = 1, lookX = 0, lookY = 0, brow = 0, browY = 0, mouth = 'smirk', iris = '#5b3a8c', blush = 0.35, glasses = false, stubble = false, lash = false, bindi = false, tache = false }) {
+  const key = 'S' + JSON.stringify([skin, eyes, lookX, lookY, brow, browY, mouth, iris, blush, glasses, stubble, lash, bindi, tache]), known = recall(key);
+  if (known) return known;
   const t = canvasTex(S, S, (g) => {
     g.fillStyle = skin; g.fillRect(0, 0, S, S);
     const cheek = (x) => { const r = g.createRadialGradient(x, 338, 0, x, 338, 62); r.addColorStop(0, `rgba(235,96,86,${blush})`); r.addColorStop(1, 'rgba(235,96,86,0)'); g.fillStyle = r; g.fillRect(x - 70, 268, 140, 140); };
@@ -29,19 +45,22 @@ export function studentFace({ skin, eyes = 1, lookX = 0, lookY = 0, brow = 0, br
     }
     g.fillStyle = 'rgba(90,40,30,.28)'; ell(g, 256, 326, 15, 9); g.fill();
     g.strokeStyle = '#4a1c22'; g.fillStyle = '#4a1c22'; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath();
-    if (mouth === 'smirk') { g.moveTo(222, 392); g.quadraticCurveTo(268, 402, 306, 376); g.stroke(); }
+    if (mouth[0] === 'v') speakingMouth(g, mouth[1], +mouth.slice(2));
+    else if (mouth === 'smirk') { g.moveTo(222, 392); g.quadraticCurveTo(268, 402, 306, 376); g.stroke(); }
     else if (mouth === 'flat') { g.moveTo(224, 390); g.lineTo(290, 390); g.stroke(); }
     else if (mouth === 'sip') { ell(g, 256, 388, 15, 11); g.fill(); }
     else if (mouth === 'talk') { ell(g, 258, 390, 32, 19); g.fill(); g.fillStyle = '#c9545c'; ell(g, 258, 400, 19, 8); g.fill(); }
     else if (mouth === 'grin') { g.moveTo(196, 370); g.quadraticCurveTo(256, 452, 318, 370); g.closePath(); g.fill(); g.fillStyle = '#fff'; g.fillRect(212, 373, 90, 13); }
     else if (mouth === 'scream') { ell(g, 256, 404, 42, 50); g.fill(); g.fillStyle = '#c9545c'; ell(g, 256, 430, 26, 20); g.fill(); }
     else if (mouth === 'worry') { g.moveTo(212, 402); g.bezierCurveTo(232, 376, 250, 414, 272, 388); g.quadraticCurveTo(290, 376, 304, 400); g.stroke(); }
+    if (tache) { g.fillStyle = '#4a444c'; g.beginPath(); g.moveTo(256, 346); g.bezierCurveTo(300, 336, 336, 352, 344, 374); g.bezierCurveTo(312, 368, 286, 372, 256, 364); g.bezierCurveTo(226, 372, 200, 368, 168, 374); g.bezierCurveTo(176, 352, 212, 336, 256, 346); g.fill(); }
+    if (bindi) { g.fillStyle = '#b3122e'; ell(g, 256, 150, 13, 14); g.fill(); }
     if (glasses) {
       g.strokeStyle = '#15101c'; g.lineWidth = 13; for (const s of [-1, 1]) { ell(g, 256 + s * 98, 262, 74, 72); g.fillStyle = 'rgba(190,215,255,.10)'; g.fill(); g.stroke(); }
       g.beginPath(); g.moveTo(230, 254); g.quadraticCurveTo(256, 240, 282, 254); g.stroke(); g.beginPath(); g.moveTo(84, 256); g.lineTo(8, 246); g.moveTo(428, 256); g.lineTo(504, 246); g.stroke();
     }
   });
-  cache.set(key, t); return t;
+  return keep(key, t);
 }
 
 // Giant invigilator: glowing eyes behind square spectacles. Returned texture is used as an emissive map.

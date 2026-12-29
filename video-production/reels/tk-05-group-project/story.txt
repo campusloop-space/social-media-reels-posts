@@ -1,0 +1,27 @@
+slug: group-project
+title: Group project meeting, 11:58 PM
+hook: GROUP PROJECT / DUE AT MIDNIGHT
+mood: funny
+style: talk
+amb: room
+music: 0.4
+voices: me=am_puck+hm_psi/1.1 pal=am_fenrir+hm_omega/1.12 topper=am_eric+hm_psi/1.16 gamer=am_liam+hm_omega/1.12 proxy=am_echo/0.92
+caption: Every group has one person who did everything. Ours is a problem.
+ Who are you: the title, the link, the group chat, or him?
+ If you know the empty seat story, you know.
+ Find a real team on campus: campusloop.space
+ #groupproject #collegelife #collegememes #engineeringstudents #horrorcomedy #hostellife #campusloop
+---
+library.lamp | at:0.3,2.9,7.1>0,1.45,0.1:47 in | topper@a2 me@b2 pal@b1 gamer@a1 | fx=cover | topper: It's due in *two minutes.* Who made the slides?
+. | cu pal 4 whip | . | - | pal: I did the *title.*
+. | cu topper 0 | topper@a2:_:angry me@b2 pal@b1 gamer@a1 | - | topper: The title says... *"Title."*
+. | cu gamer -4 whip | topper@a2 me@b2 pal@b1 gamer@a1 | - | gamer: I did the research. // topper: ^You sent a *link.*
+. | ecu gamer 0 | . | - | gamer: A *long* one.
+. | cu me 4 whip | topper@a2 me@b2:_:side pal@b1 gamer@a1 | - | topper: And *you?* // me: I made the *group chat.*
+. | cu topper 0 in | topper@a2:_:worry me@b2 pal@b1 gamer@a1 | laptop=40 PAGES/*DONE*@desk | topper: Then who wrote the... *forty pages?*
+. | two pal me x1.05 | me@b2:_:worry pal@b1:_:worry | sfx=heart | pal: Not me. // me: Not *me.*
+. | cu gamer 0 | topper@a2 me@b2 pal@b1 gamer@a1:_:worry | - | gamer: *Definitely* not me.
+library.eerie | at:0.1,1.75,-2.9>0.1,1.45,4.4:46 in | topper@a2~proxy me@b2~proxy pal@b1~proxy gamer@a1~proxy proxy@0,3.6,180:stand | fx=glitch ; sfx=riser | [1.2]
+. | cu proxy 0 snap | proxy@0,3.6,180:stand topper@a2 me@b2 | fx=boom | proxy: Present... *sir.*
+. | at:0.95,2.45,7.3>-0.05,1.4,0.2:46 | topper@a2:_:shock~proxy me@b2:_:shock~proxy pal@b1:_:shock~proxy gamer@a1:_:shock~proxy proxy@0,4.9,180 | sfx=tick,tick+0.5,tick+1 | [1.5]
+library.lamp | ecu topper 0 in | topper@a2:_:flat me@b2 pal@b1 gamer@a1 | fx=drop | topper: ...*Submit it.*

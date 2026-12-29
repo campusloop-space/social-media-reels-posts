@@ -1,0 +1,24 @@
+slug: hostel-one-take
+title: The hostel at 2:47 AM, in one take
+hook: HOSTEL, 2:47 AM. / ONE TAKE.
+mood: lofi
+style: talk
+amb: night
+music: 0.42
+voices: me=am_puck+hm_psi/1.05 pal=am_fenrir+hm_omega/1.08 gamer=am_liam+hm_omega/1.15 topper=am_eric+hm_psi/1.12 senior=am_michael+hm_omega/1.08 x5=am_liam+hm_psi/1.1 x2=am_onyx+hm_psi/1.1 x6=am_fenrir+hm_psi/1.12 fresher=am_puck+hm_psi/1.0 guard=bm_lewis+hm_omega/0.95
+caption: One camera, no cuts, six rooms. Watch guard uncle's fork.
+ Which room are you in at 2:47 AM?
+ Tag the one who should come and eat.
+ Every room on one loop: campusloop.space
+ #hostellife #onetake #collegelife #engineeringstudents #maggi #emotional #campusloop
+---
+cutaway.night | go:-2.35,1.75,3.0>-2.35,1.45,-1.6:44 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:write senior@r2L x5@r2R x2@stirL x6@stirR fresher@bed:phone:smile guard@r4door | laptop=GAME/*OVER*@gameL ; phone=Maa@fresher ; fx=cover | pal: Which chapter are you *on?* // me: The *index.*
+. | go:2.35,2.0,2.5>2.35,1.5,-1.6:44 | . | laptop=GAME/*OVER*@gameL ; phone=Maa@fresher | gamer: Revive me! *Revive me!* I'm right *here!*
+. | go:2.35,5.2,2.6>2.35,4.9,-1.6:44 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:_:angry senior@r2L x5@r2R x2@stirL x6@stirR fresher@bed:phone:smile guard@r4door | phone=Maa@fresher | topper: Some of us are trying to *pass!* // gamer: ^Some of us are trying to *live!*
+. | go:-2.35,5.35,3.2>-2.35,5.0,-1.8:44 | . | phone=Maa@fresher | senior: It's like Uber... but for *laundry.* // x5: We don't have *clean clothes.* // senior: Exactly. *We* are the customer.
+. | go:-2.0,9.0,4.5>-2.0,8.45,-1.5:44 | . | phone=Maa@fresher | x2: Is guard uncle *asleep?* // x6: One hundred percent.
+. | go:-2.0,8.95,3.9>-2.0,8.55,-1.7:44 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:write senior@r2L x5@r2R x2@stirL:shock:shock~guard x6@stirR:shock:shock~guard fresher@bed:phone:smile guard@stirB:hold:flat | phone=Maa@fresher ; sfx=knock | guard: *No.* // [0.7] // guard: Is there one more... *fork?*
+. | go:2.0,8.8,2.6>1.95,8.45,-1.5:42 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:write senior@r2L x5@r2R x2@stirL x6@stirR fresher@bed:phone:smile | phone=Maa@fresher | fresher: Yes, Maa. I've made *lots* of friends.
+. | go:1.95,8.7,1.5>1.95,8.42,-1.5:40 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:write senior@r2L x5@r2R x2@stirL x6@stirR fresher@bed:down:sad | - | [1.5]
+. | go:2.35,8.9,3.0>2.4,8.5,-1.7:44 | me@studyR:_:sleepy pal@studyL gamer@game topper@cram:write senior@r2L x5@r2R x2@stirL x6@stirR fresher@bed:_:o guard@r5in:_:smile | maggi=x@guard ; sfx=knock | guard: They made extra Maggi. // guard: {0.92} I found *one more fork.*
+. | go:0,5.7,15.5>0,5.5,-2:50 | me@studyR:_:sleepy pal@studyL gamer@game:cheer:grin topper@cram:_:smile senior@r2L x5@r2R:_:grin x2@stirL:_:grin x6@stirR:_:grin fresher@r4L:_:grin guard@stirB:_:smile | - | [1.2] // pal: Which chapter *now?* // me: ...*Index.*

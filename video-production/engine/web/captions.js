@@ -14,10 +14,30 @@ export function drawCaptions(g, W, H, t, lines) {
 }
 export function drawMark(g, W, H, logo, handle, alpha = 0.62) { const S = W / 1080; g.save(); g.globalAlpha = alpha; g.font = `800 ${27 * S}px "Baloo 2"`; const w = g.measureText(handle).width, x = W / 2 - (w + 44 * S) / 2, y = H * 0.093; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * S; g.drawImage(logo, 280, 250, 460, 470, x, y - 19 * S, 34 * S, 35 * S); g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(handle, x + 44 * S, y + 1 * S); g.restore(); }
 
+// Conversations: every speaker has a caption colour, and a name above the caption when the header gives one.
+const VOICE = { me: '#d9c2ff', pal: '#ffe0a3', her: '#ffc2d6', her2: '#a9f0e4', topper: '#b9dcff', senior: '#b6f2cf', fresher: '#fff4dc', gamer: '#c3ccff', prof: '#f0e3c6', guard: '#e6d9a0', cook: '#ffd9c2', mom: '#ffc4b8', papa: '#cfe8d6', proxy: '#c9f5ea' };
+function drawName(g, x, y, S, name, color) {
+  g.save(); g.font = `800 ${38 * S}px "Baloo 2"`; g.textAlign = 'center'; g.textBaseline = 'middle'; const w = g.measureText(name).width + 40 * S, h = 52 * S; g.fillStyle = 'rgba(18,6,38,.82)'; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 14 * S); g.fill(); g.fillStyle = color; g.fillText(name, x, y + 3 * S); g.restore();
+}
+// Lower third: "NAME/what they are".
+export function drawTag(g, W, H, t, s) {
+  const c = s.shots.find((q) => q.tag && t >= q.at + 0.15 && t < q.end); if (!c) return; const S = W / 1080, k = clamp((t - c.at - 0.15) / 0.28), a = clamp((c.end - t) / 0.12), [name, sub] = c.tag.split('/'), e = 1 - (1 - k) ** 3, x = 70 * S, y = H * 0.19;
+  g.save(); g.globalAlpha = a; g.textBaseline = 'middle'; g.textAlign = 'left'; g.font = `800 ${64 * S}px "Baloo 2"`; const w1 = g.measureText(name).width + 56 * S; g.font = `800 ${40 * S}px "Baloo 2"`; const w2 = g.measureText(sub || '').width + 48 * S;
+  g.fillStyle = '#7C3AED'; g.beginPath(); g.roundRect(x, y - 44 * S, w1 * e, 88 * S, [16 * S, 16 * S, 16 * S, sub ? 0 : 16 * S]); g.fill(); if (sub) { g.fillStyle = '#ffffff'; g.beginPath(); g.roundRect(x, y + 44 * S, w2 * clamp(k * 1.6 - 0.6), 60 * S, [0, 0, 14 * S, 14 * S]); g.fill(); }
+  g.globalAlpha = a * clamp(k * 2.4 - 1.2); g.fillStyle = '#fff'; g.font = `800 ${64 * S}px "Baloo 2"`; g.fillText(name, x + 28 * S, y + 6 * S); if (sub) { g.fillStyle = '#25143f'; g.font = `800 ${40 * S}px "Baloo 2"`; g.fillText(sub, x + 24 * S, y + 77 * S); } g.restore();
+}
+// A camera's viewfinder: corner marks, a red dot and the time.
+export function drawRec(g, W, H, t) {
+  const S = W / 1080, x0 = 54 * S, y0 = H * 0.125, x1 = W - x0, y1 = H * 0.8, q = 60 * S; g.save(); g.strokeStyle = 'rgba(255,255,255,.6)'; g.lineWidth = 5 * S; g.lineCap = 'round';
+  for (const [x, y, dx, dy] of [[x0, y0, 1, 1], [x1, y0, -1, 1], [x0, y1, 1, -1], [x1, y1, -1, -1]]) { g.beginPath(); g.moveTo(x + dx * q, y); g.lineTo(x, y); g.lineTo(x, y + dy * q); g.stroke(); }
+  g.font = `800 ${36 * S}px "Baloo 2"`; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 8 * S; const f = Math.floor(t * 30); g.textAlign = 'right'; g.fillText(`00:${String(Math.floor(t)).padStart(2, '0')}:${String(f % 30).padStart(2, '0')}`, x1 - 24 * S, y0 + 40 * S); g.textAlign = 'left'; g.fillText('REC', x0 + 62 * S, y0 + 40 * S); if (t % 1 < 0.6) { g.fillStyle = '#ff3b4a'; g.beginPath(); g.arc(x0 + 38 * S, y0 + 37 * S, 13 * S, 0, 7); g.fill(); } g.restore();
+}
+
 // Story captions: one to three words at a time, popping in on the voice.
 export function drawWords(g, W, H, t, s) {
   const c = s.words.find((q) => t >= q.at && t < q.until); if (!c) return; const S = W / 1080, k = outBack(clamp((t - c.at) / 0.11)), text = s.font === 'Cinzel' ? c.text.toUpperCase() : c.text; let px = (c.star ? 108 : 88) * S; const font = () => `${s.font === 'Cinzel' ? 900 : 800} ${px}px "${s.font}"`; g.font = font(); while (g.measureText(text).width > W * 0.86) { px *= 0.94; g.font = font(); }
-  g.save(); g.translate(W / 2, H * 0.695); const z = 0.8 + 0.2 * k; g.scale(z, z); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.shadowColor = 'rgba(8,2,24,.75)'; g.shadowBlur = 20 * S; g.shadowOffsetY = 5 * S; g.strokeStyle = '#120626'; g.lineWidth = 17 * S; g.strokeText(text, 0, 0); g.shadowColor = 'transparent'; g.fillStyle = c.star ? '#ffd84a' : '#ffffff'; g.fillText(text, 0, 0); g.restore();
+  g.save(); g.translate(W / 2, H * 0.695); const z = 0.8 + 0.2 * k; g.scale(z, z); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.shadowColor = 'rgba(8,2,24,.75)'; g.shadowBlur = 20 * S; g.shadowOffsetY = 5 * S; g.strokeStyle = '#120626'; g.lineWidth = 17 * S; g.strokeText(text, 0, 0); g.shadowColor = 'transparent'; g.fillStyle = c.star ? '#ffd84a' : s.talk ? VOICE[c.who] || '#ffffff' : '#ffffff'; g.fillText(text, 0, 0); g.restore();
+  if (s.names?.[c.who]) drawName(g, W / 2, H * 0.695 - 92 * S, S, s.names[c.who], VOICE[c.who] || '#ffffff');
 }
 const rows = (g, text, w) => text.split('/').flatMap((p) => { const out = ['']; for (const q of p.trim().split(' ')) { const n = out.at(-1) ? out.at(-1) + ' ' + q : q; if (g.measureText(n).width > w && out.at(-1)) out.push(q); else out[out.length - 1] = n; } return out; });
 // The premise in a white label for the first seconds, so the reel works with the sound off.

@@ -1,0 +1,28 @@
+slug: podcast-attendance
+title: He has 100% attendance
+hook: HE HAS 100% / ATTENDANCE
+mood: lofi
+style: talk
+overlay: rec
+amb: room
+music: 0.4
+voices: me=am_puck+hm_psi/1.0 her=af_heart+hf_beta/1.06
+caption: He has been to every single class. Listen to the end before you laugh.
+ Tag the person from your class whose name you still don't know.
+ Would you have asked him? Be honest.
+ Your whole campus, one loop: campusloop.space
+ #collegelife #podcast #attendance #engineeringstudents #hostellife #collegememes #campusloop
+---
+podcast.show | two her me x1.04 in | her@host me@guest | fx=cover | her: You have one hundred percent *attendance.* How?
+. | cu me 0 | . | tag=GUEST/100% attendance | me: I go to *class.*
+. | cu her 0 | . | - | her: Every class? // [0.35] // her: Even the *eight A M* ones?
+. | cu me -6 in | . | - | me: Especially those. It's *quiet.* // me: It's me, the professor... and one *pigeon.*
+. | cu me 14 | . | - | her: So you must learn a *lot.*
+. | cu me 6 | . | - | me: No. I sit at the back. I can't *hear* him.
+. | ecu her 0 | her@host:_:o me@guest | - | her: Then why do you *go?*
+. | cu me 0 in | her@host me@guest:_:sad | - | me: {0.92} First week, sir asked my name. I said it. He *wrote it down.*
+. | cu her 0 in | her@host me@guest | - | her: ...And? // [0.3]
+. | ecu me 0 in | her@host me@guest:_:sad | sfx=heart | me: {0.9} Nobody else has *ever* asked.
+. | two her me | her@host:_:worry me@guest:_:down | - | [1.3]
+. | ecu her 0 in | her@host:_:worry me@guest | - | her: {0.92} ...What *is* your name?
+. | cu me 0 | her@host:_:worry me@guest:_:smile | fx=drop | me: See? *Forty minutes* into the podcast.

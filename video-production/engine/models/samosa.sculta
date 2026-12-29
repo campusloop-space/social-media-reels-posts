@@ -1,0 +1,7 @@
+# Two samosas on a steel plate with green chutney. Stands on z=0.
+def puff(x, y, a, s) = extrude2d([(-0.17,0),(0.17,0),(0.03,0.27),(-0.03,0.27)], -0.075, 0.075, plane="xz") | subsurf(levels=2) | scale(s*1.25, s*1.35, s*1.12) | rot(-14,0,a) | move(x, y, 0.03) | smooth()
+plate = revolve([(0,0.01),(0.3,0.01),(0.4,0.035),(0.42,0.05),(0.43,0.045),(0.41,0.025),(0.31,0),(0,0)], segs=48) | smooth() | mat("steel", color=(0.76,0.78,0.85), metallic=0.9, roughness=0.22)
+big = puff(-0.09, 0.03, 14, 1.0) | mat("crust", color=(0.86,0.52,0.17), roughness=0.55)
+small = puff(0.16, 0.12, -28, 0.86) | mat("crust", color=(0.86,0.52,0.17), roughness=0.55)
+bowl = revolve([(0,0.02),(0.06,0.02),(0.085,0.09),(0.092,0.09),(0.066,0.012),(0,0.012)], segs=28) | move(0.2,-0.17,0.01) | mat("steel", color=(0.76,0.78,0.85), metallic=0.9, roughness=0.22)
+chutney = cyl(0.078, 0.012, segs=28, at=(0.2,-0.17,0.082)) | mat("chutney", color=(0.24,0.5,0.14), roughness=0.4)

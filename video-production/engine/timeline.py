@@ -3,6 +3,7 @@
 usage: python timeline.py <reel dir> [--voice <dir with L00.wav ...>]
 
 Without --voice the line lengths are estimated, which is enough for layout stills.
+With `style: talk` in the header people act out their lines: see talk.py.
 One shot per line:   set.light | camera | cast | extras | words
 "." repeats the previous set or cast. See stories/README.md for the full syntax.
 """
@@ -13,19 +14,25 @@ import sys
 
 import soundfile as sf
 
+import talk
+from mouth import shapes
+
 BPM = {"eerie": 78, "phonk": 130, "lofi": 84, "trap": 140, "funny": 116, "romance": 76, "epic": 92, "desi": 100}
 VOICES = {
     "vo": ("am_puck", 1.12), "me": ("am_puck", 1.1), "caped": ("am_puck", 1.1), "pal": ("am_fenrir", 1.12), "her": ("af_heart", 1.08), "her2": ("af_bella", 1.08), "topper": ("am_eric", 1.1),
     "senior": ("am_michael", 1.06), "fresher": ("am_liam", 1.12), "sis": ("af_sarah", 1.1), "prof": ("bm_george", 1.05), "guard": ("bm_lewis", 1.0), "cook": ("am_onyx", 1.05), "hr": ("bf_emma", 1.08),
     "hr2": ("bm_daniel", 1.05), "twin": ("am_echo", 1.0), "old": ("am_michael", 0.98), "gamer": ("am_liam", 1.15), "thali": ("am_onyx", 1.1), "owl": ("af_bella", 1.1), "jugaad": ("am_fenrir", 1.18), "deadline": ("am_adam", 0.98),
-    "proxy": ("am_echo", 0.92), "giant": ("am_adam", 1.0), "hi_m": ("hm_omega", 0.98), "hi_f": ("hf_alpha", 0.98),
+    "mom": ("hf_alpha", 1.0), "papa": ("hm_omega", 0.98), "proxy": ("am_echo", 0.92), "giant": ("am_adam", 1.0), "hi_m": ("hm_omega", 0.98), "hi_f": ("hf_alpha", 0.98),
 }
 SEMITONES = {"giant": -3, "deadline": -3, "proxy": -2, "guard": -1}
 TEXT_KEYS = {"board", "sign", "menu", "led"}
-CAST = re.compile(r"^(\+?[^@]+)@([^:~^#*]+)((?::[a-z0-9]+)*)(?:~([\w.,-]+))?(?:\^(-?\d+))?(?:#(\w+))?(?:\*([\d.]+))?$")
+CAST = re.compile(r"^(\+?[^@]+)@([^:~^#*]+)((?::[a-z0-9_]+)*)(?:~([\w.,-]+))?(?:\^(-?\d+))?(?:#(\w+))?(?:\*([\d.]+))?$")
 FX_SOUND = {"drop": ("boom", 0.9), "boom": ("boom", 0.8), "crack": ("boom", 1.0), "glitch": ("buzz", 0.35), "flash": ("click", 0.6)}
 TAIL = 0.9
 GAP = 0.09
+INTERRUPT = 0.42   # how far a line that starts with ^ moves up: the voices overlap by about 0.17 s
+FRAME = 1 / 30
+AMBIENCE = 2.6     # level of the room tone under a conversation
 
 
 def fail(message):
@@ -57,10 +64,10 @@ def parse_cast(token):
 
 
 def parse_cam(text):
-    if text.startswith("at:"):
+    if text[:3] in ("at:", "go:"):
         spec, *moves = text[3:].split()
         path, _, fov = spec.partition(":")
-        return {"type": "at", "a": path, "fov": float(fov or 44), "moves": moves}
+        return {"type": text[:2], "a": path, "fov": float(fov or 44), "moves": moves}
     kind, *rest = text.split()
     cam = {"type": kind, "moves": []}
     for token in rest:
@@ -86,8 +93,8 @@ def parse_extras(text):
             out["sfx"] = value.split(",")
         elif key in TEXT_KEYS:
             out["texts"]["board" if key == "board" else key] = value
-        elif key in {"big", "hold", "bigat", "dark", "bigk"}:
-            out[key] = value if key == "big" else float(value)
+        elif key in {"big", "tag", "hold", "bigat", "dark", "bigk"}:
+            out[key] = value if key in ("big", "tag") else float(value)
         elif key == "wire":
             out["wire"] = value.split(",")
         else:
@@ -148,81 +155,134 @@ def read_story(path):
     return meta, [l for l in body.splitlines() if l.strip() and not l.startswith("//")]
 
 
+def speaker_of(words, voices, cast):
+    """("pal", "Bro, stop.") for `pal: Bro, stop.`; lines without a name belong to the narrator."""
+    spoken = re.match(r"^(\+?[\w%?]+):\s+(.*)$", words)
+    known = spoken and (spoken[1] in voices or spoken[1].startswith("+") or any(c["who"] == spoken[1].replace("_", " ") for c in cast))
+    return (spoken[1], spoken[2]) if known else ("vo", words)
+
+
+def voice_of(who, text, voices):
+    """The voice that reads this line. Devanagari needs a Hindi voice."""
+    speaker = "giant" if who.startswith("+") else who
+    if re.search(r"[\u0900-\u097f]", text):
+        speaker = "hi_f" if speaker in {"her", "her2", "sis", "hr", "owl", "mom"} else "hi_m"
+    return speaker if speaker in voices else "vo"
+
+
+def voice_entry(speaker, voices):
+    name, speed = voices[speaker]
+    lang = {"b": "en-gb", "h": "hi" if speaker.startswith("hi_") else "en-us"}.get(name[0], "en-us")
+    return {"voice": name, "speed": speed, "semitones": SEMITONES.get(speaker, 0), "giant": speaker in ("giant", "deadline"), "lang": lang}
+
+
+def pairs(text):
+    return dict(p.split("=", 1) for p in (text or "").split())
+
+
+class Reel:
+    """Collects lines, captions and sounds while the shots are laid out one after the other."""
+
+    def __init__(self, meta, voice_dir):
+        self.voice_dir, self.talk = voice_dir, meta.get("style") == "talk"
+        self.phone = set(meta.get("phone", "").split())
+        self.voices = dict(VOICES)
+        for who, spec in pairs(meta.get("voices")).items():
+            name, _, speed = spec.partition("/")
+            self.voices[who] = (name, float(speed or 1.1))
+        self.lines, self.captions, self.sounds, self.used = [], [], [], {}
+
+    def say(self, words, entry, now):
+        """Place one spoken line (or a pause) at `now` and return when it is over."""
+        who, text = speaker_of(words, self.voices, entry["cast"])
+        pause = re.fullmatch(r"\[([\d.]+)\]", text)
+        if pause or not text:
+            return now + (float(pause[1]) if pause else 1.2)
+        style = re.match(r"^(\^?)(?:\{([\d.]+)\}\s*)?(.*)$", text)
+        speed, text = style[2] and float(style[2]), style[3]
+        if style[1]:
+            now = max(entry["at"], now - INTERRUPT)
+        speaker = voice_of(who, text, self.voices)
+        self.used[speaker] = voice_entry(speaker, self.voices)
+        line_id, plain = f"L{len(self.lines):02d}", clean(text)
+        wav = self.voice_dir and os.path.join(self.voice_dir, line_id + ".wav")
+        secs = sf.info(wav).duration if wav else 0.35 + len(plain) * 0.058
+        at = now + 0.06
+        line = {"id": line_id, "who": speaker, "text": plain, "at": round(at, 3), "max": round(secs, 3)}
+        if speed:
+            line["speed"] = round(self.voices[speaker][1] * speed, 3)
+        if who in self.phone and not any(c["who"] == who for c in entry["cast"]):
+            line["phone"] = True
+        self.lines.append(line)
+        captions = chunk(text, at, secs - 0.1)
+        if style[1]:  # the words of whoever interrupts replace the ones on screen
+            self.captions = [{**c, "until": min(c["until"], round(at, 3))} for c in self.captions if c["at"] < at]
+        if "nocap" not in entry["fx"]:
+            self.captions += [{**c, "who": who} for c in captions]
+        if who != "vo":
+            entry["speaks"].append({"who": who.replace("_", " "), "at": round(at, 3), "until": round(at + secs - 0.1, 3), "mouth": shapes(wav) if wav else talk.guess_mouth(secs), "beats": talk.beats(captions), "stress": [c["at"] for c in captions if c["star"]]})
+        return at + secs + GAP
+
+    def sound_of(self, entry, start):
+        """Sounds that belong to picture effects, camera moves and the shot's own sfx list."""
+        def add(name, at=start, **more):
+            self.sounds.append({"fx": name, "at": round(at, 3), **more})
+        for f in entry["fx"]:
+            if f in FX_SOUND:
+                add(FX_SOUND[f][0], gain=FX_SOUND[f][1])
+        if {"whip", "snap"} & set(entry["cam"]["moves"]):
+            add("whoosh", gain=0.5)
+        if "big" in entry:
+            add("pop", start + entry.get("bigAt", 0.05) + 0.1, gain=0.45)
+        if "tag" in entry:
+            add("pop", start + 0.2, gain=0.3)
+        if "rain" in entry["fx"]:
+            add("rain", secs=round(entry["end"] - start, 3), gain=0.5)
+        for s in entry.pop("sfx"):
+            name, _, off = s.partition("+")
+            add(name, start + float(off or 0), gain=0.8)
+
+
 def compile_story(folder, voice_dir=None):
     meta, rows = read_story(os.path.join(folder, "story.txt"))
-    mood, step = meta["mood"], 30 / BPM[meta["mood"]]
-    voices = dict(VOICES)
-    for pair in filter(None, meta.get("voices", "").split()):
-        who, _, spec = pair.partition("=")
-        name, _, speed = spec.partition("/")
-        voices[who] = (name, float(speed or 1.1))
-    shots, lines, captions, sounds, used, now = [], [], [], [], {}, 0.0
-    prev_set, prev_cast, cast_text = None, [], ""
+    mood, reel = meta["mood"], Reel(meta, voice_dir)
+    step = FRAME if reel.talk else 30 / BPM[mood]  # a conversation follows the voices, everything else the beat
+    shots, now, prev_set, cast_text = [], 0.0, None, ""
     for n, row in enumerate(rows):
         parts = [p.strip() for p in row.split("|")]
         if len(parts) != 5:
             fail(f"{folder}: shot {n + 1} has {len(parts)} fields, expected 5: {row[:80]}")
         where, cam, cast, extras, words = parts
         prev_set = prev_set if where == "." else where.split(".")
-        if cast != ".":
-            cast_text = cast
-        entry = {"set": prev_set[0], "light": prev_set[1], "cam": parse_cam(cam), "cast": [parse_cast(c) for c in cast_text.split() if c != "-"], **parse_extras(extras)}
+        cast_text = cast_text if cast == "." else cast
+        start = now
+        entry = {"at": round(start, 3), "set": prev_set[0], "light": prev_set[1], "cam": parse_cam(cam), "cast": [parse_cast(c) for c in cast_text.split() if c != "-"], **parse_extras(extras), "speaks": []}
         if n == 0:
             entry.pop("big", None)  # the hook label owns the first shot
-        start, begin = now, now
-        spoken = re.match(r"^(\+?[\w%?]+):\s+(.*)$", words)
-        who, text = (spoken[1], spoken[2]) if spoken and (spoken[1] in voices or spoken[1].startswith("+") or any(c["who"] == spoken[1].replace("_", " ") for c in entry["cast"])) else ("vo", words)
-        pause = re.fullmatch(r"\[([\d.]+)\]", text)
-        if pause or not text:
-            now += float(pause[1]) if pause else 1.2
-        else:
-            hindi, silent_caption = bool(re.search(r"[\u0900-\u097f]", text)), "nocap" in entry["fx"]
-            speaker = "giant" if who.startswith("+") else who
-            if hindi:
-                speaker = "hi_f" if speaker in {"her", "her2", "sis", "hr", "owl"} else "hi_m"
-            speaker = speaker if speaker in voices else "vo"
-            used[speaker] = {"voice": voices[speaker][0], "speed": voices[speaker][1], "semitones": SEMITONES.get(speaker, 0), "giant": speaker in ("giant", "deadline"), "lang": "hi" if voices[speaker][0][0] == "h" else "en-gb" if voices[speaker][0][0] == "b" else "en-us"}
-            line_id, plain = f"L{len(lines):02d}", clean(text)
-            secs = sf.info(os.path.join(voice_dir, line_id + ".wav")).duration if voice_dir else 0.35 + len(plain) * 0.058
-            lead = entry.pop("lead", 0.06)
-            lines.append({"id": line_id, "who": speaker, "text": plain, "at": round(now + lead, 3), "max": round(secs, 3)})
-            caps = chunk(text, now + lead, secs - 0.1)
-            if not silent_caption:
-                captions += caps
-            if who != "vo":
-                entry["speak"] = {"who": who.replace("_", " "), "spans": [[c["at"], c["until"] - 0.03] for c in caps]}
-            now += lead + secs + GAP
-        now += entry.pop("hold", 0)
-        now = max(now, start + 0.5)
-        now = -(-now // step) * step if now % step > 0.03 else now
-        entry.update(at=round(start, 3), end=round(now, 3))
+        for segment in words.split(" // "):
+            now = reel.say(segment.strip(), entry, now)
+        now = max(now + entry.pop("hold", 0), start + 0.5)
+        now = -(-now // step) * step if now % step > (0.001 if reel.talk else 0.03) else now
+        entry["end"] = round(now, 3)
         if "bigat" in entry:
             entry["bigAt"] = entry.pop("bigat")
-        for f in entry["fx"]:
-            if f in FX_SOUND:
-                sounds.append({"fx": FX_SOUND[f][0], "at": round(begin, 3), "gain": FX_SOUND[f][1]})
-        if "whip" in entry["cam"]["moves"] or "snap" in entry["cam"]["moves"]:
-            sounds.append({"fx": "whoosh", "at": round(begin, 3), "gain": 0.5})
-        if "big" in entry:
-            sounds.append({"fx": "pop", "at": round(begin + entry.get("bigAt", 0.05) + 0.1, 3), "gain": 0.45})
-        if "rain" in entry["fx"]:
-            sounds.append({"fx": "rain", "at": round(begin, 3), "secs": round(now - start, 3), "gain": 0.5})
-        for s in entry.pop("sfx"):
-            name, _, off = s.partition("+")
-            sounds.append({"fx": name, "at": round(begin + float(off or 0), 3), "gain": 0.8})
+        reel.sound_of(entry, start)
         if not entry["texts"]:
             del entry["texts"]
         shots.append(entry)
     shots[-1]["end"] = round(shots[-1]["end"] + TAIL, 3)
     total = shots[-1]["end"]
-    for s in sounds:
+    for s in reel.sounds:
         if s["fx"] == "rain" and s["at"] >= shots[-1]["at"] - 0.01:
             s["secs"] = round(total - s["at"], 3)
-    sounds = [s for s in sounds if s["at"] < total - 0.05]
+    sounds = [s for s in reel.sounds if s["at"] < total - 0.05]
+    if "amb" in meta:
+        sounds.append({"fx": "amb_" + meta["amb"], "at": 0, "secs": total, "gain": AMBIENCE})
     cover = next((s for s in shots if "cover" in s["fx"]), shots[0])
     return {
-        "slug": meta["slug"], "title": meta["title"], "story": True, "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood in ("epic",) else "Baloo 2",
-        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": used, "lines": lines, "words": captions, "fx": sounds, "shots": shots,
+        "slug": meta["slug"], "title": meta["title"], "story": True, "talk": reel.talk, "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood in ("epic",) else "Baloo 2",
+        "names": {k: v.replace("_", " ") for k, v in pairs(meta.get("names")).items()}, "overlay": meta.get("overlay", ""), "music": float(meta.get("music", 1)),
+        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": reel.used, "lines": reel.lines, "words": reel.captions, "fx": sounds, "shots": shots,
     }
 
 

@@ -5,6 +5,7 @@ import * as THREE from 'three';
 import { V, rng, lerp, mat, rbox, mesh, group, glow, canvasTex, softDot } from './lib.js';
 import { Batch, tree, lamp, hostel, buildWorld } from './world.js';
 import { buildRiver } from './river.js';
+import { podcast, home, cutaway } from './talksets.js';
 
 const PI = Math.PI, H = PI / 2;
 const wood = () => mat('#7a4a2b', { rough: 0.8, normal: 'leather', ns: 0.16, rimS: 0.12 }), dark = () => mat('#2a2140', { rough: 0.6, metal: 0.4, rimS: 0.25 }), steel = () => mat('#aeb6cc', { rough: 0.28, metal: 0.85, rimS: 0.2 });
@@ -139,5 +140,5 @@ function quad(scene) {
   const g = group(scene), W = buildWorld(g); return { g, sky: false, world: W, spots: { mid: [0, 0, 0, 'stand'], midL: [-0.8, 0, 0.35, 'stand'], midR: [0.8, 0, -0.35, 'stand'], far: [0, -9, 0, 'stand'], walk: [0, 2, 0, 'walk'], steps: [0, -27.4, 0, 'sit', 0.35], stepsL: [-0.8, -27.4, 0.2, 'sit', 0.35], stepsR: [0.8, -27.4, -0.2, 'sit', 0.35], stall: [8.6, -3.4, 2.1, 'stand'], stallB: [7.6, -4.4, 1.6, 'stand'], notice: [-8.3, -2.9, -2.2, 'stand'], noticeB: [-7.7, -3.8, -1.8, 'stand'], benchR: [8.0, -9.3, -H, 'sit'], benchR2: [8.0, -8.5, -H, 'sit'], benchL: [-8.0, -9.3, H, 'sit'], front: [0, 4, 0, 'stand'] }, wide: [[0, 2.4, 9], [0, 3.8, -14], 56], reverse: [[0, 2.4, -9], [0, 2.4, 10], 56], lamps: [[7.2, 3.8, -4], [-7.2, 3.8, -4]], tops: { floor: [0, 0, 1.2], stall: [9.9, 1.05, -4.2], bench: [-8.1, 0.52, -9.9] } };
 }
 
-export const SETS = { room, class: (s) => classroom(s, false), hall: (s) => classroom(s, true), library, mess, corridor, terrace, gate, office, stage, void: voidSet, quad, river: buildRiver };
-export { moonSky, bulbsOn, sign };
+export const SETS = { room, class: (s) => classroom(s, false), hall: (s) => classroom(s, true), library, mess, corridor, terrace, gate, office, stage, void: voidSet, quad, river: buildRiver, podcast, home, cutaway };
+export { moonSky, bulbsOn, sign, shell, windowPane, tube, seat, wood, dark, steel, cloth, paint };

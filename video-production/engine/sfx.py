@@ -102,7 +102,38 @@ def rain(d):
     t = secs(d); return band(noise(t), 500, 7500) * 0.045 * np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.15)
 
 
+def scatter(d, gap, make, seed):
+    """Small sounds at random moments, about `gap` seconds apart."""
+    q, out, at = np.random.default_rng(seed), np.zeros(int(d * SR)), 0.4
+    while at < d:
+        x = make(q); a = int(at * SR); x = x[: len(out) - a]; out[a:a + len(x)] += x; at += q.exponential(gap) + 0.15
+    return out
+
+
+def chirp(q):  # a cricket: a few fast pulses
+    t = secs(0.34); return np.sin(2 * np.pi * (4300 + q.uniform(-250, 250)) * t) * np.clip(np.sin(2 * np.pi * 15 * t), 0, 1) ** 2 * np.sin(np.pi * t / 0.34) * q.uniform(0.4, 1)
+
+
+def bird(q):
+    t = secs(0.16); f = q.uniform(2600, 3900); return np.sin(2 * np.pi * (f * t + q.uniform(-4000, 5000) * t ** 2)) * np.sin(np.pi * t / 0.16) * q.uniform(0.3, 1)
+
+
+def clink(q):
+    t = secs(0.25); f = q.uniform(2300, 4300); return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.53 * t)) * np.exp(-t * 26) * q.uniform(0.3, 1)
+
+
+def ambience(kind, d):
+    """The sound of the place under a conversation, about 15 to 25 dB below the voices."""
+    t = secs(d); hum = band(noise(t), 60, 260); air = band(noise(t), 300, 2400)
+    x = {"room": lambda: hum * 0.02 * (1 + 0.25 * np.sin(2 * np.pi * 3.1 * t)) + air * 0.004,
+         "night": lambda: air * 0.004 + scatter(d, 0.55, chirp, 11) * 0.012,
+         "cafe": lambda: band(noise(t), 250, 1500) * 0.022 * (1 + 0.5 * np.sin(2 * np.pi * 0.37 * t) * np.sin(2 * np.pi * 0.91 * t)) + scatter(d, 0.9, clink, 12) * 0.02,
+         "quad": lambda: air * 0.008 + scatter(d, 0.8, bird, 13) * 0.014}[kind]()
+    return x * np.minimum(1, t / 0.3) * np.minimum(1, (d - t) / 0.4)
+
+
 MAKERS = {
+    **{"amb_" + k: (lambda e, k=k: ambience(k, e["secs"])) for k in ("room", "night", "cafe", "quad")},
     "rain": lambda e: rain(e["secs"] + 0.15),
     "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
     "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "riser": lambda e: riser(), "glass": lambda e: glass(),

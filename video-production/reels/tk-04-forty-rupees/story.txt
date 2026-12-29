@@ -1,0 +1,26 @@
+slug: forty-rupees
+title: He got the job. I didn't.
+hook: HE GOT THE JOB. / I DIDN'T.
+mood: lofi
+style: talk
+amb: night
+music: 0.42
+voices: me=am_puck+hm_psi/0.98 pal=am_fenrir+hm_omega/1.0
+caption: Two friends, one terrace, one result nobody wanted to say out loud.
+ Who is your "room with two beds" person? Tag them.
+ And pay them back the forty rupees.
+ Find your people: campusloop.space
+ #friendship #placements #hostellife #collegelife #engineeringstudents #emotional #campusloop
+---
+terrace.night | two me pal x1.02 in | me@matL:_:down pal@matR | samosas=x@mat ; fx=cover | pal: You're *quiet* today. // me: I'm always quiet.
+. | cu pal 6 | me@matL pal@matR:_:grin | samosas=x@mat | pal: You're never quiet. You talk in your *sleep.*
+. | cu me -6 in | me@matL:_:flat pal@matR | samosas=x@mat | me: {0.94} ...So. You got *placed.*
+. | ecu pal 0 | me@matL pal@matR:_:o | - | pal: Who told you?
+. | insert samosas | me@matL pal@matR | samosas=x@mat | me: You bought me a *samosa.*
+. | cu me 6 | me@matL:_:cool pal@matR | samosas=x@mat | me: You've owed me *forty rupees* since first year.
+. | cu pal 0 in | me@matL pal@matR:_:sad | - | pal: I was going to tell you. // me: *When?*
+. | ecu pal 0 in | me@matL pal@matR:_:sad | sfx=heart | pal: {0.92} When you got one *too.*
+. | two me pal x1.35 out | me@matL:_:down pal@matR:_:down | samosas=x@mat | [0.8] // me: {0.94} That could take a while.
+. | cu pal 6 in | me@matL pal@matR:_:smile | - | pal: I know. That's why I took a room with *two beds.*
+. | ecu me 0 in | me@matL:_:sad pal@matR | - | [1.2]
+. | two me pal x1.02 out | me@matL:_:smile pal@matR:_:grin | samosas=x@mat ; fx=drop | me: ...You still owe me *forty rupees.*

@@ -1,0 +1,10 @@
+# Acoustic guitar, upright, bottom at z=0, front to -y.
+_pts = [(0,0),(0.13,0.01),(0.2,0.08),(0.21,0.18),(0.165,0.29),(0.14,0.35),(0.16,0.43),(0.15,0.52),(0.08,0.57),(0,0.575)]
+_side = _pts + [(-0.08,0.57),(-0.15,0.52),(-0.16,0.43),(-0.14,0.35),(-0.165,0.29),(-0.21,0.18),(-0.2,0.08),(-0.13,0.01)]
+body = extrude2d(_side, -0.05, 0.05, plane="xz") | cut(cyl(0.055, 0.06, axis=y, at=(0,-0.05,0.38))) | mat("spruce", color=(0.86,0.55,0.24), roughness=0.45)
+hole = cyl(0.056, 0.004, axis=y, at=(0,-0.018,0.38)) | mat("hole", color=(0.05,0.03,0.04), roughness=1.0)
+neck = box(0.05, 0.03, 0.52, at=(0,-0.045,0.79)) | mat("neck", color=(0.25,0.13,0.1), roughness=0.6)
+head = box(0.085, 0.025, 0.15, at=(0,-0.04,1.11)) | bevel(vertical, 0.01) | mat("head", color=(0.25,0.13,0.1), roughness=0.6)
+bridge = box(0.12, 0.016, 0.025, at=(0,-0.056,0.17)) | mat("bridge", color=(0.2,0.1,0.08), roughness=0.7)
+strings = union([cyl(0.0016, 0.9, segs=6, at=(-0.016+i*0.0065,-0.066,0.62)) for i in range(6)]) | mat("strings", color=(0.9,0.88,0.8), metallic=0.8, roughness=0.3)
+pegs = union([cyl(0.009, 0.13, segs=10, axis=x, at=(0,-0.04,1.07+i*0.04)) for i in range(3)]) | mat("pegs", color=(0.85,0.8,0.7), metallic=0.6, roughness=0.3)

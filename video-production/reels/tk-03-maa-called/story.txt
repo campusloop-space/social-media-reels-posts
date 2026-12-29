@@ -1,0 +1,27 @@
+slug: maa-called
+title: Maa called at 11:47
+hook: MAA CALLED / AT 11:47 PM
+mood: romance
+style: talk
+amb: night
+music: 0.45
+phone: me mom
+names: mom=Maa
+voices: me=am_puck+hm_psi/1.02 mom=hf_alpha/0.98 papa=hm_omega/0.98
+caption: "Did you eat?" is never just a question. Watch what is on her table.
+ What does your Maa say before she hangs up?
+ Call home after this one.
+ Your campus family: campusloop.space
+ #maa #hostellife #collegelife #emotional #momcalls #engineeringstudents #campusloop
+---
+room.lamp | cu me 10 in | me@bedL:phone:smile | phone=Maa/calling/#11:47@me ; fx=cover ; sfx=ding | mom: Did you *eat?* // me: Yes, *Maa.*
+. | insert maggi | me@bedL:phone | maggi=x@floor ; phone=Maa@me | mom: What did you eat?
+. | cu me -8 | me@bedL:phone:side | phone=Maa@me | me: Dal. Rice. *Salad.*
+home.lamp | ms mom 0 in | mom@table:phone papa@behind:cross | phone=My/child@mom ; covered=x@table | mom: Your mess serves *salad?* // me: They started... *today.*
+. | two mom papa x1.05 | mom@table:phone papa@behind:think:o | phone=x@mom ; covered=x@table | me: How is *Papa?* // mom: He is fine. He is *not* standing next to me.
+room.lamp | cu me 6 | me@bedL:phone:love | phone=Maa@me | me: Tell him I *miss* him.
+home.lamp | cu papa -6 in | mom@table:phone papa@behind:palm:sad | phone=x@mom ; covered=x@table | mom: He says he *doesn't.*
+room.lamp | ecu me 0 in | me@bedL:phone:calm | phone=Maa@me | me: {0.95} Maa... did *you* eat?
+home.lamp | insert covered | mom@table:phone papa@behind | phone=x@mom ; covered=x@table ; sfx=heart | [1.4]
+. | cu mom 0 in | mom@table:phone:smile papa@behind | phone=x@mom ; covered=x@table | mom: Yes, yes. // me: What did you eat?
+. | ecu mom 0 in | mom@table:phone:side papa@behind | phone=x@mom ; covered=x@table ; fx=drop | mom: {0.9} ...Dal. Rice. *Salad.*

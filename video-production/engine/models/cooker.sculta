@@ -1,0 +1,8 @@
+# Pressure cooker on a two-burner stove. Stands on z=0.
+stove = box(0.78, 0.44, 0.09, z0=0.02) | bevel(vertical, 0.03, segs=3) | mat("stove", color=(0.13,0.12,0.18), metallic=0.4, roughness=0.25)
+knobs = union([cyl(0.028, 0.03, axis=y, at=(x,-0.23,0.065)) for x in [-0.2, 0.2]]) | mat("knobs", color=(0.85,0.3,0.2), roughness=0.4)
+burners = union([torus(0.09, 0.012, segs=28, rings=8) | move(x,0,0.125) for x in [-0.2, 0.2]]) | mat("iron", color=(0.08,0.08,0.1), metallic=0.5, roughness=0.6)
+pot = revolve([(0,0.13),(0.135,0.13),(0.15,0.15),(0.15,0.33),(0.158,0.335),(0.158,0.35),(0.12,0.385),(0.03,0.40),(0,0.40)], segs=44) | move(-0.2,0,0) | smooth() | mat("alu", color=(0.78,0.8,0.86), metallic=0.9, roughness=0.25)
+whistle = revolve([(0,0.39),(0.018,0.39),(0.018,0.42),(0.03,0.425),(0.03,0.455),(0.012,0.47),(0,0.47)], segs=20) | move(-0.2,0,0) | mat("whistle", color=(0.1,0.1,0.12), roughness=0.5)
+handle = box(0.05, 0.22, 0.03, at=(-0.2,-0.22,0.33)) | bevel(all, 0.008) | mat("bakelite", color=(0.07,0.06,0.09), roughness=0.4)
+kadhai = revolve([(0,0.13),(0.07,0.135),(0.14,0.18),(0.17,0.25),(0.178,0.25),(0.15,0.175),(0.075,0.125),(0,0.12)], segs=40) | move(0.2,0,0) | smooth() | mat("kadhai", color=(0.2,0.19,0.23), metallic=0.7, roughness=0.4)

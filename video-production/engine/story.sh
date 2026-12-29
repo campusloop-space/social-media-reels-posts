@@ -14,7 +14,7 @@ models="${MODELS:-$engine/../models}"
 mkdir -p "$dir/build"
 "$python" "$engine/timeline.py" "$dir"
 if [ "${MAKE:-reel}" = sheet ]; then
-  times=$("$python" -c 'import json, sys; print(",".join(f"{s["at"] + (s["end"] - s["at"]) * 0.55:.2f}" for s in json.load(open(sys.argv[1]))["shots"]))' "$dir/script.json")
+  times=$("$python" -c 'import json, sys; print(",".join("%.2f" % (s["at"] + (s["end"] - s["at"]) * 0.55) for s in json.load(open(sys.argv[1]))["shots"]))' "$dir/script.json")
   exec "$engine/stills.sh" "$reel" "$times" 7
 fi
 

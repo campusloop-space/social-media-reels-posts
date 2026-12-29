@@ -120,7 +120,7 @@ export class Student extends Rig {
     }
     this.face({});
   }
-  face(f) { const t = studentFace({ skin: this.o.skin || '#c98a5e', glasses: !!this.o.glasses, lash: !!this.o.lash, stubble: !!this.o.stubble, iris: this.o.iris || '#5b3a2c', ...f }); if (this.faceMat.map !== t) { this.faceMat.map = t; this.faceMat.needsUpdate = true; } return this; }
+  face(f) { const t = studentFace({ skin: this.o.skin || '#c98a5e', glasses: !!this.o.glasses, lash: !!this.o.lash, stubble: !!this.o.stubble, bindi: !!this.o.bindi, tache: !!this.o.tache, iris: this.o.iris || '#5b3a2c', ...f }); if (this.faceMat.map !== t) { this.faceMat.map = t; this.faceMat.needsUpdate = true; } return this; }
 }
 
 // Cutting-chai glass that stays upright in the hand, with steam.
