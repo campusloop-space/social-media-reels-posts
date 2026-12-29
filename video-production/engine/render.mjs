@@ -7,6 +7,7 @@
 //   node render.mjs <reel> --join              only join finished chunks and add the audio
 //
 // Options: --w 1080 --h 1920 --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
+// The joined file is capped at 9 Mbit/s: Instagram accepts 25 at most, and GitHub warns above 50 MB.
 // CHROME_BIN points at another Chromium build, for old Linux hosts.
 import http from 'node:http';
 import fs from 'node:fs';
@@ -118,7 +119,7 @@ function join() {
   const list = path.join(build, 'concat.txt'), out = path.join(dir, `${script.slug}.mp4`);
   fs.writeFileSync(list, chunkStarts.map((f) => `file '${chunkFile(f)}'`).join('\n'));
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(build, 'mix.wav'),
-    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-maxrate', '9M', '-bufsize', '18M', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', String(script.duration), '-movflags', '+faststart', out]);
   console.log('wrote', out, elapsed());
