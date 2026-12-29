@@ -1,0 +1,47 @@
+name: Render reel
+
+# Renders one reel's frames in parallel. Audio is mixed locally and never sent here.
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: Folder name under video-production/reels
+        required: true
+      size:
+        description: Frame size
+        default: 1080x1920
+
+permissions:
+  contents: read
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    defaults:
+      run:
+        working-directory: video-production/engine
+    env:
+      REEL: ${{ inputs.reel }}
+      SIZE: ${{ inputs.size }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video-production/engine/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: node render.mjs "$REEL" --w "${SIZE%x*}" --h "${SIZE#*x}" --workers 2 --shard ${{ matrix.shard }}/20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunks-${{ matrix.shard }}
+          path: video-production/reels/${{ inputs.reel }}/build/chunks/*.mp4
+          if-no-files-found: error
+          retention-days: 3

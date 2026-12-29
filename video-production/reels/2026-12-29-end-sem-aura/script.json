@@ -1,0 +1,215 @@
+{
+ "title": "End-Sem Aura",
+ "slug": "end-sem-aura",
+ "duration": 40.1,
+ "fps": 30,
+ "beat": {
+  "first": 4.26,
+  "interval": 0.35715,
+  "silence": [
+   24.45,
+   29.95
+  ],
+  "drops": [
+   4.26,
+   29.99
+  ]
+ },
+ "voices": {
+  "hero": {
+   "voice": "am_michael",
+   "speed": 1.12,
+   "semitones": -1.0
+  },
+  "giant": {
+   "voice": "am_onyx",
+   "speed": 0.85,
+   "semitones": -4.0,
+   "giant": true,
+   "gain": 1.15
+  },
+  "softgiant": {
+   "voice": "am_onyx",
+   "speed": 1.0,
+   "semitones": -2.0,
+   "giant": true,
+   "gain": 1.45
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "hero",
+   "at": 0.04,
+   "max": 0.9,
+   "text": "In my college,",
+   "ipa": "ɪn maɪ kˈɑːlɪdʒ,"
+  },
+  {
+   "id": "l2",
+   "who": "hero",
+   "at": 0.92,
+   "max": 1.2,
+   "text": "everybody *PANICS*",
+   "ipa": "ˈɛvɹibˌɑːdi pˈænɪks"
+  },
+  {
+   "id": "l3",
+   "who": "hero",
+   "at": 2.12,
+   "max": 1.2,
+   "text": "when *END-SEMS* walk in.",
+   "ipa": "wɛn ˈɛnd sˈɛmz wˈɔːk ˈɪn."
+  },
+  {
+   "id": "l4",
+   "who": "hero",
+   "at": 3.36,
+   "max": 0.85,
+   "text": "Except *me.*",
+   "ipa": "ɛksˈɛpt mˈiː."
+  },
+  {
+   "id": "l5",
+   "who": "hero",
+   "at": 8.12,
+   "max": 0.8,
+   "text": "My roommate",
+   "ipa": "maɪ ɹˈuːmmeɪt"
+  },
+  {
+   "id": "l6",
+   "who": "hero",
+   "at": 8.92,
+   "max": 1.05,
+   "text": "started to *panic.*",
+   "ipa": "stˈɑːɹɾᵻd tə pˈænɪk."
+  },
+  {
+   "id": "l7",
+   "who": "hero",
+   "at": 10.42,
+   "max": 0.95,
+   "text": "*Chai* first.",
+   "ipa": "tʃˈaɪ fˈɜːst."
+  },
+  {
+   "id": "l8",
+   "who": "giant",
+   "at": 25.6,
+   "max": 1.0,
+   "text": "*SYLLABUS.*",
+   "ipa": "sˈɪləbˌʌs."
+  },
+  {
+   "id": "l9",
+   "who": "giant",
+   "at": 26.55,
+   "max": 0.75,
+   "text": "*DONE?*",
+   "ipa": "dˈʌn?"
+  },
+  {
+   "id": "l10",
+   "who": "hero",
+   "at": 28.68,
+   "max": 0.8,
+   "text": "*Twice.*",
+   "ipa": "twˈaɪs."
+  },
+  {
+   "id": "l11",
+   "who": "softgiant",
+   "at": 37.55,
+   "max": 0.7,
+   "text": "Bro…",
+   "ipa": "bɹˈoʊ,"
+  },
+  {
+   "id": "l12",
+   "who": "softgiant",
+   "at": 38.3,
+   "max": 0.8,
+   "text": "*notes?*",
+   "ipa": "nˈoʊts?"
+  }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  {
+   "text": "In my college,",
+   "at": 0.04,
+   "until": 0.92,
+   "y": 0.7
+  },
+  {
+   "text": "everybody *PANICS*",
+   "at": 0.92,
+   "until": 2.14,
+   "y": 0.69
+  },
+  {
+   "text": "when *END-SEMS* walk in.",
+   "at": 2.14,
+   "until": 3.36,
+   "y": 0.69
+  },
+  {
+   "text": "Except *me.*",
+   "at": 3.36,
+   "until": 4.26,
+   "y": 0.72
+  },
+  {
+   "text": "My roommate",
+   "at": 8.1,
+   "until": 8.9,
+   "y": 0.17
+  },
+  {
+   "text": "started to *panic.*",
+   "at": 8.9,
+   "until": 10.0,
+   "y": 0.17
+  },
+  {
+   "text": "*Chai* first.",
+   "at": 10.42,
+   "until": 11.4,
+   "y": 0.72
+  },
+  {
+   "text": "*SYLLABUS.*",
+   "at": 25.62,
+   "until": 26.52,
+   "y": 0.74,
+   "size": 1.05
+  },
+  {
+   "text": "*DONE?*",
+   "at": 26.55,
+   "until": 27.3,
+   "y": 0.74,
+   "size": 1.35
+  },
+  {
+   "text": "*Twice.*",
+   "at": 28.68,
+   "until": 29.63,
+   "y": 0.74
+  },
+  {
+   "text": "Bro…",
+   "at": 37.55,
+   "until": 38.28,
+   "y": 0.73
+  },
+  {
+   "text": "*notes?*",
+   "at": 38.3,
+   "until": 39.3,
+   "y": 0.73,
+   "size": 1.2
+  }
+ ]
+}

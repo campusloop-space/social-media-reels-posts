@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+__pycache__/
+# Build output, voice models, and other creators' source audio/video stay local.
+video-production/models/
+video-production/reels/*/build/
+video-production/reels/*/reference/
