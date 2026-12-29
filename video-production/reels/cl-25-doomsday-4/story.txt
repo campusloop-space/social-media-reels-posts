@@ -18,5 +18,5 @@ quad.red | low +DEADLINE 0 snap | +DEADLINE@0,-11:strong:shock*5 | fx=shake,boom
 room.red | insert laptop | me@desk:fist | laptop=SUBMITTED/*11:58:59*@desk ; fx=drop,confetti ; sfx=ding | *Submitted.*
 quad.night | low +DEADLINE 0 out | +DEADLINE@0,-11:beg:sad*3 | fx=crack,smash,glitch,sparks | +DEADLINE: One minute... *early?*
 quad.dusk | low me 0 in | me@0,1,0:cheer:grin owl@-1.4,0,10:cheer:grin jugaad@1.4,0,-10:cheer:grin fresher@0.7,-0.8:cheer:grin thali@-0.7,-0.9:cheer:grin | shield=x@thali.L ; fx=confetti,drop ; sfx=crowd | [1.8]
-void.night | ws | - | fx=blackout ; big=ONE WEEK/*LATER* ; fx=blackout | [1.0]
+void.night | ws | - | big=ONE WEEK/*LATER* | [1.0]
 corridor.red | low +VIVA 0 in | +VIVA@0,-3:strong:stern*1.5 | fx=drop,sparks ; sfx=knock | +VIVA: Did someone say... *viva?*

@@ -10,7 +10,7 @@ caption: Two hours from the topper. Three from my roommate. Forty nights later I
 ---
 room.lamp | two me pal 6 in | me@midL:offer:sleepy~pal pal@midR:offer:smile~me | fx=dust,cover | In my hostel, you can *borrow* someone's sleep.
 . | cu me 12 snap | me@midL:strong:grin | big=+3/*HOURS* ; fx=boom | One handshake. You wake up *fresh.*
-library.lamp | cu topper -10 | topper@b1:sleep:asleep me@a1:write:grin | big=-2/*HOURS* | They lose the hours. The topper lent me *two.*
+library.lamp | at:0.1,2.0,1.9>0.42,1.3,-0.7:48 in | topper@b1:sleep:asleep me@a1:write:grin | big=-2/*HOURS* | They lose the hours. The topper lent me *two.*
 room.lamp | cu pal 10 | pal@bedR:sit:smile | - | pal: Take three. I'm *not sleepy.*
 class.day | ms me -14 | me@s3:write:cool | board=SURPRISE/*TEST* ; big=9/*OUT OF 10* | Test after test. I was *unstoppable.*
 corridor.tube | two me pal 0 | me@midL:offer:grin~pal pal@midR:offer:sleepy~me | - | pal: Take four. I'm... *fine.*
