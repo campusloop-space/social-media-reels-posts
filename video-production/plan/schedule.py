@@ -18,7 +18,9 @@ def opener():
     """The first reel was made by hand before the stories, so it has its own files and its own slot."""
     name = "2026-12-29-end-sem-aura"
     return {"n": 0, "at": f"2026-12-29T{TIMES[1]}:00+05:30", "reel": name, "title": "End-Sem Aura", "mood": "trap",
-            "video": f"{RAW}{name}/end-sem-aura.mp4", "cover": f"{RAW}{name}/cover.jpg", "caption": (REELS / name / "caption.txt").read_text(encoding="utf-8").strip()}
+            "video": f"{RAW}{name}/end-sem-aura.mp4", "cover": f"{RAW}{name}/cover.jpg", "caption": (REELS / name / "caption.txt").read_text(encoding="utf-8").strip(),
+            # Uploaded by hand with another caption, so the poster cannot recognise it on the account.
+            "posted": "https://www.instagram.com/reel/DhiiURbTvTM/"}
 
 
 def header(name):

@@ -43,6 +43,15 @@ In the cloud, one machine per reel, from what is on `main`:
 
 The videos and covers go to the release, not into git. `plan/schedule.json` points at them.
 
+## Post
+
+`plan/post.py` posts the reel that is due, or the oldest missed one, through [Composio](https://composio.dev). It never posts a reel
+twice, keeps two hours between posts and only touches the account named in `schedule.json`. Run it from cron. The Composio key is read
+from `~/.config/composio/consumer-key`, never from this repo.
+
+    python plan/post.py --dry-run     # what would go out now
+    python plan/test_post.py          # its tests, without network
+
 ## Make one by hand
 
     R=reels/2026-12-29-end-sem-aura
