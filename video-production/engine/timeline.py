@@ -179,7 +179,7 @@ def compile_story(folder, voice_dir=None):
             hindi, silent_caption = bool(re.search(r"[\u0900-\u097f]", text)), "nocap" in entry["fx"]
             speaker = "giant" if who.startswith("+") else who
             if hindi:
-                speaker = "hi_f" if speaker in {"her", "her2", "sis"} else "hi_m"
+                speaker = "hi_f" if speaker in {"her", "her2", "sis", "hr", "owl"} else "hi_m"
             speaker = speaker if speaker in voices else "vo"
             used[speaker] = {"voice": voices[speaker][0], "speed": voices[speaker][1], "semitones": SEMITONES.get(speaker, 0), "giant": speaker in ("giant", "deadline"), "lang": "hi" if voices[speaker][0][0] == "h" else "en-gb" if voices[speaker][0][0] == "b" else "en-us"}
             line_id, plain = f"L{len(lines):02d}", clean(text)
@@ -215,6 +215,9 @@ def compile_story(folder, voice_dir=None):
         shots.append(entry)
     shots[-1]["end"] = round(shots[-1]["end"] + TAIL, 3)
     total = shots[-1]["end"]
+    for s in sounds:
+        if s["fx"] == "rain" and s["at"] >= shots[-1]["at"] - 0.01:
+            s["secs"] = round(total - s["at"], 3)
     sounds = [s for s in sounds if s["at"] < total - 0.05]
     cover = next((s for s in shots if "cover" in s["fx"]), shots[0])
     return {
