@@ -1,6 +1,8 @@
 """Mix a reel's soundtrack: instrumental stem + new voice lines + a few synthesized effects.
 
 usage: python mix.py <script.json> <instrumental.wav> <voice dir> <out.wav>
+
+Effects come from "fx" in script.json: {"fx": "tick|slurp|boom|rustle", "at", "gain", "pan", "secs", "freq"}.
 """
 import json, subprocess, sys, tempfile, os
 import numpy as np, soundfile as sf
@@ -73,11 +75,16 @@ def rustle(d=1.0):
     t = np.arange(int(d * SR)) / SR; g = np.abs(band(r.normal(size=len(t)), 6, 22)); return band(r.normal(size=len(t)), 1800, 8000) * (g / g.max()) * np.sin(np.pi * t / d)
 
 
-for i in range(6):
-    put(tick(2600 if i % 2 else 2100), 27.36 + i * 0.4286, 0.11, 0.25 if i % 2 else -0.25)  # the exam-clock halo ticking in the silence
-put(slurp(), 27.55, 1.0); put(boom(), 24.24, 0.55); put(boom(1.4, 90), 29.99, 0.4); put(rustle(1.1), 1.0, 0.16); put(rustle(1.6), 4.35, 0.14)
-for a in (31.8, 32.15, 32.4, 32.9, 33.25, 33.5):
-    put(boom(0.7, 70), a, 0.2)
+MAKERS = {
+    "tick": lambda e: tick(e.get("freq", 2600)),
+    "slurp": lambda e: slurp(e.get("secs", 0.72)),
+    "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)),
+    "rustle": lambda e: rustle(e.get("secs", 1.0)),
+}
+for e in S.get("fx", []):
+    if not 0 <= e["at"] < S["duration"]:
+        sys.exit(f"effect {e['fx']} at {e['at']}s is outside the reel")
+    put(MAKERS[e["fx"]](e), e["at"], e.get("gain", 1.0), e.get("pan", 0.0))
 
 mix = music * (1 - 0.5 * env)[:, None] + voice[:N] * 0.95 + fx
 fade = np.ones(N); k = int(0.12 * SR); fade[-k:] = np.linspace(1, 0, k); mix *= fade[:, None]

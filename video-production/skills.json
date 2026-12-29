@@ -1,0 +1,18 @@
+{
+  "own": [
+    { "name": "aura-walk-reel", "use": "Beat-locked giant-walk reels like End-Sem Aura, made with this folder's engine" },
+    { "name": "blockfolk-story-reel", "use": "Voxel 'in my college' story reels and serial episodes" },
+    { "name": "kinetic-explainer-video", "use": "Kinetic typography explainers with voice and SFX" },
+    { "name": "cartoon-3d-short", "use": "Flat ink-outlined characters in a painted 3D world" },
+    { "name": "silhouette-short-film", "use": "Wordless silhouette films with a synthesized score" }
+  ],
+  "community": [
+    { "repo": "remotion-dev/skills", "skills": ["remotion-best-practices", "remotion-captions", "remotion-create", "remotion-markup", "remotion-multimedia", "remotion-render"], "use": "React video, captions and renders" },
+    { "repo": "heygen-com/hyperframes", "skills": ["hyperframes", "hyperframes-cli", "hyperframes-registry", "media-use", "reverse-any-video", "slideshow", "style-sampling"], "use": "HTML video; rebuild a reference video as an editable project" },
+    { "repo": "digitalsamba/agent-video-toolkit", "skills": ["video-toolkit"], "use": "Explainers from a brief" },
+    { "repo": "lemomo-ai/lemo-opuscar", "skills": ["lemo-opuscar"], "use": "Short films made entirely in code" },
+    { "repo": "yuzhang-zhong/roblox-style-video", "skills": ["roblox-style-video"], "use": "Blocky-character story videos" },
+    { "repo": "doorlessai/stickman-video-director", "skills": ["directing-stickman-videos"], "use": "Stickman and whiteboard videos" },
+    { "repo": "playlikeboy/video-studio", "skills": ["video-studio", "creator-meme-audio"], "use": "Cutting, reframing, captions, meme sound effects" }
+  ]
+}

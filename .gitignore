@@ -5,3 +5,6 @@ __pycache__/
 video-production/models/
 video-production/reels/*/build/
 video-production/reels/*/reference/
+
+# Linked by install-skills.sh; own skills live in video-production/skills.
+video-production/.claude/skills/

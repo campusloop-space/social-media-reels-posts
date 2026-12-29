@@ -22,15 +22,15 @@
    "semitones": -1.0
   },
   "giant": {
-   "voice": "am_onyx",
-   "speed": 0.85,
-   "semitones": -4.0,
+   "voice": "am_adam",
+   "speed": 0.88,
+   "semitones": -3.0,
    "giant": true,
    "gain": 1.15
   },
   "softgiant": {
-   "voice": "am_onyx",
-   "speed": 1.0,
+   "voice": "am_adam",
+   "speed": 0.9,
    "semitones": -2.0,
    "giant": true,
    "gain": 1.45
@@ -99,7 +99,7 @@
    "at": 25.6,
    "max": 1.0,
    "text": "*SYLLABUS.*",
-   "ipa": "sˈɪləbˌʌs."
+   "ipa": "sˈɪləbəs."
   },
   {
    "id": "l9",
@@ -211,5 +211,24 @@
    "y": 0.73,
    "size": 1.2
   }
+ ],
+ "fx": [
+  { "fx": "tick", "at": 27.36, "gain": 0.11, "pan": -0.25, "freq": 2100 },
+  { "fx": "tick", "at": 27.789, "gain": 0.11, "pan": 0.25, "freq": 2600 },
+  { "fx": "tick", "at": 28.217, "gain": 0.11, "pan": -0.25, "freq": 2100 },
+  { "fx": "tick", "at": 28.646, "gain": 0.11, "pan": 0.25, "freq": 2600 },
+  { "fx": "tick", "at": 29.074, "gain": 0.11, "pan": -0.25, "freq": 2100 },
+  { "fx": "tick", "at": 29.503, "gain": 0.11, "pan": 0.25, "freq": 2600 },
+  { "fx": "slurp", "at": 27.55, "gain": 1.0 },
+  { "fx": "boom", "at": 24.24, "gain": 0.55 },
+  { "fx": "boom", "at": 29.99, "gain": 0.4, "secs": 1.4, "freq": 90 },
+  { "fx": "rustle", "at": 1.0, "gain": 0.16, "secs": 1.1 },
+  { "fx": "rustle", "at": 4.35, "gain": 0.14, "secs": 1.6 },
+  { "fx": "boom", "at": 31.8, "gain": 0.2, "secs": 0.7, "freq": 70 },
+  { "fx": "boom", "at": 32.15, "gain": 0.2, "secs": 0.7, "freq": 70 },
+  { "fx": "boom", "at": 32.4, "gain": 0.2, "secs": 0.7, "freq": 70 },
+  { "fx": "boom", "at": 32.9, "gain": 0.2, "secs": 0.7, "freq": 70 },
+  { "fx": "boom", "at": 33.25, "gain": 0.2, "secs": 0.7, "freq": 70 },
+  { "fx": "boom", "at": 33.5, "gain": 0.2, "secs": 0.7, "freq": 70 }
  ]
 }

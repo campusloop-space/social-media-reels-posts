@@ -3,6 +3,7 @@
 //   node render.mjs <reel>                     full render, then join and add build/mix.wav
 //   node render.mjs <reel> --stills 1.5,8.2    single frames into build/stills
 //   node render.mjs <reel> --shard 3/20        only every 20th chunk, starting at the 3rd (used by CI)
+//   node render.mjs <reel> --resume            keep finished chunks from an interrupted render of the same scene
 //   node render.mjs <reel> --join              only join finished chunks and add the audio
 //
 // Options: --w 1080 --h 1920 --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
@@ -37,7 +38,9 @@ function serve() {
     return path.join(ENGINE, 'web');
   };
   const server = http.createServer((req, res) => {
-    const url = path.posix.normalize(decodeURIComponent(req.url.split('?')[0]));
+    let url;
+    try { url = path.posix.normalize(decodeURIComponent(req.url.split('?')[0])); } catch { url = ''; }
+    if (!url.startsWith('/')) { res.writeHead(400).end(); return; }
     const file = path.join(baseFor(url), url === '/' ? 'index.html' : url);
     fs.readFile(file, (err, data) => {
       res.writeHead(err ? 404 : 200, { 'content-type': MIME[path.extname(file)] || 'application/octet-stream' });
@@ -98,7 +101,7 @@ async function renderChunk(page, first) {
   const last = Math.min(FRAMES, first + CHUNK), tmp = chunkFile(first) + '.tmp.mp4';
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-threads', '2', tmp]);
-  const closed = new Promise((r) => ff.on('close', r));
+  const closed = new Promise((r) => ff.on('close', (code, signal) => r(signal || code)));
   for (let f = first; f < last; f++) {
     const jpeg = await shoot(page, (f + 0.5) / FPS);
     if (!ff.stdin.write(jpeg)) await new Promise((r) => ff.stdin.once('drain', r));
@@ -137,6 +140,7 @@ if (args.includes('--join')) {
     await renderStills(port, stills.split(',').map(Number));
   } else {
     fs.mkdirSync(chunks, { recursive: true });
+    if (!args.includes('--resume') && !opt('shard')) for (const f of fs.readdirSync(chunks)) fs.unlinkSync(path.join(chunks, f));
     await eachInBrowsers(port, chunksToRender().filter((f) => !fs.existsSync(chunkFile(f))), renderChunk);
     if (!opt('shard')) join();
   }
