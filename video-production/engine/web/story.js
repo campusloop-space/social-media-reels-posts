@@ -7,6 +7,7 @@ import { Cracks, Ring, Float, Trails, Dust, Smash } from '/fx.js';
 import { makeActor, makeGiant, poseOf, FACES, isLying } from '/actors.js';
 import { makeProp, tickProp, FACING } from '/props.js';
 import { loadModels } from '/models.js';
+import { mix } from '/cast.js';
 import { speak, listen, Eyes, mouthAt, FREE_HANDS } from '/acting.js';
 import { Words } from '/words3d.js';
 
@@ -59,12 +60,18 @@ export async function build({ scene, camera, logo, script }) {
   const headOf = (a) => { a.root.updateMatrixWorld(true); return a.head.localToWorld(V(0, 0.3, 0)); };
   const facing = (a) => { const d = V(0, 0, 1).transformDirection(a.head.matrixWorld); d.y = 0; return d.lengthSq() < 0.12 ? V(Math.sin(a.root.rotation.y), 0, Math.cos(a.root.rotation.y)) : d.normalize(); };
   const bodyDir = (a) => V(Math.sin(a.root.rotation.y), 0, Math.cos(a.root.rotation.y));
+  // In one long take nobody may jump into the next pose: this is how the same person stood at the end of the shot before.
+  const BLEND = 0.4;
+  function earlier(s, set, c, t) {
+    const b = S[s.i - 1], o = s.cam.type === 'go' && b?.cam.type === 'go' && b.cast.find((q) => q.who === c.who); if (!o || (o.to || o.from) !== c.from) return null;
+    const A = spotOf(set, o.from), Z = o.to && spotOf(set, o.to), pose = o.pose || (Z ? 'walk' : A[3]); return { p: poseOf(pose, t + hashN(c.who) * 0.013, ['sit', 'desk'].includes(A[3]) && !Z), yaw: Z ? Math.atan2(Z[0] - A[0], Z[1] - A[1]) : A[2] };
+  }
   function place(s, set, t, lt, k) {
     const posed = [];
     for (const c of s.cast) {
       const a = actors[c.who], A = spotOf(set, c.from), Z = c.to ? spotOf(set, c.to) : A, q = c.to ? smooth(lerp(0.06, 0.96, k)) * 0.35 + lerp(0.02, 0.98, k) * 0.65 : 0, pose = c.pose || (c.to ? 'walk' : A[3]), seated = ['sit', 'desk'].includes(A[3]) && !c.to; a.root.visible = true;
       const x = lerp(A[0], Z[0], q), z = lerp(A[1], Z[1], q), y = lerp(A[4] || 0, Z[4] || 0, q); let yaw = c.to ? Math.atan2(Z[0] - A[0], Z[1] - A[1]) : A[2]; if (c.yaw !== undefined) yaw = c.yaw * Math.PI / 180; const gs = c.giant ? c.scale || 1.5 : 0; if (gs) a.root.scale.setScalar(gs);
-      a.root.position.set(x, y, z); a.root.rotation.set(0, yaw, 0); const p = { ...poseOf(pose, t + hashN(c.who) * 0.013, seated) }; if (isLying(pose)) { a.root.rotation.set(-Math.PI / 2, 0, 0); a.root.position.set(x, y + 0.16, z); }
+      let p = { ...poseOf(pose, t + hashN(c.who) * 0.013, seated) }; const old = lt < BLEND && earlier(s, set, c, t); if (old) { const e = smooth(lt / BLEND); p = mix(old.p, p, e); yaw = old.yaw + wrapPi(yaw - old.yaw) * e; } a.root.position.set(x, y, z); a.root.rotation.set(0, yaw, 0); if (isLying(pose)) { a.root.rotation.set(-Math.PI / 2, 0, 0); a.root.position.set(x, y + 0.16, z); }
       a.pose(p); if (seated && !['sit', 'desk'].includes(pose)) a.pose({ ...p, lift: 0 }); posed.push([c, a, yaw, p, pose]);
     }
     const gaze = (a, yaw, T) => { const h = headOf(a), d = T.clone().sub(h); return [clamp(wrapPi(Math.atan2(d.x, d.z) - yaw), -1.15, 1.15) * (s.cam.type === 'two' ? 0.55 : 0.9), clamp(-Math.atan2(d.y, Math.hypot(d.x, d.z)), -0.7, 0.6)]; };
