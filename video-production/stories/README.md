@@ -21,7 +21,7 @@ A `.` repeats the previous place or the previous people. A `-` leaves a field em
 
 ## Place and light
 
-Places: `room class hall library mess corridor terrace gate office stage quad river void`.
+Places: `room class hall library mess corridor terrace gate office stage quad river void podcast home cutaway`.
 Lights: `day dusk night tube lamp eerie red gold show`.
 
 ## Camera
@@ -31,6 +31,7 @@ Lights: `day dusk night tube lamp eerie red gold show`.
     insert                               a prop: insert phone
     ws rev                               the whole place, and the opposite view
     at:x,y,z>x,y,z:fov                   a free camera: position, target, lens
+    go:x,y,z>x,y,z:fov                   one long take: each go shot flies on from where the last one ended
 
 Add moves: `in out orbit orbitL rise fall tilt up hand whip snap dutch`. `x0.8` or `x1.2` changes the distance.
 
@@ -45,7 +46,7 @@ Add moves: `in out orbit orbitL rise fall tilt up hand whip snap dutch`. `x0.8` 
     *1.4                       size
     +MONDAY@0,-15:strong:stern*5.5     a giant with its name on the chest
 
-Cast: `me pal her her2 topper senior fresher sis prof guard cook hr hr2 twin old gamer thali owl jugaad caped deadline proxy x0..x7`.
+Cast: `me pal her her2 topper senior fresher sis prof guard cook hr hr2 twin old gamer thali owl jugaad caped deadline proxy mom papa x0..x7`.
 
 Poses: `stand sit desk write type phone think shock cheer palm shrug cross point wave offer hold hug pray look down sip
 strong fist six7 dance walk sneak run floor floorphone sleep nod lie liephone kneel beg bow knee`.
@@ -57,9 +58,10 @@ Spots have names in every place (`mid midL midR front ...`, see `spots` in `engi
 ## Extras, separated by ` ; `
 
     phone=Title/<received/>sent/#big/card@me     a phone in a hand; add ! to turn it to the camera
-    sheet= letter= open= laptop= idcard= ...     other props with text, also maggi samosa kettle bag umbrella chai kite
+    sheet= letter= open= laptop= idcard= ...     other props with text, also maggi samosa samosas covered mic guitar kettle bag umbrella chai kite
     big=THREE/*YEARS*                            large 3D words; {red} {pink} {violet} change the accent colour
     board= sign= menu= led=                      text that belongs to the place
+    tag=TOPPER/9.8 CGPA                          a name tag, as in a street interview
     fx=drop,boom,shake,glitch,petals,rain        picture effects
     sfx=ding,knock+0.4                           sounds, with an optional delay
     fx=cover                                     this shot becomes the cover picture
@@ -68,6 +70,36 @@ Spots have names in every place (`mid midL midR front ...`, see `spots` in `engi
 
 `pal: Bro, stop.` is spoken by pal. A line without a name is the narrator. `*Stars*` mark the word that is stressed in
 the captions. `[1.2]` is a silent pause in seconds. Hindi in Devanagari is spoken by Hindi voices.
+
+Mouths follow the voice in every reel (`engine/mouth.py`).
+
+## Talking reels
+
+`style: talk` in the header turns a story into a conversation. There is no narrator, shots follow the voices and not the
+beat, and people act: hands move with each phrase, stressed words get a nod, and everybody looks at whoever speaks.
+
+    podcast.show | two her me x1.04 in | her@host me@guest | tag=GUEST/100% attendance | her: How? // me: I go to *class.*
+
+- ` // ` puts several lines, or pauses, in one shot.
+- `pal: ^No!` interrupts: it starts before the other line is over.
+- `me: {0.9} Fine.` says one line slower (or faster) than the rest.
+- `_` keeps the normal pose when only the face changes: `me@guest:_:sad`.
+
+More header keys, all optional:
+
+    voices: me=am_puck+hm_psi/1.0 her=af_heart    voice for each person; a + mixes two voices, the number is the speed
+    names: mom=Maa                                name shown above the words of somebody who is not in the picture
+    phone: mom                                    sounds like a phone call whenever that person is not in the shot
+    amb: room                                     sound of the place: room night cafe quad
+    music: 0.4                                    music level under the voices
+    overlay: rec                                  camera frame with a running clock
+
+Look at the voices first: `MAKE=sound` makes only `build/mix.wav`. Close-ups need the eyes and the mouth free, so hold
+phones low and never put a hand or a microphone in front of a face. `python engine/test_talk.py` checks the syntax of all
+stories.
+
+Props and furniture with rounded shapes are modelled in [Sculta](https://github.com/wrong-nebula/sculta): sources in
+`engine/models/*.sculta`, exported files in `engine/web/models/*.glb`.
 
 ## What makes one work
 
