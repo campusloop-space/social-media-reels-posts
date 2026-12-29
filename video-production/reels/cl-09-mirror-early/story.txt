@@ -1,0 +1,22 @@
+slug: mirror-early
+title: The mirror runs five minutes early
+hook: THIS MIRROR IS / 5 MINUTES EARLY
+mood: eerie
+caption: It shows me what I will be doing in five minutes. Last night, it showed nothing.
+ Would you look: yes or never?
+ Watch the window at the end.
+ campusloop.space
+ #scarystories #hostellife #horrorshorts #storytime #collegestory #mirror #campusloop
+---
+room.eerie | at:1.9,1.9,1.4>-0.3,1.6,-2.4:52 in | me@0,-0.6,180:stand me2@0,-3.2,0:stand:cool | mirror=x@0,0,-3.55 ; fx=cover | The mirror in my room runs *five minutes early.*
+. | cu me2 8 | me2@0,-3.2,0:stand:calm me@0,-0.6,180:stand | mirror=x@0,0,-3.55 | It shows what I'll be doing... *five minutes from now.*
+. | ms me2 -10 | me2@0,-3.2,0:shock:worry me@0.9,0.2,200:stand | mirror=x@0,0,-3.55 ; umbrella=red@0.6,2.0,-3.3*0.5 | Once it showed me *soaked.* I took an umbrella.
+room.day | cu me 16 | me@mid:phone:love | phone=her/<free tomorrow?@me ; fx=hearts | Once it was *smiling.* Then she texted.
+room.eerie | at:0,1.8,1.5>0,1.6,-3.5:46 in | me@0,-0.6,180:stand | mirror=x@0,0,-3.55 ; fx=drop ; big=*EMPTY* | Last night... it was *empty.*
+. | ecu me 6 | me@0,-0.6,0:stand:shock | sfx=heart | No me. *Five minutes.*
+corridor.eerie | back me 6 | me@far>near:run:shock | fx=shake ; sfx=steps | So I *ran.*
+gate.night | fs me 0 | me@arch>mid:run:shock | fx=shake ; sfx=steps | Down the stairs. Past the gate. *One minute left.*
+gate.night | cu me 10 | me@mid:down:sleepy | - | And then I got it. Empty... because I'd *left the room.*
+. | ms me -14 | me@mid:palm:grin | - | me: I'm an *idiot.*
+gate.night | back me 8 up | me@0,-1.2,180:look:smile | sfx=riser | I looked back at my window.
+room.eerie | cu me2 0 in | me2@window:wave:grin^0 | fx=drop,glitch ; sfx=heart | So who... was *waving?*

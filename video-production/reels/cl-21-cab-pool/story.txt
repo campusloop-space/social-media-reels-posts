@@ -1,0 +1,20 @@
+slug: cab-pool
+title: Four strangers, one auto
+hook: 4 STRANGERS. / 1 AUTO. 5 AM.
+mood: lofi
+caption: We met 800 kilometres from home. We live two houses apart.
+ Has this ever happened to you: yes or only in reels?
+ Find who is going your way: campusloop.space
+ #collegelife #lovestory #cabpool #goinghome #hostellife #meetcute #campusloop
+---
+gate.dusk | ws in | me@midL:hug:sleepy her@midR:hug:sleepy topper@-2.2,-2.2,20:stand:sleepy x5@2.2,-2.4,-20:hug:asleep | bag=red@me ; bag=violet@her ; auto=x@1.9,0,1.2 ; fx=cover | Four strangers. One auto. *Five A M.*
+. | insert phone | me@midL:phone:sleepy | phone=Cab Pool/Station, 5 AM/3 seats left/#JOIN@me | Cheapest way to the *station.* Nobody talks.
+. | cu me 10 | me@midL:hug:side~her her@midR:hug:flat~me | bag=red@me | me: Going... *home?*
+. | cu her -10 | me@midL:hug:flat~her her@midR:hug:calm~me | bag=violet@her | her: Yeah. The *six ten* train.
+. | cu me 6 snap | me@midL:hug:o~her her@midR:hug:flat~me | bag=red@me ; sfx=pop | me: *Same* train.
+. | cu her -6 | me@midL:hug:o~her her@midR:shrug:side~me | big=COACH/*S7* | her: Coach... *S seven?*
+. | cu me 0 snap | me@midL:hug:shock~her her@midR:hug:o~me | big=ALSO/*S7* ; fx=boom | me: Which *city?*
+. | two me her 0 | me@midL:stand:shock~her her@midR:stand:shock~me | sfx=riser | Same city. Same *colony.*
+. | cu her 0 in | me@midL:stand:shock~her her@midR:shock:shock~me | fx=drop | her: The house with the... *blue gate?*
+. | two me her 6 in | me@midL:palm:grin her@midR:shrug:grin~me | fx=hearts | We'd lived two houses apart... for *eighteen years.*
+. | ws out | me@midL>1.0,0.4:walk:smile her@midR>1.9,-0.2:walk:smile | auto=x@1.9,0,1.2 ; fx=petals | And met... *eight hundred* kilometres away.

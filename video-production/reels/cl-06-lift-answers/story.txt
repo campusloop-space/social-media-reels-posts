@@ -1,0 +1,22 @@
+slug: lift-answers
+title: The lift answers one question a night
+hook: THE LIFT ANSWERS / ONE QUESTION
+mood: eerie
+caption: Up means yes. Down means no. It has never been wrong.
+ What would you ask it: love or placement?
+ Text the friend you would find behind that door.
+ campusloop.space
+ #storytime #hostellife #collegestory #eerie #friendship #hostelstories #campusloop
+---
+corridor.eerie | ws in | me@lift:stand:worry^180 | sign=G ; fx=cover | In my hostel, the lift answers *one question* a night.
+. | cu me 14 | me@liftL:think:side | - | Up means *yes.* Down means *no.*
+. | ms me -160 | me@call:pray:worry | sign=UP ; fx=open ; sfx=ding | I asked, will I pass? *Up.*
+. | cu me 12 | me@liftR:stand:love | sign=? | I asked, does she like me?
+. | at:0,1.7,-5.6>0,2.3,-11:48 in | me@call:shock:love | sign=UP ; fx=open,hearts ; sfx=ding ; big=*UP* | *Up.*
+. | two me pal 10 | me@midL:cross:grin~pal pal@midR:shrug:grin~me | - | It was *never* wrong. So I got greedy.
+. | cu me 0 in | me@call:stand:worry^0 | sign=... ; sfx=heart | Will we still be friends... *after college?*
+. | at:0,1.6,-6>0,2.4,-11:48 | me@call:stand | sign=... ; fx=dust | It didn't go up. It didn't go *down.*
+. | cu me 8 | me@lift:look:worry | sign=... ; sfx=riser | I waited. *One* minute. *Five.*
+. | at:0.2,1.7,-5>0,1.9,-11:50 in | me@0.4,-8.4,180:stand | sign=2 ; fx=open,drop ; sfx=ding | Then it opened. On *my own floor.*
+corridor.tube | back me 14 | me@doorL:stand | big=ROOM/*214* | Right in front of... *his* door.
+. | cu me -30 in | me@doorL:point:smile | sfx=knock | Some answers... you have to *knock.*

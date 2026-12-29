@@ -4,6 +4,10 @@ __pycache__/
 # Build output, voice models, and other creators' source audio/video stay local.
 video-production/models/
 video-production/reels/*/build/
+# Compiled from story.txt; finished story reels are published as release files.
+video-production/reels/cl-*/script.json
+video-production/reels/cl-*/*.mp4
+video-production/reels/cl-*/cover.jpg
 video-production/reels/*/reference/
 
 # Linked by install-skills.sh; own skills live in video-production/skills.

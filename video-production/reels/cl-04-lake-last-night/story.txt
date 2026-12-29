@@ -1,0 +1,24 @@
+slug: lake-last-night
+title: Saal ki aakhri raat
+hook: साल की आख़िरी रात
+mood: romance
+caption: चार साल। एक earphone। एक उल्टी किताब।
+ इस साल किसे बताओगे: crush को या best friend को?
+ Tag the person who should have heard this one.
+ Find your people on campus: campusloop.space
+ #hindipoetry #newyear #collegelove #lovestory #shayari #collegelife #campusloop
+---
+river.gold | ws in x1.05 | me@edgeL:stand her@edgeR:stand | wire=me,her ; fx=fadein,nocap | [1.6]
+. | at:0.2,2.4,4.6>0,2.2,-10:54 rise | . | wire=me,her ; big=साल की/*आख़िरी रात*{gold} ; fx=nocap,cover | साल की आख़िरी रात थी।
+. | two me her 0 orbit | me@midL:stand:smile her@midR:stand:smile | wire=me,her ; big=एक/*earphone*{gold} ; fx=nocap,petals | एक ही ईयरफ़ोन था,
+. | two me her 10 in | me@midL:stand:smile~her her@midR:stand:love~me | wire=me,her ; big=और हम/*दो*{red} ; fx=nocap,petals | और हम दो।
+. | cu her -14 | me@midL:stand:smile~her her@midR:stand:up~me | wire=me,her ; big=गाना/*कौन सा?*{pink} ; fx=nocap | her: गाना कौन सा है?
+. | cu me 14 in | me@midL:stand:love~her her@midR:stand:smile~me | wire=me,her ; big=पता/*नहीं* ; fx=nocap | मैंने कहा, पता नहीं।
+river.gold | two me her 0 whip out | me@treeL:stand:smile~her her@treeR:stand:o~me | wire=me,her ; big=मैं तो/*तुम्हें सुन रहा था*{red} ; fx=nocap,petals,drop | मैं तो तुम्हें सुन रहा था।
+library.lamp | ws in | me@a2:desk:love~her her@b2:write:calm | open=notes@me ; big=चार साल/*सामने*{gold} ; fx=nocap | चार साल वो सामने बैठी रही,
+. | cu me 14 | me@a2:hold:side her@b2:write:calm | book=violet@me ; big=और किताब/*उल्टी*{red} ; fx=nocap | और मैं उल्टी किताब पकड़े बैठा रहा।
+river.gold | cu her -8 in | me@bridgeL:stand:o~her her@bridgeR:stand:love~me | wire=me,her ; big=मुझे/*पता था*{pink} ; fx=nocap,petals | her: मुझे पता था।
+. | at:-8.5,3.2,-1.5>-8.5,3.0,-9:46 in | me@bridgeL:stand:grin~her her@bridgeR:stand:love~me | wire=me,her ; big=बारह/*बजे*{gold} ; fx=nocap,confetti,drop ; sfx=ding | घड़ी में बारह बजे।
+. | two me her -10 | me@bridgeL:stand:smile~her her@bridgeR:stand:up~me | wire=me,her ; big=तो इस/*साल?*{pink} ; fx=nocap,confetti | her: तो इस साल?
+. | two me her 6 in | me@bridgeL:offer:love~her her@bridgeR:stand:love~me | wire=me,her ; big=इस साल/*किताब सीधी*{gold} ; fx=nocap,petals | इस साल, किताब सीधी।
+. | ws out | me@edgeL:stand her@edgeR:stand | wire=me,her ; big=नया/*साल मुबारक*{gold} ; fx=nocap,fadeout,confetti | [2.2]

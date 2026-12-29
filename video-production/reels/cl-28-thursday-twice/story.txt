@@ -1,0 +1,21 @@
+slug: thursday-twice
+title: Thursday happens twice here
+hook: THURSDAY HAPPENS / TWICE
+mood: lofi
+caption: The first one is practice. Only the second one counts. Nobody else remembers it. I thought.
+ What would you say on the first Thursday?
+ Tell them. Or say it anonymously: campusloop.space
+ #lovestory #timeloop #crush #collegelove #storytime #plottwist #campusloop
+---
+quad.day | ws in | me@mid:stand:calm x1@-2.4,-3:walk x3@2.4,-5:walk | big=THURSDAY/*x2* ; fx=cover | In my college, Thursday happens *twice.*
+class.day | cu me 12 | me@s3:write:calm | big=THURSDAY/*ONE* | The first one is *practice.*
+. | cu me -12 snap | me@s3:write:cool | big=THURSDAY/*TWO* | The second one *counts.* Nobody else remembers.
+mess.tube | ms me 14 | me@mid:dance:grin cook@server:shock:o | fx=confetti ; big=DAY/*ONE* | So on day one... I do *anything.*
+stage.show | low me 0 | me@mic:cheer:grin | led=*FREE* PIZZA ; fx=confetti,drop ; sfx=crowd | I sang. I bunked. I argued with *the principal.*
+quad.dusk | two me her 0 in | me@midL:stand:worry~her her@midR:stand:calm~me | big=DAY/*ONE* ; sfx=heart | And last Thursday, I told *her.*
+. | cu me 10 | me@midL:offer:love~her her@midR:stand:o~me | - | me: I like you. Since *first year.*
+. | cu her -10 in | me@midL:stand:love~her her@midR:stand:love~me | fx=hearts | She smiled. She said, *ask me tomorrow.*
+quad.day | ms me 12 snap | me@midL:stand:worry~her her@midR:stand:calm~me | big=DAY/*TWO* ; fx=drop | Next morning. Thursday *again.* She wouldn't remember.
+. | cu me 6 | me@midL:down:worry her@midR:stand:side~me | sfx=heart | me: So... um. *Hi.*
+. | cu her 0 in | me@midL:stand:o~her her@midR:cross:smile~me | fx=dust | her: That's not what you said... *yesterday.*
+. | two me her 0 in | me@midL:stand:shock~her her@midR:shrug:grin~me | fx=hearts,drop | [1.3]

@@ -1,0 +1,21 @@
+slug: kettle-heist
+title: Operation Kettle
+hook: MISSION: / ONE KETTLE
+mood: trap
+caption: Contraband: one kettle. Obstacle: one guard. Time: 2 AM.
+ Masala or plain? This decides everything.
+ Tag your hostel's most wanted.
+ campusloop.space
+ #hostellife #maggi #heist #collegememes #hostelstories #nightlife #campusloop
+---
+void.night | insert kettle | me@0,-4 | kettle=x@mid ; big=TARGET:/*ONE KETTLE* ; fx=drop,cover | The package... one *illegal* kettle.
+gate.night | ws | guard@0,-3:cross:flat | sign=HOSTEL GATE | The obstacle... *guard uncle.* Never sleeps.
+room.lamp | two me pal 0 in | me@midL:think:cool~pal pal@midR:point:cool~me | sheet=MAP/A to B@bedL | The team. Me... and a man with *no plan.*
+gate.night | ms me 10 whip | me@midL:hug:side pal@-1.9,-1.7,25:hug:side | bag=red@me ; big=2:07/*AM* | Two oh seven. We *move.*
+. | fs me 0 in | me@midL>arch:sneak:side pal@-1.6,-1.2,0>-0.9,-5.4:sneak:side | bag=red@me ; sfx=steps | Quiet. *Quiet.*
+. | cu guard 0 snap | guard@0,-4.5:point:angry | fx=drop,shake | guard: *You two.* What's in the bag?
+. | two me pal 4 | me@midL:hug:shock pal@midR:shock:shock | bag=red@me | me: ...*Books.*
+. | insert bag | me@midL:hug:worry | bag=red@me ; sfx=whoosh,heart+0.3 | And then... the books started to *boil.*
+. | cu guard 6 in | guard@0,-4.5:hold:flat | kettle=x@guard ; sfx=heart | He opened it. Looked at us. *Ten seconds.*
+. | ecu guard 0 in | guard@0,-4.5:stand:flat | fx=dust | guard: Masala... or *plain?*
+corridor.lamp | hi guard 0 | me@-0.8,0.2,40:floor:grin pal@0.8,0.2,-40:floor:grin guard@0,-0.7,0:floor:grin | maggi=x@0,0,0.6 ; kettle=x@0.7,0,1.0 ; fx=drop | He'd brought... his *own bowl.*

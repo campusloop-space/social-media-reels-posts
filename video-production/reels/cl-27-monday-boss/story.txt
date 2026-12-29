@@ -1,0 +1,21 @@
+slug: monday-boss
+title: Sunday, 11:59 PM
+hook: SUNDAY. / 11:59 PM.
+mood: phonk
+caption: He comes every week. This time I had a PDF.
+ Monday holiday or Saturday off: pick one.
+ Send this to someone ironing a shirt right now.
+ campusloop.space
+ #monday #sundaynight #aura #phonk #collegememes #holiday #campusloop
+---
+room.lamp | cu me 10 in | me@bedL:phone:calm | phone=Sunday/#11:59 PM@me ; fx=cover ; big=SUNDAY/*11:59* | Sunday. Eleven *fifty nine.*
+quad.night | ws | x1@midL:stand:worry^180 x2@midR:stand:worry^180 | sfx=heart,heart+0.8 ; fx=dust | Everyone *feels* it.
+quad.red | ws | +MONDAY@0,-15:strong:stern*5.5 x1@midL:shock:shock^180 x2@midR:shock:shock^180 | fx=drop,shake,sparks | +MONDAY: I'm... *back.*
+. | hi x1 0 | x1@midL:kneel x2@midR:kneel x5@0,-1.4:kneel x4@-1.6,-1.6:bow | fx=shake ; big=ASSIGNMENTS/*DUE* | Assignments. Lab files. *Eight A M.*
+. | low +MONDAY 0 in | +MONDAY@0,-10:point:stern*4 | fx=boom,sparks | +MONDAY: Who is... *sitting?*
+quad.night | ms me 14 | me@benchR:sip:cool | chai=x@me ; fx=dust | [1.2]
+quad.red | duel me +MONDAY | me@0,1.5,180:sip:cool +MONDAY@0,-4:cross:stern*2.4 | chai=x@me | +MONDAY: Why aren't you... *scared?*
+quad.night | cu me 0 in | me@0,1.5,0:sip:cool | chai=x@me ; fx=trails,drop | me: Check the *notice.*
+. | insert phone | me@0,1.5,0:phone | phone=Campus Notice/MONDAY/#HOLIDAY@me ; fx=drop ; sfx=ding | [1.2]
+quad.red | low +MONDAY 0 snap | +MONDAY@0,-4:shock:shock*2.4 | fx=crack,smash,glitch | +MONDAY: *Impossible.*
+quad.night | fs me 0 in | me@0,1.5,0:strong:cool +MONDAY@0,-9:beg:sad*2.4 | fx=float,trails,crack | me: See you... *Tuesday.*

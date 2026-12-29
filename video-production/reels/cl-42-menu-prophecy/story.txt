@@ -1,0 +1,21 @@
+slug: menu-prophecy
+title: When the mess serves paneer, run
+hook: IF THE MESS SERVES / PANEER, RUN
+mood: eerie
+caption: Paneer means inspection. Gulab jamun means fees. One night, we got everything.
+ Best mess dish ever: paneer or that one Sunday poori?
+ Thank your mess bhaiya today.
+ campusloop.space
+ #messfood #hostellife #paneer #wholesome #plottwist #collegelife #campusloop
+---
+mess.eerie | ws in | cook@server:stand:flat me@counter:stand:worry | menu=TODAY/*PANEER* ; fx=cover | If the hostel mess serves *paneer*... run.
+mess.tube | cu pal 10 | pal@b1:desk:worry~me me@a1:desk:side~pal | thali=x@b1 ; big=PANEER =/*INSPECTION* | pal: Paneer means... *inspection.*
+. | ms senior -10 | senior@d1:point:cool fresher@c1:desk:worry | thali=x@d1 ; big=GULAB JAMUN =/*FEES HIKE* | senior: Gulab jamun means... *fee hike.*
+mess.eerie | cu her2 8 | her2@b1:desk:shock | big=ICE CREAM =/*???* ; sfx=heart | Ice cream... *nobody* survived to tell.
+. | ws in | cook@server:cheer:smile me@counter:shock:shock pal@queue2:shock:shock | menu=PANEER + JAMUN/*+ ICE CREAM* ; fx=drop,shake | Last night... it was *all three.*
+. | rev | me@mid:stand:shock pal@midR:pray:worry x1@-0.7,1.8:hug:worry x2@0.6,2.2:hug:worry | sfx=heart ; fx=dust | Four hundred students. *Nobody* ate.
+. | cu me 6 | me@counter:stand:worry^0 | - | So I asked him. Bhaiya... what's *happening?*
+mess.lamp | cu cook 6 in | cook@server:stand:smile | fx=dust | cook: Nothing, beta. It's my... *last day.*
+. | ecu me 0 in | me@counter:stand:sad^0 | fx=drop ; sfx=heart | Twenty two years. He'd made... *everyone's favourite.*
+mess.gold | ws in | cook@server:stand:sad me@-0.8,-3.3,180:cheer:grin pal@0.8,-3.3,180:cheer:grin x1@-1.6,-2.4,170:cheer x2@1.6,-2.4,190:cheer | menu=THANK YOU/*BHAIYA* ; fx=confetti,drop ; sfx=crowd | We finished... *every plate.*
+mess.tube | insert thali | me@b1:desk | thali=x@b1 ; menu=TODAY/ALOO ; big=TODAY:/*ALOO* | Today it's aloo. *We miss the danger.*

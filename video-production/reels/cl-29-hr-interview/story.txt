@@ -1,0 +1,21 @@
+slug: hr-interview
+title: Tell me about your team experience
+hook: MOST HONEST / INTERVIEW EVER
+mood: funny
+caption: I answered honestly. Then I asked one question back.
+ Unpaid internship: yes for experience or no thank you?
+ Real openings, no jugaad: campusloop.space
+ #placements #interview #internship #collegememes #hrmemes #engineeringstudents #campusloop
+---
+office.day | ws in | hr@hr:desk:flat hr2@hrL:desk:flat me@cand:sit:worry | fx=cover ; sign=INTERVIEW/ROOM | My first *interview.* I decided to be honest.
+. | cu hr 6 | hr@hr:desk:flat hr2@hrL:desk:flat | - | hr: Any *team* experience?
+. | cu me 8 | me@cand:sit:calm | - | me: Group project. Five members. *I was the team.*
+. | cu hr2 -6 | hr2@hrL:desk:side hr@hr:write:flat | - | hr2: Can you work under *pressure?*
+corridor.tube | low +GEYSER 0 snap | +GEYSER@0,-4:strong:stern*1.4 me@0,0.4,180:cross:cool | bucket=blue@0.7,0,0.6 ; fx=boom | me: One geyser. *Thirty* students. Every winter.
+office.day | cu hr 0 in | hr@hr:think:o hr2@hrL:desk:o | - | hr: And this... *gap?* In your resume?
+. | cu me 6 in | me@cand:cross:cool | - | me: That's where I *slept.*
+. | two hr2 hr 0 | hr@hr:stand:grin hr2@hrL:cheer:grin | fx=drop,confetti | hr: When can you *join?*
+. | cu me 0 snap | me@cand:cheer:grin | fx=confetti | me: And the *salary?*
+. | cu hr 0 in | hr@hr:desk:side hr2@hrL:desk:side | sfx=heart | hr: So. It's a... *learning* opportunity.
+. | ecu me 0 in | me@cand:sit:flat | big=UN/*PAID* ; fx=drop,boom | [1.0]
+. | ms me 8 in | me@cand:think:cool | - | me: Where do *you* see this company... in five years?

@@ -1,0 +1,22 @@
+slug: doomsday-1
+title: Semester Doomsday, part 1
+hook: SEMESTER: / DOOMSDAY
+mood: epic
+caption: Every semester ends. This one fights back. Part 1 of 4.
+ Captain Canteen, Night Owl, The Jugaadu or the guy who has not started?
+ Pick your hero before 11:59.
+ Assemble your campus: campusloop.space
+ #doomsday #collegememes #semesterexams #engineeringlife #assignment #collegelife #campusloop
+---
+quad.red | ws in | x1@midL:stand:worry^180 x2@midR:stand:worry^180 | fx=dust,fadein | They said the semester was *over.*
+void.red | low deadline 0 in | deadline@mid:strong | fx=drop,sparks,cover | deadline: I have *moved* the deadline.
+class.red | rev | x1@s1:shock:shock x2@s2:shock:shock x3@s3:shock:shock x4@s4:shock:shock | fx=boom ; sfx=alarm | deadline: It is... *tonight.*
+gate.night | ws | guard@left:stand:worry | sign=CAMPUS CLOSED ; fx=dust | Every campus went *silent.*
+quad.night | ms me 14 | me@stallB:sip:cool^150 | chai=x@me | But behind one chai stall... *someone* was still awake.
+mess.lamp | low thali 10 in | thali@mid:strong:cool | shield=x@thali.L ; fx=drop ; big=CAPTAIN/*CANTEEN* | thali: I fed you for four years. *Now I fight.*
+library.lamp | low owl -12 x0.7 in | owl@stack:fist:angry | fx=boom,pages ; big=NIGHT/*OWL* | owl: I haven't slept since *August.*
+corridor.tube | low jugaad 12 in | jugaad@mid:point:grin | fx=boom,trails ; big=THE/*JUGAADU* | jugaad: I have... *tape.*
+void.night | two owl jugaad 0 | owl@midL:cross:cool~me jugaad@midR:cross:cool~me thali@1.9,-0.7,-20:cross:cool~me me@0,2.6,180:stand | shield=x@thali.L | owl: And you? What's *your* power?
+. | cu me 12 in | me@0,2.6,0:shrug:smile | sfx=buzz | me: I haven't... *started* it.
+. | low deadline 0 | deadline@far:strong*1 | fx=drop,sparks,shake ; big=DOOMSDAY/*11:59 PM* | deadline: Submissions close at *eleven fifty nine.*
+void.red | duel jugaad deadline | jugaad@front:shrug:worry deadline@far:strong thali@-1.6,1,160:strong owl@1.9,1,200:strong | fx=sparks | jugaad: Is there... an *extension?*

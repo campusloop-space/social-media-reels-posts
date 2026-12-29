@@ -1,0 +1,24 @@
+slug: lie-corridor
+title: The lights go out when you lie
+hook: LIGHTS GO OUT / WHEN YOU LIE
+mood: eerie
+caption: He said he was fine. The whole floor went dark.
+ Check on your quiet friend tonight. If things feel heavy, talk to someone you trust.
+ Who would you sit with?
+ campusloop.space
+ #friendship #hostellife #storytime #checkonyourfriends #emotional #collegelife #campusloop
+---
+corridor.tube | ws in | me@mid:stand:side pal@0.7,-3:lie | fx=cover ; sign=2 | In this corridor, the lights go out... when you *lie.*
+corridor.tube | cu x5 10 | x5@midL:stand:cool | - | x5: I've finished the *whole* syllabus.
+. | cu x5 10 | x5@midL:stand:o | fx=blackout ; sfx=click | [0.7]
+corridor.tube | cu her2 -10 | her2@midR:cross:flat | - | her2: I don't even *like* him.
+. | cu her2 -10 | her2@midR:cross:o | fx=blackout ; sfx=click | [0.7]
+corridor.tube | cu me 12 | me@doorL:phone:smile^0 | phone=Mummy/calling...@me | me: Yes mummy. I ate *vegetables.*
+. | cu me 12 | me@doorL:phone:shock^0 | phone=Mummy/calling...@me ; fx=blackout ; sfx=click | [0.7]
+corridor.tube | two me pal 0 | me@midL:cross:grin~pal pal@midR:stand:flat~me | - | We used to *laugh* about it.
+. | cu pal -8 in | me@midL:stand:smile~pal pal@midR:stand:smile~me | sfx=heart | Then I asked my roommate... how are *you?*
+. | cu pal 0 in | pal@midR:stand:smile | fx=drop | pal: I'm *fine,* yaar.
+corridor.lamp | ws | me@midL:stand:shock~pal pal@midR:down:sad | fx=blackout ; dark=0.7 ; sfx=buzz | The *whole floor* went dark.
+corridor.lamp | ms me 10 | me@sitL:floor:sad pal@-1.65,-1.4,90:floor:sad | lamp=x@-0.9,0,-1.9 ; fx=dust | So I didn't ask again. I just... *sat.*
+. | two me pal 0 in | me@sitL:floor:smile~pal pal@-1.65,-1.3,90:floor:smile~me | lamp=x@-0.9,0,-1.8 | pal: ...I'm not *fine.*
+corridor.tube | ws in | me@sitL:floor:smile pal@-1.65,-1.3,90:floor:grin | fx=drop ; sfx=click | And one by one... the lights came *back.*

@@ -1,0 +1,21 @@
+slug: flatmate-interview
+title: The flatmate interview
+hook: FLATMATE INTERVIEW: / ROUND 3
+mood: funny
+caption: Three rounds. One bathroom.
+ Dishes now or "it is soaking"?
+ Find flatmates who actually wash: campusloop.space
+ #flatmates #roommates #collegememes #flathunting #pglife #relatable #campusloop
+---
+office.day | ws in | pal@hr:desk:flat her2@hrL:write:flat x5@cand:sit:worry | sign=FLAT 3B/ROUND 3 ; fx=cover | We needed a flatmate. So we did... *interviews.*
+. | cu pal 6 | pal@hr:desk:cool | - | pal: Explain your *dish washing* framework.
+. | cu x5 8 | x5@cand:sit:worry | - | x5: I... let them *soak?*
+. | cu her2 -6 snap | her2@hrL:palm:flat | sfx=buzz ; big=RED/*FLAG* | *How many days?*
+. | ms x5 -8 | x5@cand:shrug:worry | - | x5: It's more of a... *journey.*
+. | cu pal 0 in | pal@hr:point:angry | big=AC AT/*16?* | pal: A C temperature. *Careful.*
+. | ecu x5 0 in | x5@cand:sit:worry | sfx=heart,heart+0.8 | x5: Twenty... *four?*
+. | two her2 pal 0 | pal@hr:desk:grin her2@hrL:write:grin | sfx=ding | Good. *Very* good.
+. | insert phone | her2@hrL:phone | phone=Reference/his mother/<he never folds the blanket@her2 ; fx=drop,boom | Then we called his *reference.*
+. | two her2 pal 0 snap | pal@hr:cross:flat her2@hrL:cross:flat | big=*REJECTED* | pal: We'll... *let you know.*
+. | cu x5 0 in | x5@cand:cross:side | - | x5: Guys. This is *my* flat.
+. | two her2 pal 0 in | pal@hr:shock:shock her2@hrL:shock:shock | fx=drop,shake ; sfx=glass | x5: You're here for *round one.*

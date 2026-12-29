@@ -1,0 +1,113 @@
+name: Render stories
+
+# Makes finished reels from video-production/reels/*/story.txt, one runner per reel, and puts them in a release.
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: Folder names under video-production/reels, separated by spaces. A trailing * is allowed.
+        default: cl-*
+      release:
+        description: Release tag for the finished files. Leave empty to only keep them as artifacts.
+        default: ""
+      make:
+        description: What to make
+        type: choice
+        default: reel
+        options: [reel, sound, sheet]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-stories-${{ inputs.make }}-${{ inputs.reels }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      reels: ${{ steps.list.outputs.reels }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        working-directory: video-production/reels
+        env:
+          WANTED: ${{ inputs.reels }}
+        run: |
+          [[ "$WANTED" =~ ^[a-z0-9\ *-]+$ ]] || { echo "bad reel list" >&2; exit 1; }
+          names=$(for want in $WANTED; do for story in $want/story.txt; do [ -f "$story" ] && dirname "$story"; done; done | sort -u)
+          [ -n "$names" ] || { echo "no reel matches" >&2; exit 1; }
+          echo "reels=$(jq -Rnc '[inputs]' <<<"$names")" >> "$GITHUB_OUTPUT"
+
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        reel: ${{ fromJSON(needs.plan.outputs.reels) }}
+    env:
+      REEL: ${{ matrix.reel }}
+      PYTHON: python
+      MAKE: ${{ inputs.make }}
+    defaults:
+      run:
+        working-directory: video-production/engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video-production/engine/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: video-production/engine/requirements.txt
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: video-production/models
+          key: kokoro-v1.0-int8
+      - run: ./models.sh
+      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - if: ${{ inputs.make != 'sound' }}
+        run: npm ci && npx playwright install --with-deps --only-shell chromium
+      - run: ./story.sh "$REEL"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.reel }}
+          path: |
+            video-production/reels/${{ matrix.reel }}/*.mp4
+            video-production/reels/${{ matrix.reel }}/cover.jpg
+            video-production/reels/${{ matrix.reel }}/script.json
+            video-production/reels/${{ matrix.reel }}/build/mix.wav
+            video-production/reels/${{ matrix.reel }}/build/sheet.jpg
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    needs: make
+    if: ${{ !cancelled() && inputs.release != '' && inputs.make == 'reel' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ inputs.release }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: made
+      - run: |
+          mkdir out
+          for dir in made/*/; do
+            reel=$(basename "$dir"); video=$(find "$dir" -name '*.mp4' | head -1)
+            [ -n "$video" ] || continue
+            cp "$video" "out/$reel.mp4"; cp "$(find "$dir" -name cover.jpg | head -1)" "out/$reel.jpg"
+          done
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Finished reels, made by the Render stories workflow." --latest=false
+          gh release upload "$TAG" out/* --clobber

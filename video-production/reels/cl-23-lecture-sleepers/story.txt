@@ -1,0 +1,20 @@
+slug: lecture-sleepers
+title: Types of people who sleep in class
+hook: 5 TYPES OF / CLASS SLEEPERS
+mood: funny
+caption: Number five has tenure.
+ Which one are you: the statue or the professional?
+ Tag your sleeper. They will see it after class.
+ campusloop.space
+ #collegememes #classroom #sleepy #8amclass #relatable #engineeringmemes #campusloop
+---
+class.day | rev in | x1@s1:nod:asleep x2@s2:sleep:asleep x3@s1b:nod:sleepy x4@s2b:desk:flat x5@s3:sleep:asleep topper@s4:nod:asleep | fx=cover | Types of people who sleep *in class.*
+. | cu pal 12 snap | pal@s3:nod:asleep | big=1. THE/*NODDER* | One. The nodder. Agrees with... *everything.*
+. | cu x2 -10 snap | x2@s2:desk:flat | big=2. THE/*STATUE* ; sfx=pop | Two. The statue. Eyes *open.* Nobody home.
+. | cu her2 12 snap | her2@s4:think:asleep | big=3. THE/*THINKER* | Three. The thinker. Hand on chin. *Dreaming.*
+. | ms topper 0 snap | topper@s1:sleep:asleep prof@aisleF:point:talk | big=4. THE/*PRO* ; fx=boom | Four. The professional. *First bench.*
+. | cu me 6 | me@s5:sleep:asleep | - | I'm a mix of... *all four.*
+. | rev | x1@s1:sleep:asleep x2@s2:sleep:asleep x3@s1b:sleep:asleep x4@s2b:sleep:asleep x5@s3:sleep:asleep topper@s4:sleep:asleep | sfx=tick,tick+0.5,tick+1 | Then the class went... *too* quiet.
+. | ecu me 0 snap | me@s5:desk:o | fx=drop | Because number *five...*
+. | at:0,1.9,-0.6>-2.6,1.3,-4.4:46 in | prof@-2.9,-5.1,0:sleep:asleep | board=UNIT 3/*zzz* ; fx=dust ; big=5. THE/*FINAL BOSS* | ...is *sir.*
+. | fs x1 0 | x1@aisleF>door:sneak:grin x2@aisle>aisleF:sneak:grin prof@-2.9,-5.1,0:sleep:asleep | sfx=steps | Nobody wake him *up.*

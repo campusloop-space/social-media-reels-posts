@@ -1,0 +1,21 @@
+slug: match-reveal
+title: She had my name wrong for two years
+hook: SHE GOT MY NAME WRONG / FOR 2 YEARS
+mood: lofi
+caption: Secret Crush only tells you if it is mutual. Ours never did. Then I saw the lab coat.
+ Would you add your crush: yes or never in this life?
+ Add yours, nobody finds out unless it matches: campusloop.space
+ #crush #collegelove #secretcrush #lovestory #collegelife #campuslife #campusloop
+---
+quad.dusk | ms me 12 in | me@midL:phone:love | phone=Secret Crush/Add a name/They only know/if it is mutual@me ; fx=cover | I added my *secret crush.* It only tells you if it's mutual.
+room.lamp | cu me -10 | me@bedL:phone:sad | phone=Secret Crush/#no match@me ; big=DAY/*90* | Ninety days. *Nothing.*
+quad.dusk | two me her 8 | me@stepsL:sit:sad her@stepsR:sit:sad | - | Then she sat next to me. And *sighed.*
+. | cu her -12 | me@stepsL:sit:o~her her@stepsR:sit:sad | - | her: My crush never added me back.
+. | cu me 12 | me@stepsL:sit:sad her@stepsR:sit:sad~me | - | me: *Same.*
+. | two me her 0 in | . | fx=dust | So we sat there. Being sad... *together.*
+. | cu her -8 | me@stepsL:sit:side~her her@stepsR:phone:calm | phone=Secret Crush/Rohan/#no match@her | her: Two years. And Rohan *never* noticed.
+. | ecu me 0 snap | me@stepsL:sit:flat her@stepsR:phone:calm | - | me: ...*Who's* Rohan?
+. | two me her 0 | me@stepsL:sit:o~her her@stepsR:point:side~me | - | her: *You.* It's on your lab coat.
+. | cu me 6 in | me@stepsL:palm:grin | fx=drop | me: I *borrowed* that coat.
+. | insert phone | her@stepsR:phone:love | phone=Secret Crush/new name added/#ITS A MATCH@her ; fx=drop,hearts ; sfx=ding | [1.5]
+. | two me her 0 in | me@stepsL:sit:love~her her@stepsR:sit:love~me | fx=hearts | Thank you... *Rohan.*

@@ -1,0 +1,22 @@
+slug: terrace-chai
+title: Chhat par do log aur ek chai
+hook: दो लोग। एक चाय।
+mood: romance
+caption: रात के दो बजे। एक चाय। और दोनों की ज़िद।
+ चाय पहले किसे: तुम पियो या हम?
+ उसे टैग करो जिसके साथ चाय ठंडी होती है।
+ campusloop.space
+ #chai #hindipoetry #shayari #hostelterrace #collegelove #latenight #campusloop
+---
+terrace.gold | ws in | me@matL:floor:smile her@matR:floor:smile | chai=x@mat*1.6 ; big=रात के/*दो बजे*{gold} ; fx=nocap,fadein,cover | हॉस्टल की छत, रात के दो बजे।
+. | insert chai | me@matL:floor:smile her@matR:floor:smile | chai=x@mat*1.6 ; big=एक/*चाय*{gold} ; fx=nocap,low | दो लोग थे, और एक चाय।
+. | cu her -10 | me@matL:floor:smile~her her@matR:floor:smile~me | big=तुम/*पी लो*{pink} ; fx=nocap | her: तुम पी लो।
+. | cu me 10 | me@matL:floor:love~her her@matR:floor:smile~me | big=नहीं/*तुम*{gold} ; fx=nocap | नहीं, तुम पी लो।
+. | two me her 0 in | me@matL:shrug:grin~her her@matR:shrug:grin~me | big=चाय/*ठंडी*{gold} ; fx=nocap,dust | चाय ठंडी हो गई,
+. | two me her -10 orbit | me@matL:floor:grin~her her@matR:floor:grin~me | big=बातें/*गरम*{red} ; fx=nocap,petals,drop | पर बातें गरम रहीं।
+. | back me 20 in | me@edgeL:look:smile her@edgeR:look:smile | big=सुबह के/*चार*{gold} ; fx=nocap | सुबह के चार बजे, उसने पूछा,
+. | cu her -14 in | me@edgeL:stand:smile~her^0 her@edgeR:stand:o~me^0 | big=नींद/*नहीं आती?*{pink} ; fx=nocap | her: नींद नहीं आती तुम्हें?
+. | cu me 12 in | me@edgeL:stand:love~her^0 her@edgeR:stand:smile~me^0 | big=आती है/*पर*{gold} ; fx=nocap | आती है। पर,
+. | two me her 0 in | me@edgeL:stand:love~her^0 her@edgeR:stand:love~me^0 | big=तुम/*आ जाती हो*{red} ; fx=nocap,hearts,drop | उससे पहले तुम आ जाती हो।
+terrace.gold | ws in | me@matL:floor:grin~her her@matR:floor:grin~me | chai=x@-0.25,0.06,-0.7*1.6 ; chai=y@0.25,0.06,-0.7*1.6 ; big=अगली रात/*दो चाय*{gold} ; fx=nocap | अगली रात, दो चाय थीं।
+. | two me her 0 out | me@matL:floor:love~her her@matR:floor:love~me | chai=x@-0.25,0.06,-0.7*1.6 ; chai=y@0.25,0.06,-0.7*1.6 ; big=दोनों/*ठंडी*{pink} ; fx=nocap,fadeout | दोनों ठंडी।

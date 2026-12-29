@@ -1,0 +1,20 @@
+slug: guard-uncle
+title: Guard uncle asks my name every night
+hook: HE ASKS MY NAME / EVERY NIGHT
+mood: romance
+caption: Three years. Same three questions. I thought he had a bad memory.
+ Do you know your guard uncle's name: yes or not yet?
+ Ask him tonight.
+ campusloop.space
+ #hostellife #guarduncle #wholesome #emotional #collegelife #storytime #campusloop
+---
+gate.night | ws in | guard@0.9,-2.4,-30:hold:flat~me me@-0.7,-1.6,40:stand:sleepy~guard | open=ENTRY@guard ; sign=HOSTEL GATE ; fx=cover | Every night, guard uncle asks *my name.*
+. | cu guard 8 | guard@0.9,-2.4,-30:hold:flat me@-0.7,-1.6,40:stand:sleepy | open=ENTRY@guard | guard: Name? Room? *Late* again?
+. | cu me -12 | me@-0.7,-1.6,40:palm:flat | big=3/*YEARS* | *Three years.* I thought he had a bad memory.
+gate.night | fs me 10 | me@-0.7,-1.6,40:shrug:angry | big=EXAM/*NIGHT* ; fx=rain | Exam nights. Rain. *Birthdays.* Same questions.
+gate.dusk | ms me 10 | me@midL:hug:sad | bag=red@me ; big=LAST/*DAY* | On my last day, I gave him my *ID card.*
+. | cu guard 6 in | guard@0.9,-2.4,-30:stand:smile~me me@-0.7,-1.6,40:stand:o~guard | fx=drop | guard: Kabir. Two fourteen. *Maggi,* no peas.
+. | ecu me 0 in | me@-0.7,-1.6,40:stand:shock | sfx=heart | He *knew.* He always knew.
+. | insert open | guard@0.9,-2.4,-30:hold:smile | open=home safe/home safe/home safe@guard ; fx=dust | Then he showed me the register. *Every night.* One word. "Safe."
+. | two me guard 0 in | me@-0.7,-1.8,60:stand:sad~guard guard@0.7,-1.8,-60:stand:smile~me | fx=petals | He wasn't checking us in. He was *waiting up.*
+gate.night | ws out | guard@0.9,-2.4,-30:hold:flat~fresher fresher@-0.7,-1.6,40:stand:sleepy~guard | open=ENTRY@guard ; sign=HOSTEL GATE | guard: Name? Room? *Late* again?

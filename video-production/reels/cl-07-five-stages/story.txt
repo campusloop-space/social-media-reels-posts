@@ -1,0 +1,20 @@
+slug: five-stages
+title: Five stages of result day
+hook: 5 STAGES OF / RESULT DAY
+mood: funny
+caption: Stage 3 lasts four hours and involves every god.
+ Which stage are you stuck in: bargaining or acceptance?
+ Send this to someone refreshing the portal right now.
+ campusloop.space
+ #resultday #collegememes #semesterresults #engineeringmemes #hostellife #relatable #campusloop
+---
+room.day | ms me 14 in | me@desk:type:shock pal@bedR:sit:worry | laptop=RESULTS/*LIVE*@desk ; fx=drop,cover ; sfx=ding | The five stages... of *result day.*
+. | cu me -14 | me@desk:type:cool | laptop=SITE/*DOWN*@desk ; big=ONE/*DENIAL* | The site is down. *Good.* Stay down.
+. | low me 12 snap | me@mid:fist:angry pal@bedR:sit:o | big=TWO/*ANGER* ; fx=boom,shake | me: Who even *made* this subject?
+. | hi me 0 | me@floor:pray:sad | lamp=x@floor ; big=THREE/*BARGAINING* | me: Forty percent. I'll attend *every* lecture. I'll even *sit in front.*
+room.lamp | top me | me@lieL:lie:sad | big=FOUR/*SADNESS* ; fx=rain | me: Tell mom... I'm opening a *chai stall.*
+room.day | insert laptop | me@desk:type | laptop=RESULT/*PASS*@desk ; fx=drop,confetti ; sfx=ding | Then it loaded.
+. | cu me 6 snap | me@mid:cross:cool | big=FIVE/*ACCEPTANCE* ; fx=confetti | me: I always *knew.*
+. | two me pal 0 | me@midL:cross:cool pal@midR:point:side~me | - | pal: Bro. That's *last* semester's.
+. | ecu me 0 snap | me@midL:shock:shock | fx=boom,shake ; sfx=glass | [0.9]
+. | cu me -14 | me@desk:type:sleepy | laptop=SITE/*DOWN*@desk ; big=ONE/*DENIAL* | me: The site is down. *Good.*

@@ -1,0 +1,20 @@
+slug: exam-clock
+title: This clock runs on panic
+hook: THIS CLOCK RUNS / ON PANIC
+mood: eerie
+caption: The more you panic, the faster it goes. I found the trick. It did not help.
+ First thing you do in an exam: read all questions or write your name nicely?
+ PYQs before panic: campusloop.space
+ #exams #examstress #collegestory #plottwist #engineeringlife #relatable #campusloop
+---
+hall.eerie | ws in | me@s5:write:worry x1@s4:write x2@s6:write x3@s1:write x4@s3:write | board=HALL 3/3 HOURS ; fx=cover,fastclock | In exam hall three, the clock runs on... *panic.*
+. | at:2.4,2.6,-3.6>3.5,3.5,-6.2:40 in | me@s5:write | fx=fastclock ; sfx=tick,tick+0.2,tick+0.4,tick+0.6 | The more you panic... the *faster* it goes.
+. | cu x1 10 | x1@s4:shock:shock | big=10:40/*11:15* ; fx=fastclock,shake | One boy forgot a formula. We lost *thirty* minutes.
+. | rev | me@s5:write:worry x1@s4:shock:shock x2@s6:shock:shock x3@s1:shock:shock x4@s3:shock:shock | fx=fastclock,shake,drop ; big=12:05/*1:20* | Then *everyone* panicked.
+. | ecu me 0 in | me@s5:desk:shock | big=5 MIN/*LEFT* ; sfx=heart,heart+0.7 | Five minutes left. I'd written... *my name.*
+. | cu me 6 | me@s5:desk:asleep | fx=dust ; sfx=riser | So I put my pen down. Closed my eyes. And *breathed.*
+. | at:2.4,2.6,-3.6>3.5,3.5,-6.2:40 | me@s5:desk | fx=drop ; sfx=click | It *stopped.*
+hall.gold | ws in | me@s5:strong:smile x1@s4:stand:o x2@s6:write:o x3@s1:write:smile x4@s3:write:smile | board=TIME/*STOPPED* ; fx=float | I had all the time... *in the world.*
+. | low me 0 in | me@s5:strong:cool | fx=trails | I picked up my pen. I read *question one.*
+. | insert sheet | me@s5:hold | sheet=Q1. Explain/*???*@me ; fx=drop | [1.0]
+. | cu me 0 snap | me@s5:palm:sad | - | I *still*... hadn't studied.

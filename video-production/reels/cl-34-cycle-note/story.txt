@@ -1,0 +1,21 @@
+slug: cycle-note
+title: There was a note under the seat
+hook: NOTE UNDER / A ₹400 CYCLE
+mood: lofi
+caption: Nine owners. Nine lines. One cycle.
+ What would your line say to the next batch?
+ Pass your stuff on: campusloop.space Buy and Sell
+ #collegelife #cycle #wholesome #hostellife #seniors #storytime #campusloop
+---
+quad.day | ws in | me@midL:stand:smile senior@midR:offer:smile~me | cycle=x@0.2,0,0.9 ; fx=cover | I bought a cycle for *four hundred* rupees.
+. | insert phone | me@midL:phone | phone=Buy & Sell/Cycle, violet/#Rs 400/reason: graduating@me ; sfx=ding | Selling because... *"graduating."*
+quad.dusk | insert letter | me@midL:hold:o | letter=under the seat:/*read me*@me ; fx=drop | Under the seat, there was a *note.*
+. | insert letter | me@midL:hold:grin | letter=left brake/*lies.*@me | "The left brake *lies.*"
+gate.day | fs me 10 | me@left>right:run:shock | fx=shake ; sfx=whoosh | It *does.*
+quad.dusk | insert letter | me@midL:hold:smile | letter=canteen slope/*don't pedal.*/just feel it@me | "Canteen slope. Don't pedal. *Just feel it.*"
+. | fs me 0 | me@far>mid:run:grin | fx=petals,drop | [1.4]
+. | insert letter | me@midL:hold:sad | letter=homesick?/*lake road. 6 pm.*@me ; sfx=heart | "Homesick? Lake road. *Six P M.*"
+river.gold | back me 14 in | me@edge:stand:smile | cycle=x@1.7,0,0.4 | They were *right.*
+quad.dusk | cu me 8 | me@midL:hold:o | letter=9 owners/*9 lines*@me | Nine owners. Nine *handwritings.*
+quad.day | two me fresher 0 | me@midL:offer:smile~fresher fresher@midR:stand:grin~me | cycle=x@0.2,0,1.0 ; big=4 YEARS/*LATER* ; fx=drop | Yesterday, I sold it. *Four hundred.*
+. | insert letter | fresher@midR:hold:o | letter=left brake/*still lies.*@fresher | I added one line. "It *still* lies."

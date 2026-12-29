@@ -1,0 +1,22 @@
+slug: kite
+title: On Sankranti, our kites carry messages
+hook: WE DON'T CUT KITES. / WE READ THEM.
+mood: desi
+caption: Rule of our roof: if you cut it, you must answer it.
+ Who owes you a "sorry": roommate or best friend?
+ Happy Makar Sankranti from every rooftop.
+ campusloop.space
+ #makarsankranti #kitefestival #patang #hostellife #friendship #uttarayan #campusloop
+---
+terrace.day | ws in | me@midL:look:grin pal@4,2:look her2@midR:cheer:grin | kite=x@-1.6,4.4,-5 ; kite=y@1.4,5.0,-7 ; kite=z@0.3,3.7,-9 ; fx=cover | On Sankranti, we don't just cut kites. We *read* them.
+. | insert kite | me@midL:hold | kite=will you/dance?@0,1.8,-2 | Everyone writes a message. If you cut it... you must *answer.*
+. | two her2 x5 0 | her2@midL:dance:grin x5@midR:dance:love | fx=confetti,drop | "Will you dance?" *Answered.*
+. | insert kite | me@midL | kite=who ate/my laddoo@0,1.8,-2 ; sfx=pop | "Who ate my *laddoo?*"
+. | cu x3 8 | x3@midL:palm:worry | - | *Answered.*
+. | low me 0 in | me@mid:look:cool | kite=x@0.9,5.2,-5 ; fx=boom | Then I cut a *red* one. From the next roof.
+. | insert kite | me@midL:hold | kite=i miss/my roommate@0,1.8,-2 ; fx=drop ; sfx=heart | "I miss... my *roommate.*"
+. | cu me 6 in | me@mid:stand:sad | fx=dust | We hadn't talked... since *August.* Over a charger.
+terrace.dusk | fs pal 0 | pal@0,-5.2:stand:sad | kite=x@1.2,3.4,-6.6 | Same handwriting. He was *right there.*
+. | ms me 14 | me@mid:write:smile | kite=x@0.9,1.6,0.6*0.6 | Rule is a rule. I had to *answer.*
+. | insert kite | pal@midR:hold | kite=bring/gajak@0,1.8,-2 ; sfx=ding | [1.3]
+. | two me pal 0 in | me@midL:cheer:grin~pal pal@midR:cheer:grin~me | fx=confetti,drop | pal: And the *charger?*

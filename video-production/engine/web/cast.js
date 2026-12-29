@@ -51,7 +51,7 @@ function hairGeo(style, seed = 1) {
 }
 
 // The jointed base shared by students and giants. Character faces +z.
-class Rig {
+export class Rig {
   constructor(D = DIM, stance = 0.15, shoulder = 0.37) {
     this.D = D; this.root = new THREE.Group(); this.body = group(this.root); this.torso = group(this.body); this.head = group(this.torso, 0, 0.66, 0);
     this.arm = {}; this.fore = {}; this.hand = {}; this.thigh = {}; this.shin = {}; this.foot = {};

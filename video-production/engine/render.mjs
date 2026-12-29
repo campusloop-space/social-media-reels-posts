@@ -4,9 +4,10 @@
 //   node render.mjs <reel> --stills 1.5,8.2    single frames into build/stills
 //   node render.mjs <reel> --shard 3/20        only every 20th chunk, starting at the 3rd (used by CI)
 //   node render.mjs <reel> --resume            keep finished chunks from an interrupted render of the same scene
+//   node render.mjs <reel> --cover              the cover frame with its title, as cover.jpg
 //   node render.mjs <reel> --join              only join finished chunks and add the audio
 //
-// Options: --w 1080 --h 1920 --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
+// Options: --w 1080 --h 1920 --scale 0.8 (size of the 3D layer; text stays sharp) --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
 // The joined file is capped at 9 Mbit/s: Instagram accepts 25 at most, and GitHub warns above 50 MB.
 // CHROME_BIN points at another Chromium build, for old Linux hosts.
 import http from 'node:http';
@@ -22,7 +23,7 @@ const reel = args[0];
 if (!reel || !/^[\w-]+$/.test(reel)) throw new Error('usage: node render.mjs <reel folder name> [options]');
 const opt = (key, fallback) => { const i = args.indexOf('--' + key); return i >= 0 ? args[i + 1] : fallback; };
 
-const W = +opt('w', 1080), H = +opt('h', 1920), WORKERS = +opt('workers', 3), CHUNK = +opt('chunk', 20), AA = opt('aa', '4');
+const W = +opt('w', 1080), H = +opt('h', 1920), WORKERS = +opt('workers', 3), CHUNK = +opt('chunk', 20), AA = opt('aa', '4'), SCALE = opt('scale', '1');
 const dir = path.join(ROOT, 'reels', reel), build = path.join(dir, 'build'), chunks = path.join(build, 'chunks');
 const script = JSON.parse(fs.readFileSync(path.join(dir, 'script.json')));
 const FPS = script.fps || 30, FRAMES = Math.round(script.duration * FPS);
@@ -66,16 +67,16 @@ async function openPage(port) {
   const failed = new Promise((_, reject) => { fail = reject; });
   failed.catch(() => {});
   page.on('pageerror', (e) => { console.error('[pageerror]', e.stack || e.message); fail(e); });
-  await page.goto(`http://127.0.0.1:${port}/?reel=${reel}&w=${W}&h=${H}&aa=${AA}`);
+  await page.goto(`http://127.0.0.1:${port}/?reel=${reel}&w=${W}&h=${H}&aa=${AA}&scale=${SCALE}`);
   await Promise.race([failed, page.waitForFunction(() => window.__loaded === true, null, { timeout: 90000 })]);
   return { browser, page };
 }
 
-async function shoot(page, t) {
-  const b64 = await page.evaluate((time) => {
-    window.renderAt(time);
+async function shoot(page, t, cover = false) {
+  const b64 = await page.evaluate(([time, isCover]) => {
+    window.renderAt(time, { cover: isCover });
     return document.getElementById('out').toDataURL('image/jpeg', 0.95).split(',')[1];
-  }, t);
+  }, [t, cover]);
   return Buffer.from(b64, 'base64');
 }
 
@@ -119,7 +120,7 @@ function join() {
   const list = path.join(build, 'concat.txt'), out = path.join(dir, `${script.slug}.mp4`);
   fs.writeFileSync(list, chunkStarts.map((f) => `file '${chunkFile(f)}'`).join('\n'));
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(build, 'mix.wav'),
-    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-maxrate', '9M', '-bufsize', '18M', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-maxrate', opt('maxrate', '9M'), '-bufsize', opt('bufsize', '18M'), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', String(script.duration), '-movflags', '+faststart', out]);
   console.log('wrote', out, elapsed());
@@ -137,7 +138,9 @@ if (args.includes('--join')) {
   join();
 } else {
   const server = await serve(), { port } = server.address(), stills = opt('stills');
-  if (stills) {
+  if (args.includes('--cover')) {
+    await eachInBrowsers(port, [script.coverAt || 1], async (page, t) => fs.writeFileSync(path.join(dir, 'cover.jpg'), await shoot(page, t, true)));
+  } else if (stills) {
     await renderStills(port, stills.split(',').map(Number));
   } else {
     fs.mkdirSync(chunks, { recursive: true });

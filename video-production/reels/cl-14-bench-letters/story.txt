@@ -1,0 +1,21 @@
+slug: bench-letters
+title: Someone was writing on my desk
+hook: SOMEONE REPLIED / ON MY DESK
+mood: lofi
+caption: One desk. Two strangers. One move of tic tac toe a day.
+ Did you guess it before the end: yes or no?
+ Say it anonymously, it is safer than a desk: campusloop.space
+ #storytime #collegelife #plottwist #classroom #wholesome #collegestory #campusloop
+---
+class.day | cu me 12 in | me@s5:write:sleepy x2@s6:sleep:asleep | board=THERMO/*UNIT 4* | I was *so* bored, I wrote on my desk.
+. | insert sheet | me@s5:hold | sheet=THE DESK/this class is/3 years long@me ; fx=cover | "This lecture is *three years* long."
+class.dusk | insert sheet | me@s5:hold | sheet=THE DESK/3 years long/*SAME.*@me ; fx=drop ; sfx=pop | Next day, there was a *reply.* "Same."
+class.day | cu me -12 | me@s5:write:love | fx=hearts | So I wrote back. *Every* day.
+. | insert sheet | me@s5:hold | sheet=X O X/one move/a day@me | We played tic tac toe. *One move* a day.
+. | two me pal 8 | me@s5:desk:love pal@s5b:shrug:grin~me | - | pal: Bro. That's *your wife.*
+. | insert sheet | me@s5:hold | sheet=THE DESK/who are you?/*come early.*@me ; fx=boom ; sfx=heart | I asked, who are you? "*Come early* tomorrow."
+class.dusk | fs me 0 | me@door>aisleF:walk:love | letter=for you@me.L | So I came early. I even *ironed* my shirt.
+. | back me 0 in | me@0,-1.2,180:stand prof@0,3.6,180:write | fx=drop | Someone was at my desk. *Writing.*
+. | cu prof 4 in | prof@s5:write:smile me@aisleF:stand | - | prof: Your move... roll number *forty two.*
+. | ecu me 0 snap | me@aisleF:shock:shock | fx=boom ; sfx=glass | It was *sir.*
+. | cu prof 0 | prof@s5:desk:smile | fx=dust | prof: My lectures *are* three years long.

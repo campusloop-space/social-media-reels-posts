@@ -1,0 +1,23 @@
+slug: senior-year
+title: Never ask him which year he is in
+hook: NEVER ASK HIM / WHICH YEAR
+mood: eerie
+caption: He is in the 1998 photo. And the 2007 photo. And yesterday, at the canteen.
+ Have you met this senior: yes or are you him?
+ Tag the one who never leaves.
+ campusloop.space
+ #scarystories #senior #hostellife #collegestory #storytime #plottwist #campusloop
+---
+corridor.eerie | ws in | senior@mid:stand:cool | fx=cover ; sign=2 | We have a senior. *Never* ask which year he's in.
+mess.tube | ms senior 14 | senior@b1:sip:cool fresher@a1:desk:smile | thali=x@b1 ; chai=x@senior | He knows every *professor.* Every shortcut.
+library.lamp | insert open | me@front:hold:o | open=BATCH OF/1998@me ; fx=drop | Then I saw the batch photo. *Nineteen ninety eight.*
+library.eerie | cu senior 0 in | senior@stack:stand:cool | fx=mono ; big=BATCH/*1998* | Second row. *Him.*
+. | cu senior 0 snap | senior@stack:cross:cool | fx=mono ; big=BATCH/*2007* | Two thousand seven. *Him.*
+. | cu senior 0 snap | senior@stack:strong:cool | fx=mono,boom ; big=BATCH/*2019* | Twenty nineteen. *Same shirt.*
+corridor.eerie | two me senior 0 | me@midL:stand:worry~senior senior@midR:stand:cool~me | sfx=heart | So I did it. I *asked.*
+. | cu me 10 | me@midL:stand:worry~senior senior@midR:stand:cool~me | - | me: Bhaiya... which *year?*
+. | cu senior -6 in | me@midL:stand:worry~senior senior@midR:stand:sad~me | - | senior: *Finally.* Someone asked.
+corridor.eerie | cu me 0 | me@midL:stand:o~cam | fx=drop,glitch ; sfx=heart | And he just... *faded.*
+corridor.tube | two me fresher 0 | me@midL:stand:cool~fresher fresher@midR:stand:smile~me | big=SOME/*TIME LATER* | Today, a fresher stopped me.
+. | cu fresher -8 | me@midL:stand:calm~fresher fresher@midR:stand:smile~me | - | fresher: Bhaiya, which *year?*
+corridor.eerie | ecu me 0 in | me@midL:stand:shock | fx=glitch,drop ; sfx=heart | I couldn't... *remember.*

@@ -2,7 +2,7 @@
 
 usage: python tts.py <script.json> <voice out dir> [models dir]
 
-Lines carry hand-written IPA in "ipa", so no espeak install is needed.
+Lines with hand-written "ipa" need no espeak. Other lines are phonemized from "text" in the voice's "lang".
 """
 import json
 import os
@@ -26,7 +26,7 @@ kokoro = Kokoro(os.path.join(models, "kokoro-v1.0.int8.onnx"), os.path.join(mode
 
 for line in script["lines"]:
     voice = script["voices"][line["who"]]
-    audio, rate = kokoro.create(line["ipa"], voice=voice["voice"], speed=voice["speed"], lang="en-us", is_phonemes=True)
+    audio, rate = kokoro.create(line.get("ipa") or line["text"], voice=voice["voice"], speed=voice["speed"], lang=voice.get("lang", "en-us"), is_phonemes="ipa" in line)
     loud = np.where(np.abs(audio) > SILENCE)[0]
     trimmed = np.concatenate([audio[max(0, loud[0] - LEAD_IN):loud[-1] + TAIL], np.zeros(PAD, dtype=audio.dtype)])
     sf.write(os.path.join(out_dir, line["id"] + ".wav"), trimmed, rate)

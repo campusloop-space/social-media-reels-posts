@@ -1,0 +1,20 @@
+slug: new-sem-me
+title: New semester, new me
+hook: NEW SEM, NEW ME: / DAY 1 TO DAY 7
+mood: funny
+caption: Day 1: three highlighters. Day 7: a missing person.
+ How long does your new-semester energy last: a day or a week?
+ Notes for when it dies: campusloop.space
+ #newsemester #collegememes #studentlife #relatable #hostellife #motivation #campusloop
+---
+class.day | low me 0 in | me@aisleF:strong:cool | bag=violet@me ; fx=drop,trails,cover ; big=DAY/*1* | New semester. *New me.*
+. | cu me 10 | me@s1:write:cool x2@s4 | big=FIRST/*BENCH* | Front bench. Three highlighters. A *water bottle.*
+. | ms me -12 snap | me@s3:write:calm x1@s1 x2@s2 | big=DAY/*2* | Day two. Second bench. For the... *view.*
+. | cu me 12 snap | me@s5:think:side x1@s3 x2@s2 | big=DAY/*3* | Day three. One highlighter. It's *dry.*
+. | ms me -8 snap | me@s7:nod:sleepy x1@s5 x2@s6 | big=DAY/*4* ; sfx=pop | Day four. Last bench. For the *wall.*
+mess.tube | ms me 12 snap | me@b1:sleep:asleep | maggi=x@b1 ; big=DAY/*5* | Day five. This is a *study* break.
+room.day | hi me 0 snap | me@lieL:lie:asleep | big=DAY/*6* ; sfx=alarm | Day six.
+class.day | ms prof 0 | prof@front:hold:flat x1@s3 x2@s4 | big=DAY/*7* ; fx=drop | prof: Has anyone... *seen* him?
+gate.day | insert stand | guard@right:stand | stand=MISSING/*new me*@0,0,-1.5 ; fx=boom | Last seen... *day two.*
+room.lamp | cu me 8 in | me@lieL:liephone:smile | - | me: It's okay. The *real* semester...
+. | ecu me 0 in | me@lieL:liephone:cool | big=STARTS/*MONDAY* ; fx=drop,trails | ...starts on *Monday.*

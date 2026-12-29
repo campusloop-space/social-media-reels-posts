@@ -1,0 +1,21 @@
+slug: headshot-uncle
+title: Our best player never spoke
+hook: OUR BEST PLAYER / NEVER SPOKE
+mood: trap
+caption: 3 AM lobby. Zero misses. Zero words. Then he turned his mic on.
+ Who is the secret pro in your hostel?
+ Open a lobby, find your squad: campusloop.space
+ #gaming #gamers #hostellife #collegememes #squad #plottwist #campusloop
+---
+room.lamp | cu gamer 10 in | gamer@desk:type:cool | laptop=LOBBY/*3 / 4*@desk ; fx=cover | Three A M lobby. We needed *one* more.
+. | insert laptop | gamer@desk:type | laptop=JOINED:/*NIGHT_UNCLE*@desk ; sfx=ding | Someone joined. No mic. *No words.*
+void.red | low twin 0 in | twin@mid:strong:cool | fx=drop,sparks,trails ; big=0/*MISSES* | He *never* missed.
+room.lamp | two gamer me 0 | gamer@midL:cheer:shock me@midR:cheer:shock | fx=boom ; big=11/*WINS* | Eleven wins. *In a row.*
+. | cu me -8 | me@midR:pray:grin | - | me: Sir. Please. *Join the mic.*
+. | insert laptop | gamer@desk:type | laptop=NIGHT_UNCLE/is typing...@desk ; sfx=heart | Three dots. For a *full minute.*
+. | ms gamer 8 | gamer@desk:type:o me@1.0,1.2,60:stand:o | sfx=click | Then... the mic *clicked.*
+. | ecu gamer 0 in | gamer@desk:type:worry | fx=drop | guard: Lights... *off.* It's three.
+. | at:0,1.7,-1.6>-1.2,1.6,3.7:50 in | guard@door:cross:flat gamer@0.4,0.6,-20:shock:shock | sfx=knock ; fx=boom | The voice was coming from... *the door.*
+. | cu guard 6 | guard@door:phone:flat | phone=LOBBY/#LEVEL 99@guard | [1.0]
+. | two me gamer 0 | me@midL:down:sad gamer@midR:down:sad | - | me: Sorry, uncle.
+. | cu guard 0 in | guard@door:phone:grin | fx=drop,trails | guard: ...*One* more match.

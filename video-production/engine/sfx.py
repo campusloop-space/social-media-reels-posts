@@ -1,0 +1,105 @@
+"""Small synthesized sound effects. MAKERS maps a name to a function of the script's fx entry."""
+import numpy as np
+from scipy import signal
+
+SR = 48000
+r = np.random.default_rng(5)
+
+
+def secs(d):
+    return np.arange(int(d * SR)) / SR
+
+
+def band(x, lo, hi):
+    return signal.sosfilt(signal.butter(3, [lo, hi], "band", fs=SR, output="sos"), x)
+
+
+def noise(t):
+    return r.normal(size=len(t))
+
+
+def slurp(d=0.72):  # chai through a small gap: rising band noise, wobbling
+    t = secs(d); x = np.zeros_like(t); n = noise(t)
+    for k in range(6):
+        c = 900 + 260 * k; w = np.exp(-((t / d - k / 6 - 0.08) / 0.16) ** 2); x += band(n, c * 0.8, c * 1.3) * w
+    return x * (0.6 + 0.4 * np.sin(2 * np.pi * (24 + 16 * t) * t)) * np.minimum(1, t / 0.04) * np.minimum(1, (d - t) / 0.05)
+
+
+def tick(f=2600):
+    t = secs(0.05); return np.sin(2 * np.pi * f * t) * np.exp(-t * 130) + band(noise(t), 2500, 7000) * np.exp(-t * 240) * 0.5
+
+
+def boom(d=1.1, f0=78):
+    t = secs(d); return np.tanh(2.2 * np.sin(2 * np.pi * (28 * t + (f0 - 28) / 7 * (1 - np.exp(-7 * t)))) * np.exp(-3.4 * t)) + band(noise(t), 60, 900) * np.exp(-12 * t) * 0.5
+
+
+def rustle(d=1.0):
+    t = secs(d); g = np.abs(band(noise(t), 6, 22)); return band(noise(t), 1800, 8000) * (g / g.max()) * np.sin(np.pi * t / d)
+
+
+def whoosh(d=0.34):
+    t = secs(d); n = noise(t); k = np.sin(np.pi * t / d) ** 2; return (band(n, 500, 1800) * (1 - t / d) + band(n, 1500, 6000) * t / d) * k * 0.9
+
+
+def pop():
+    t = secs(0.09); return np.sin(2 * np.pi * (420 * t + 900 * t ** 2 * 6)) * np.exp(-t * 46) * 0.8
+
+
+def bell(f, d=1.4, k=3.2):
+    t = secs(d); return sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t * k * (1 + i * 0.7)) for i, (m, a) in enumerate([(1, 0.5), (2.01, 0.25), (3.02, 0.16), (4.2, 0.09)]))
+
+
+def ding():
+    x = bell(1318, 1.2, 4); y = bell(1760, 1.1, 4); out = np.zeros(int(1.4 * SR)); out[:len(x)] += x; a = int(0.12 * SR); out[a:a + len(y)] += y; return out * 0.7
+
+
+def knock(n=3):
+    out = np.zeros(int((0.32 * n + 0.3) * SR))
+    for i in range(n):
+        t = secs(0.16); x = (np.sin(2 * np.pi * 145 * t) + 0.5 * np.sin(2 * np.pi * 310 * t)) * np.exp(-t * 38) + band(noise(t), 300, 1500) * np.exp(-t * 90) * 0.6; a = int(i * 0.3 * SR); out[a:a + len(x)] += x
+    return out
+
+
+def buzz(d=0.4):
+    t = secs(d); return np.sign(np.sin(2 * np.pi * 160 * t)) * 0.18 * (np.sin(2 * np.pi * 31 * t) > 0) + band(noise(t), 2000, 9000) * 0.16 * (np.sin(2 * np.pi * 23 * t) > 0.2)
+
+
+def alarm(d=1.1):
+    t = secs(d); return (np.sin(2 * np.pi * 1950 * t) + 0.6 * np.sin(2 * np.pi * 2620 * t)) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 17 * t))) * 0.34 * np.minimum(1, (d - t) / 0.05)
+
+
+def school(d=1.3):
+    t = secs(d); return (np.sin(2 * np.pi * 890 * t) + 0.7 * np.sin(2 * np.pi * 1410 * t) + 0.4 * np.sin(2 * np.pi * 2230 * t)) * (0.55 + 0.45 * np.sin(2 * np.pi * 26 * t)) * 0.26 * np.minimum(1, (d - t) / 0.3)
+
+
+def riser(d=1.2):
+    t = secs(d); k = (t / d) ** 2; return (band(noise(t), 800, 7000) * 0.5 + 0.3 * np.sin(2 * np.pi * (180 * t + 340 * t ** 2))) * k
+
+
+def glass():
+    t = secs(0.9); return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k in [(2900, 9), (4150, 12), (5300, 16), (6700, 20)]) * 0.18 + band(noise(t), 3000, 11000) * np.exp(-t * 22) * 0.5
+
+
+def heart():
+    out = np.zeros(int(0.7 * SR))
+    for a, g in [(0, 1), (0.22, 0.7)]:
+        t = secs(0.2); x = np.sin(2 * np.pi * (58 * t - 40 * t ** 2)) * np.exp(-t * 18) * g; i = int(a * SR); out[i:i + len(x)] += x
+    return out * 1.3
+
+
+def crowd(d=2.0):
+    t = secs(d); g = 0.6 + 0.4 * np.abs(band(noise(t), 1, 6)) / 0.02; return band(noise(t), 400, 2600) * np.clip(g, 0, 1.6) * 0.5 * np.minimum(1, t / 0.25) * np.minimum(1, (d - t) / 0.5)
+
+
+def steps(n=5):
+    out = np.zeros(int((n * 0.42 + 0.2) * SR))
+    for i in range(n):
+        t = secs(0.12); x = band(noise(t), 90, 900) * np.exp(-t * 45) + np.sin(2 * np.pi * 85 * t) * np.exp(-t * 40) * 0.8; a = int(i * 0.42 * SR); out[a:a + len(x)] += x
+    return out
+
+
+MAKERS = {
+    "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
+    "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "riser": lambda e: riser(), "glass": lambda e: glass(),
+    "click": lambda e: tick(1500), "heart": lambda e: heart(), "crowd": lambda e: crowd(), "steps": lambda e: steps(), "splash": lambda e: boom(0.5, 200) * 0.3 + band(noise(secs(0.5)), 700, 6000) * np.exp(-secs(0.5) * 9),
+}

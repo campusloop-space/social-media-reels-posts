@@ -1,0 +1,23 @@
+slug: last-samosa
+title: One samosa. Four of us.
+hook: 1 SAMOSA. / 4 OF US.
+mood: phonk
+caption: Nobody blinked. Nobody paid either.
+ Who takes the last one in your group: the quiet one or the loud one?
+ Tag them. They know.
+ campusloop.space
+ #samosa #canteen #aura #phonk #collegememes #collegecanteen #campusloop
+---
+mess.dusk | insert samosa | cook@server:stand:flat | samosa=x@counter ; fx=drop,cover | One samosa *left.*
+. | at:0,2.4,4.4>0,1.4,-3:54 in | me@-1.2,-2.4,40:stand:cool pal@1.2,-2.4,-40:stand:angry senior@-1.0,-0.6,140:stand:cool her2@1.0,-0.6,-140:stand:angry | samosa=x@counter ; fx=dust | *Four* of us.
+. | ecu pal 0 snap | pal@1.2,-2.4,-40:stand:angry | fx=boom | [0.7]
+. | ecu her2 0 snap | her2@1.0,-0.6,-140:stand:angry | fx=boom | [0.7]
+. | ecu senior 0 snap | senior@-1.0,-0.6,140:stand:cool | fx=boom | [0.7]
+. | ecu me 0 snap | me@-1.2,-2.4,40:stand:cool | fx=drop,boom | [0.9]
+. | low senior 14 | senior@-1.0,-0.6,140:cross:cool | - | senior: I've been here... *five years.*
+. | low her2 -14 | her2@1.0,-0.6,-140:cross:angry | - | her2: I skipped *breakfast.*
+. | low me 0 in | me@-1.2,-2.4,40:strong:cool | fx=trails,float | me: I skipped... *class.*
+. | cu cook 0 | cook@server:stand:flat | sfx=heart | The canteen went *silent.*
+. | ms fresher 6 in | fresher@0.75,-3.4,180:offer:calm me@-1.2,-2.4,40:stand:o pal@1.6,-2.2,-60:stand:o | samosa=x@counter ; sfx=ding | And then... a *first year* walked in.
+. | cu fresher 0 | fresher@0,-3.0,0:sip:grin | - | fresher: One samosa. *Here's ten rupees.*
+. | at:0,1.9,-5.6>0,1.3,0:56 | fresher@0,-3.0,0:walk:grin me@-1.2,-1.4,20:kneel pal@1.2,-1.4,-20:kneel senior@-0.6,0.4,0:bow her2@0.7,0.4,0:kneel | samosa=x@fresher ; fx=drop,trails | He... *paid.*

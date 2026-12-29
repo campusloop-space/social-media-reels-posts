@@ -1,0 +1,21 @@
+slug: recursion-boss
+title: To defeat me, first defeat me
+hook: TO DEFEAT HIM, / FIRST DEFEAT HIM
+mood: trap
+caption: Every CS student has met this guy. Few remembered the base case.
+ Recursion or pointers: which one made you cry?
+ Fight the rest of them on DSALoop, inside campusloop.space
+ #recursion #dsa #coding #programmingmemes #csstudents #computerscience #campusloop
+---
+void.night | low +RECURSION 0 in | +RECURSION@0,-4:strong:stern*2.6 | fx=drop,sparks,cover ; big=BOSS:/*RECURSION* | +RECURSION: To defeat me... first defeat *me.*
+. | cu me 10 | me@front:think:side^0 | - | me: ...*What?*
+. | duel me +RECURSION | me@front:shrug:worry +RECURSION@0,-3:cross:stern*1.7 | fx=boom | Behind him... a *smaller* him.
+. | duel me +RECURSION | me@front:palm:sad +RECURSION@0,-2:cross:stern*1.2 | fx=boom | Behind that one... a *smaller* one.
+. | at:2.4,2.6,5>0,1.2,-3:50 | me@front:shock:shock +RECURSION@0,-6:strong*3 +RECURSION.@-0.2,-3:strong*1.9 +RECURSION..@0.2,-0.8:strong*1.2 | fx=drop,shake | It *never* ended.
+room.lamp | insert laptop | me@desk:type:shock | laptop=STACK/*OVERFLOW*@desk ; fx=glitch,boom | *Stack overflow.*
+. | cu topper 8 | topper@midR:point:flat | - | topper: You forgot the *base case.*
+void.night | hi +RECURSION. 0 in | +RECURSION.@0,0.4,0:stand:worry*0.42 me@0.9,0.8,-60:look:o~0,0.6,0.4 | big=IF N/*== 0* ; sfx=pop | So I went down. To the *smallest* one.
+. | cu me 6 in | me@0.6,0.6,-60:kneel:smile | fx=dust | me: If n is zero... go *home.*
+. | cu +RECURSION. 0 | +RECURSION.@0,0.4,0:stand:sad*0.42 | sfx=ding | +RECURSION: *...okay.*
+. | low +RECURSION 0 snap | +RECURSION@0,-6:shock:shock*3 | fx=crack,smash,drop,glitch | And they *all*... returned.
+room.lamp | cu me 0 in | me@desk:type:cool | laptop=DSALoop/*SOLVED*@desk ; fx=trails | me: Next... *pointers.*

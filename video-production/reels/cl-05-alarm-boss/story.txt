@@ -1,0 +1,22 @@
+slug: alarm-boss
+title: January 1st, 5 AM
+hook: JAN 1. 5:00 AM. / HIM.
+mood: phonk
+caption: New year, new me. Then he woke up.
+ Are you a one-alarm person or a fifteen-alarm person?
+ Tag the roommate whose alarm wakes everyone except them.
+ campusloop.space
+ #newyearnewme #5amclub #hostellife #aura #phonk #collegememes #campusloop
+---
+room.lamp | insert clock | me@lieL:lie:asleep | clock=5:00/AM@-1.6,0.66,-2.6 ; fx=cover ; sfx=alarm | January first. *Five A M.*
+room.lamp | hi me 12 in | me@lieL:lie:asleep | big=NEW YEAR/*NEW ME* | New year. New me. Gym. *I swear.*
+room.red | low +ALARM 0 in | +ALARM@mid:strong:stern*1.35 me@lieL:lie:asleep | fx=drop,sparks | +ALARM: GET... *UP.*
+. | cu me 8 | me@lieL:lie:sleepy | sfx=click | me: Snooze.
+room.red | low +ALARM 14 | +ALARM@mid:strong:stern*1.6 | fx=boom ; big=SNOOZE/*x1* | One snooze. *He grew.*
+quad.red | low +ALARM 0 in | +ALARM@0,-8:strong:stern*3.4 | fx=drop,shake ; big=SNOOZE/*x2* | Two. He grew *again.*
+quad.red | ws | +ALARM@0,-15:fist:stern*5.5 x1@midL:shock:shock^180 x2@midR:kneel^180 | fx=boom,shake,sparks ; big=SNOOZE/*x15* | *Fifteen.*
+quad.night | at:0,1.4,5>0,4.5,-10:58 | me@0,1.5,180:stand +ALARM@0,-15:strong:stern*5.5 | fx=dust | So I did what no student has *ever* done.
+room.lamp | cu me 6 snap | me@bedL:sit:cool | clock=4:59/AM@bedL ; big=4:59/*AM* ; fx=drop | I woke up... *before him.*
+quad.night | fs me 0 in | me@mid:strong:cool | fx=float,trails,crack | [1.4]
+. | duel me +ALARM | me@0,1.5,180:cross:cool +ALARM@0,-4:beg:sad*2.2 | fx=dust | +ALARM: Sir... *five more minutes?*
+. | cu me 10 in | me@0,1.5,0:sip:cool | chai=x@me ; fx=trails | me: Snooze... *yourself.*

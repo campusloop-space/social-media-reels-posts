@@ -1,0 +1,22 @@
+slug: doomsday-3
+title: Semester Doomsday, part 3
+hook: DOOMSDAY 3: / HE SNAPPED
+mood: epic
+caption: Half of everything. Gone. Part 3 of 4.
+ What would hurt more: half the Wi-Fi or half the Maggi?
+ The finale is coming. Bring your charger.
+ campusloop.space
+ #doomsday #hostelwifi #collegememes #examseason #studentlife #engineeringlife #campusloop
+---
+void.red | low deadline 0 in | deadline@mid:fist:angry | fx=sparks,cover ; big=2 HOURS/*LEFT* | deadline: You brought a *first year?* Cute.
+. | ecu deadline 0 snap | deadline@mid:fist | fx=drop,boom ; sfx=click | [1.0]
+corridor.red | ms gamer 10 | gamer@mid:shock:shock | phone=Wi-Fi/#1 bar@gamer.L ; fx=glitch,shake ; big=HALF THE/*WI-FI* | Half the Wi-Fi... *gone.*
+mess.red | insert maggi | me@b1:desk:shock | maggi=x@b1*0.5 ; big=HALF THE/*MAGGI* ; fx=glitch | Half of every *Maggi.*
+hall.red | rev | x1@s1:shock:shock x3@s3:shock:shock x5@s8:shock:shock | fx=pages,glitch ; big=HALF THE/*BENCHES* | Half the *benches.*
+room.red | cu me 8 | me@desk:type:flat | laptop=CGPA/*4.1*@desk | Half my CGPA. Oh wait. That's *normal.*
+quad.red | two jugaad owl 0 in | jugaad@midL:phone:sad owl@midR:stand:worry~jugaad | phone=BATTERY/#1%@jugaad ; sfx=heart | jugaad: Guys... I don't feel so... *charged.*
+. | cu owl 6 | owl@midR:stand:shock jugaad@midL:kneel:asleep | fx=glitch,boom | owl: *No!*
+. | ms me 0 in | me@0,-1,0:down:sad | fx=dust ; big=1 HOUR/*LEFT* | One by one. Till it was only *me.*
+quad.night | insert capsule | me@0,-1,0:hold:o | capsule=OPEN ON/DOOMSDAY@me ; fx=drop ; sfx=ding | Then I found something *I* had buried. Years ago.
+. | insert letter | me@0,-1,0:hold:o | letter=he is only strong/*when you are late*@me ; sfx=riser | "He's only strong... when *you're late.*"
+. | low me 0 in | me@0,-1,0:strong:cool | fx=float,trails,crack,drop | me: Then let's be... *early.*

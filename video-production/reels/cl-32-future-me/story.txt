@@ -1,0 +1,21 @@
+slug: future-me
+title: He knew everything about me
+hook: HE KNEW EVERYTHING / ABOUT ME
+mood: eerie
+caption: An anonymous message at 2 AM. No name. No photo. Only things nobody else knows.
+ What would you ask your future self?
+ Seal a time capsule for yourself: campusloop.space
+ #timecapsule #futureself #storytime #plottwist #collegelife #emotional #campusloop
+---
+room.lamp | insert phone | me@bedL:phone:o | phone=anonymous/<you still hum when you are scared@me ; fx=cover ; sfx=ding | Two A M. A message. *No name.*
+. | cu me 10 in | me@bedL:phone:worry | sfx=heart | I *do* hum when I'm scared. Nobody knows that.
+. | insert phone | me@bedL:phone:worry | phone=anonymous/<is the blue shirt still lucky?/>who is this@me ; sfx=ding | "Is the blue shirt still *lucky?*"
+corridor.eerie | back me 8 | me@midL:stand:worry^180 | sfx=heart | I checked the corridor. *Nobody.*
+room.lamp | insert phone | me@bedL:phone:worry | phone=anonymous/<did you call nani on sunday?@me ; fx=boom ; sfx=ding | "Did you call *Nani* on Sunday?"
+. | cu me -8 | me@bedL:phone:angry | - | me: Who... *are* you?
+. | insert phone | me@bedL:phone:worry | phone=anonymous/<look at the date@me ; sfx=riser | "Look at the *date.*"
+. | ecu me 0 in | me@bedL:phone:shock | fx=drop ; big=SENT/*2022* | Sent... in my *first week* of college.
+. | insert phone | me@bedL:phone:o | phone=Time Capsule/from: you/to: you/#4 YEARS@me ; sfx=ding | It was a *time capsule.* From me.
+quad.day | ms fresher 10 | fresher@steps:sit:worry | bag=violet@-0.9,0.35,-27.3 ; fx=mono | First day. Scared. *Humming.*
+room.lamp | insert phone | me@bedL:phone:sad | phone=Time Capsule/<last question/<did we make it?@me ; sfx=heart | One question left. *"Did we make it?"*
+. | cu me 4 in | me@bedL:phone:smile | fx=dust,drop | me: Yeah... *We did.*

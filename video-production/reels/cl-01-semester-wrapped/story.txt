@@ -1,0 +1,21 @@
+slug: semester-wrapped
+title: Your semester wrapped is here
+hook: YOUR SEMESTER WRAPPED / IS HERE
+mood: funny
+caption: Your semester wrapped just dropped and it is not flattering.
+ Which slide was a personal attack: the PDF or the hoodie?
+ Send this to the friend who waited every single "five minutes".
+ Your whole campus, one loop: campusloop.space
+ #semesterwrapped #collegelife #hostellife #collegememes #engineeringstudents #campuslife #campusloop
+---
+stage.show | ws in | me@crowd:stand:o x0@crowdL:cheer x5@crowdR:cheer | led=SEMESTER/*WRAPPED* ; fx=drop,confetti,cover ; sfx=crowd | Your *semester wrapped* is here.
+room.lamp | cu me 20 snap | me@desk:type:cool | laptop=NOTES.pdf/opened *1x*@desk ; big=OPENED/*ONCE* | You opened the notes PDF *once.*
+. | insert laptop | . | laptop=RENAMED TO/*final_final2*@desk | To *rename* it.
+mess.tube | ms me -18 in | me@b1:desk:grin pal@b2:desk:grin | maggi=x@b1 ; big=TOP/*1%* | You are in the *top one percent*... of Maggi eaters.
+class.day | rev in | x1@s1 x2@s2 x3@s3b x4@s4 prof@aisleF:stand^180 | board=8 AM/LECTURE ; big=LEAST/*VISITED* | *Least visited* place: the eight A M lecture.
+room.day | hi me 10 | me@lieL:lie:asleep | big=TOP/*GENRE* | Your top genre was... *"last minute".*
+corridor.tube | fs me 14 orbit | me@mid:strong:cool | big=31 DAYS/*SAME HOODIE* | Longest streak: thirty one days, *same hoodie.*
+gate.dusk | ms me 16 | me@midL:phone:grin | phone=pal/<where are you/>bas 5 minutes@me ; big=214/*TIMES* | You said "bas five minutes"... *two hundred* times.
+gate.dusk | fs pal -14 in | pal@midR:stand:calm | fx=dust | And one person *waited.*
+gate.dusk | two me pal 0 in | me@midL:wave:smile~pal pal@midR:stand:grin~me | fx=drop | *Every* time.
+. | cu pal 10 | . | phone=CampusLoop/Send this to/#your person@pal!  | Send it to *them.*

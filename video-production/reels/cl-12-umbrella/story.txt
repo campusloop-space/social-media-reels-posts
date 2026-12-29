@@ -1,0 +1,20 @@
+slug: umbrella
+title: Someone kept leaving me an umbrella
+hook: WHO KEEPS LEAVING / THIS UMBRELLA?
+mood: romance
+caption: Every time it rained, the same umbrella was on lost and found.
+ Would you have waited or just taken it?
+ Lost something on campus? Someone has posted it: campusloop.space
+ #lovestory #rain #collegelove #storytime #collegelife #wholesome #campusloop
+---
+gate.night | ws in | me@midL:stand:sad | umbrella=red@1.5,1.1,-2.4 ; fx=rain,cover | Every time it rained... someone *left an umbrella.*
+. | insert phone | me@midL:phone | phone=Lost & Found/FOUND/red umbrella/main gate/#take it@me ; sfx=ding | Same post. Same words. *"Take it."*
+. | fs me 10 | me@midL>right:walk:smile | umbrella=red@me ; fx=rain | So I took it. And I always *returned* it.
+corridor.tube | insert letter | me@doorL:hold | letter=who/*are you?*@me | The third time, I left a *note.* Who are you?
+gate.night | insert letter | me@midL:hold:o | letter=the one who/*got wet*@me ; fx=rain ; sfx=riser | It rained again. There was a *reply.*
+. | cu me 8 in | me@midL:stand:sad | umbrella=red@me ; fx=rain,drop | "The one... who *got wet.*"
+quad.night | fs her 10 | her@far>mid:run:worry | fx=rain | She only had *one.* And she left it.
+gate.night | ws | me@0,-2,0:stand:worry | umbrella=red@me ; fx=rain | So next time, I didn't take it. I *waited.*
+. | fs her -8 in | her@arch>0.7,-2.5:run:smile | fx=rain | And there she was. *Completely* soaked.
+. | cu her 8 | me@midL:stand:smile~her her@midR:shrug:smile~me | fx=rain | her: You were supposed to *take* it.
+. | two me her 0 in | me@-0.45,-1.5,20:stand:love~her her@0.45,-1.5,-20:stand:love~me | umbrella=red@me ; fx=rain,drop,hearts | me: It's big enough... for *two.*

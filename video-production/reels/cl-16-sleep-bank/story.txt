@@ -1,0 +1,22 @@
+slug: sleep-bank
+title: In my hostel you can borrow sleep
+hook: YOU CAN BORROW / SLEEP HERE
+mood: lofi
+caption: Two hours from the topper. Three from my roommate. Forty nights later I read the register.
+ Who would lend you theirs: roommate or bestie?
+ Say thank you to that person today.
+ campusloop.space
+ #hostellife #friendship #examseason #storytime #roommates #emotional #campusloop
+---
+room.lamp | two me pal 6 in | me@midL:offer:sleepy~pal pal@midR:offer:smile~me | fx=dust,cover | In my hostel, you can *borrow* someone's sleep.
+. | cu me 12 snap | me@midL:strong:grin | big=+3/*HOURS* ; fx=boom | One handshake. You wake up *fresh.*
+library.lamp | cu topper -10 | topper@b1:sleep:asleep me@a1:write:grin | big=-2/*HOURS* | They lose the hours. The topper lent me *two.*
+room.lamp | cu pal 10 | pal@bedR:sit:smile | - | pal: Take three. I'm *not sleepy.*
+class.day | ms me -14 | me@s3:write:cool | board=SURPRISE/*TEST* ; big=9/*OUT OF 10* | Test after test. I was *unstoppable.*
+corridor.tube | two me pal 0 | me@midL:offer:grin~pal pal@midR:offer:sleepy~me | - | pal: Take four. I'm... *fine.*
+class.day | cu pal 8 in | pal@s4:nod:asleep x2@s2 x4@s3 | - | He'd started falling asleep... *standing up.*
+library.eerie | insert open | me@front:hold:worry | open=PAL -3/PAL -4/PAL -3@me ; fx=drop ; sfx=heart | Then I found the *register.* Forty nights.
+. | cu me 6 in | me@front:hold:sad | open=40/nights@me | Forty nights. Only *one name.*
+room.lamp | ms pal 14 | pal@bedR:sit:sleepy me@midL:stand:sad~pal | - | He hadn't slept since I *failed* my first test.
+. | two me pal 0 in | me@1.0,-0.4,0:offer:sad~pal pal@bedR:offer:o~me | fx=trails,drop | So I gave it back. *All of it.*
+. | hi pal 0 in | pal@lieR:lie:asleep me@0.6,-0.8:floor:sleepy | fx=dust | me: Good night... *bro.*

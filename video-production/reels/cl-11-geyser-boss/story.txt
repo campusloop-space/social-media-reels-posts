@@ -1,0 +1,22 @@
+slug: geyser-boss
+title: One geyser, thirty students
+hook: ONE GEYSER. / THIRTY STUDENTS.
+mood: phonk
+caption: December water does not negotiate.
+ Cold bath or skipping it "just today"?
+ Tag the one who finishes the hot water every single morning.
+ campusloop.space
+ #hostellife #winter #aura #phonk #hostelmemes #collegememes #campusloop
+---
+corridor.tube | ws in | x1@midL:hug:worry x2@midR:hug:worry x3@-0.6,-2,0:hug:sleepy x5@0.7,-2.4,0:hug:sad me@0,-4:stand:cool | bucket=blue@-0.3,0,1.4 ; fx=cover | Six A M. One geyser. *Thirty* students.
+corridor.tube | cu x1 10 | x1@midL:hug:worry pal@midR:hug:shock | fx=snow | pal: It's *four degrees,* bro.
+corridor.red | low +GEYSER 0 in | +GEYSER@0,-5:strong:stern*1.5 | fx=drop,sparks,shake | +GEYSER: ONE bucket... *EACH.*
+. | duel pal +GEYSER | pal@0,1,180:beg +GEYSER@0,-5:cross:stern*1.5 | bucket=red@0.8,0,0.6 | pal: Please. I have a *viva.*
+. | low +GEYSER 12 | +GEYSER@0,-5:point:stern*1.5 | fx=boom ; big=HOT WATER/*FINISHED* | +GEYSER: Finished.
+. | rev | x1@midL:kneel x2@midR:kneel pal@0,0.6:shock:shock x3@-0.6,-2,0:shock:shock | fx=shake ; sfx=glass | [0.9]
+corridor.tube | low me 0 in | me@far>mid:walk:cool | bucket=blue@me ; fx=dust | Then he walked in. With a *cold* bucket.
+. | cu pal 8 | pal@midR:shock:shock | - | pal: He *wouldn't.*
+. | fs me 0 snap | me@mid:cheer:cool | bucket=blue@0,2.6,0.1 ; fx=drop,rain,crack ; sfx=splash | [1.3]
+. | ecu me 0 in | me@mid:stand:cool | fx=rain,trails ; big=DIDN'T/*BLINK* | He didn't even *blink.*
+. | duel me +GEYSER | me@0,1,180:cross:cool +GEYSER@0,-4:beg:sad*1.5 | fx=trails | +GEYSER: What... *are* you?
+. | cu me 10 in | me@mid:sip:cool | chai=x@me ; fx=float | me: *Late.* For the eight A M.

@@ -1,0 +1,22 @@
+slug: doomsday-2
+title: Semester Doomsday, part 2
+hook: DOOMSDAY 2: / THE GROUP CHAT
+mood: epic
+caption: Twenty heroes in the group. One reply. Part 2 of 4.
+ In your group project, are you the 1 or the 19?
+ Tag the one who finished it in August.
+ A group chat that answers: campusloop.space
+ #doomsday #groupproject #collegememes #assignment #engineeringlife #studentlife #campusloop
+---
+void.red | low deadline 0 in | deadline@mid:strong | big=5 HOURS/*LEFT* ; fx=drop,sparks,cover | Five hours left. Doctor Deadline was *winning.*
+room.lamp | ms owl 10 | owl@midL:cross:angry~jugaad jugaad@midR:shrug:worry~owl thali@back:strong:cool | shield=x@thali.L | owl: We need *everyone.* Make a group.
+. | insert phone | jugaad@midR:phone:grin | phone=HEROES ASSEMBLE/>come fast/>its doomsday/#seen by 19@jugaad ; sfx=ding | Twenty heroes. Nineteen on *seen.*
+mess.tube | cu x1 10 whip | x1@b1:phone:flat | big=SEEN/*7:02* | x1: Bro I'm at *home.*
+room.day | hi x5 0 whip | x5@lieR:liephone:sleepy | big=SEEN/*7:03* | x5: Who is this? *New phone.*
+quad.night | ms x2 14 whip | x2@benchR:phone:side | big=SEEN/*7:05* | x2: I'll do the... *PPT.*
+room.red | two owl thali 0 | owl@midL:palm:sad thali@midR:palm:sad jugaad@back:beg:sad | fx=shake ; sfx=heart | We were finished.
+. | at:0,1.7,-1.6>-1.2,1.5,3.7:48 | fresher@door:stand:calm | sfx=knock ; fx=dust | Then... someone *knocked.*
+room.gold | cu fresher 8 in | fresher@0,1:hold:calm | open=DONE@fresher ; fx=drop | fresher: Is this where we... *submit?*
+. | two owl jugaad 0 snap | owl@midL:shock:o jugaad@midR:shock:shock thali@back:stand:o | - | owl: You *finished* it?
+. | low fresher 0 in | fresher@0,1:hug:smile | open=DONE@fresher ; fx=float,trails,drop ; big=THE/*CHOSEN ONE* | fresher: In... *August.*
+. | ws | fresher@0,-1:strong:cool owl@-1.2,1.0,170:kneel jugaad@1.2,1.0,190:kneel thali@0,2.2,180:bow | fx=trails | thali: *Lead us.*

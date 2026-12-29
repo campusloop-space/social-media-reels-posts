@@ -1,0 +1,29 @@
+slug: proxy
+title: Never say present for a friend
+hook: NEVER SAY "PRESENT" / FOR A FRIEND
+mood: eerie
+caption: Rule number one of my college: never answer for an empty seat.
+ He was never getting closer to me. Watch the ID card.
+ Would you still give proxy after this? Yes or never again?
+ Real people, verified college IDs: campusloop.space
+ #horrorstory #storytime #collegelife #attendance #scarystories #hostellife #campusloop
+---
+class.eerie | rev in | x1@s1 x2@s2 x3@s1b x4@s4 me@s3:desk:worry | board=ROLL/*CALL* ; fx=cover | In my college, *nobody* says "present" for a friend.
+class.eerie | at:0.4,1.9,0.6>-1.3,1.5,5:46 in | proxy@s7:desk | fx=dust ; big=EMPTY/*SEAT* | Because if you answer for an *empty seat*... something comes to fill it.
+. | cu proxy 14 in | proxy@s7:desk | sfx=heart | They sit. They smile. They *never blink.*
+. | insert idcard | proxy@s7:hold | idcard=blank@proxy | And their ID cards are always... *blank.*
+class.tube | ms pal 18 | pal@s3:pray:worry x5@s4 me@s3b:desk:side | board=ROLL/42 | Last week, my roommate begged me. *Just one* proxy.
+. | cu me -14 | me@s3b:fist:cool | sfx=bell | So I said it. *"Present, sir."*
+class.eerie | at:0.2,1.8,0.4>0.9,1.5,5.4:46 whip | proxy@s8:desk me@s3b:desk:worry | fx=drop | Monday, he was on the *last bench.*
+. | at:0.1,1.8,-1.2>1.0,1.5,3.2:46 whip | proxy@s6:desk | sfx=heart | Wednesday. *One row closer.*
+. | cu me 12 | me@s3:write:calm proxy@s5:desk | - | Honestly? I kind of *liked* him. He passed me pens.
+class.tube | two me pal 8 | me@s3:desk:worry~pal pal@s3b:write:flat | - | I told my roommate. He *didn't look up.*
+. | ms prof 0 | prof@front:hold:flat | open=60 names/60 heads@prof ; sfx=tick,tick+0.4 | Then sir counted. Sixty names. *Sixty heads.*
+class.eerie | ecu me 6 in | me@s3:desk:worry proxy@s5:desk | sfx=heart | Wait. With him, it should be... *sixty one.*
+. | ms prof 0 in | prof@front:point:talk | fx=drop | prof: Roll number... forty *two.*
+. | cu me 0 in | me@s3:desk:shock proxy@s5:desk | sfx=riser | That's me. I opened my mouth.
+. | cu proxy 0 snap | proxy@s5:fist | fx=boom,glitch | proxy: Present... *sir.*
+. | ws | me@s3:desk:shock proxy@s4:desk prof@front:write^0 x1@s1 x2@s2 | - | And *nobody* turned around.
+. | insert idcard | me@s3:hold:sad | idcard=blank@me ; fx=glitch ; sfx=heart | I looked down at *my* ID card.
+. | rev out | me@s7:desk:grin x1@s1 x2@s2 pal@s3b:write:flat proxy@s3:desk | board=ROLL/*CALL* ; fx=drop | He wasn't getting closer. He was *taking my place.*
+. | ecu me 0 in | me@s7:desk:grin | fx=glitch | So please. Say "present" for *me.*

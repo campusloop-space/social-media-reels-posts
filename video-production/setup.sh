@@ -10,11 +10,7 @@ for tool in node uv ffmpeg curl; do command -v "$tool" >/dev/null || { echo "mis
 uv pip install --python .venv/bin/python numpy scipy soundfile kokoro-onnx demucs "torch==2.5.1" "torchaudio==2.5.1" \
   --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
 
-mkdir -p models
-base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
-for f in kokoro-v1.0.int8.onnx voices-v1.0.bin; do
-  [ -s "models/$f" ] || { curl -fL --retry 3 -o "models/$f.part" "$base/$f" && mv "models/$f.part" "models/$f"; }
-done
+engine/models.sh
 
 ./install-skills.sh
 echo "ready"

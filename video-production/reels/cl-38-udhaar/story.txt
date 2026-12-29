@@ -1,0 +1,22 @@
+slug: udhaar
+title: Char saal ka udhaar
+hook: चार साल का उधार
+mood: romance
+caption: पहले दिन पेन लिया था। आख़िरी दिन लौटाने आया।
+ उस दोस्त को टैग करो जिस पर तुम्हारा कुछ बाक़ी है।
+ पेन या चार्जर: क्या गया?
+ campusloop.space
+ #dosti #hindipoetry #friendship #farewell #hostellife #shayari #campusloop
+---
+class.day | two me pal 8 in | me@s3:desk:calm~pal pal@s3b:offer:grin~me | pen=red@0,0,0 ; big=पहले दिन/*एक पेन*{red} ; fx=nocap,cover | पहले दिन, उसने मुझसे एक पेन लिया।
+room.lamp | ms pal -12 | pal@bedR:hold:grin me@bedL:sit:flat | big=फिर/*चार्जर*{gold} ; fx=nocap | फिर चार्जर।
+corridor.tube | fs pal 10 | pal@mid:strong:cool me@-0.9,-2.6,20:shock:shock | big=फिर/*शर्ट*{violet} ; fx=nocap | फिर मेरी नई शर्ट।
+quad.dusk | cu me 10 | me@midL:shrug:flat~pal pal@midR:pray:grin~me | big=फिर/*दो सौ*{gold} ; fx=nocap | फिर दो सौ रुपये।
+terrace.gold | two me pal 0 | me@matL:floor:grin~pal pal@matR:floor:grin~me | maggi=x@mat ; big=मेरी/*आधी मैगी*{gold} ; fx=nocap | फिर हर रात, मेरी आधी मैगी।
+river.gold | back me 14 in | me@edgeL:stand:smile pal@edgeR:stand:smile | big=मेरे/*दुख भी*{violet} ; fx=nocap,petals,drop | और कुछ रातों को, मेरे सारे दुख।
+gate.dusk | ws in | me@midL:hug:sad pal@midR:stand:sad~me | bag=red@me ; big=आख़िरी/*दिन*{red} ; fx=nocap | आख़िरी दिन, वो भागता हुआ आया।
+. | insert pen | pal@midR:offer:smile me@midL:stand | pen=red@pal*2.4 ; big=वही/*पेन*{red} ; fx=nocap ; sfx=heart | हाथ में, वही पेन था।
+. | cu me 8 in | me@midL:stand:sad~pal pal@midR:offer:sad~me | big=रख/*ले*{gold} ; fx=nocap | मैंने कहा, रख ले।
+. | cu pal -8 | me@midL:stand:smile~pal pal@midR:stand:o~me | big=क्यों? ; fx=nocap | pal: क्यों?
+. | two me pal 0 in | me@midL:stand:smile~pal pal@midR:stand:sad~me | big=लौटाने/*तो आएगा*{red} ; fx=nocap,petals,drop | लौटाने के बहाने, तो आएगा।
+. | ws out | me@0.4,-3,180:walk:sad pal@midR:wave:sad^180 | big=उधार/*बाक़ी है*{gold} ; fx=nocap,fadeout,petals | [2.0]

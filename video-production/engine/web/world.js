@@ -3,9 +3,9 @@ import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { V, rng, lerp, mat, rbox, mesh, group, glow, canvasTex, softDot } from './lib.js';
 
-const flat = (g) => { const q = g.index ? g.toNonIndexed() : g.clone(); for (const k of Object.keys(q.attributes)) if (!['position', 'normal', 'uv'].includes(k)) q.deleteAttribute(k); return q; };
+export const flat = (g) => { const q = g.index ? g.toNonIndexed() : g.clone(); for (const k of Object.keys(q.attributes)) if (!['position', 'normal', 'uv'].includes(k)) q.deleteAttribute(k); return q; };
 // Collects boxes per material and merges them, so a building is a handful of draw calls.
-class Batch {
+export class Batch {
   constructor() { this.m = new Map(); }
   add(g, m, x, y, z, ry = 0, sx = 1, sy = 1, sz = 1) { const q = flat(g).applyMatrix4(new THREE.Matrix4().compose(V(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, ry, 0)), V(sx, sy, sz))); if (!this.m.has(m)) this.m.set(m, []); this.m.get(m).push(q); return this; }
   box(m, w, h, d, x, y, z, ry = 0) { return this.add(new THREE.BoxGeometry(w, h, d), m, x, y, z, ry); }
@@ -30,7 +30,7 @@ const windowsTex = (cols, rows, seed, lit = 0.55) => canvasTex(cols * 32, rows *
   const r = rng(seed); g.fillStyle = '#000'; g.fillRect(0, 0, w, h);
   for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) { if (r() > lit) { g.fillStyle = '#0b0c1c'; g.fillRect(x * 32 + 7, y * 40 + 8, 18, 24); continue; } const warm = r(); g.fillStyle = warm > 0.3 ? `hsl(${34 + r() * 12},90%,${46 + r() * 22}%)` : `hsl(${255 + r() * 20},70%,${54 + r() * 14}%)`; g.fillRect(x * 32 + 7, y * 40 + 8, 18, 24); g.fillStyle = 'rgba(10,5,20,.75)'; g.fillRect(x * 32 + 15, y * 40 + 8, 2, 24); g.fillRect(x * 32 + 7, y * 40 + 19, 18, 2); if (r() > 0.75) g.fillRect(x * 32 + 10, y * 40 + 22, 6, 10); }
 });
-function hostel(b, scene, x, z, w, h, d, ry, seed, wall) {
+export function hostel(b, scene, x, z, w, h, d, ry, seed, wall) {
   const m = mat(wall, { rough: 0.95, normal: 'stone', ns: 0.35, rimS: 0 }), trim = mat('#d9cfe2', { rough: 0.9, rimS: 0 }), t = windowsTex(Math.round(w / 1.5), Math.round(h / 1.9), seed);
   b.box(m, w, h, d, x, h / 2, z, ry); b.box(trim, w + 0.5, 0.35, d + 0.5, x, h, z, ry); b.box(trim, w + 0.3, 0.2, d + 0.3, x, h * 0.5, z, ry);
   const mw = new THREE.MeshStandardMaterial({ color: '#0d0d1c', emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.95, roughness: 0.35 });
@@ -49,12 +49,12 @@ function mainBuilding(scene) { // red sandstone and cream, arcade below, clock t
   const c = new THREE.Mesh(new THREE.CircleGeometry(2.05, 40), new THREE.MeshBasicMaterial({ map: clock, color: new THREE.Color(1.25, 1.2, 1.1), toneMapped: false })); c.position.set(0, 23, z + 3.16); scene.add(c);
   const sign = canvasTex(1024, 128, (g) => { g.clearRect(0, 0, 1024, 128); g.font = '900 84px "Cinzel"'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#ffe9c4'; g.fillText('MAIN  BUILDING', 512, 68); }); const s = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 0.8), new THREE.MeshBasicMaterial({ map: sign, transparent: true })); s.position.set(0, 6.4, z + 4.24); scene.add(s);
 }
-function tree(b, x, z, s, seed) {
+export function tree(b, x, z, s, seed) {
   const r = rng(seed), bark = mat('#4a3140', { rough: 1, normal: 'leather', rimS: 0.1 }), leaves = [mat('#2c5a46', { rough: 0.95, rimS: 0.18 }), mat('#3a7352', { rough: 0.95, rimS: 0.18 }), mat('#234a46', { rough: 0.95, rimS: 0.18 })];
   b.add(new THREE.CylinderGeometry(0.16 * s, 0.32 * s, 3.2 * s, 9), bark, x, 1.6 * s, z);
   for (let i = 0; i < 16; i++) { const a = r() * 6.28, R = r() * 1.5 * s, g = new THREE.IcosahedronGeometry((0.65 + r() * 0.6) * s, 1), p = g.attributes.position; for (let k = 0; k < p.count; k++) { const q = 1 + Math.sin(p.getX(k) * 9 + p.getY(k) * 7 + i) * 0.08; p.setXYZ(k, p.getX(k) * q, p.getY(k) * q * 0.85, p.getZ(k) * q); } g.computeVertexNormals(); b.add(g, leaves[i % 3], x + Math.cos(a) * R, (3.3 + r() * 1.9) * s, z + Math.sin(a) * R); }
 }
-function lamp(b, scene, x, z, glows) {
+export function lamp(b, scene, x, z, glows) {
   const iron = mat('#1b1830', { rough: 0.5, metal: 0.6, rimS: 0.3 }); b.add(new THREE.CylinderGeometry(0.05, 0.08, 3.6, 8), iron, x, 1.8, z); b.box(iron, 0.34, 0.1, 0.34, x, 3.62, z); b.box(iron, 0.4, 0.08, 0.4, x, 4.14, z);
   b.box(glows.bulb, 0.24, 0.42, 0.24, x, 3.88, z); const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: softDot, color: '#ffb765', transparent: true, opacity: 0.4, depthWrite: false, blending: THREE.AdditiveBlending })); s.position.set(x, 3.88, z); s.scale.setScalar(2.2); scene.add(s); glows.sprites.push(s);
 }
@@ -72,6 +72,14 @@ function noticeBoard(scene, x, z, ry) { // indirect plug: one of many flyers on 
 }
 function bunting(b, x0, z0, x1, z1, y, n, bulbs) { for (let i = 0; i <= n; i++) { const k = i / n, sag = Math.sin(k * Math.PI) * 0.9; b.add(new THREE.SphereGeometry(0.06, 6, 5), bulbs[i % bulbs.length], lerp(x0, x1, k), y - sag, lerp(z0, z1, k)); } }
 
+// Night sky dome with stars; the uniforms are recoloured by the story lights.
+export function makeSky(scene) {
+  const sky = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: { top: { value: new THREE.Color('#050414') }, mid: { value: new THREE.Color('#1c1650') }, low: { value: new THREE.Color('#5b2f86') }, stars: { value: 1 }, mono: { value: 0 } }, vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }', fragmentShader: `varying vec3 vP; uniform vec3 top, mid, low; uniform float stars, mono; float h(vec3 p){ return fract(sin(dot(p, vec3(127.1,311.7,74.7)))*43758.5453); }
+    void main(){ float y = max(vP.y, 0.0); vec3 c = mix(low, mid, smoothstep(0.0, 0.28, y)); c = mix(c, top, smoothstep(0.18, 0.75, y)); vec3 q = vP * 150.0, id = floor(q); float r = h(id); vec3 f = fract(q) - 0.5; float s = step(0.9925, r) * smoothstep(0.32, 0.0, length(f)) * (0.4 + 0.9 * h(id + 3.0)); c += s * stars * smoothstep(0.03, 0.25, y) * vec3(0.85, 0.88, 1.0);
+    c = mix(c, vec3(dot(c, vec3(0.3,0.5,0.2))) * vec3(0.55,0.6,0.85), mono); gl_FragColor = vec4(c, 1.0); }` });
+  const o = new THREE.Mesh(new THREE.SphereGeometry(170, 32, 20), sky); scene.add(o); return o;
+}
+
 export function buildWorld(scene) {
   const W = {}; W.paving = paving(scene); const far = group(scene), near = group(scene); mainBuilding(far);
   const h = new Batch(), b = new Batch(), glows = { bulb: glow('#ffcf8a', 1.9), sprites: [] };
@@ -82,10 +90,7 @@ export function buildWorld(scene) {
   const bulbs = [glow('#ffce7a', 1.7), glow('#c79bff', 1.8), glow('#ff9d6b', 1.6)]; for (const z of [-24, -14, -4]) bunting(b, -7.2, z, 7.2, z + 10, 4.2, 26, bulbs); b.build(near); h.build(far);
   chaiStall(near, 10.4, -4.5, -1.0); noticeBoard(near, -9.6, -3.4, 0.95);
   // sky dome with stars
-  const sky = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: { top: { value: new THREE.Color('#050414') }, mid: { value: new THREE.Color('#1c1650') }, low: { value: new THREE.Color('#5b2f86') }, stars: { value: 1 }, mono: { value: 0 } }, vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }', fragmentShader: `varying vec3 vP; uniform vec3 top, mid, low; uniform float stars, mono; float h(vec3 p){ return fract(sin(dot(p, vec3(127.1,311.7,74.7)))*43758.5453); }
-    void main(){ float y = max(vP.y, 0.0); vec3 c = mix(low, mid, smoothstep(0.0, 0.28, y)); c = mix(c, top, smoothstep(0.18, 0.75, y)); vec3 q = vP * 150.0, id = floor(q); float r = h(id); vec3 f = fract(q) - 0.5; float s = step(0.9925, r) * smoothstep(0.32, 0.0, length(f)) * (0.4 + 0.9 * h(id + 3.0)); c += s * stars * smoothstep(0.03, 0.25, y) * vec3(0.85, 0.88, 1.0);
-    c = mix(c, vec3(dot(c, vec3(0.3,0.5,0.2))) * vec3(0.55,0.6,0.85), mono); gl_FragColor = vec4(c, 1.0); }` });
-  W.sky = new THREE.Mesh(new THREE.SphereGeometry(170, 32, 20), sky); scene.add(W.sky); W.lamps = glows.sprites; W.bulb = glows.bulb; W.setAerial = (on) => { near.visible = !on; }; return W;
+  W.sky = makeSky(scene); W.lamps = glows.sprites; W.bulb = glows.bulb; W.setAerial = (on) => { near.visible = !on; }; return W;
 }
 
 export function buildLights(scene) {
