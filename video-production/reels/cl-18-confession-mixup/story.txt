@@ -13,7 +13,7 @@ class.day | ms me -12 | me@s5:strong:cool x4@s6:desk:side~me | big=DAY/*3* | So 
 . | cu x4 8 | x4@s6:desk:side~me me@s5:strong:cool | big=DAY/*6* | People were *definitely* looking.
 mess.tube | ms me 14 | me@b1:strong:cool pal@a1:palm:worry~me | thali=x@b1 ; big=DAY/*8* | pal: Bro. *Please.*
 . | cu me 6 | me@b1:cross:cool | - | me: You're just *jealous.*
-room.lamp | insert phone | me@bedL:phone:love | phone=Confessions/anonymous/To the violet hoodie:/I need to tell you something@me ; big=DAY/*10* ; sfx=ding | Day ten. A *second* confession.
+room.lamp | insert phone | me@bedL:phone:love | phone=Confessions/anonymous/To the violet hoodie:/I need to tell you something@me ; sfx=ding | Day ten. A *second* confession.
 . | cu me 0 in | me@bedL:phone:love pal@bedR:sit:side~me | fx=hearts ; sfx=heart | This was it. The *love of my life.*
 . | insert phone | me@bedL:phone:o | phone=Confessions/#WASH IT./please. all of us./- 3rd bench@me ; fx=drop,boom | *"Please... wash it."*
 . | two me pal 0 | me@midL:down:sad pal@midR:shrug:grin~me | sfx=glass | pal: I wrote the *first one* too.
