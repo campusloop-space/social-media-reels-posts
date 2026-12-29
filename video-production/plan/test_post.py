@@ -5,11 +5,12 @@ usage: python plan/test_post.py
 import json
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from unittest import mock
 
 import post
+import schedule
 
 
 def reel(name, at, **more):
@@ -90,6 +91,21 @@ class Send(unittest.TestCase):
 
     def test_sends_a_write_once(self):
         self.assertEqual(self.tries({"tools": [{"tool_slug": "INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH"}]}), 1)
+
+
+class Slots(unittest.TestCase):
+    START = date(2026, 12, 30)
+
+    def test_a_fixed_reel_keeps_its_slot_and_the_others_flow_around_it(self):
+        made = schedule.slots(["a", "b", "new-year 2026-12-31 13:05", "c"], self.START)
+        self.assertEqual([name for _, name in made], ["a", "b", "new-year", "c"])
+        made = schedule.slots(["new-year 2026-12-31 21:05", "a", "b", "c"], self.START)
+        self.assertEqual([(at[:16], name) for at, name in made][3], ("2026-12-31T21:05", "new-year"))
+
+    def test_a_slot_cannot_be_taken_twice_or_lie_outside_the_plan(self):
+        for rows in (["a 2026-12-30 13:05", "b 2026-12-30 13:05"], ["a 2027-06-01 13:05"], ["a 2026-12-30 14:00"]):
+            with self.subTest(rows), self.assertRaises(SystemExit):
+                schedule.slots(rows, self.START)
 
 
 class Plan(unittest.TestCase):

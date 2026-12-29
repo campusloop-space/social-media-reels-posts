@@ -1,10 +1,17 @@
 # Posting order. Two reels a day: 13:05 and 21:05 IST. One reel per line.
+# A reel with a day and a time keeps that slot (New Year, Sankranti, weekdays), the others fill the free slots in order.
+# Reels that are already out are listed in schedule.py.
 start 2026-12-30
-cl-01-semester-wrapped
-cl-02-proxy
+tk-01-podcast-attendance 2026-12-30 13:05
+tk-03-maa-called 2027-01-01 21:05
+tk-05-group-project 2027-01-02 13:05
+tk-02-one-question 2027-01-03 21:05
+tk-06-hostel-one-take 2027-01-05 21:05
+tk-04-forty-rupees 2027-01-07 21:05
+cl-02-proxy 2026-12-30 21:05
 cl-03-doomsday-1
-cl-04-lake-last-night
-cl-05-alarm-boss
+cl-04-lake-last-night 2026-12-31 21:05
+cl-05-alarm-boss 2027-01-01 13:05
 cl-06-lift-answers
 cl-07-five-stages
 cl-08-doomsday-2
@@ -23,14 +30,14 @@ cl-20-grade-trade
 cl-21-cab-pool
 cl-22-guard-uncle
 cl-24-seat-2016
-cl-27-monday-boss
+cl-27-monday-boss 2027-01-10 21:05
 cl-23-lecture-sleepers
 cl-26-terrace-chai
 cl-25-doomsday-4
-cl-28-thursday-twice
+cl-28-thursday-twice 2027-01-14 21:05
 cl-29-hr-interview
 cl-30-lie-corridor
-cl-31-kite
+cl-31-kite 2027-01-14 13:05
 cl-32-future-me
 cl-33-recursion-boss
 cl-34-cycle-note
@@ -38,7 +45,7 @@ cl-35-flatmate-interview
 cl-36-senior-year
 cl-37-headshot-uncle
 cl-38-udhaar
-cl-39-new-sem-me
+cl-39-new-sem-me 2027-01-18 13:05
 cl-40-exam-clock
 cl-41-viva-why
 cl-42-menu-prophecy

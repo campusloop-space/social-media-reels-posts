@@ -39,7 +39,7 @@ camera, voices, captions, music and sound. [The guide](stories/README.md) has ev
 In the cloud, one machine per reel, from what is on `main`:
 
     gh workflow run render-stories.yml -f reels='cl-01* cl-02*' -f make=sheet
-    gh workflow run render-stories.yml -f reels='cl-*' -f make=reel -f release=stories-01
+    gh workflow run render-stories.yml -f reels='cl-*' -f make=reel -f release=stories-02
 
 The videos and covers go to the release, not into git. `plan/schedule.json` points at them.
 
