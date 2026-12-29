@@ -98,7 +98,12 @@ def steps(n=5):
     return out
 
 
+def rain(d):
+    t = secs(d); return band(noise(t), 500, 7500) * 0.045 * np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.15)
+
+
 MAKERS = {
+    "rain": lambda e: rain(e["secs"] + 0.15),
     "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
     "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "riser": lambda e: riser(), "glass": lambda e: glass(),
     "click": lambda e: tick(1500), "heart": lambda e: heart(), "crowd": lambda e: crowd(), "steps": lambda e: steps(), "splash": lambda e: boom(0.5, 200) * 0.3 + band(noise(secs(0.5)), 700, 6000) * np.exp(-secs(0.5) * 9),

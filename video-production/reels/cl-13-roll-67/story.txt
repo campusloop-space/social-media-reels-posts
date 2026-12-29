@@ -15,7 +15,7 @@ class.day | cu me 10 in | me@s3:desk:sad x2@s4 x1@s1 | big=ROLL/*67* ; fx=cover 
 . | rev snap | x1@s1:six7:grin x2@s2:six7:grin x3@s1b:six7:grin x4@s4:six7:grin x5@s2b:six7:grin me@s3:palm:sad pal@s3b:six7:grin | fx=drop,shake,confetti ; big=SIX/*SEVEN* ; sfx=crowd | [2.0]
 . | two me prof 0 | me@-0.65,-3.4,20:stand:shock prof@0.65,-3.4,-20:cross:flat | - | So I have *never*... been marked present.
 office.day | insert sheet | me@cand:hold hr@hr:desk:flat | sheet=TOKEN/*67*@me | I went to complain. My token number? Take a *guess.*
-gate.day | insert stand | me@midL:stand:flat | stand=BUS/*67*@-0.6,0,-2.6 | My *bus.*
+gate.day | insert stand | - | stand=BUS/*67*@-0.6,0,-2.6 | My *bus.*
 mess.tube | cu cook 0 | cook@server:six7:grin me@counter:palm | menu=BILL/*₹67* ; fx=boom | cook: That'll be... *six seven.*
 hall.day | insert sheet | me@s5:hold:worry | sheet=RESULT/*67*@me ; fx=drop | Finally. Results. I scored...
 class.day | rev snap | x1@s1:six7:grin x2@s2:six7:grin x4@s4:six7:grin x3@s1b:six7:grin me@s3:six7:cool pal@s3b:cheer:grin | fx=drop,confetti,shake ; sfx=crowd | [1.4]

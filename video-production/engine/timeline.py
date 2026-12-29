@@ -23,7 +23,6 @@ VOICES = {
 SEMITONES = {"giant": -3, "deadline": -3, "proxy": -2, "guard": -1}
 TEXT_KEYS = {"board", "sign", "menu", "led"}
 CAST = re.compile(r"^(\+?[^@]+)@([^:~^#*]+)((?::[a-z0-9]+)*)(?:~([\w.,-]+))?(?:\^(-?\d+))?(?:#(\w+))?(?:\*([\d.]+))?$")
-PARTICLES = {"rain": "rain"}
 FX_SOUND = {"drop": ("boom", 0.9), "boom": ("boom", 0.8), "crack": ("boom", 1.0), "glitch": ("buzz", 0.35), "flash": ("click", 0.6)}
 TAIL = 0.9
 GAP = 0.09
@@ -179,8 +178,8 @@ def compile_story(folder, voice_dir=None):
         else:
             hindi, silent_caption = bool(re.search(r"[\u0900-\u097f]", text)), "nocap" in entry["fx"]
             speaker = "giant" if who.startswith("+") else who
-            if hindi and speaker in ("vo", "me", "her"):
-                speaker = "hi_f" if speaker == "her" else "hi_m"
+            if hindi:
+                speaker = "hi_f" if speaker in {"her", "her2", "sis"} else "hi_m"
             speaker = speaker if speaker in voices else "vo"
             used[speaker] = {"voice": voices[speaker][0], "speed": voices[speaker][1], "semitones": SEMITONES.get(speaker, 0), "giant": speaker in ("giant", "deadline"), "lang": "hi" if voices[speaker][0][0] == "h" else "en-gb" if voices[speaker][0][0] == "b" else "en-us"}
             line_id, plain = f"L{len(lines):02d}", clean(text)
@@ -206,6 +205,8 @@ def compile_story(folder, voice_dir=None):
             sounds.append({"fx": "whoosh", "at": round(begin, 3), "gain": 0.5})
         if "big" in entry:
             sounds.append({"fx": "pop", "at": round(begin + entry.get("bigAt", 0.05) + 0.1, 3), "gain": 0.45})
+        if "rain" in entry["fx"]:
+            sounds.append({"fx": "rain", "at": round(begin, 3), "secs": round(now - start, 3), "gain": 0.5})
         for s in entry.pop("sfx"):
             name, _, off = s.partition("+")
             sounds.append({"fx": name, "at": round(begin + float(off or 0), 3), "gain": 0.8})
@@ -218,7 +219,7 @@ def compile_story(folder, voice_dir=None):
     cover = next((s for s in shots if "cover" in s["fx"]), shots[0])
     return {
         "slug": meta["slug"], "title": meta["title"], "story": True, "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood in ("epic",) else "Baloo 2",
-        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "beds": sorted({"rain" if "rain" in s["fx"] else "" for s in shots} - {""}), "voices": used, "lines": lines, "words": captions, "fx": sounds, "shots": shots,
+        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": used, "lines": lines, "words": captions, "fx": sounds, "shots": shots,
     }
 
 

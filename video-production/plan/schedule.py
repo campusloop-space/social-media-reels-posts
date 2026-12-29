@@ -1,0 +1,55 @@
+"""Build plan/schedule.json (read by the daily poster) and plan/README.md from order.txt and the stories.
+
+usage: python plan/schedule.py
+"""
+import json
+import re
+from datetime import date, timedelta
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REELS = HERE.parent / "reels"
+FILES = "https://github.com/campusloop-space/social-media-reels-posts/releases/download/stories-01/"
+TIMES = ("13:05", "21:05")
+
+
+def header(name):
+    """The `key: value` lines above `---`, with continued caption lines joined."""
+    fields, key = {}, None
+    for row in (REELS / name / "story.txt").read_text(encoding="utf-8").split("\n---")[0].splitlines():
+        found = re.match(r"^(\w+):\s*(.*)$", row)
+        if found:
+            key = found[1]
+            fields[key] = found[2]
+        elif key:
+            fields[key] += "\n" + row.strip()
+    return fields
+
+
+def build():
+    rows = [r.strip() for r in (HERE / "order.txt").read_text().splitlines() if r.strip() and not r.startswith("#")]
+    start, names = date.fromisoformat(rows[0].split()[1]), rows[1:]
+    if len(set(names)) != len(names):
+        raise SystemExit("a reel is listed twice in order.txt")
+    posts = []
+    for i, name in enumerate(names):
+        story, day = header(name), start + timedelta(days=i // len(TIMES))
+        posts.append({"n": i + 1, "at": f"{day}T{TIMES[i % len(TIMES)]}:00+05:30", "reel": name, "title": story["title"], "mood": story["mood"],
+                      "video": f"{FILES}{name}.mp4", "cover": f"{FILES}{name}.jpg", "caption": story["caption"]})
+    return posts
+
+
+def table(posts):
+    lines = ["# Posting plan", "", f"{len(posts)} reels, two a day at {' and '.join(TIMES)} IST, from {posts[0]['at'][:10]} to {posts[-1]['at'][:10]}.",
+             "", "Made by `python plan/schedule.py` from `order.txt`. Change the order there, not here.", "", "| # | Day | Time | Reel | Mood |", "|---|---|---|---|---|"]
+    for p in posts:
+        day = date.fromisoformat(p["at"][:10])
+        lines.append(f"| {p['n']} | {day:%a %d %b} | {p['at'][11:16]} | [{p['title']}]({p['video']}) | {p['mood']} |")
+    return "\n".join(lines) + "\n"
+
+
+if __name__ == "__main__":
+    made = build()
+    (HERE / "schedule.json").write_text(json.dumps({"account": "campusloop.space", "posts": made}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (HERE / "README.md").write_text(table(made), encoding="utf-8")
+    print(f"{len(made)} posts, {made[0]['at']} to {made[-1]['at']}")

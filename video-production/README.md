@@ -5,6 +5,8 @@ a parallel cloud render and the skills that drive them.
 
     engine/             renderer, characters, campus world, effects, captions, voice, mix
     reels/<date-slug>/  one folder per reel: script.json, scene.js, analysis.md, caption.txt, final MP4
+    stories/            how to write a reel as one text file
+    plan/               what is posted when
     skills/             our own video skills
     skills.json         our skills plus the community video skills we use, with their sources
     setup.sh            installs everything
@@ -23,6 +25,23 @@ Then open this folder in Claude Code and ask for a reel. `aura-walk-reel` is the
 | Reel | Length | Idea |
 |---|---|---|
 | [End-Sem Aura](reels/2026-12-29-end-sem-aura/) | 40 s | Exams walk into campus as giants. Everybody panics. One student finishes their chai first. |
+
+The 42 `cl-*` reels are written as text files and rendered in the cloud. [The posting plan](plan/README.md) lists them all.
+
+## Write a story reel
+
+A story reel is one `story.txt`: a header with the title, mood and caption, then one line per shot. The engine does the staging,
+camera, voices, captions, music and sound. [The guide](stories/README.md) has every place, pose, camera and effect.
+
+    engine/story.sh cl-01-semester-wrapped                  # the whole reel on this machine
+    MAKE=sheet engine/story.sh cl-01-semester-wrapped       # one still per shot, to check the framing first
+
+In the cloud, one machine per reel, from what is on `main`:
+
+    gh workflow run render-stories.yml -f reels='cl-01* cl-02*' -f make=sheet
+    gh workflow run render-stories.yml -f reels='cl-*' -f make=reel -f release=stories-01
+
+The videos and covers go to the release, not into git. `plan/schedule.json` points at them.
 
 ## Make one by hand
 

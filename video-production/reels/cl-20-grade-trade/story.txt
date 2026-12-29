@@ -13,11 +13,11 @@ office.eerie | ws in | me@cand:sit:worry prof@hr:desk:flat | sign=MARKS/OFFICE ;
 . | cu me 12 | me@cand:think:side | big=NEED/*5* | I needed five. I gave him *boring* ones.
 gate.dusk | fs me 10 | me@left>right:walk:calm | fx=glitch,mono | A Tuesday. A bus ride. *Gone.* Didn't even notice.
 hall.day | insert sheet | me@s5:hold:grin | sheet=RESULT/*PASS*@me ; fx=drop ; sfx=ding | I passed.
-office.eerie | two prof me 0 | me@cand:sit:cool prof@hr:desk:smile | big=NEED/*20* | Next semester... I needed *twenty.*
+office.eerie | ots me prof | me@cand:sit:cool prof@hr:desk:smile | big=NEED/*20* | Next semester... I needed *twenty.*
 . | cu prof 0 in | prof@hr:point:flat | sfx=heart | prof: Then I'll need... a *bigger* one.
-stage.show | low me 0 in | me@mic:cheer:grin | led=*TOPPER*/98 ; trophy=x@me ; fx=confetti,drop | I *topped* the university.
+stage.show | ms me 0 in | me@mic:cheer:grin | led=*TOPPER*/98 ; trophy=x@me ; fx=confetti,drop | I *topped* the university.
 room.lamp | insert phone | me@bedL:phone:calm | phone=Wallpaper/#me + ???/summer 2019@me ; fx=dust | That night I saw my wallpaper. Me... and *some girl.*
-. | two me pal 4 | me@bedL:phone:side~pal pal@midR:stand:worry~me | - | me: Who's *this?*
+. | cu me 8 | me@bedL:phone:side~pal pal@midR:stand:worry~me | - | me: Who's *this?*
 . | cu pal 6 in | pal@midR:stand:sad | fx=drop ; sfx=heart | pal: Bro... that's your *sister.*
 . | ecu me 0 in | me@bedL:phone:shock sis@-2.7,1.6,60:wave:smile | fx=glitch | [1.2]
 hall.day | insert sheet | me@s5:write:sad | sheet=ANSWERS/*blank*@me | This semester, I'm failing. *On purpose.*

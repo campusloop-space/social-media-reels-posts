@@ -11,11 +11,11 @@ library.lamp | insert bag | x1@a1:write topper@a2:write | bag=red@0.75,1.07,0.9 
 . | ws in | x1@a1:write topper@a2:write her2@b1:write | bag=red@0.75,1.07,0.9 | Library law. A bag means someone's *coming back.*
 . | cu topper -12 | topper@a2:desk:worry~0.7,1.4,0.9 | bag=red@0.75,1.07,0.9 | Fifteen exams. *Zero* seats. Nobody touched it.
 library.eerie | ms me 14 in | me@b1:desk:side~0.7,1.2,0.9 | bag=red@0.75,1.07,0.9 ; sfx=heart | Last night, I was alone. So I... *opened* it.
-. | insert capsule | me@b1:hold:o | capsule=OPEN IN/2026@me ; fx=drop | Inside. A time capsule. And a *letter.*
-. | insert letter | me@b1:hold:o | letter=is the wifi/*fixed yet?*@me | "Is the Wi-Fi *fixed* yet?"
-. | insert letter | me@b1:hold:smile | letter=is maggi/*still 12 rs?*@me | "Is Maggi still *twelve rupees?*"
-. | insert letter | me@b1:hold:sad | letter=did we/*turn out ok?*@me ; sfx=heart | "Did we... turn out *okay?*"
-. | cu me 8 in | me@b1:write:smile | fx=dust | I didn't know them. I wrote back... *yes.*
+. | insert capsule | me@b2:hold:o | capsule=OPEN IN/2026@me ; fx=drop | Inside. A time capsule. And a *letter.*
+. | insert letter | me@b2:hold:o | letter=is the wifi/*fixed yet?*@me | "Is the Wi-Fi *fixed* yet?"
+. | insert letter | me@b2:hold:smile | letter=is maggi/*still 12 rs?*@me | "Is Maggi still *twelve rupees?*"
+. | insert letter | me@b2:hold:sad | letter=did we/*turn out ok?*@me ; sfx=heart | "Did we... turn out *okay?*"
+. | cu me 8 in | me@b2:write:smile | fx=dust | I didn't know them. I wrote back... *yes.*
 library.day | ws in | me@front:stand:o^180 | bag=violet@0.75,1.07,0.9 ; fx=drop | Next morning, the red bag was *gone.*
 . | insert bag | me@front:stand | bag=violet@0.75,1.07,0.9 ; big=UNTIL/*2036* | There was a *new* one.
 . | cu me 0 in | me@front:hug:smile^180 | fx=dust | It's mine. I'm *coming back.*

@@ -10,7 +10,7 @@ caption: Paneer means inspection. Gulab jamun means fees. One night, we got ever
 ---
 mess.eerie | ws in | cook@server:stand:flat me@counter:stand:worry | menu=TODAY/*PANEER* ; fx=cover | If the hostel mess serves *paneer*... run.
 mess.tube | cu pal 10 | pal@b1:desk:worry~me me@a1:desk:side~pal | thali=x@b1 ; big=PANEER =/*INSPECTION* | pal: Paneer means... *inspection.*
-. | ms senior -10 | senior@d1:point:cool fresher@c1:desk:worry | thali=x@d1 ; big=GULAB JAMUN =/*FEES HIKE* | senior: Gulab jamun means... *fee hike.*
+. | ms senior -10 | senior@d1:point:cool | thali=x@d1 ; big=GULAB JAMUN =/*FEES HIKE* | senior: Gulab jamun means... *fee hike.*
 mess.eerie | cu her2 8 | her2@b1:desk:shock | big=ICE CREAM =/*???* ; sfx=heart | Ice cream... *nobody* survived to tell.
 . | ws in | cook@server:cheer:smile me@counter:shock:shock pal@queue2:shock:shock | menu=PANEER + JAMUN/*+ ICE CREAM* ; fx=drop,shake | Last night... it was *all three.*
 . | rev | me@mid:stand:shock pal@midR:pray:worry x1@-0.7,1.8:hug:worry x2@0.6,2.2:hug:worry | sfx=heart ; fx=dust | Four hundred students. *Nobody* ate.

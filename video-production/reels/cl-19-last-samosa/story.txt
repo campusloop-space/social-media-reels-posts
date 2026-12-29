@@ -20,4 +20,4 @@ mess.dusk | insert samosa | cook@server:stand:flat | samosa=x@counter ; fx=drop,
 . | cu cook 0 | cook@server:stand:flat | sfx=heart | The canteen went *silent.*
 . | ms fresher 6 in | fresher@0.75,-3.4,180:offer:calm me@-1.2,-2.4,40:stand:o pal@1.6,-2.2,-60:stand:o | samosa=x@counter ; sfx=ding | And then... a *first year* walked in.
 . | cu fresher 0 | fresher@0,-3.0,0:sip:grin | - | fresher: One samosa. *Here's ten rupees.*
-. | at:0,1.9,-5.6>0,1.3,0:56 | fresher@0,-3.0,0:walk:grin me@-1.2,-1.4,20:kneel pal@1.2,-1.4,-20:kneel senior@-0.6,0.4,0:bow her2@0.7,0.4,0:kneel | samosa=x@fresher ; fx=drop,trails | He... *paid.*
+. | at:0,1.7,4.6>0,1.25,-2:50 | fresher@0,-3.0>0,-0.4:walk:grin me@-1.15,-1.2,70:kneel:o pal@1.15,-1.2,-70:kneel:o senior@-1.2,0.5,80:bow her2@1.2,0.5,-80:kneel:o | samosa=x@fresher ; fx=drop,trails | He... *paid.*

@@ -9,7 +9,7 @@ caption: Every answer has the same reply. So I asked it back.
 ---
 office.red | ws in | +VIVA@0,-2.5:cross:stern*1.35 me@cand:sit:worry | fx=drop,sparks,cover ; sign=VIVA/ROOM | The viva examiner knows *one word.*
 . | cu me 8 | me@cand:sit:calm | - | me: Sir, this is a *diode.*
-. | low +VIVA 0 snap | +VIVA@0,-2.5:cross:stern*1.35 | fx=boom ; big=*WHY?* | +VIVA: *Why?*
+. | ms +VIVA 0 snap | +VIVA@0,-2.5:cross:stern*1.35 | fx=boom ; big=*WHY?* | +VIVA: *Why?*
 . | cu me -8 | me@cand:sit:worry | - | me: It... lets current go *one way.*
 . | low +VIVA 10 snap | +VIVA@0,-2.5:point:stern*1.35 | fx=boom,shake ; big=*WHY?* | +VIVA: *Why?*
 . | cu me 6 | me@cand:pray:sad | - | me: Because I chose *electronics,* sir.
@@ -17,6 +17,6 @@ office.red | ws in | +VIVA@0,-2.5:cross:stern*1.35 me@cand:sit:worry | fx=drop,s
 . | ecu me 0 in | me@cand:palm:sad | sfx=heart | me: My *cousin* did, sir.
 void.red | duel me +VIVA | me@0,2,180:stand:angry +VIVA@0,-2:cross:stern*2.2 | fx=dust,drop | me: Sir... why do *you* ask why?
 . | cu +VIVA 0 in | +VIVA@0,-2:stand:shock*2.2 | sfx=heart,heart+0.9 | [1.6]
-office.gold | low +VIVA 0 in | +VIVA@0,-2.5:beg:sad*1.35 | fx=rain | +VIVA: Nobody ever... *asked* me.
+office.gold | ms +VIVA 0 in | +VIVA@0,-2.5:beg:sad*1.35 | fx=rain | +VIVA: Nobody ever... *asked* me.
 . | insert sheet | me@cand:hold | sheet=VIVA/*10 / 10*@me ; fx=confetti,drop ; sfx=ding | *Full marks.*
 . | cu +VIVA 0 snap | +VIVA@0,-2.5:cross:stern*1.35 | big=NEXT!/*WHY?* | +VIVA: *Next.*
