@@ -11,6 +11,14 @@ HERE = Path(__file__).resolve().parent
 REELS = HERE.parent / "reels"
 FILES = "https://github.com/campusloop-space/social-media-reels-posts/releases/download/stories-01/"
 TIMES = ("13:05", "21:05")
+RAW = "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/"
+
+
+def opener():
+    """The first reel was made by hand before the stories, so it has its own files and its own slot."""
+    name = "2026-12-29-end-sem-aura"
+    return {"n": 0, "at": f"2026-12-29T{TIMES[1]}:00+05:30", "reel": name, "title": "End-Sem Aura", "mood": "trap",
+            "video": f"{RAW}{name}/end-sem-aura.mp4", "cover": f"{RAW}{name}/cover.jpg", "caption": (REELS / name / "caption.txt").read_text(encoding="utf-8").strip()}
 
 
 def header(name):
@@ -31,7 +39,7 @@ def build():
     start, names = date.fromisoformat(rows[0].split()[1]), rows[1:]
     if len(set(names)) != len(names):
         raise SystemExit("a reel is listed twice in order.txt")
-    posts = []
+    posts = [opener()]
     for i, name in enumerate(names):
         story, day = header(name), start + timedelta(days=i // len(TIMES))
         posts.append({"n": i + 1, "at": f"{day}T{TIMES[i % len(TIMES)]}:00+05:30", "reel": name, "title": story["title"], "mood": story["mood"],

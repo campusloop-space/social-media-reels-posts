@@ -1,11 +1,12 @@
 # Posting plan
 
-42 reels, two a day at 13:05 and 21:05 IST, from 2026-12-30 to 2027-01-19.
+43 reels, two a day at 13:05 and 21:05 IST, from 2026-12-29 to 2027-01-19.
 
 Made by `python plan/schedule.py` from `order.txt`. Change the order there, not here.
 
 | # | Day | Time | Reel | Mood |
 |---|---|---|---|---|
+| 0 | Tue 29 Dec | 21:05 | [End-Sem Aura](https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/2026-12-29-end-sem-aura/end-sem-aura.mp4) | trap |
 | 1 | Wed 30 Dec | 13:05 | [Your semester wrapped is here](https://github.com/campusloop-space/social-media-reels-posts/releases/download/stories-01/cl-01-semester-wrapped.mp4) | funny |
 | 2 | Wed 30 Dec | 21:05 | [Never say present for a friend](https://github.com/campusloop-space/social-media-reels-posts/releases/download/stories-01/cl-02-proxy.mp4) | eerie |
 | 3 | Thu 31 Dec | 13:05 | [Semester Doomsday, part 1](https://github.com/campusloop-space/social-media-reels-posts/releases/download/stories-01/cl-03-doomsday-1.mp4) | epic |
