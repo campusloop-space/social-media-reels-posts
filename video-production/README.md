@@ -8,6 +8,7 @@ a parallel cloud render and the skills that drive them.
     stories/            how to write a reel as one text file, and the plot of the series ROOM 217
     music/              list of the recorded tracks with their licences
     plan/               what is posted when
+    studio/             the dashboard at studio.campusloop.space, to watch and manage the reels
     skills/             our own video skills
     skills.json         our skills plus the community video skills we use, with their sources
     setup.sh            installs everything
@@ -53,6 +54,11 @@ from `~/.config/composio/consumer-key`, never from this repo.
 
     python plan/post.py --dry-run     # what would go out now
     python plan/test_post.py          # its tests, without network
+
+[The studio](studio/README.md) is the dashboard for all of this: watch every reel, move, hold or rewrite one, and see its numbers. Its
+changes lie over `plan/schedule.json` and stay on the computer that posts.
+
+    python studio/test_studio.py      # its tests, without network
 
 ## Make one by hand
 

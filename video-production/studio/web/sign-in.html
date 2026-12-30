@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2b1169">
+<title>Sign in to the CampusLoop studio</title>
+<link rel="icon" href="/static/logo.png">
+<link rel="stylesheet" href="/static/app.css">
+<script type="module" src="/static/sign-in.js"></script>
+</head>
+<body class="gate">
+<main>
+  <img src="/static/logo.png" alt="" width="72" height="72">
+  <h1>CampusLoop studio</h1>
+  <form id="sign-in">
+    <input type="text" name="username" value="studio" autocomplete="username" hidden>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+    <p id="problem" class="problem" role="alert"></p>
+    <button class="main">Sign in</button>
+  </form>
+</main>
+</body>
+</html>

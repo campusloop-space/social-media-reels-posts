@@ -5,6 +5,8 @@
     post.py                    post the reel that is due, or the oldest missed one
     post.py --reel cl-01-...   post this reel now
 
+What was held, moved, rewritten or switched off in the studio dashboard is respected, see changes.py. --reel overrules a hold.
+
 The Composio consumer key is read from ~/.config/composio/consumer-key (or $COMPOSIO_KEY_FILE), never from this repo.
 """
 import argparse
@@ -13,11 +15,15 @@ import json
 import os
 import sys
 import time
+import unicodedata
 import urllib.request
+from contextlib import contextmanager
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from http.client import HTTPException
 from pathlib import Path
+
+import changes
 
 HERE = Path(__file__).resolve().parent
 KEY_FILE = Path(os.environ.get('COMPOSIO_KEY_FILE', Path.home() / '.config/composio/consumer-key'))
@@ -39,13 +45,28 @@ class NoUpload(Stop):
     """Instagram did not take the file. Nothing is public, so another reel may go out instead."""
 
 
+@contextmanager
+def alone(wait):
+    """Only one poster at a time, and no change to the plan while it works. Raises BlockingIOError after `wait` seconds."""
+    with open(KEY_FILE.parent / 'post.lock', 'w') as lock:
+        for left in range(wait, -1, -1):
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if not left:
+                    raise
+                time.sleep(1)
+        yield
+
+
 def tried():
     """When each reel was last sent to Instagram: {reel: time}."""
     return json.loads(TRIED.read_text()) if TRIED.exists() else {}
 
 
 def remember(reel, now):
-    TRIED.write_text(json.dumps({**tried(), reel: now.isoformat()}, indent=1))
+    changes.write(TRIED, json.dumps({**tried(), reel: now.isoformat()}, indent=1))
 
 
 def serial(post):
@@ -56,7 +77,9 @@ def serial(post):
 
 
 def first_line(caption):
-    return (caption or '').strip().split('\n')[0].strip()
+    """What a reel is recognised by. Instagram may hand back `#` as `%23`, and spaces and accents in another form."""
+    line = (caption or '').strip().split('\n')[0].replace('%23', '#')
+    return unicodedata.normalize('NFC', ' '.join(line.split()))
 
 
 def choices(posts, live_captions, now, unclear=()):
@@ -200,18 +223,29 @@ def post_one(composio, picks):
 
 
 def main():
+    with alone(wait=30):
+        post_due(arguments())
+
+
+def arguments():
     options = argparse.ArgumentParser()
     options.add_argument('--reel')
     options.add_argument('--dry-run', action='store_true')
-    options = options.parse_args()
-    lock = open(KEY_FILE.parent / 'post.lock', 'w')
-    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    return options.parse_args()
+
+
+def post_due(options):
+    made = changes.load()
+    if made['paused'] and not options.reel:
+        raise Stop('posting is switched off in the studio')
     plan = json.loads((HERE / 'schedule.json').read_text())
     composio = Composio(KEY_FILE.read_text().strip())
     composio.connect(plan['account'])
     media = composio.media()
     unclear = {reel for reel, at in tried().items() if composio.now - datetime.fromisoformat(at) < SETTLE}
-    posts = [p for p in plan['posts'] if options.reel in (None, p['reel'])]
+    posts = [p for p in changes.apply(plan['posts'], made) if options.reel in (None, p['reel'])]
+    if not options.reel:
+        unclear |= changes.held(posts)  # a held episode keeps the later ones back too
     picks = choices(posts, [m.get('caption') for m in media], composio.now + (timedelta(days=999) if options.reel else timedelta()), unclear)
     if not picks:
         raise Stop('nothing to post')
@@ -223,6 +257,7 @@ def main():
         return
     pick, live = post_one(composio, picks)
     print('posted', pick['n'], pick['reel'], live['permalink'], '(caption shows %23)' if '%23' in (live.get('caption') or '') else '')
+    changes.save(changes.with_reel(made, pick['reel'], posted=live['permalink']))
 
 
 if __name__ == '__main__':
