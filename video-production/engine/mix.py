@@ -40,7 +40,7 @@ if S.get("mood"):  # composed tracks: bring every mood to the same level under t
 voice = np.zeros((N + SR * 3, 2)); duck = np.zeros(N)
 for l in S["lines"]:
     v = S["voices"][l["who"]]; src = os.path.join(vo_dir, l["id"] + ".wav"); info = sf.info(src)
-    f = 2 ** (v["semitones"] / 12); tempo = max(1.0, (info.duration - 0.11) / l["max"]) / f; chain = f"asetrate={int(info.samplerate * f)},aresample={SR},atempo={tempo:.4f}"
+    f = 2 ** (v.get("semitones", 0) / 12); tempo = max(1.0, (info.duration - 0.11) / l["max"]) / f; chain = f"asetrate={int(info.samplerate * f)},aresample={SR},atempo={tempo:.4f}"
     if v.get("giant"):
         chain += ",bass=g=4:f=110,equalizer=f=2600:t=q:w=1:g=4,acompressor=threshold=-18dB:ratio=4:makeup=3"
     else:

@@ -26,7 +26,7 @@ def opener():
 
 OUT = {"cl-01-semester-wrapped": ("2026-12-30T00:57:00+05:30", "https://www.instagram.com/reel/Dhi03FyB3KJ/"),
        "tk-01-podcast-attendance": ("2026-12-30T13:10:00+05:30", "https://www.instagram.com/reel/DhkIr1gCwEO/"),
-       "st-01-time-library": ("2026-12-30T21:05:00+05:30", None)}  # posted by hand, outside the two slots a day; None until the link is known
+       "st-01-time-library": ("2026-12-30T21:20:00+05:30", "https://www.instagram.com/reel/DhlBHS8OSbj/")}  # sent by hand, outside the two slots a day; None until the link is known
 
 
 def entry(n, at, name):

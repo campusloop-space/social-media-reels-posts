@@ -9,7 +9,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 0 | Tue 29 Dec | 21:05 | [End-Sem Aura](https://www.instagram.com/reel/DhiiURbTvTM/) | trap |
 | 1 | Wed 30 Dec | 00:57 | [Your semester wrapped is here](https://www.instagram.com/reel/Dhi03FyB3KJ/) | funny |
 | 2 | Wed 30 Dec | 13:10 | [He has 100% attendance](https://www.instagram.com/reel/DhkIr1gCwEO/) | lofi |
-| 3 | Wed 30 Dec | 21:05 | [The library that lends time](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-01-time-library.mp4) | time |
+| 3 | Wed 30 Dec | 21:20 | [The library that lends time](https://www.instagram.com/reel/DhlBHS8OSbj/) | time |
 | 4 | Thu 31 Dec | 13:05 | [11:59? I walk](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-02-deadline.mp4) | aura |
 | 5 | Thu 31 Dec | 21:05 | [New Year, same me](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-01-new-year.mp4) | aura |
 | 6 | Fri 01 Jan | 13:05 | [You too.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-07-you-too.mp4) | phonk |
