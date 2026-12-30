@@ -1,0 +1,29 @@
+slug: the-pen
+title: A girl will ask for your pen
+hook: DON'T GIVE HER / THE PEN
+series: room-217
+episode: S1 E3
+next: TO BE CONTINUED / Episode 4. Tomorrow, 9 PM
+mood: romance
+amb: room
+caption: ROOM 217, Season 1, Episode 3. The letter said no. She smiled.
+ One pen or two? What would you give her?
+ New episode every night at 9. Follow to find out who Dev is.
+ campusloop.space
+ #room217 #webseries #lovestory #librarycrush #collegelove #collegelife #campusloop
+---
+library.lamp | cu me 4 in | me@b2:_:side her@a2:write | fx=cover ; sfx=tick,tick+0.5,tick+1 | A letter told me... at nine, a girl will ask for my *pen.* And I must *not* give it.
+. | at:3.0,2.3,4.6>-0.4,1.2,0.9:44 in | me@b2:_:worry her@a2:write topper@a1:write | big=8:59/*PM* ; bigk=0.6 ; sfx=tick,tick+0.5 | Eight fifty nine. *Nothing.*
+. | two her me | her@a2:_:smile me@b2:_:shock | - | her: Excuse me? // me: ^*No!* // her: I didn't ask *anything.*
+. | cu her 4 in | her@a2:_:smile me@b2 | sfx=ding | her: Do you have a... *pen?*
+. | ecu me 0 in | me@b2:_:worry her@a2 | sfx=heart | Rule two. *Don't* give it. Very *clear.* Very *simple.*
+. | insert pen | me@b2:offer:love her@a2 | pen=red@me ; fx=petals | So obviously... I gave her *two.*
+. | cu her -4 | her@a2:_:grin me@b2 | - | her: Who carries *two* pens?
+. | cu me 4 | me@b2:_:love her@a2 | - | me: Someone who hoped you'd *ask.*
+. | cu her 4 | her@a2:_:grin me@b2 | - | her: Smooth. I'm *Meera.*
+. | cu me -4 | me@b2:_:love her@a2 | - | me: Aarav. Room two seventeen. The *second* bed.
+library.eerie | cu her 0 in | her@a2:_:shock me@b2 | fx=drop | [0.7] // her: {0.92} Nobody takes *that* bed.
+. | cu me 0 | me@b2:_:flat her@a2 | - | me: Everyone says that. *Why?*
+. | ms her 6 in | her@a2:hold:sad me@b2 | pen=red@her | her: The last boy who gave me a pen... slept in that bed. The night he *disappeared.*
+. | ecu her 0 in | her@a2:_:sad me@b2 | sfx=heart | her: {0.92} His name was *Dev.*
+. | ecu me 0 in | me@b2:_:flat | fx=drop | I didn't ask who Dev was. // I already *knew.*

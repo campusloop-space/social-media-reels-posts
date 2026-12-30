@@ -1,0 +1,29 @@
+slug: tell-her-tonight
+title: The letter said tell her tonight
+hook: THE LETTER SAID / TELL HER TONIGHT
+series: room-217
+episode: S2 E4
+next: TO BE CONTINUED / Episode 5. Tomorrow, 9 PM
+mood: romance
+music: 0.9
+amb: quad
+caption: ROOM 217, Season 2, Episode 4. For three minutes, nobody was missing.
+ Tag the person you should tell tonight. Or tell them. Which one?
+ New episode every night at 9. Follow. That message changes everything.
+ campusloop.space
+ #room217 #webseries #lovestory #proposal #collegefest #collegelove #campusloop
+---
+room.day | insert letter | me@midR:hold:shock pal@midL | letter=Tell her/*tonight.*@me ; fx=cover ; sfx=rustle | My missing brother sent me *love* advice.
+. | two pal me 8 | pal@midL:cross:cool me@midR:_:worry | - | me: Tell her *what?* // pal: Bro. Even the *fan* knows. Nine letters! Even your *ghost* is tired!
+. | cu me 0 in | me@midR:_:love pal@midL | - | me: Meera. I really like... your... *handwriting.*
+. | cu pal 0 snap | pal@midL:palm:flat me@midR | - | pal: I'm going to *cry.* And not the good kind.
+stage.show | ws in | x7@mic:cheer:grin x1@-2.0,0.6,180:cheer x3@2.0,0.6,180:cheer x5@-3.0,1.6,180:cheer x4@3.0,1.6,180:cheer | led=FEST/*NIGHT* ; sfx=crowd | Fest night. Two thousand *people.* // And *her.*
+. | two her me in | her@midL:_:smile me@midR:_:worry | led=FEST/*NIGHT* | her: You're *shaking.* // me: It's the *bass.*
+. | cu her 4 | her@midL:_:grin me@midR | led=FEST/*NIGHT* | her: The music hasn't *started.* // me: Then it's... *hunger.*
+. | cu me 0 in | me@midR:_:love her@midL | led=FEST/*NIGHT* ; sfx=heart | me: {0.94} Everybody here is looking at the *stage.*
+. | ecu me 0 in | me@midR:_:love her@midL | sfx=heart,heart+0.7 | me: {0.92} I've been looking at *you.*
+. | ecu her 0 in | her@midL:_:shock me@midR | fx=petals | [1.0] // her: Did your brother have to *tell* you that?
+. | two her me orbit | her@midL:_:love me@midR:_:love | led=FEST/*NIGHT* ; fx=drop,petals,hearts | her: *Yes,* idiot. The answer is *yes.*
+. | ws out | her@-0.5,-0.4,40:dance:grin me@0.5,-0.4,-40:dance:grin x1@-2.0,0.6,180:cheer x3@2.0,0.6,180:cheer x7@mic:cheer:grin | led=FEST/*NIGHT* ; fx=petals ; sfx=crowd | For three minutes... nobody was *missing.* // [0.7]
+. | insert phone | me@midR:hold:o | phone=Unknown/<Did he get/<the letter?/#GOLU'S PHONE@me ; sfx=ding | Then Golu's phone lit up. In *my* pocket.
+. | ecu me 0 in | me@midR:_:shock | fx=boom ; sfx=heart | "Did he get the *letter?*"

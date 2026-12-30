@@ -1,0 +1,29 @@
+slug: one-mark
+title: My brother lost everything by one mark
+hook: ONE MARK / COST HIM EVERYTHING
+series: room-217
+episode: S2 E3
+next: TO BE CONTINUED / Episode 4. Tomorrow, 9 PM
+mood: eerie
+amb: room
+caption: ROOM 217, Season 2, Episode 3. Thirty nine is not forty.
+ Was the professor right? Yes or no?
+ New episode every night at 9. Follow for letter number nine.
+ campusloop.space
+ #room217 #webseries #backlog #professor #examresults #collegelife #campusloop
+---
+class.dusk | insert sheet | dev@front:hold:shock prof@frontR | sheet=THERMO/Dev/*39 \/ 100*@dev ; fx=cover ; sfx=heart | *One* mark. That is what my brother's life cost.
+terrace.night | two her me in | her@midL:_:sad me@midR:_:flat | - | me: What did your father *do?* // her: He... *failed* him.
+. | cu her 4 | her@midL:_:sad me@midR | - | her: Dev had a job. *Bangalore.* He just had to pass my father's *paper.* And Papa has never changed a mark. In thirty *years.*
+class.dusk | two dev prof | dev@-0.8,-4.0,55:beg:worry prof@0.8,-4.2,-55:cross:flat | - | dev: Sir, it's one *mark.* Please. // prof: Thirty nine is not *forty.*
+. | ecu dev 0 in | dev@-0.8,-4.0,55:_:sad prof@0.8,-4.2,-55 | sfx=heart | dev: {0.94} Sir... I already told my *mother.*
+. | cu prof 0 | prof@0.8,-4.2,-55:cross:flat dev@-0.8,-4.0,55 | - | prof: Then tell her the *truth.* // [0.4]
+corridor.night | ws out | dev@0,-1.5,180:walk:sad | - | He couldn't. So he told her he *got* it. And every month since then... he made the lie *true.*
+terrace.night | cu her 0 in | her@midL:_:sad me@midR | - | her: That night he begged me to talk to *Papa.* And I said...
+. | ecu me 0 | me@midR:_:sad her@midL | - | me: ...*Tomorrow.*
+class.day | ws in | prof@front:cross:flat me@s2:desk pal@s3:desk topper@s5:desk x3@s6:desk | sfx=bell | Next morning. First row. *His* class.
+. | cu prof 0 snap | prof@front:point:angry me@s2 | - | prof: You. New boy. Stand *up.*
+. | cu me 0 | me@aisle:_:worry prof@front | - | me: Sir? // [0.6]
+. | ecu prof 0 in | prof@front:_:flat | fx=drop ; sfx=heart | prof: {0.92} You have his *eyes.*
+. | ecu me 0 in | me@aisle:_:shock prof@front | - | [0.5]
+. | cu prof 0 in | prof@front:_:angry | fx=boom | prof: {0.94} Stay away from my *daughter.*

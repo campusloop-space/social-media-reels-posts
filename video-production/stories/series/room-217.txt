@@ -1,0 +1,6 @@
+series: ROOM 217
+style: talk
+amb: night
+music: 0.6
+mood: eerie
+voices: vo=am_puck+hm_psi/1.02 me=am_puck+hm_psi/1.0 pal=am_fenrir+hm_omega/1.08 her=af_heart+hf_alpha/0.99 guard=bm_lewis+hm_omega/0.95 prof=bm_george+hm_psi/0.98 dev=am_michael+hm_psi/0.96 dev1=am_michael+hm_psi/0.96 mom=hf_alpha/0.98 papa=hm_omega/0.95 topper=am_eric+hm_psi/1.1 fresher=am_liam+hm_psi/1.02 cook=am_onyx+hm_omega/1.02 x0=af_bella+hf_beta/1.06 x1=am_adam+hm_psi/1.06 x2=am_onyx+hm_psi/1.04 x3=af_sarah+hf_alpha/1.04 x4=af_nova+hf_beta/1.06 x5=am_liam+hm_omega/1.06 x6=am_fenrir+hm_psi/1.06 x7=am_echo+hm_omega/1.06 her2=af_bella+hf_alpha/1.04 hr=bf_emma/1.04

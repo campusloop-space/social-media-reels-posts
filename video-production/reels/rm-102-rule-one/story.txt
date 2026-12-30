@@ -1,0 +1,29 @@
+slug: rule-one
+title: Rule one. Never eat the Friday paneer
+hook: RULE 1: NEVER EAT / FRIDAY PANEER
+series: room-217
+episode: S1 E2
+next: TO BE CONTINUED / Episode 3. Tomorrow, 9 PM
+mood: funny
+amb: cafe
+caption: ROOM 217, Season 1, Episode 2. The letter had one rule. Golu had no rules.
+ Would you trust the letter or the paneer?
+ New episode every night at 9. Follow for rule two.
+ campusloop.space
+ #room217 #webseries #hostelfood #messfood #collegememes #hostellife #campusloop
+---
+room.day | insert letter | me@midR:hold:flat pal@midL | letter=Rule 1:/never eat/*Friday paneer*@me ; fx=cover ; sfx=rustle | The boy who had my bed... left me *rules.*
+. | two pal me 8 | pal@midL:_:grin me@midR:_:flat | - | pal: Rule one. Never eat the Friday *paneer?* // me: What day is it? // pal: ...*Friday.*
+mess.tube | cu me 4 | me@0.3,-3.3,180:_:calm dev1@0.2,-5.5:_:calm#kitchen | menu=TODAY/*PANEER* | me: Bhaiya, what's *special* today?
+. | cu dev1 0 in | me@0.3,-3.3,180 dev1@0.2,-5.5:_:worry#kitchen | menu=TODAY/*PANEER* | The server looked at my plate. Then at *me.* And shook his *head.*
+. | cu me -4 | me@0.3,-3.3,180:_:worry dev1@0.2,-5.5#kitchen | - | me: Just... *roti,* bhaiya.
+. | two pal me | pal@b1:_:grin me@a1:_:flat x1@c1:desk x3@d1:desk | thali=x@b1 | pal: You're scared of a *letter?* It's free *paneer,* bro! // me: I'm *careful.* // pal: ^Coward! More for *me.*
+corridor.tube | ws in | pal@0,-7>0,2:run:shock x5@-0.8,-8>-0.8,0:run:worry x6@0.9,-8.5>0.9,-0.5:run:shock x2@-0.2,-9>-0.2,-1.5:run:worry | big=2 HOURS/*LATER* ; sfx=steps,steps+0.6 | Two hours *later.*
+. | two pal topper whip | pal@midL:hug:shock topper@midR:cross:angry x5@0.9,-2:hug:worry x6@-0.9,-2.6:hug:worry | sfx=knock,knock+0.4 | pal: Move! Move, move, *move!* // topper: ^There is a *queue!* // pal: Tell that to my *stomach!*
+. | cu topper 4 | pal@midL:hug:shock topper@midR:cross:angry x5@0.9,-2:hug:worry | sfx=knock | topper: I am token number forty *six!*
+. | cu me 6 in | me@near:cross:cool | - | Two hundred boys. *One* bathroom. And me... perfectly *fine.*
+room.night | hi pal | pal@lieL:lie:worry me@bedR | - | pal: The letter... was *right.*
+. | cu me -4 | me@bedR:_:side pal@lieL:lie:worry | - | me: Golu. Who slept here *before* me?
+. | hi pal | pal@lieL:lie:flat me@bedR | sfx=heart | pal: {0.92} Don't ask that at *night.*
+. | insert letter | me@bedR:hold:o | letter=Rule 2:/tomorrow,/*9 PM*@me ; fx=drop ; sfx=rustle | Under my pillow. *Another* one.
+. | ecu me 0 in | me@bedR:_:worry | sfx=heart | "Tomorrow, nine P M. A girl will ask for your *pen.*" // "Do *not* give it."

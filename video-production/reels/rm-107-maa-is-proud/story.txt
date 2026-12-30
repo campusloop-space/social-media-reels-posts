@@ -1,0 +1,29 @@
+slug: maa-is-proud
+title: Maa is proud of a job that does not exist
+hook: MAA IS PROUD OF / A JOB THAT DOESN'T EXIST
+series: room-217
+episode: S1 E7
+next: TO BE CONTINUED / Season finale. Tomorrow, 9 PM
+mood: romance
+phone: mom
+names: mom=Maa
+caption: ROOM 217, Season 1, Episode 7. Now you know why he asked for that bed.
+ Did you guess it before this episode? Yes or no, honestly.
+ Season finale tomorrow at 9. Follow, you will want to see the stamp.
+ campusloop.space
+ #room217 #webseries #brothers #maa #emotional #plottwist #campusloop
+---
+home.lamp | cu mom 4 in | mom@table:phone:grin papa@behind:cross:flat | phone=My/child@mom ; fx=cover | My mother is proud of a job that doesn't *exist.*
+. | two mom papa | mom@table:phone:grin papa@behind:cross:flat | phone=My/child@mom | mom: Your brother sent *money* again! Big office. *Bangalore!* And you? You can't even find your *socks.*
+room.lamp | cu me 4 | me@bedR:phone:sad | phone=Maa@me | mom: Learn something from *him!* // me: ...Yes, *Maa.*
+office.day | cu hr 4 | hr@hr:desk:flat me@cand:_:worry | sign=BANGALORE/*OFFICE* | I went to that office. // hr: Nobody by that *name,* sir.
+gate.dusk | ws in | me@0,2,180:walk:flat | sign=HOSTEL GATE | So I took *his* college. *His* hostel. *His* bed.
+terrace.night | two her me in | her@midL:_:sad me@midR:_:sad | - | her: So say it. Who is Dev to *you?* // [0.5]
+. | cu me 0 in | me@midR:_:sad her@midL | - | me: {0.94} He taught me to ride a *cycle.*
+home.day | two dev me | dev@-0.5,-0.82,10:_:grin me@0.55,-0.82,-10:_:smile*0.72 | thali=x@table | me: He ate my *vegetables,* so Maa wouldn't shout.
+terrace.night | ecu me 0 in | me@midR:_:sad her@midL | fx=drop ; sfx=heart | me: {0.9} Dev is my *brother.*
+. | ecu her 0 | her@midL:_:shock me@midR | - | [0.6] // her: Does your mother *know?*
+. | cu me 4 | me@midR:_:sad her@midL | - | me: She thinks he's just... *busy.*
+home.lamp | cu mom 0 | mom@table:phone:smile papa@behind | phone=x@mom | mom: Every month, one *envelope.* He never *forgets.* He must be so *tired.*
+. | insert letter | mom@table:hold:side papa@behind | letter=To: Maa/*from: Dev*@mom ; sfx=rustle | mom: But beta... this *stamp...*
+. | ecu mom 0 in | mom@table:_:worry | fx=drop | mom: {0.92} Why does it say your *college?*

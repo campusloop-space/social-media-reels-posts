@@ -5,10 +5,13 @@ __pycache__/
 video-production/models/
 video-production/reels/*/build/
 # Compiled from story.txt; finished story reels are published as release files.
-video-production/reels/[ct][lk]-*/script.json
-video-production/reels/[ct][lk]-*/*.mp4
-video-production/reels/[ct][lk]-*/cover.jpg
+video-production/reels/[ctr][lkm]-*/script.json
+video-production/reels/[ctr][lkm]-*/*.mp4
+video-production/reels/[ctr][lkm]-*/cover.jpg
 video-production/reels/*/reference/
 
 # Linked by install-skills.sh; own skills live in video-production/skills.
 video-production/.claude/skills/
+
+# Tracks that may be used in a reel but not passed on as files (Pixabay licence).
+video-production/music/private/

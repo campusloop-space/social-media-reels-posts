@@ -1,0 +1,29 @@
+slug: roll-seventeen
+title: He calls a missing boy every morning
+hook: HE CALLS A MISSING BOY / EVERY MORNING
+series: room-217
+episode: S3 E4
+next: TO BE CONTINUED / Episode 5. Tomorrow, 9 PM
+mood: epic
+amb: room
+caption: ROOM 217, Season 3, Episode 4. Roll number seventeen. Every morning. No answer.
+ Can you forgive a teacher like this? Yes or no?
+ New episode every night at 9. Follow. They have until five PM.
+ campusloop.space
+ #room217 #webseries #professor #attendance #emotional #collegelife #campusloop
+---
+class.day | cu prof 0 in | prof@front:hold:flat | book=ATTENDANCE@prof ; fx=cover | prof: Roll number... *seventeen.* // [0.8]
+. | ws | prof@front:hold:flat topper@s2:desk x3@s3:desk x1@s5:desk x4@s6:desk | book=ATTENDANCE@prof | The strictest professor on campus calls a missing boy. Every *morning.*
+. | cu topper 4 | topper@aisle:_:side prof@front | - | topper: Sir... seventeen left two *years* ago.
+. | ecu prof 0 in | prof@front:_:sad | sfx=heart | prof: {0.92} I *know.* I call him every day... in case he *answers.*
+office.dusk | two prof me in | prof@-0.8,1.2,50:_:sad me@0.8,1.2,-50:cross:angry her@2.0,0.6,-50:_:sad | - | prof: I found that page a month later. I *ran* to his room. // [0.4]
+. | cu prof 4 | prof@-0.8,1.2,50:_:sad me@0.8,1.2,-50 | - | prof: The bed was *empty.*
+. | cu me 0 | me@0.8,1.2,-50:_:angry prof@-0.8,1.2,50 | - | me: He was in the *mess,* sir. He served you *lunch.*
+. | ecu prof 0 in | prof@-0.8,1.2,50:_:shock me@0.8,1.2,-50 | fx=drop ; sfx=heart | prof: {0.92} Every... *Friday.* // [0.5]
+. | insert sheet | prof@-0.8,1.2,50:hold:sad me@0.8,1.2,-50 | sheet=RESULT/Dev/*40 PASS*@prof ; sfx=rustle | He took a pen. He wrote... *forty.*
+. | cu prof 0 | prof@-0.8,1.2,50:_:sad her@0.8,1.2,-50 | - | prof: Thirty years. I never changed a *mark.* // prof: I should have looked *again.*
+. | cu her 0 | her@0.8,1.2,-50:_:sad prof@-0.8,1.2,50 | - | her: Thank you, *Papa.*
+. | cu prof -4 | prof@-0.8,1.2,50:_:worry her@0.8,1.2,-50 | - | prof: Don't thank me. The file closes *tomorrow.* Five P *M.*
+. | cu prof 4 in | prof@-0.8,1.2,50:_:worry her@0.8,1.2,-50 | - | prof: And he must sign it *himself.*
+. | cu pal 0 snap | pal@0.8,1.2,-50:_:flat prof@-0.8,1.2,50 | - | pal: Great! We just need the one guy... *nobody* can find.
+. | ecu me 0 in | me@0.8,1.2,-50:_:flat | fx=boom ; sfx=heart | Nobody could find him. // So I asked *everybody.*

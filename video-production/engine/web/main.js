@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { Post } from './post.js';
-import { drawCaptions, drawMark, drawWords, drawHook, drawCover, drawTag, drawRec } from './captions.js';
+import { drawCaptions, drawMark, drawWords, drawHook, drawCover, drawTag, drawRec, drawBadge, drawEnd } from './captions.js';
 
 const Q = new URLSearchParams(location.search), W = +Q.get('w') || 1080, H = +Q.get('h') || 1920, reel = Q.get('reel');
 const K = +Q.get('scale') || 1, w3 = Math.round(W * K), h3 = Math.round(H * K); // the 3D layer can be drawn smaller than the text layer
@@ -19,13 +19,15 @@ const R = await build({ scene, camera, logo, script, W, H });
 const post = new Post(renderer, scene, camera, w3, h3, +(Q.get('aa') ?? 4));
 const SHUTTER = 0.022;
 window.renderAt = (t, { cover = false } = {}) => {
-  let G = R.frame(t) || {}; const n = cover ? 1 : G.sub || 1;
+  const T = script.endAt ? Math.min(t, script.endAt) : t; // an episode ends on a still picture
+  let G = R.frame(T) || {}; const n = cover ? 1 : G.sub || 1;
   for (let i = 0; i < n; i++) { // whip pans average several moments inside one frame
-    if (i) G = R.frame(t + SHUTTER * i / n) || {};
+    if (i) G = R.frame(T + SHUTTER * i / n) || {};
     camera.updateMatrixWorld(); post.render(t, G); g.globalAlpha = 1 / (i + 1); g.drawImage(cv, 0, 0, W, H);
   }
-  g.globalAlpha = 1; if (cover) { drawCover(g, W, H, script); drawMark(g, W, H, logo, script.handle || '@campusloop.space'); return 0; }
+  g.globalAlpha = 1; if (cover) { drawCover(g, W, H, script); if (script.series) drawBadge(g, W, H, script, 1.9, 0.27); drawMark(g, W, H, logo, script.handle || '@campusloop.space'); return 0; }
   drawMark(g, W, H, logo, script.handle || '@campusloop.space'); if (script.captions) drawCaptions(g, W, H, t, script.captions); if (script.overlay === 'rec') drawRec(g, W, H, t); if (script.words) { drawTag(g, W, H, t, script); drawHook(g, W, H, t, script); drawWords(g, W, H, t, script); }
+  if (script.series) { drawBadge(g, W, H, script); drawEnd(g, W, H, t, script); }
   return R.shotAt ? R.shotAt(t) : 0;
 };
 window.__loaded = true;

@@ -1,0 +1,28 @@
+slug: two-samosas
+title: The guard knows everything. He costs two samosas
+hook: HE WALKS PAST ME / EVERY NIGHT
+series: room-217
+episode: S2 E2
+next: TO BE CONTINUED / Episode 3. Tomorrow, 9 PM
+mood: funny
+caption: ROOM 217, Season 2, Episode 2. The guard can't be bought. Except with samosas.
+ One samosa or two? What is your price?
+ New episode every night at 9. Follow to find out what her father did.
+ campusloop.space
+ #room217 #webseries #guarduncle #samosa #collegememes #hostellife #campusloop
+---
+gate.night | insert open | me@midL:hold:shock guard@midR | open=2:17/AM/*Dev*@me ; fx=cover ; sfx=heart | My missing brother walks past this gate every *night.* At two *seventeen.*
+. | two guard me | guard@0.8,-2.2,-50:cross:flat me@-0.7,-1.7,60:_:angry | sign=HOSTEL GATE | me: You *see* him? Every night? // guard: I see nothing. I am *old.*
+. | two pal guard whip | pal@-0.7,-1.7,60:_:cool guard@0.8,-2.2,-50:cross:flat me@-1.7,-2.6,50:_:side | - | pal: Leave this to *me.* // pal: Uncle... *samosa?*
+. | cu guard 0 | guard@0.8,-2.2,-50:cross:angry pal@-0.7,-1.7,60 | - | guard: I cannot be *bought,* boy. // [0.5]
+. | cu pal 4 in | pal@-0.7,-1.7,60:_:cool guard@0.8,-2.2,-50 | - | pal: {0.94} *Two* samosas.
+. | cu guard 4 snap | guard@0.8,-2.2,-50:_:grin pal@-0.7,-1.7,60 | sfx=ding | guard: What would you like to *know?*
+. | cu me 0 | me@-0.7,-1.7,60:_:sad guard@0.8,-2.2,-50 | - | me: Is he... *okay?*
+. | cu guard -4 in | guard@0.8,-2.2,-50:_:sad me@-0.7,-1.7,60 | - | guard: He asks the same questions every night. Is he *eating?* Is he *sleeping?*
+. | cu pal 4 | pal@-0.7,-1.7,60:_:worry guard@0.8,-2.2,-50 | - | pal: Does he ask about *me?* // guard: He asks if you still *snore.*
+. | ecu guard 0 in | guard@0.8,-2.2,-50:_:sad me@-0.7,-1.7,60 | sfx=heart | guard: {0.92} He is asking about *you,* son.
+. | ecu me 0 in | me@-0.7,-1.7,60:_:shock | fx=drop | I came here to find *him.* // He had already found *me.*
+. | cu me 6 | me@-0.7,-1.7,60:_:sad guard@0.8,-2.2,-50 | - | me: Then why won't he *meet* me?
+. | cu guard 0 | guard@0.8,-2.2,-50:_:flat her@-1.6,-1.6,60 | - | guard: I gave him my word. But you can ask that *girl.*
+. | cu her 0 whip | her@-0.7,-1.7,60:_:shock guard@0.8,-2.2,-50 | - | her: *Me?*
+. | ecu guard 0 in | guard@0.8,-2.2,-50:_:flat | sfx=heart ; fx=boom | guard: {0.9} Ask her... what her *father* did.

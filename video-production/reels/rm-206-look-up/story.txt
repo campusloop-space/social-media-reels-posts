@@ -1,0 +1,28 @@
+slug: look-up
+title: I say thank you to my missing brother every day
+hook: I THANK MY BROTHER / EVERY DAY
+series: room-217
+episode: S2 E6
+next: TO BE CONTINUED / Episode 7. Tomorrow, 9 PM
+mood: funny
+caption: ROOM 217, Season 2, Episode 6. Sixty days. Three plates a day. One thread.
+ Do you know the name of the person who serves your food? Yes or no?
+ New episode every night at 9. Follow for what he says next.
+ campusloop.space
+ #room217 #webseries #brothers #hostellife #emotional #messfood #campusloop
+---
+quad.day | cu me 0 in | me@midR:_:shock pal@midL | fx=cover | I say thank you to my missing brother every *day.* I just don't know which one he *is.*
+gate.day | two me guard whip | me@-0.7,-1.7,60:point:side guard@0.8,-2.2,-50:_:shock | sign=HOSTEL GATE | me: ...*Dev?* // guard: ^I am sixty *four!*
+quad.day | two me x2 whip | me@-0.8,0,60:point:side x2@0.8,0,-60:cross:flat | - | me: *Dev?* // x2: ^Bro. I fix the *lights.*
+class.day | two me prof whip | me@-0.8,-4.0,55:point:side prof@0.8,-4.2,-55:cross:angry | - | me: Sir... are *you...* // prof: ^Get *out.*
+room.day | two me pal 8 whip | pal@midL:cross:flat me@midR:point:side | - | pal: Bro. Don't even *think* about it.
+mess.tube | cu me 0 | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | - | I gave up. I was *hungry.* I held out my *plate.*
+. | insert thali | me@a1:hold:sad | thali=x@me | Extra *paneer.* Again. I used to think I had a nice *face.*
+. | cu me 4 in | me@0.4,-3.3,180:_:calm dev1@0.2,-5.5#kitchen | - | me: Thank you, *bhaiya.*
+. | ecu me 0 in | me@0.4,-3.3,180:_:shock dev1@0.2,-5.5#kitchen | fx=drop ; sfx=heart | And I *heard* myself. // [0.6]
+. | at:0.75,1.5,-3.6>0.45,1.12,-5.1:34 in | me@-1.2,-2.6,180 dev1@0.2,-5.3:offer:calm#kitchen | sfx=heart | On his wrist... a red *thread.* Maa tied the same one on *me.*
+home.day | cu mom 4 | mom@table:_:smile papa@behind | - | mom: One for each son. So you never lose each *other.*
+mess.tube | cu me 0 | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | - | Sixty days. Three times a day. I had looked at the *plate.*
+. | ecu me 0 in | me@0.4,-3.3,180:_:worry dev1@0.2,-5.5#kitchen | sfx=heart | I had never looked *up.*
+. | cu dev1 0 in | dev1@0.2,-5.5:_:sad#kitchen me@0.4,-3.3,180 | sfx=heart,heart+0.8 | [1.5]
+. | ecu me 0 in | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | fx=boom | me: {0.9} ...*Bhai?*

@@ -1,0 +1,29 @@
+slug: stakeout
+title: Tonight we catch the letter guy
+hook: TONIGHT WE CATCH / THE LETTER GUY
+series: room-217
+episode: S1 E5
+next: TO BE CONTINUED / Episode 6. Tomorrow, 9 PM
+mood: funny
+caption: ROOM 217, Season 1, Episode 5. One pot. One pillow. One very brave Golu.
+ Open the door or hide under the blanket?
+ New episode every night at 9. Follow. Golu needs support.
+ campusloop.space
+ #room217 #webseries #comedy #hostellife #collegememes #roommates #campusloop
+---
+room.lamp | two pal me 8 in | pal@midL:strong:angry#pot me@midR:cross:flat | fx=cover | Somebody hides letters in our room. Tonight... we *catch* him.
+. | cu pal 0 snap | pal@midL:_:cool#pot me@midR | - | pal: I am the *weapon.* // me: That's a cooking *pot.* // pal: It's a *helmet!*
+. | cu me 4 | me@midR:_:side pal@midL#pot | - | me: Just don't fall *asleep.* // pal: ^I *never* sleep. I'm a *tiger.*
+. | cu pal -10 in | pal@bedL:strong:cool#pot me@bedR | big=12:40/*AM* ; bigk=0.55 ; sfx=tick,tick+0.5 | Twelve *forty.* The tiger is *ready.*
+. | cu pal -10 | pal@bedL:_:asleep#pot me@bedR | big=12:41 ; bigk=0.55 ; sfx=slurp+0.9 | Twelve forty *one.* // [0.7]
+. | cu me 0 | me@bedR:_:flat pal@bedL:_:asleep#pot | - | me: Golu. // pal: ^I'm awake! I'm the *weapon!*
+room.night | ws in | me@midR:_:worry pal@midL:hug:worry#pot | big=2:17/*AM* ; bigk=0.6 ; sfx=tick,tick+0.5,tick+1 | Two *seventeen.* // [0.4]
+. | cu me 0 in | me@midR:_:shock pal@midL#pot | sfx=steps,steps+0.7 | Footsteps. They stopped... at *our* door.
+. | at:0.3,1.2,1.4>-1.2,0.1,3.2:34 in | me@bedR | letter=?@-1.1,0.02,3.2*0.8 ; sfx=rustle | And a letter came... *sliding* in.
+. | cu pal 0 snap | pal@midL:_:shock#pot me@midR | - | pal: {0.9} *Mummy.*
+. | hi pal | pal@floor:lie:asleep#pot me@midR:shrug:flat | fx=shake ; sfx=boom | The weapon... *fainted.*
+corridor.tube | ws in | me@0,0.6,180:run:shock | - | me: *Stop!* // Nobody. Just a smell. *Onions.*
+. | insert letter | me@mid:hold:o | letter=Stop/looking/*for me.*@me ; fx=drop | "Stop looking for *me.*"
+room.lamp | two pal me 8 | pal@midL:_:worry#pot me@midR:_:flat | - | pal: Looking? Who's *looking* for him? // me: ...Nobody.
+. | cu pal 0 in | pal@midL:_:worry#pot me@midR | - | pal: Everyone asks who Dev *was.* You *never* did.
+. | ecu pal 0 in | pal@midL:_:worry#pot me@midR | sfx=heart | pal: {0.9} Aarav... who *are* you?

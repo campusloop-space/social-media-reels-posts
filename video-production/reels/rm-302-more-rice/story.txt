@@ -1,0 +1,29 @@
+slug: more-rice
+title: Papa knew for two years
+hook: PAPA KNEW / FOR TWO YEARS
+series: room-217
+episode: S3 E2
+next: TO BE CONTINUED / Episode 3. Tomorrow, 9 PM
+mood: romance
+phone: her
+names: her=Meera
+caption: ROOM 217, Season 3, Episode 2. He asked for a little more rice.
+ Call your father today. Will you? Yes or no?
+ New episode every night at 9. Follow. Meera found something.
+ campusloop.space
+ #room217 #webseries #fatherandson #papa #emotional #indianparents #campusloop
+---
+gate.dusk | two papa me in | papa@midL:cross:sad me@midR:_:shock | fx=cover | me: You *knew?* Two years? And you said *nothing?*
+. | cu papa 4 | papa@midL:_:sad me@midR | - | papa: The college sent a letter. I hid it from your *mother.*
+. | cu papa -4 | papa@midL:_:sad me@midR | - | papa: I took a train. Eleven *hours.* I practised what to *say.* I came to bring him *home.*
+mess.tube | ws in | papa@0.1,-2.4,180:walk:flat dev1@server:_:calm#kitchen x6@b1:desk x4@c1:desk | - | papa: I was hungry. So first... I went to the *mess.*
+. | cu dev1 0 in | dev1@0.2,-5.5:_:down#kitchen papa@0.3,-3.3,180 | sfx=heart | papa: A boy put rice on my plate. I said... a little *more.*
+. | cu papa 0 in | papa@0.3,-3.3,180:_:flat dev1@0.2,-5.5#kitchen | - | He gave him *more.* // [0.4]
+gate.dusk | cu papa 0 in | papa@midL:_:sad me@midR | - | papa: His hand was *shaking.* And I saw the *thread.*
+. | cu me 0 | me@midR:_:worry papa@midL | - | me: And you *looked* at him?
+. | ecu papa 0 in | papa@midL:_:sad me@midR | sfx=heart | papa: {0.92} He did not look *up.* // [0.5]
+. | ecu papa 0 | papa@midL:_:down me@midR | fx=drop | papa: {0.9} And neither... did *I.* // [0.6]
+. | cu me 4 in | me@midR:_:sad papa@midL | - | me: If I find him... what should I *say?* That you *forgive* him?
+. | cu papa 4 in | papa@midL:_:sad me@midR | - | papa: No. Tell him the rice needed *salt.*
+. | ecu papa 0 in | papa@midL:_:smile me@midR | - | papa: {0.94} He should come home... and learn from his *mother.*
+gate.night | cu me 0 snap | me@midR:phone:shock | phone=Meera@me ; sfx=buzz ; fx=boom | her: Aarav! I found Dev's exam paper. It's *wrong!*

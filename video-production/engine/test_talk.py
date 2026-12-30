@@ -30,11 +30,22 @@ caption: Test.
 """
 
 
-def compiled(*rows):
+def compiled(*rows, head=HEAD):
     with tempfile.TemporaryDirectory() as folder:
         with open(os.path.join(folder, "story.txt"), "w", encoding="utf-8") as f:
-            f.write(HEAD + "\n".join(rows))
+            f.write(head + "\n".join(rows))
         return timeline.compile_story(folder)
+
+
+EPISODE = """slug: test
+title: Test
+series: room-217
+episode: S1 E1
+next: TO BE CONTINUED / Episode 2
+mood: funny
+caption: Test.
+---
+"""
 
 
 def mouth_of(sound):
@@ -47,6 +58,23 @@ def mouth_of(sound):
 def tone(freqs, secs=0.5):
     t = np.arange(int(secs * RATE)) / RATE
     return 0.3 * sum(np.sin(2 * np.pi * f * t) for f in freqs) / len(freqs)
+
+
+class Series(unittest.TestCase):
+    def test_an_episode_takes_what_it_does_not_say_from_its_series(self):
+        script = compiled("room.lamp | cu me | me@bedL | - | guard: Which bed?", head=EPISODE)
+        self.assertEqual((script["series"], script["mood"], script["talk"]), ("ROOM 217", "funny", True))
+        self.assertIn("+", script["voices"]["guard"]["voice"])
+
+    def test_an_episode_stops_on_a_card_that_names_the_next_one(self):
+        script = compiled("room.lamp | cu me | me@bedL | - | me: Hello there.", head=EPISODE)
+        spoken = script["lines"][-1]["at"] + script["lines"][-1]["max"]
+        self.assertGreater(script["endAt"], spoken)
+        self.assertAlmostEqual(script["duration"] - script["endAt"], timeline.END_CARD - 0.15, places=2)
+        self.assertIn({"fx": "boom", "at": script["endAt"], "gain": 0.9}, script["fx"])
+
+    def test_a_single_reel_has_no_card(self):
+        self.assertNotIn("endAt", compiled("room.lamp | cu me | me@bedL | - | me: Hello there."))
 
 
 class Script(unittest.TestCase):

@@ -22,13 +22,14 @@ VOICES = {
     "vo": ("am_puck", 1.12), "me": ("am_puck", 1.1), "caped": ("am_puck", 1.1), "pal": ("am_fenrir", 1.12), "her": ("af_heart", 1.08), "her2": ("af_bella", 1.08), "topper": ("am_eric", 1.1),
     "senior": ("am_michael", 1.06), "fresher": ("am_liam", 1.12), "sis": ("af_sarah", 1.1), "prof": ("bm_george", 1.05), "guard": ("bm_lewis", 1.0), "cook": ("am_onyx", 1.05), "hr": ("bf_emma", 1.08),
     "hr2": ("bm_daniel", 1.05), "twin": ("am_echo", 1.0), "old": ("am_michael", 0.98), "gamer": ("am_liam", 1.15), "thali": ("am_onyx", 1.1), "owl": ("af_bella", 1.1), "jugaad": ("am_fenrir", 1.18), "deadline": ("am_adam", 0.98),
-    "mom": ("hf_alpha", 1.0), "papa": ("hm_omega", 0.98), "proxy": ("am_echo", 0.92), "giant": ("am_adam", 1.0), "hi_m": ("hm_omega", 0.98), "hi_f": ("hf_alpha", 0.98),
+    "dev": ("am_michael", 1.0), "mom": ("hf_alpha", 1.0), "papa": ("hm_omega", 0.98), "proxy": ("am_echo", 0.92), "giant": ("am_adam", 1.0), "hi_m": ("hm_omega", 0.98), "hi_f": ("hf_alpha", 0.98),
 }
 SEMITONES = {"giant": -3, "deadline": -3, "proxy": -2, "guard": -1}
 TEXT_KEYS = {"board", "sign", "menu", "led"}
 CAST = re.compile(r"^(\+?[^@]+)@([^:~^#*]+)((?::[a-z0-9_]+)*)(?:~([\w.,-]+))?(?:\^(-?\d+))?(?:#(\w+))?(?:\*([\d.]+))?$")
 FX_SOUND = {"drop": ("boom", 0.9), "boom": ("boom", 0.8), "crack": ("boom", 1.0), "glitch": ("buzz", 0.35), "flash": ("click", 0.6)}
 TAIL = 0.9
+END_CARD = 2.6      # an episode of a series ends on a still picture with the name of the next one
 GAP = 0.09
 INTERRUPT = 0.42   # how far a line that starts with ^ moves up: the voices overlap by about 0.17 s
 FRAME = 1 / 30
@@ -141,6 +142,13 @@ def chunk(text, at, secs, size=15):
     return out
 
 
+def series_header(name):
+    """The shared header of a series, from stories/series/<name>.txt."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "stories", "series", name + ".txt")
+    with open(path, encoding="utf-8") as f:
+        return dict(re.findall(r"^(\w+):\s*(.*)$", f.read(), re.M))
+
+
 def read_story(path):
     with open(path, encoding="utf-8") as f:
         head, _, body = f.read().partition("\n---\n")
@@ -152,6 +160,8 @@ def read_story(path):
             meta[key] = m[2]
         elif key:
             meta[key] += "\n" + line.strip()
+    if "series" in meta:  # what all episodes share; the episode's own header wins
+        meta = {**series_header(meta["series"]), **{k: v for k, v in meta.items() if k != "series"}}
     return meta, [l for l in body.splitlines() if l.strip() and not l.startswith("//")]
 
 
@@ -270,7 +280,11 @@ def compile_story(folder, voice_dir=None):
         if not entry["texts"]:
             del entry["texts"]
         shots.append(entry)
-    shots[-1]["end"] = round(shots[-1]["end"] + TAIL, 3)
+    card = {}
+    if "next" in meta:
+        card = {"series": meta["series"], "episode": meta["episode"], "next": meta["next"], "endAt": round(shots[-1]["end"] + 0.15, 3)}
+        reel.sounds.append({"fx": "boom", "at": card["endAt"], "gain": 0.9})
+    shots[-1]["end"] = round(shots[-1]["end"] + (END_CARD if card else TAIL), 3)
     total = shots[-1]["end"]
     for s in reel.sounds:
         if s["fx"] == "rain" and s["at"] >= shots[-1]["at"] - 0.01:
@@ -282,7 +296,7 @@ def compile_story(folder, voice_dir=None):
     return {
         "slug": meta["slug"], "title": meta["title"], "story": True, "talk": reel.talk, "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood in ("epic",) else "Baloo 2",
         "names": {k: v.replace("_", " ") for k, v in pairs(meta.get("names")).items()}, "overlay": meta.get("overlay", ""), "music": float(meta.get("music", 1)),
-        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": reel.used, "lines": reel.lines, "words": reel.captions, "fx": sounds, "shots": shots,
+        "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": reel.used, **card, "lines": reel.lines, "words": reel.captions, "fx": sounds, "shots": shots,
     }
 
 

@@ -1,0 +1,30 @@
+slug: two-minutes
+title: Forty years of rules and nobody has a pen
+hook: DOES ANYONE HAVE / A PEN?
+series: room-217
+episode: S3 E7
+next: TO BE CONTINUED / The last episode. Tomorrow, 9 PM
+mood: epic
+amb: room
+caption: ROOM 217, Season 3, Episode 7. Remember the pen from Episode 3?
+ Did you see it coming? Yes or no?
+ The last episode is tomorrow at 9. Follow. Bring tissues.
+ campusloop.space
+ #room217 #webseries #brothers #emotional #plottwist #collegelife #campusloop
+---
+gate.night | two dev me in | dev@midL:_:sad me@midR:_:shock | bag=x@dev ; fx=cover | me: You missed the *bus!* // dev: I let it *go.*
+. | cu dev 4 | dev@midL:_:sad me@midR | - | dev: I was reading. Two hundred and seventeen *people.* // dev: I thought nobody *saw.*
+. | cu dev -4 in | dev@midL:_:smile me@midR | - | dev: One of them wrote... that soup is why he *stayed.*
+. | cu me 0 | me@midR:_:sad dev@midL | - | me: Papa says... the rice needed *salt.*
+. | ecu dev 0 in | dev@midL:_:shock me@midR | fx=drop ; sfx=heart | [0.6] // dev: {0.92} He... *knew?*
+. | cu me 4 snap | me@midR:_:grin dev@midL | - | me: And you passed! *Forty!* But you have to sign. By *five!*
+. | insert clock | me@mid:hold | clock=4:48/PM@me ; sfx=tick,tick+0.5 | Twelve *minutes.*
+corridor.tube | ws | dev@-0.5,-8>-0.5,1:run:worry me@0.5,-8.4>0.5,0.6:run:worry pal@0,-9.6>0,-1:run:shock | sfx=steps,steps+0.4,steps+0.8 | pal: *Move!* Move! This time it's not my *stomach!*
+office.dusk | two dev prof in | dev@-0.8,1.2,50:_:worry prof@0.8,1.2,-50:hold:worry | sheet=SIGN/*HERE*@prof ; sfx=tick,tick+0.5 | prof: I should have looked again. I'm *sorry,* beta. // dev: Sir... where do I *sign?*
+. | cu dev 0 in | dev@-0.8,1.2,50:_:worry prof@0.8,1.2,-50 | - | Two *minutes.* // dev: Does anyone have... a *pen?* // [0.6]
+. | cu pal 0 snap | pal@0.8,1.2,-50:_:shock dev@-0.8,1.2,50 | - | pal: Four *engineers.* Zero *pens!*
+. | cu her 0 in | her@0.8,1.2,-50:_:sad dev@-0.8,1.2,50 | sfx=rustle | Then Meera opened her *bag.*
+. | insert pen | her@mid:offer:sad | pen=red@her ; fx=petals ; sfx=heart | her: {0.94} You gave me this. The night you *left.*
+. | insert sheet | dev@mid:hold:sad | sheet=RESULT/*40 PASS*/signed: Dev@dev ; sfx=bell ; fx=drop | Four fifty *nine.*
+. | cu pal 4 | pal@0.8,1.2,-50:cheer:grin | sfx=crowd | pal: *Yes!* // [0.4]
+. | cu mom 0 in | mom@-2.6,-1.4,60:_:sad | sfx=heart ; fx=boom | And in the doorway... *Maa.* // mom: {0.92} ...*Dev?*

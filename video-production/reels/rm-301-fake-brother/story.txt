@@ -1,0 +1,28 @@
+slug: fake-brother
+title: I had five seconds to invent a brother
+hook: I HAD TO FAKE / MY OWN BROTHER
+series: room-217
+episode: S3 E1
+next: TO BE CONTINUED / Episode 2. Tomorrow, 9 PM
+mood: funny
+phone: pal
+names: pal=Fake_Dev
+caption: ROOM 217, Season 3, Episode 1. Golu does an impression of Dev. Pray for him.
+ Tell Maa the truth or keep lying? What would you do?
+ New episode every night at 9. Follow. Papa was very quiet.
+ campusloop.space
+ #room217 #webseries #comedy #indianparents #maa #collegememes #campusloop
+---
+gate.day | cu mom 0 in | mom@midL:hold:grin papa@midR | box=SWEETS@mom ; sign=HOSTEL GATE ; fx=cover | mom: Where is your *brother?* // I had five seconds to *invent* one.
+. | two mom me | mom@midL:_:smile me@midR:_:worry papa@0.1,-2.9:cross:flat | - | me: He's in... a *meeting.* // mom: On a *Sunday?* // me: He's very... *senior.*
+. | cu me 0 snap | me@midR:_:shock mom@midL | sfx=ding | Then her phone *rang.* And Golu saved me. // Golu should *never* save anyone.
+. | cu mom 4 | mom@midL:phone:grin me@midR | phone=Dev@mom | pal: Hello *mummy* ji! It's me! Your... *Devu!*
+. | cu mom 0 | mom@midL:phone:side me@midR | phone=Dev@mom | mom: Your *voice,* beta... // pal: ^It's the *A C!* Very big office. Very big *A C!* I got... *promoted!* // mom: I'll tell the whole *colony!*
+. | cu me -4 | me@midR:palm:asleep mom@midL | - | mom: What did you *eat?*
+corridor.day | cu pal 0 snap | pal@mid:_:cool | phone=Maa@pal | pal: Samosa! Two. No... *five!*
+gate.day | cu mom 0 in | mom@midL:phone:flat me@midR | phone=Dev@mom ; fx=drop | [0.5] // mom: {0.94} My Dev never *liked* samosa.
+corridor.day | cu pal 0 in | pal@mid:_:shock | phone=Maa@pal | pal: Network problem! Krrr! *Krrr!* Bye *mummy* ji!
+gate.day | cu me 0 | me@midR:_:worry mom@midL papa@0.1,-2.9 | sfx=click | Maa smiled. She *believed* it. // Papa *didn't.*
+. | cu papa 0 in | papa@0.6,-2.0,-20:cross:flat me@-0.6,-1.8,40 | - | papa: You. Walk with *me.*
+gate.dusk | two papa me | papa@midL:cross:flat me@midR:_:worry | - | papa: That was your *roommate.* // me: Papa, I can *explain...*
+. | ecu papa 0 in | papa@midL:_:sad me@midR | fx=boom ; sfx=heart | papa: {0.92} I have known for two *years.*

@@ -1,0 +1,28 @@
+slug: the-envelope
+title: He sends money from inside this campus
+hook: HE'S INSIDE / THIS CAMPUS
+series: room-217
+episode: S1 E8
+next: SEASON 2 / Starts tomorrow, 9 PM
+mood: trap
+amb: quad
+caption: ROOM 217, Season 1 finale. Watch Golu's face in the first ten seconds again.
+ Would you forgive him? Yes or no?
+ Season 2 starts tomorrow at 9. Follow now, it gets worse.
+ campusloop.space
+ #room217 #webseries #seasonfinale #plottwist #suspense #collegelife #campusloop
+---
+quad.dusk | cu me 0 in | me@midR:_:flat her@midL pal@0.1,-1.4 | fx=cover | My missing brother sends money home... from *inside* this campus.
+. | cu pal 0 | pal@0.1,-1.4:_:worry me@midR her@midL | - | pal: Maybe we should... *let it go?*
+. | two her me | her@midL:_:angry me@midR:_:angry | - | her: Never. // me: Tomorrow is the *first.* He always posts on the *first.*
+quad.day | cu x2 4 | x2@stall:cross:flat me@stallB | - | x2: The envelope boy? Comes at *nine.* Never says a *word.*
+. | two her me whip | her@midL:hold:side me@midR:hold:cool | open=TREE/TREE/*TREE*@me ; umbrella=black@her | her: You look like a *thief.* // me: I look like a *tree.*
+. | cu her 0 | her@midL:_:flat me@midR | - | her: And where's *Golu?* // me: *Fever.* // her: How... *convenient.*
+. | insert clock | me@mid:hold | clock=9:00/AM@me ; sfx=bell | Nine *o'clock.* My heart was louder than the *bell.*
+. | insert letter | pal@stallB:hold | letter=To: Maa/*from: Dev*@pal ; sfx=heart | A hand. An *envelope.* My brother's *name.*
+. | cu me 0 in | me@midR:_:shock | sfx=heart,heart+0.6 | Two years. And now... *ten* steps away.
+. | fs me 0 | me@0,-6,20>1.5,2:run:shock | - | me: *Dev!* // me: Dev, *stop!*
+. | back pal 10 in | pal@mid:hold:stand | - | He stopped. // He turned *around.*
+. | cu pal 0 snap | pal@mid:hold:shock | letter=To: Maa/*from: Dev*@pal ; fx=boom | [0.7] // pal: ...*Hi.* // pal: This is not what it *looks* like.
+. | ecu me 0 in | me@midR:_:shock | - | It wasn't my *brother.*
+. | ecu pal 0 in | pal@mid:_:sad | fx=drop | It was my best *friend.*

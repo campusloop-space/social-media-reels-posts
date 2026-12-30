@@ -1,0 +1,27 @@
+slug: the-postman
+title: My roommate was the postman
+hook: MY ROOMMATE WAS / THE POSTMAN
+series: room-217
+episode: S2 E5
+next: TO BE CONTINUED / Episode 6. Tomorrow, 9 PM
+mood: lofi
+caption: ROOM 217, Season 2, Episode 5. Now go back and watch how those eleven boys left.
+ Who is Dev? You have met him. Write your guess.
+ New episode every night at 9. Follow. Tomorrow he looks up.
+ campusloop.space
+ #room217 #webseries #friendship #roommates #plottwist #hostellife #campusloop
+---
+room.lamp | two pal me 8 in | pal@midL:hug:sad me@midR:hold:angry | phone=Unknown/<Did he get/<the letter?@me ; fx=cover | me: *Read* it. // pal: Bro... // me: ^Read it out *loud!*
+. | cu pal 0 in | pal@midL:hug:sad me@midR | - | pal: {0.94} Did he get... the *letter.*
+. | cu me 0 | me@midR:_:angry pal@midL | - | Every letter. Under my pillow. It was *him.*
+. | cu me 6 | me@midR:palm:angry pal@midL | - | me: You *fainted!* When the letter came in! // pal: No, no. That part was *real.*
+. | cu pal 4 in | pal@midL:_:sad me@midR | - | pal: First year. No money for the *mess.* I told everyone I was on a *diet.*
+mess.night | cu dev1 0 in | dev1@0.2,-5.5:offer:calm#kitchen pal@0.3,-3.3,180:_:sad | - | pal: One man *noticed.* // pal: He gave me a plate. With extra *dal.* Every day. For *months.*
+room.lamp | cu pal 0 | pal@midL:_:sad me@midR | - | pal: He asked for only one thing. Keep the second bed *empty.*
+. | cu me 0 in | me@midR:_:worry pal@midL | - | me: ...Eleven *boys?*
+. | cu pal 4 snap | pal@midL:_:cool me@midR | - | pal: I *snored* them out, bro. Every *one.*
+. | cu me 0 | me@midR:_:sad pal@midL | - | me: Why? Empty for *who?*
+. | ecu pal 0 in | pal@midL:_:sad me@midR | fx=drop ; sfx=heart | pal: {0.9} For *you.* // [0.6]
+. | cu me 4 in | me@midR:_:sad pal@midL | - | me: Golu. He's my *brother.* Where is he?
+. | cu pal 0 in | pal@midL:_:sad me@midR | - | pal: I promised. But... you've already *met* him.
+. | ecu pal 0 in | pal@midL:_:flat me@midR | fx=boom ; sfx=heart | pal: {0.92} You say *thank you* to him. Every single *day.*

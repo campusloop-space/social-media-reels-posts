@@ -1,0 +1,27 @@
+slug: behind-the-mask
+title: He served five hundred friends. Nobody looked up
+hook: 500 FRIENDS / NOBODY LOOKED UP
+series: room-217
+episode: S2 E7
+next: TO BE CONTINUED / Season finale. Tomorrow, 9 PM
+mood: romance
+caption: ROOM 217, Season 2, Episode 7. You can disappear without going anywhere.
+ Go home or stay? What should Dev do?
+ Season finale tomorrow at 9. Follow. Aarav is about to make a mistake.
+ campusloop.space
+ #room217 #webseries #brothers #emotional #mentalhealth #collegelife #campusloop
+---
+mess.tube | ecu me 0 in | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | fx=cover ; sfx=heart | me: *Bhai?* // [0.6]
+. | cu dev1 0 | dev1@0.2,-5.5:_:sad#kitchen me@0.4,-3.3,180 | - | dev1: {0.94} You're holding up the *line.*
+. | cu topper 4 snap | topper@0.2,-2.0,180:_:angry me@0.4,-3.3,180 | - | topper: Hello? Some of us have *exams!*
+mess.night | ws in | dev@midL:_:sad me@midR:_:sad | sfx=clock | That night, when the lights were *off...* he took off the *mask.*
+. | two dev me in | dev@midL:_:sad me@midR:_:sad | - | me: You were *here.* The whole *time?*
+. | cu dev 4 in | dev@midL:_:sad me@midR | - | dev: I was leaving. I got to the gate. And I didn't know *where.*
+. | cu dev -4 | dev@midL:_:sad me@midR | - | dev: The cook needed hands. So I stayed. One *night.* Then... two *years.*
+. | cu me 0 | me@midR:_:worry dev@midL | - | me: And nobody *recognised* you? Not *one?*
+. | cu dev 0 in | dev@midL:_:side me@midR | - | dev: Five hundred friends a day, Aarav. They looked at the *rice.*
+. | cu me 4 | me@midR:_:sad dev@midL | - | me: And the *letters?* // dev: I walk to your door. I hear you *breathe.* Then I can *sleep.*
+. | ecu dev 0 in | dev@midL:_:sad me@midR | fx=drop ; sfx=heart | dev: {0.92} You can disappear... without going *anywhere.* // [0.5]
+. | cu me 0 in | me@midR:_:sad dev@midL | - | me: Come *home.*
+. | cu dev 4 | dev@midL:_:sad me@midR | - | dev: As *what?* // [0.5]
+. | ecu dev 0 in | dev@midL:_:sad me@midR | fx=boom ; sfx=heart | dev: {0.92} You want to tell Maa... her engineer serves *dal?*

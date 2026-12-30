@@ -1,0 +1,28 @@
+slug: who-are-you
+title: My roommate thinks I am a spy
+hook: MY ROOMMATE THINKS / I'M A SPY
+series: room-217
+episode: S1 E6
+next: TO BE CONTINUED / Episode 7. Tomorrow, 9 PM
+mood: lofi
+caption: ROOM 217, Season 1, Episode 6. She said "tomorrow". There was no tomorrow.
+ Did you ever say "tomorrow" to someone who needed you today?
+ New episode every night at 9. Follow for the photo.
+ campusloop.space
+ #room217 #webseries #collegelife #emotional #friendship #hostellife #campusloop
+---
+room.day | cu pal 0 snap | pal@midL:point:angry me@midR | fx=cover | My roommate thinks I'm a *spy.*
+. | two pal me 8 | pal@midL:_:angry me@midR:_:flat | - | pal: Mother's name? // me: *Maa.* // pal: That's *exactly* what a spy would say. // pal: Favourite *subject?* // me: Sleeping. // pal: ...Okay. *Student.*
+mess.tube | cu me 4 | me@0.4,-3.3,180:_:calm dev1@0.2,-5.5:offer:calm#kitchen pal@-0.7,-3.0,170:_:side | - | me: Thank you, *bhaiya.*
+. | cu dev1 0 | me@0.4,-3.3,180 dev1@0.2,-5.5:offer:smile#kitchen pal@-0.7,-3.0,170 | - | [0.8]
+. | two pal me | pal@b1:_:angry me@a1:_:flat | thali=x@a1 | pal: Why do *you* always get extra paneer? // me: Maybe I have a nice *face.* // pal: You *don't.*
+terrace.night | ws in | her@matL:floor:sad me@matR:floor:flat | - | That night, Meera called me to the *roof.*
+. | two her me in | her@matL:floor:sad me@matR:floor:flat | - | her: Can I tell you something... *ugly?*
+. | cu her 4 in | her@matL:floor:sad me@matR:floor | - | her: The night he left, Dev asked me for *help.*
+. | ecu her 0 in | her@matL:floor:sad me@matR:floor | sfx=heart | her: {0.94} I had an exam. So I said... *tomorrow.* // [0.6]
+. | cu her -4 | her@matL:floor:sad me@matR:floor | - | her: {0.92} There was no *tomorrow.*
+. | cu me 0 | me@matR:floor:sad her@matL:floor | - | me: It's not your *fault.*
+. | cu her 6 | her@matL:floor:side me@matR:floor | - | her: Then why do *you* look guilty?
+. | insert phone | me@matR:floorphone:shock her@matL:floor | phone=Maa/calling/#ME + DEV@me ; sfx=ding | My phone lit up. Maa. And behind her name... a *photo.*
+. | cu her 0 in | her@matL:floor:shock me@matR:floor | fx=drop | her: That's you. With... *Dev?*
+. | ecu me 0 in | me@matR:floor:worry her@matL:floor | sfx=heart | I had one second... to *lie.*

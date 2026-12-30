@@ -1,0 +1,28 @@
+slug: second-bed
+title: Nobody takes the second bed
+hook: NOBODY TAKES / THE SECOND BED
+series: room-217
+episode: S1 E1
+next: TO BE CONTINUED / Episode 2. Tomorrow, 9 PM
+mood: eerie
+caption: ROOM 217, Season 1, Episode 1. Nobody takes the second bed. He asked for it.
+ Would you sleep there? Yes or never?
+ New episode every night at 9. Follow so you don't miss the next letter.
+ campusloop.space
+ #room217 #webseries #hostellife #suspense #collegelife #storytime #campusloop
+---
+room.night | at:-0.4,2.0,2.7>2.3,0.75,-1.9:50 in | pal@bedL:_:worry | fx=cover ; sfx=heart | Nobody takes the second bed in room two *seventeen.*
+gate.night | two me guard in | guard@0.8,-2.2,-50:_:flat me@-0.7,-1.7,60:hug:flat | bag=red@me ; sign=HOSTEL GATE | guard: Room number? // me: Two *seventeen.* // [0.4]
+. | cu guard 0 in | . | bag=red@me | guard: {0.92} Which... *bed?*
+. | cu me 4 | . | bag=red@me | me: The *empty* one.
+. | ecu guard 0 snap | . | bag=red@me ; sfx=heart | guard: Eleven boys tried that bed. Do you know how many *stayed?* // guard: {0.9} *Zero.*
+room.lamp | two pal me 8 whip | pal@midL:cheer:grin me@midR:hug:flat | bag=red@me | pal: A roommate! Finally! Do you *snore?* // me: No. // pal: Good. *I* do. // pal: Rule one. Nobody touches my *Maggi.*
+. | cu me 6 in | pal@midL me@midR:_:side | - | Everyone thought I was *unlucky.*
+. | ecu me 0 in | me@midR:_:flat | sfx=heart | Nobody knew... I had *asked* for that bed.
+room.night | hi me | me@lieR:lie:calm pal@lieL:lie:asleep | sfx=rustle+1.6 | First night. Golu *snored.* And under my pillow... something *crackled.*
+. | insert letter | me@bedR:hold:o pal@lieL:lie:asleep | letter=You're/*late.*@me | A letter. Two *words.* // [0.5]
+. | cu me -6 | me@bedR:hold:worry pal@lieL:lie:asleep | letter=You're/*late.*@me | me: Golu! Did *you* write this?
+. | hi pal | me@bedR:hold:worry pal@lieL:lie:sleepy | - | pal: Write? Bro, I don't even write *exams.*
+. | cu me 0 in | me@bedR:hold:side | letter=You're/*late.*@me ; sfx=rustle | Then I turned it *over.*
+. | insert letter | me@bedR:hold:shock | letter=Welcome,/*Aarav.*@me ; fx=drop | "Welcome... *Aarav.*"
+. | ecu me 0 in | me@bedR:_:shock | sfx=heart | I hadn't told *anyone* my name.
