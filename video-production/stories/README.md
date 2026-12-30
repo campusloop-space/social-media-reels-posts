@@ -94,12 +94,36 @@ More header keys, all optional:
     music: 0.4                                    music level under the voices
     overlay: rec                                  camera frame with a running clock
 
+Hindi words that the English voices get wrong have their own pronunciation in `engine/say.py`.
+
 Look at the voices first: `MAKE=sound` makes only `build/mix.wav`. Close-ups need the eyes and the mouth free, so hold
 phones low and never put a hand or a microphone in front of a face. `python engine/test_talk.py` checks the syntax of all
 stories.
 
 Props and furniture with rounded shapes are modelled in [Sculta](https://github.com/wrong-nebula/sculta): sources in
 `engine/models/*.sculta`, exported files in `engine/web/models/*.glb`.
+
+## Recorded music
+
+Without a `track` the engine composes the music from the mood. With one it lays a recorded track under the story and starts it
+so that its strongest rise falls on the first `fx=drop` shot:
+
+    track: sneaky-snitch                       one track for the whole reel
+    track: sneaky-snitch at-rest@8             another one takes over at shot 8
+
+`music/library.json` lists the tracks with their authors and licences. The files come from the `music-01` release. A track
+marked `private` may be used in a reel but not passed on, so it is not in this repo: put it in `music/private/` yourself.
+`plan/schedule.py` adds the credit that a CC BY track needs to the caption. `python engine/test_track.py` runs the tests.
+
+A finished reel gets new music without a new render:
+
+    engine/remix.sh cl-05-alarm-boss finished.mp4 out.mp4
+    gh workflow run render-stories.yml -f reels='cl-05-*' -f make=remix -f release=stories-02
+
+## Series
+
+`series: room-217` loads the shared header `series/room-217.txt`. `episode:` fills the badge, `next:` the closing card.
+[ROOM 217](series/ROOM-217.md) has the plot, the people and what each episode ends on.
 
 ## What makes one work
 
