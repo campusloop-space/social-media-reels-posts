@@ -36,8 +36,8 @@ The turn is the line after the longest pause of the story (`gap` in `script.json
 ## The parts for script.json
 
 Found by `python -B cuts.py` and cut once with `engine/songcut.py`. "off" is how many seconds the music turns after (+) or before
-(-) the line, "rings" is what stays after the last note. The stories marked with ~ have no recorded voices yet, so their
-times are estimated from the letters (15.2 a second). Run `cuts.py` again for them when `at` and `duration` are in the script.
+(-) the line, "rings" is what stays after the last note. Run
+`cuts.py` again for a story whose clock changes.
 
 | reel | "song" | off | rings |
 |---|---|---|---|
