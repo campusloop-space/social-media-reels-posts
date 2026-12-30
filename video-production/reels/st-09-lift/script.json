@@ -33,115 +33,383 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, the lift takes you to the floor you *deserve.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.254,
+   "max": 3.274
   },
   {
    "id": "n2",
    "who": "n",
    "text": "The topper got the roof. With a *breeze.*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 3.704,
+   "secs": 2.489,
+   "max": 2.509
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The boy who copied her assignment, name included, got the *basement.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 6.443,
+   "secs": 4.272,
+   "max": 4.292
   },
   {
    "id": "n4",
    "who": "n",
    "text": "And whoever ate the birthday cake before the birthday, got minus *two.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 11.015,
+   "secs": 3.966,
+   "max": 3.986
   },
   {
    "id": "n5",
    "who": "n",
    "text": "This building has no minus *two.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 15.331,
+   "secs": 2.379,
+   "max": 2.399
   },
   {
    "id": "n6",
    "who": "n",
    "text": "So for two years, Meera took the *stairs.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 18.21,
+   "secs": 2.346,
+   "max": 2.366
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Once, in a fight, she told her best friend: I only needed your *notes.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 20.906,
+   "secs": 4.697,
+   "max": 4.717
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Then came the last day. Three bags, one bad knee, and no *choice.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 26.102,
+   "secs": 3.932,
+   "max": 3.952
   },
   {
    "id": "n9",
    "who": "n",
    "text": "She pressed six. The lift went *down.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 30.384,
+   "secs": 2.515,
+   "max": 2.535
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Basement. Minus one. Minus *two.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 33.299,
+   "secs": 2.643,
+   "max": 2.663
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The door opened. And there, on a suitcase, sat *Nisha.*",
    "gap": 1.1,
-   "say": "The door opened. And there, on a suitcase, sat Neesha."
+   "say": "The door opened. And there, on a suitcase, sat Neesha.",
+   "at": 36.442,
+   "secs": 3.892,
+   "max": 3.912
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "I’ve been taking the *stairs.*",
    "gap": 0.45,
-   "say": "I've been taking the stairs."
+   "say": "I've been taking the stairs.",
+   "at": 41.434,
+   "secs": 1.673,
+   "max": 1.693
   },
   {
    "id": "i1",
    "who": "nisha",
    "text": "Me too. The *other* ones.",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 43.557,
+   "secs": 1.777,
+   "max": 1.797
   },
   {
    "id": "n12",
    "who": "n",
    "text": "They pressed every button. The lift did not *move.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 46.334,
+   "secs": 3.47,
+   "max": 3.49
   },
   {
    "id": "m2",
    "who": "meera",
    "text": "I’m *sorry,* Nisha.",
    "gap": 0.3,
-   "say": "I'm sorry, Neesha."
+   "say": "I'm sorry, Neesha.",
+   "at": 50.303,
+   "secs": 1.168,
+   "max": 1.188
   },
   {
    "id": "i2",
    "who": "nisha",
    "text": "I was going to say it *first.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 51.771,
+   "secs": 1.754,
+   "max": 1.774
   },
   {
    "id": "n13",
    "who": "n",
    "text": "The doors closed. And the lift began to *climb.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 54.125,
+   "secs": 2.927,
+   "max": 2.947
   },
   {
    "id": "n14",
    "who": "n",
    "text": "On the roof, the topper looked *up.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 57.852,
+   "secs": 2.387,
+   "max": 2.407
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.024
+  },
+  {
+   "text": "the lift takes you to",
+   "at": 1.024,
+   "until": 2.141
+  },
+  {
+   "text": "the floor you *deserve.*",
+   "at": 2.141,
+   "until": 3.624
+  },
+  {
+   "text": "The topper got the roof.",
+   "at": 3.704,
+   "until": 5.175
+  },
+  {
+   "text": "With a *breeze.*",
+   "at": 5.175,
+   "until": 6.413
+  },
+  {
+   "text": "The boy who",
+   "at": 6.443,
+   "until": 7.194
+  },
+  {
+   "text": "copied her assignment,",
+   "at": 7.194,
+   "until": 8.579
+  },
+  {
+   "text": "name included,",
+   "at": 8.579,
+   "until": 9.503
+  },
+  {
+   "text": "got the *basement.*",
+   "at": 9.503,
+   "until": 10.935
+  },
+  {
+   "text": "And whoever ate the birthday",
+   "at": 11.015,
+   "until": 12.601
+  },
+  {
+   "text": "cake before the birthday,",
+   "at": 12.601,
+   "until": 14.029
+  },
+  {
+   "text": "got minus *two.*",
+   "at": 14.029,
+   "until": 15.201
+  },
+  {
+   "text": "This building has",
+   "at": 15.331,
+   "until": 16.586
+  },
+  {
+   "text": "no minus *two.*",
+   "at": 16.586,
+   "until": 17.93
+  },
+  {
+   "text": "So for two years,",
+   "at": 18.21,
+   "until": 19.2
+  },
+  {
+   "text": "Meera took the *stairs.*",
+   "at": 19.2,
+   "until": 20.776
+  },
+  {
+   "text": "Once, in a fight,",
+   "at": 20.906,
+   "until": 22.096
+  },
+  {
+   "text": "she told her best friend:",
+   "at": 22.096,
+   "until": 23.786
+  },
+  {
+   "text": "I only needed your *notes.*",
+   "at": 23.786,
+   "until": 25.822
+  },
+  {
+   "text": "Then came the last day.",
+   "at": 26.102,
+   "until": 27.487
+  },
+  {
+   "text": "Three bags,",
+   "at": 27.487,
+   "until": 28.207
+  },
+  {
+   "text": "one bad knee,",
+   "at": 28.207,
+   "until": 29.038
+  },
+  {
+   "text": "and no *choice.*",
+   "at": 29.038,
+   "until": 30.254
+  },
+  {
+   "text": "She pressed six.",
+   "at": 30.384,
+   "until": 31.489
+  },
+  {
+   "text": "The lift went *down.*",
+   "at": 31.489,
+   "until": 33.119
+  },
+  {
+   "text": "Basement. Minus one.",
+   "at": 33.299,
+   "until": 34.914
+  },
+  {
+   "text": "Minus *two.*",
+   "at": 34.914,
+   "until": 36.162
+  },
+  {
+   "text": "The door opened.",
+   "at": 36.442,
+   "until": 37.61
+  },
+  {
+   "text": "And there,",
+   "at": 37.61,
+   "until": 38.388
+  },
+  {
+   "text": "on a suitcase,",
+   "at": 38.388,
+   "until": 39.426
+  },
+  {
+   "text": "sat *Nisha.*",
+   "at": 39.426,
+   "until": 40.554
+  },
+  {
+   "text": "I’ve been taking the *stairs.*",
+   "at": 41.434,
+   "until": 43.327
+  },
+  {
+   "text": "Me too.",
+   "at": 43.557,
+   "until": 44.128
+  },
+  {
+   "text": "The *other* ones.",
+   "at": 44.128,
+   "until": 45.554
+  },
+  {
+   "text": "They pressed every button.",
+   "at": 46.334,
+   "until": 48.133
+  },
+  {
+   "text": "The lift did not *move.*",
+   "at": 48.133,
+   "until": 50.023
+  },
+  {
+   "text": "I’m *sorry,* Nisha.",
+   "at": 50.303,
+   "until": 51.691
+  },
+  {
+   "text": "I was going to say it *first.*",
+   "at": 51.771,
+   "until": 53.745
+  },
+  {
+   "text": "The doors closed.",
+   "at": 54.125,
+   "until": 55.216
+  },
+  {
+   "text": "And the lift began to *climb.*",
+   "at": 55.216,
+   "until": 57.272
+  },
+  {
+   "text": "On the roof,",
+   "at": 57.852,
+   "until": 58.709
+  },
+  {
+   "text": "the topper looked *up.*",
+   "at": 58.709,
+   "until": 60.439
+  }
+ ],
+ "duration": 63.63333333333333
 }

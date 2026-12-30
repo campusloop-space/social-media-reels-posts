@@ -33,111 +33,361 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, the guard writes down every *lie* you tell him.",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.93,
+   "max": 3.95
   },
   {
    "id": "n2",
    "who": "n",
    "text": "“Library, uncle.” At midnight. With a *cricket bat.*",
    "gap": 0.3,
-   "say": "Library, uncle. At midnight. With a cricket bat."
+   "say": "Library, uncle. At midnight. With a cricket bat.",
+   "at": 4.38,
+   "secs": 3.4,
+   "max": 3.42
   },
   {
    "id": "n3",
    "who": "n",
    "text": "“My grandmother is sick.” Fourteen times. She was standing *next to him.*",
    "gap": 0.35,
-   "say": "My grandmother is sick. Fourteen times. She was standing next to him."
+   "say": "My grandmother is sick. Fourteen times. She was standing next to him.",
+   "at": 8.079,
+   "secs": 4.447,
+   "max": 4.467
   },
   {
    "id": "n4",
    "who": "n",
    "text": "“Two minutes, uncle.” That was in *August.*",
    "gap": 0.4,
-   "say": "Two minutes, uncle. That was in August."
+   "say": "Two minutes, uncle. That was in August.",
+   "at": 12.876,
+   "secs": 2.02,
+   "max": 2.04
   },
   {
    "id": "n5",
    "who": "n",
    "text": "He never stopped anyone. He wrote it down, and opened the *gate.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 15.296,
+   "secs": 3.831,
+   "max": 3.851
   },
   {
    "id": "n6",
    "who": "n",
    "text": "On her last day, Tara came to say *goodbye.*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 19.526,
+   "secs": 2.899,
+   "max": 2.919
   },
   {
    "id": "t1",
    "who": "tara",
    "text": "Uncle, I never lied to *you.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 22.675,
+   "secs": 2.037,
+   "max": 2.057
   },
   {
    "id": "n7",
    "who": "n",
    "text": "He picked up the *pen.*",
-   "gap": 0.55
+   "gap": 0.55,
+   "at": 25.012,
+   "secs": 1.678,
+   "max": 1.698
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Then he showed her the first page. Twenty years old. Just one *lie.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 27.24,
+   "secs": 3.841,
+   "max": 3.861
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Name, Raghu. Age, eighteen. “I *study* here.”",
    "gap": 0.5,
-   "say": "Name, Raghoo. Age, eighteen. I study here."
+   "say": "Name, Raghoo. Age, eighteen. I study here.",
+   "at": 31.43,
+   "secs": 3.896,
+   "max": 3.916
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Tara looked at the guard’s badge. It said *Raghu.*",
    "gap": 1.1,
-   "say": "Tara looked at the guard's badge. It said Raghoo."
+   "say": "Tara looked at the guard's badge. It said Raghoo.",
+   "at": 35.826,
+   "secs": 2.771,
+   "max": 2.791
   },
   {
    "id": "g1",
    "who": "guard",
    "text": "I had the marks. I did not have the *fees.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 39.697,
+   "secs": 2.808,
+   "max": 2.828
   },
   {
    "id": "g2",
    "who": "guard",
    "text": "So I stayed as close as I *could.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 42.904,
+   "secs": 2.021,
+   "max": 2.041
   },
   {
    "id": "n11",
    "who": "n",
    "text": "That day, Tara filled one last form. *His.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 45.926,
+   "secs": 3.532,
+   "max": 3.552
   },
   {
    "id": "n12",
    "who": "n",
    "text": "In July, a man of thirty-eight came to the gate with a new *bag.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 50.158,
+   "secs": 4.019,
+   "max": 4.039
   },
   {
    "id": "g3",
    "who": "guard",
    "text": "I *study* here.",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 54.527,
+   "secs": 1.064,
+   "max": 1.084
   },
   {
    "id": "n13",
    "who": "n",
    "text": "This time, nobody wrote it *down.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 56.391,
+   "secs": 2.3,
+   "max": 2.32
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.19
+  },
+  {
+   "text": "the guard writes down every",
+   "at": 1.19,
+   "until": 2.866
+  },
+  {
+   "text": "*lie* you tell him.",
+   "at": 2.866,
+   "until": 4.3
+  },
+  {
+   "text": "“Library, uncle.”",
+   "at": 4.38,
+   "until": 5.533
+  },
+  {
+   "text": "At midnight.",
+   "at": 5.533,
+   "until": 6.383
+  },
+  {
+   "text": "With a *cricket bat.*",
+   "at": 6.383,
+   "until": 7.999
+  },
+  {
+   "text": "“My grandmother is sick.”",
+   "at": 8.079,
+   "until": 9.639
+  },
+  {
+   "text": "Fourteen times.",
+   "at": 9.639,
+   "until": 10.62
+  },
+  {
+   "text": "She was standing *next to him.*",
+   "at": 10.62,
+   "until": 12.746
+  },
+  {
+   "text": "“Two minutes, uncle.”",
+   "at": 12.876,
+   "until": 13.886
+  },
+  {
+   "text": "That was in *August.*",
+   "at": 13.886,
+   "until": 15.116
+  },
+  {
+   "text": "He never stopped anyone.",
+   "at": 15.296,
+   "until": 16.739
+  },
+  {
+   "text": "He wrote it down,",
+   "at": 16.739,
+   "until": 17.794
+  },
+  {
+   "text": "and opened the *gate.*",
+   "at": 17.794,
+   "until": 19.346
+  },
+  {
+   "text": "On her last day,",
+   "at": 19.526,
+   "until": 20.636
+  },
+  {
+   "text": "Tara came to say *goodbye.*",
+   "at": 20.636,
+   "until": 22.645
+  },
+  {
+   "text": "Uncle, I never lied to *you.*",
+   "at": 22.675,
+   "until": 24.932
+  },
+  {
+   "text": "He picked up the *pen.*",
+   "at": 25.012,
+   "until": 26.91
+  },
+  {
+   "text": "Then he showed her",
+   "at": 27.24,
+   "until": 28.292
+  },
+  {
+   "text": "the first page.",
+   "at": 28.292,
+   "until": 29.186
+  },
+  {
+   "text": "Twenty years old.",
+   "at": 29.186,
+   "until": 30.186
+  },
+  {
+   "text": "Just one *lie.*",
+   "at": 30.186,
+   "until": 31.3
+  },
+  {
+   "text": "Name, Raghu. Age, eighteen.",
+   "at": 31.43,
+   "until": 33.784
+  },
+  {
+   "text": "“I *study* here.”",
+   "at": 33.784,
+   "until": 35.546
+  },
+  {
+   "text": "Tara looked at",
+   "at": 35.826,
+   "until": 36.647
+  },
+  {
+   "text": "the guard’s badge.",
+   "at": 36.647,
+   "until": 37.673
+  },
+  {
+   "text": "It said *Raghu.*",
+   "at": 37.673,
+   "until": 38.817
+  },
+  {
+   "text": "I had the marks.",
+   "at": 39.697,
+   "until": 40.796
+  },
+  {
+   "text": "I did not have the *fees.*",
+   "at": 40.796,
+   "until": 42.724
+  },
+  {
+   "text": "So I stayed as",
+   "at": 42.904,
+   "until": 43.779
+  },
+  {
+   "text": "close as I *could.*",
+   "at": 43.779,
+   "until": 45.146
+  },
+  {
+   "text": "That day,",
+   "at": 45.926,
+   "until": 46.77
+  },
+  {
+   "text": "Tara filled one last form. *His.*",
+   "at": 46.77,
+   "until": 49.678
+  },
+  {
+   "text": "In July,",
+   "at": 50.158,
+   "until": 50.74
+  },
+  {
+   "text": "a man of thirty-eight came to",
+   "at": 50.74,
+   "until": 52.546
+  },
+  {
+   "text": "the gate with a new *bag.*",
+   "at": 52.546,
+   "until": 54.397
+  },
+  {
+   "text": "I *study* here.",
+   "at": 54.527,
+   "until": 55.811
+  },
+  {
+   "text": "This time,",
+   "at": 56.391,
+   "until": 57.137
+  },
+  {
+   "text": "nobody wrote it *down.*",
+   "at": 57.137,
+   "until": 58.891
+  }
+ ],
+ "duration": 62.1
 }

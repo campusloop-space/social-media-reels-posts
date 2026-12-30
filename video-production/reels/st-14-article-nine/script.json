@@ -33,110 +33,365 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, every hostel room writes its own *constitution.*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 0.15,
+   "secs": 4.159,
+   "max": 4.179
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Break it, and the room throws you *out.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 4.559,
+   "secs": 2.139,
+   "max": 2.159
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Article one. The fan stays on *three.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 7.048,
+   "secs": 2.94,
+   "max": 2.96
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Article four. Dev’s towel is only *Dev’s.*",
    "gap": 0.35,
-   "say": "Article four. Dave's towel is only Dave's."
+   "say": "Article four. Dave's towel is only Dave's.",
+   "at": 10.288,
+   "secs": 2.739,
+   "max": 2.759
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Room nineteen has a hundred and six amendments. All about the *fan.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 13.377,
+   "secs": 4.007,
+   "max": 4.027
   },
   {
    "id": "n6",
    "who": "n",
    "text": "And article nine. Nobody goes out *alone* at night.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 17.784,
+   "secs": 3.118,
+   "max": 3.138
   },
   {
    "id": "n7",
    "who": "n",
    "text": "That one was for Aarav. There was a *lizard* in the corridor.",
-   "gap": 0.55
+   "gap": 0.55,
+   "at": 21.252,
+   "secs": 2.825,
+   "max": 2.845
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Then came the last year. 26 January. Five in the *morning.*",
    "gap": 0.35,
-   "say": "Then came the last year. Twenty-sixth January. Five in the morning."
+   "say": "Then came the last year. Twenty-sixth January. Five in the morning.",
+   "at": 24.627,
+   "secs": 4.525,
+   "max": 4.545
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Dev had a job, far away. He packed in the dark, and told *nobody.*",
    "gap": 0.4,
-   "say": "Dave had a job, far away. He packed in the dark, and told nobody."
+   "say": "Dave had a job, far away. He packed in the dark, and told nobody.",
+   "at": 29.502,
+   "secs": 4.403,
+   "max": 4.423
   },
   {
    "id": "n10",
    "who": "n",
    "text": "He turned the handle. The door did not *open.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 34.305,
+   "secs": 2.738,
+   "max": 2.758
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "Article *nine,* bhai.",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 38.143,
+   "secs": 1.306,
+   "max": 1.326
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Aarav was standing behind him. One slipper. One *torch.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 39.848,
+   "secs": 4.093,
+   "max": 4.113
   },
   {
    "id": "d1",
    "who": "dev",
    "text": "That was only for the *lizard.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 44.341,
+   "secs": 1.476,
+   "max": 1.496
   },
   {
    "id": "a2",
    "who": "aarav",
    "text": "Read it *again.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 46.217,
+   "secs": 0.876,
+   "max": 0.896
   },
   {
    "id": "n12",
    "who": "n",
    "text": "“Nobody goes out *alone.*” And the door opened.",
    "gap": 0.6,
-   "say": "Nobody goes out alone. And the door opened."
+   "say": "Nobody goes out alone. And the door opened.",
+   "at": 48.092,
+   "secs": 3.226,
+   "max": 3.246
   },
   {
    "id": "n13",
    "who": "n",
    "text": "The whole room walked him to the bus. Even the *lizard.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 51.918,
+   "secs": 3.286,
+   "max": 3.306
   },
   {
    "id": "n14",
    "who": "n",
    "text": "A hundred and six amendments. Never *that* one.",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 56.004,
+   "secs": 2.579,
+   "max": 2.599
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.235
+  },
+  {
+   "text": "every hostel room writes",
+   "at": 1.235,
+   "until": 2.802
+  },
+  {
+   "text": "its own *constitution.*",
+   "at": 2.802,
+   "until": 4.529
+  },
+  {
+   "text": "Break it,",
+   "at": 4.559,
+   "until": 5.107
+  },
+  {
+   "text": "and the room throws you *out.*",
+   "at": 5.107,
+   "until": 6.918
+  },
+  {
+   "text": "Article one.",
+   "at": 7.048,
+   "until": 8.052
+  },
+  {
+   "text": "The fan stays on *three.*",
+   "at": 8.052,
+   "until": 10.208
+  },
+  {
+   "text": "Article four.",
+   "at": 10.288,
+   "until": 11.201
+  },
+  {
+   "text": "Dev’s towel is only *Dev’s.*",
+   "at": 11.201,
+   "until": 13.247
+  },
+  {
+   "text": "Room nineteen has a",
+   "at": 13.377,
+   "until": 14.546
+  },
+  {
+   "text": "hundred and six amendments.",
+   "at": 14.546,
+   "until": 16.16
+  },
+  {
+   "text": "All about the *fan.*",
+   "at": 16.16,
+   "until": 17.604
+  },
+  {
+   "text": "And article nine.",
+   "at": 17.784,
+   "until": 18.861
+  },
+  {
+   "text": "Nobody goes out",
+   "at": 18.861,
+   "until": 19.825
+  },
+  {
+   "text": "*alone* at night.",
+   "at": 19.825,
+   "until": 21.122
+  },
+  {
+   "text": "That one was for Aarav.",
+   "at": 21.252,
+   "until": 22.339
+  },
+  {
+   "text": "There was a *lizard*",
+   "at": 22.339,
+   "until": 23.295
+  },
+  {
+   "text": "in the corridor.",
+   "at": 23.295,
+   "until": 24.297
+  },
+  {
+   "text": "Then came the last year.",
+   "at": 24.627,
+   "until": 26.495
+  },
+  {
+   "text": "26 January.",
+   "at": 26.495,
+   "until": 27.428
+  },
+  {
+   "text": "Five in the *morning.*",
+   "at": 27.428,
+   "until": 29.372
+  },
+  {
+   "text": "Dev had a job,",
+   "at": 29.502,
+   "until": 30.494
+  },
+  {
+   "text": "far away.",
+   "at": 30.494,
+   "until": 31.176
+  },
+  {
+   "text": "He packed in the dark,",
+   "at": 31.176,
+   "until": 32.665
+  },
+  {
+   "text": "and told *nobody.*",
+   "at": 32.665,
+   "until": 34.125
+  },
+  {
+   "text": "He turned the handle.",
+   "at": 34.305,
+   "until": 35.59
+  },
+  {
+   "text": "The door did not *open.*",
+   "at": 35.59,
+   "until": 37.263
+  },
+  {
+   "text": "Article *nine,* bhai.",
+   "at": 38.143,
+   "until": 39.668
+  },
+  {
+   "text": "Aarav was standing behind him.",
+   "at": 39.848,
+   "until": 42.031
+  },
+  {
+   "text": "One slipper.",
+   "at": 42.031,
+   "until": 42.986
+  },
+  {
+   "text": "One *torch.*",
+   "at": 42.986,
+   "until": 44.161
+  },
+  {
+   "text": "That was only for the *lizard.*",
+   "at": 44.341,
+   "until": 46.037
+  },
+  {
+   "text": "Read it *again.*",
+   "at": 46.217,
+   "until": 47.312
+  },
+  {
+   "text": "“Nobody goes out *alone.*",
+   "at": 48.092,
+   "until": 49.8
+  },
+  {
+   "text": "” And the door opened.",
+   "at": 49.8,
+   "until": 51.538
+  },
+  {
+   "text": "The whole room walked",
+   "at": 51.918,
+   "until": 53.178
+  },
+  {
+   "text": "him to the bus.",
+   "at": 53.178,
+   "until": 54.109
+  },
+  {
+   "text": "Even the *lizard.*",
+   "at": 54.109,
+   "until": 55.424
+  },
+  {
+   "text": "A hundred and six amendments.",
+   "at": 56.004,
+   "until": 57.603
+  },
+  {
+   "text": "Never *that* one.",
+   "at": 57.603,
+   "until": 58.783
+  }
+ ],
+ "duration": 61.96666666666667
 }

@@ -34,111 +34,353 @@
    "who": "n",
    "text": "In this college, the mess dal tastes of whoever is *thinking* of you.",
    "gap": 0.3,
-   "say": "In this college, the mess dahl tastes of whoever is thinking of you."
+   "say": "In this college, the mess dahl tastes of whoever is thinking of you.",
+   "at": 0.15,
+   "secs": 4.077,
+   "max": 4.097
   },
   {
    "id": "n2",
    "who": "n",
    "text": "If it tastes of ghee, it’s your *mother.*",
    "gap": 0.25,
-   "say": "If it tastes of ghee, it's your mother."
+   "say": "If it tastes of ghee, it's your mother.",
+   "at": 4.527,
+   "secs": 2.681,
+   "max": 2.701
   },
   {
    "id": "n3",
    "who": "n",
    "text": "If it tastes of chalk, it’s the maths sir. Please *attend.*",
    "gap": 0.3,
-   "say": "If it tastes of chalk, it's the maths sir. Please attend."
+   "say": "If it tastes of chalk, it's the maths sir. Please attend.",
+   "at": 7.458,
+   "secs": 3.656,
+   "max": 3.676
   },
   {
    "id": "n4",
    "who": "n",
    "text": "If it tastes of water, it’s nobody. Or it’s *Tuesday.*",
    "gap": 0.45,
-   "say": "If it tastes of water, it's nobody. Or it's Tuesday."
+   "say": "If it tastes of water, it's nobody. Or it's Tuesday.",
+   "at": 11.415,
+   "secs": 3.466,
+   "max": 3.486
   },
   {
    "id": "n5",
    "who": "n",
    "text": "And every day, at one o’clock, Dev’s dal tasted of *peppermint.*",
    "gap": 0.35,
-   "say": "And every day, at one o'clock, Dave's dahl tasted of peppermint."
+   "say": "And every day, at one o'clock, Dave's dahl tasted of peppermint.",
+   "at": 15.33,
+   "secs": 4.896,
+   "max": 4.916
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Naturally, he decided it was a *girl.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 20.577,
+   "secs": 1.771,
+   "max": 1.791
   },
   {
    "id": "n7",
    "who": "n",
    "text": "He sniffed the whole library. He is now *banned.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 22.647,
+   "secs": 3.058,
+   "max": 3.078
   },
   {
    "id": "n8",
    "who": "n",
    "text": "He gave a rose to a girl eating mints. She was hiding *onions.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 26.006,
+   "secs": 4.404,
+   "max": 4.424
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Then he went home, to *Dadu.*",
    "gap": 0.35,
-   "say": "Then he went home, to Dah-doo."
+   "say": "Then he went home, to Dah-doo.",
+   "at": 30.91,
+   "secs": 1.709,
+   "max": 1.729
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Dadu had forgotten every name. And he left every *meal.*",
    "gap": 0.4,
-   "say": "Dah-doo had forgotten every name. And he left every meal."
+   "say": "Dah-doo had forgotten every name. And he left every meal.",
+   "at": 32.969,
+   "secs": 4.134,
+   "max": 4.154
   },
   {
    "id": "n11",
    "who": "n",
    "text": "But at one o’clock, he put a peppermint in his *pocket.*",
    "gap": 0.4,
-   "say": "But at one o'clock, he put a peppermint in his pocket."
+   "say": "But at one o'clock, he put a peppermint in his pocket.",
+   "at": 37.503,
+   "secs": 2.556,
+   "max": 2.576
   },
   {
    "id": "d1",
    "who": "dev",
    "text": "Dadu, who is that *for?*",
    "gap": 1.1,
-   "say": "Dah-doo, who is that for?"
+   "say": "Dah-doo, who is that for?",
+   "at": 40.459,
+   "secs": 1.922,
+   "max": 1.942
   },
   {
    "id": "o1",
    "who": "dadu",
    "text": "I don’t remember. But he must be *hungry.*",
    "gap": 1.0,
-   "say": "I don't remember. But he must be hungry."
+   "say": "I don't remember. But he must be hungry.",
+   "at": 43.481,
+   "secs": 2.269,
+   "max": 2.289
   },
   {
    "id": "n12",
    "who": "n",
    "text": "He had forgotten the name. Not the *boy.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 46.75,
+   "secs": 2.697,
+   "max": 2.717
   },
   {
    "id": "n13",
    "who": "n",
    "text": "Back in the mess, at one o’clock, Dev thought of him very *hard.*",
    "gap": 0.7,
-   "say": "Back in the mess, at one o'clock, Dave thought of him very hard."
+   "say": "Back in the mess, at one o'clock, Dave thought of him very hard.",
+   "at": 50.247,
+   "secs": 3.78,
+   "max": 3.8
   },
   {
    "id": "n14",
    "who": "n",
    "text": "And at home, Dadu finished his *dal.*",
    "gap": 0.2,
-   "say": "And at home, Dah-doo finished his dahl."
+   "say": "And at home, Dah-doo finished his dahl.",
+   "at": 54.727,
+   "secs": 2.714,
+   "max": 2.734
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.155
+  },
+  {
+   "text": "the mess dal tastes of",
+   "at": 1.155,
+   "until": 2.496
+  },
+  {
+   "text": "whoever is *thinking* of you.",
+   "at": 2.496,
+   "until": 4.447
+  },
+  {
+   "text": "If it tastes of ghee,",
+   "at": 4.527,
+   "until": 5.929
+  },
+  {
+   "text": "it’s your *mother.*",
+   "at": 5.929,
+   "until": 7.428
+  },
+  {
+   "text": "If it tastes of chalk,",
+   "at": 7.458,
+   "until": 8.851
+  },
+  {
+   "text": "it’s the maths sir.",
+   "at": 8.851,
+   "until": 10.07
+  },
+  {
+   "text": "Please *attend.*",
+   "at": 10.07,
+   "until": 11.335
+  },
+  {
+   "text": "If it tastes of water,",
+   "at": 11.415,
+   "until": 12.849
+  },
+  {
+   "text": "it’s nobody.",
+   "at": 12.849,
+   "until": 13.685
+  },
+  {
+   "text": "Or it’s *Tuesday.*",
+   "at": 13.685,
+   "until": 15.1
+  },
+  {
+   "text": "And every day,",
+   "at": 15.33,
+   "until": 16.466
+  },
+  {
+   "text": "at one o’clock,",
+   "at": 16.466,
+   "until": 17.672
+  },
+  {
+   "text": "Dev’s dal tasted",
+   "at": 17.672,
+   "until": 18.949
+  },
+  {
+   "text": "of *peppermint.*",
+   "at": 18.949,
+   "until": 20.447
+  },
+  {
+   "text": "Naturally, he decided it was a *girl.*",
+   "at": 20.577,
+   "until": 22.567
+  },
+  {
+   "text": "He sniffed the whole library.",
+   "at": 22.647,
+   "until": 24.471
+  },
+  {
+   "text": "He is now *banned.*",
+   "at": 24.471,
+   "until": 25.926
+  },
+  {
+   "text": "He gave a rose to",
+   "at": 26.006,
+   "until": 27.255
+  },
+  {
+   "text": "a girl eating mints.",
+   "at": 27.255,
+   "until": 28.701
+  },
+  {
+   "text": "She was hiding *onions.*",
+   "at": 28.701,
+   "until": 30.63
+  },
+  {
+   "text": "Then he went home,",
+   "at": 30.91,
+   "until": 31.978
+  },
+  {
+   "text": "to *Dadu.*",
+   "at": 31.978,
+   "until": 32.839
+  },
+  {
+   "text": "Dadu had forgotten every name.",
+   "at": 32.969,
+   "until": 35.211
+  },
+  {
+   "text": "And he left every *meal.*",
+   "at": 35.211,
+   "until": 37.323
+  },
+  {
+   "text": "But at one o’clock,",
+   "at": 37.503,
+   "until": 38.398
+  },
+  {
+   "text": "he put a peppermint",
+   "at": 38.398,
+   "until": 39.292
+  },
+  {
+   "text": "in his *pocket.*",
+   "at": 39.292,
+   "until": 40.279
+  },
+  {
+   "text": "Dadu, who is that *for?*",
+   "at": 40.459,
+   "until": 42.601
+  },
+  {
+   "text": "I don’t remember.",
+   "at": 43.481,
+   "until": 44.439
+  },
+  {
+   "text": "But he must be *hungry.*",
+   "at": 44.439,
+   "until": 45.97
+  },
+  {
+   "text": "He had forgotten the name.",
+   "at": 46.75,
+   "until": 48.466
+  },
+  {
+   "text": "Not the *boy.*",
+   "at": 48.466,
+   "until": 49.667
+  },
+  {
+   "text": "Back in the mess,",
+   "at": 50.247,
+   "until": 51.288
+  },
+  {
+   "text": "at one o’clock,",
+   "at": 51.288,
+   "until": 52.219
+  },
+  {
+   "text": "Dev thought of him very *hard.*",
+   "at": 52.219,
+   "until": 54.247
+  },
+  {
+   "text": "And at home,",
+   "at": 54.727,
+   "until": 55.677
+  },
+  {
+   "text": "Dadu finished his *dal.*",
+   "at": 55.677,
+   "until": 57.641
+  }
+ ],
+ "duration": 60.833333333333336
 }
