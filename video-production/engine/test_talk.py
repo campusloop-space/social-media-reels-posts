@@ -11,6 +11,7 @@ import numpy as np
 import soundfile as sf
 
 import mouth
+import say
 import talk
 import timeline
 
@@ -152,6 +153,16 @@ class Mouth(unittest.TestCase):
 
     def test_empty_sound(self):
         self.assertEqual(set(mouth_of(np.zeros(RATE // 4))), {"M"})
+
+
+class Pronunciation(unittest.TestCase):
+    READING = {"Thanks, bhaiya!": "θˈæŋks, bˈeɪjə!", "bhaiya": "bˈeɪjə", "Beta version": "bˈeɪɾə vˈɜːʒən", "beta": "bˈeɪɾə", "Sandals": "sˈændəlz"}
+
+    def test_hindi_words_get_their_own_sounds(self):
+        self.assertEqual(say.sounds_of("Thanks, bhaiya!", self.READING.get), "θˈæŋks, bˈaɪjɑː!")
+
+    def test_a_word_inside_another_word_is_left_alone(self):
+        self.assertEqual(say.sounds_of("Sandals", self.READING.get), "sˈændəlz")
 
 
 if __name__ == "__main__":
