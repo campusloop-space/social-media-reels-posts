@@ -34,5 +34,20 @@ case $candidate in
     get onnx-community/chatterbox-ONNX main english tokenizer.json onnx/{speech_encoder,embed_tokens,language_model_q4,conditional_decoder}.{onnx,onnx_data}
     python "$here/../speak.py" "$here/english.json" "$room/spoken" english
     mkdir -p "$out/english-narrator" && cp "$room"/spoken/takes/*.wav "$out/english-narrator/" ;;
+  human)
+    venv numpy
+    get datasets/google/fleurs 70bb2e84b976b7e960aa89f1c648e09c59f894dd fleurs data/hi_in/dev.tsv data/hi_in/audio/dev.tar.gz
+    tar -xzf fleurs/data/hi_in/audio/dev.tar.gz -C fleurs
+    python "$here/gen_human.py" "$out" fleurs/data/hi_in/dev.tsv fleurs/dev ;;
+  chatterbox)
+    venv torch==2.6.0 torchaudio==2.6.0 --index-url $cpu && pip install -q "chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox@cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
+    get ResembleAI/Chatterbox-Multilingual-hi 82ca71273cc2a9ab19efdf8315f865c1a5af0ee7 box grapheme_mtl_merged_expanded_v1.json s3gen_v3.pt t3_hi.safetensors
+    get ResembleAI/chatterbox 5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18 box ve.pt Cangjie5_TC.json
+    mv box/s3gen_v3.pt box/s3gen.pt
+    python "$here/gen_chatterbox.py" "$out" box "$here/refs" ;;
+  indicf5)
+    venv torch==2.8.0 torchaudio==2.8.0 --index-url $cpu && pip install -q numpy soundfile librosa torchdiffeq x-transformers vocos safetensors 'transformers<5'
+    get Tharshan/indicf5_hindi-english_code_switch fb6c08203e1f159960a75c7c70bd46a8fe25d5b9 indicf5 config.json model.py cfm.py dit.py modules.py utils.py vocab.txt model.safetensors
+    python "$here/gen_indicf5.py" "$out" indicf5 "$here/refs" ;;
   *) echo "unknown candidate $candidate" && exit 1 ;;
 esac

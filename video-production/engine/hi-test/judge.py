@@ -72,6 +72,9 @@ def main(out):
     report, table = {}, []
     for folder in sorted(glob(os.path.join(out, "*", ""))):
         name, takes, people = os.path.basename(folder.rstrip("/")), [], defaultdict(list)
+        if os.path.exists(os.path.join(folder, "texts.json")):
+            with open(os.path.join(folder, "texts.json"), encoding="utf-8") as file:
+                wanted.update({line: (text, "hi", name, "") for line, text in json.load(file).items()})
         for path in sorted(glob(os.path.join(folder, "*.wav"))):
             line, take = re.match(r"(.+)\.(\d+)\.wav", os.path.basename(path)).groups()
             if line not in wanted and name != "refs" and "." not in line:
