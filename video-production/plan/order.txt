@@ -1,13 +1,14 @@
-# Posting order. Two reels a day: 13:05 and 21:05 IST. One reel per line.
+# Posting order, one reel per line. Two a day at 13:05 and 21:05 IST. From 2027-01-01 at 13:05 and 18:05 IST, because
+# 21:05 then belongs to the series ROOM 217 (see schedule.py), whose episodes are not listed here.
 # A reel with a day and a time keeps that slot (New Year, Sankranti, weekdays), the others fill the free slots in order.
 # Reels that are already out are listed in schedule.py.
 start 2026-12-30
 tk-01-podcast-attendance 2026-12-30 13:05
-tk-03-maa-called 2027-01-01 21:05
+tk-03-maa-called 2027-01-01 18:05
 tk-05-group-project 2027-01-02 13:05
-tk-02-one-question 2027-01-03 21:05
-tk-06-hostel-one-take 2027-01-05 21:05
-tk-04-forty-rupees 2027-01-07 21:05
+tk-02-one-question 2027-01-03 18:05
+tk-06-hostel-one-take 2027-01-05 18:05
+tk-04-forty-rupees 2027-01-07 18:05
 cl-02-proxy 2026-12-30 21:05
 cl-03-doomsday-1
 cl-04-lake-last-night 2026-12-31 21:05
@@ -30,11 +31,11 @@ cl-20-grade-trade
 cl-21-cab-pool
 cl-22-guard-uncle
 cl-24-seat-2016
-cl-27-monday-boss 2027-01-10 21:05
+cl-27-monday-boss 2027-01-10 18:05
 cl-23-lecture-sleepers
 cl-26-terrace-chai
 cl-25-doomsday-4
-cl-28-thursday-twice 2027-01-14 21:05
+cl-28-thursday-twice 2027-01-14 18:05
 cl-29-hr-interview
 cl-30-lie-corridor
 cl-31-kite 2027-01-14 13:05

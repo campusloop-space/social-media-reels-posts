@@ -44,6 +44,21 @@ class Choose(unittest.TestCase):
         self.assertEqual(picked(["wrapped", "proxy", "lyrics"], "2027-01-01T13:05:00+05:30"), "doomsday-1")
 
 
+class Episodes(unittest.TestCase):
+    PLAN = [reel("cl-late", "2027-01-05T18:05:00+05:30"), reel("rm-104", "2027-01-04T21:05:00+05:30"), reel("rm-105", "2027-01-05T21:05:00+05:30")]
+
+    def picked(self, live, now):
+        found = post.choose(self.PLAN, [f"{name} line" for name in live], datetime.fromisoformat(now))
+        return found and found["reel"]
+
+    def test_an_episode_goes_before_a_late_reel_at_its_hour(self):
+        self.assertEqual(self.picked(["rm-104"], "2027-01-05T21:03:00+05:30"), "rm-105")
+
+    def test_a_missed_episode_goes_out_before_the_next_one(self):
+        self.assertEqual(self.picked(["cl-late"], "2027-01-05T21:05:00+05:30"), "rm-104")
+        self.assertEqual(self.picked(["cl-late", "rm-104"], "2027-01-05T23:20:00+05:30"), "rm-105")
+
+
 class Publish(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
@@ -108,10 +123,40 @@ class Slots(unittest.TestCase):
                 schedule.slots(rows, self.START)
 
 
+    def test_the_second_reel_of_the_day_moves_when_the_series_starts(self):
+        made = schedule.slots(["a", "b", "c", "d"], date(2026, 12, 31))
+        self.assertEqual([at[:16] for at, _ in made], ["2026-12-31T13:05", "2026-12-31T21:05", "2027-01-01T13:05", "2027-01-01T18:05"])
+
+
+class Credit(unittest.TestCase):
+    STORY = {"caption": "Hello.\nFollow.\n#a #b"}
+
+    def test_a_cc_by_track_is_named_above_the_hashtags(self):
+        lines = schedule.credited({**self.STORY, "track": "sneaky-snitch at-rest@4"}).split("\n")
+        self.assertEqual((lines[0], lines[-1]), ("Hello.", "#a #b"))
+        self.assertIn('"Sneaky Snitch" and "At Rest" by Kevin MacLeod', lines[2])
+        self.assertIn("CC BY 4.0", lines[2])
+
+    def test_other_music_adds_nothing(self):
+        for story in (self.STORY, {**self.STORY, "track": "phonk-aura-mondamusic"}):
+            self.assertEqual(schedule.credited(story), self.STORY["caption"])
+
+
 class Plan(unittest.TestCase):
     def test_first_caption_lines_are_all_different(self):
         posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
         self.assertEqual(len({post.first_line(p["caption"]) for p in posts}), len(posts))
+
+    def test_captions_fit_the_limits_of_instagram(self):
+        for p in json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]:
+            with self.subTest(p["reel"]):
+                self.assertLessEqual(len(p["caption"]), 2200)
+                self.assertLessEqual(p["caption"].count("#"), 30)
+
+    def test_reels_are_at_least_two_hours_apart_and_never_share_a_slot(self):
+        posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
+        times = [datetime.fromisoformat(p["at"]) for p in posts]
+        self.assertTrue(all(b - a >= post.MIN_GAP for a, b in zip(times, times[1:])))
 
 
 if __name__ == "__main__":

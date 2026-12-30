@@ -8,13 +8,13 @@ on:
         description: Folder names under video-production/reels, separated by spaces. A trailing * is allowed.
         default: cl-*
       release:
-        description: Release tag for the finished files. Leave empty to only keep them as artifacts.
+        description: Release tag for the finished files. Leave empty to only keep them as artifacts. A remix also takes the finished video from it.
         default: ""
       make:
-        description: What to make
+        description: What to make. remix puts new sound under a finished video.
         type: choice
         default: reel
-        options: [reel, sound, sheet]
+        options: [reel, remix, sound, sheet]
 
 permissions:
   contents: read
@@ -51,6 +51,7 @@ jobs:
       REEL: ${{ matrix.reel }}
       PYTHON: python
       MAKE: ${{ inputs.make }}
+      FILES: https://github.com/${{ github.repository }}/releases/download/${{ inputs.release }}
     defaults:
       run:
         working-directory: video-production/engine
@@ -73,9 +74,15 @@ jobs:
           key: kokoro-v1.0-int8
       - run: ./models.sh
       - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-      - if: ${{ inputs.make != 'sound' }}
+      - if: ${{ inputs.make == 'reel' || inputs.make == 'sheet' }}
         run: npm ci && npx playwright install --with-deps --only-shell chromium
-      - run: ./story.sh "$REEL"
+      - if: ${{ inputs.make != 'remix' }}
+        run: ./story.sh "$REEL"
+      - if: ${{ inputs.make == 'remix' }}
+        run: |
+          curl -fL --retry 5 --retry-all-errors -o finished.mp4 "$FILES/$REEL.mp4"
+          curl -fL --retry 5 --retry-all-errors -o "../reels/$REEL/cover.jpg" "$FILES/$REEL.jpg"
+          ./remix.sh "$REEL" finished.mp4 "../reels/$REEL/$REEL.mp4"
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.reel }}
@@ -90,7 +97,7 @@ jobs:
 
   release:
     needs: make
-    if: ${{ !cancelled() && inputs.release != '' && inputs.make == 'reel' }}
+    if: ${{ !cancelled() && inputs.release != '' && (inputs.make == 'reel' || inputs.make == 'remix') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

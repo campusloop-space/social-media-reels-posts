@@ -24,6 +24,6 @@ quad.day | cu x2 4 | x2@stall:cross:flat me@stallB | - | x2: The envelope boy? C
 . | cu me 0 in | me@midR:_:shock | sfx=heart,heart+0.6 | Two years. And now... *ten* steps away.
 . | fs me 0 | me@0,-6,20>1.5,2:run:shock | - | me: *Dev!* // me: Dev, *stop!*
 . | back pal 10 in | pal@mid:hold | - | He stopped. // He turned *around.*
-. | cu pal 0 snap | pal@mid:hold:shock | letter=To: Maa/*from: Dev*@pal ; fx=boom | [0.7] // pal: ...*Hi.* // pal: This is not what it *looks* like.
+. | cu pal 0 snap | pal@mid:hold:shock | letter=To: Maa/*from: Dev*@pal ; fx=boom ; hold=0.7 | [0.7] // pal: ...*Hi.* // pal: This is not what it *looks* like.
 . | ecu me 0 in | me@midR:_:shock | - | It wasn't my *brother.*
 . | ecu pal 0 in | pal@mid:_:sad | fx=drop | It was my best *friend.*

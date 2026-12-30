@@ -24,6 +24,7 @@ KEY_FILE = Path(os.environ.get('COMPOSIO_KEY_FILE', Path.home() / '.config/compo
 TRIED = KEY_FILE.parent / 'reels-tried.json'
 ENDPOINT = 'https://connect.composio.dev/mcp'
 MIN_GAP = timedelta(hours=2)
+SERIES = 'rm-'  # the episodes of ROOM 217
 PAGES = 5  # 200 posts, more than the account makes while the plan runs
 READ_TIMEOUT, WRITE_TIMEOUT, READ_TRIES = 25, 340, 4
 SETTLE = timedelta(hours=6)  # a reel whose publish gave no clear answer is left alone this long
@@ -43,20 +44,26 @@ def remember(reel, now):
     TRIED.write_text(json.dumps({**tried(), reel: now.isoformat()}, indent=1))
 
 
+def serial(post):
+    """The story that this reel is a part of, or None."""
+    return next((name for name in (SERIES, 'doomsday') if name in post['reel']), None)
+
+
 def first_line(caption):
     return (caption or '').strip().split('\n')[0].strip()
 
 
 def choose(posts, live_captions, now):
-    """The due reel if it is not live yet, otherwise the oldest missed one. Doomsday parts go out in order."""
+    """The due reel if it is not live yet, otherwise the oldest missed one. The parts of a serial go out in order."""
     live = {first_line(c) for c in live_captions}
     todo = [p for p in posts if not p.get('posted') and first_line(p['caption']) not in live]
     at = lambda p: datetime.fromisoformat(p['at'])
     due = [p for p in todo if now - LATE <= at(p) <= now + EARLY]
     missed = [p for p in todo if at(p) < now]
+    due.sort(key=lambda p: serial(p) != SERIES)  # an episode is announced for its hour, so a late reel lets it go first
     pick = due[0] if due else missed[0] if missed else None
-    if pick and 'doomsday' in pick['reel']:
-        pick = next(p for p in todo if 'doomsday' in p['reel'])
+    if pick and serial(pick):
+        pick = next(p for p in todo if serial(p) == serial(pick))
     return pick
 
 
