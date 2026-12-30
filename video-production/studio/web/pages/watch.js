@@ -1,9 +1,9 @@
 import { cover, h, player, STATUS, when } from '../dom.js';
 
 const LISTS = {
-  room: ['ROOM 217', (r) => r.season], stories: ['Other reels', (r) => !r.season], posted: ['Posted', (r) => r.status === 'posted'], all: ['All reels', () => true],
+  coming: ['Still to come', (r) => r.status !== 'posted'], posted: ['Posted', (r) => r.status === 'posted'], all: ['All reels', () => true],
 };
-let list = 'room', onward = localStorage.getItem('onward') !== 'no';
+let list = 'coming', onward = localStorage.getItem('onward') !== 'no';
 
 /** Every reel, one after the other. Arrow keys or a swipe change the reel. */
 export function watch(studio, wanted) {
@@ -24,13 +24,8 @@ export function watch(studio, wanted) {
     history.replaceState(null, '', `#watch/${r.reel}`);
   };
 
-  let season;
-  items.append(...reels.flatMap((r, i) => {
-    const heading = list === 'room' && r.season !== season && h('li.season', {}, h('h2', {}, `Season ${r.season}`));
-    season = r.season;
-    return [heading, h('li', {}, h('button', { onclick: () => { show(i, true); stage.scrollIntoView({ block: 'nearest' }); } }, cover(r),
-      h('span', {}, h('span.name', {}, r.season && list === 'room' ? `${r.episode}. ${r.title.split(': ').slice(1).join(': ')}` : r.title), h('span.note', {}, when(r.at)))))].filter(Boolean);
-  }));
+  items.append(...reels.map((r, i) => h('li', {}, h('button', { onclick: () => { show(i, true); stage.scrollIntoView({ block: 'nearest' }); } }, cover(r),
+      h('span', {}, h('span.name', {}, r.title), h('span.note', {}, when(r.at)))))));
 
   let start;
   stage.addEventListener('touchstart', (e) => { start = e.touches[0]; }, { passive: true });

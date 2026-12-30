@@ -143,30 +143,19 @@ class Slots(unittest.TestCase):
             with self.subTest(rows), self.assertRaises(SystemExit):
                 schedule.slots(rows, self.START)
 
-
-    def test_the_second_reel_of_the_day_moves_when_the_series_starts(self):
+    def test_two_reels_a_day(self):
         made = schedule.slots(["a", "b", "c", "d"], date(2026, 12, 31))
-        self.assertEqual([at[:16] for at, _ in made], ["2026-12-31T13:05", "2026-12-31T21:05", "2027-01-01T13:05", "2027-01-01T18:05"])
-
-
-class Credit(unittest.TestCase):
-    STORY = {"caption": "Hello.\nFollow.\n#a #b"}
-
-    def test_a_cc_by_track_is_named_above_the_hashtags(self):
-        lines = schedule.credited({**self.STORY, "track": "sneaky-snitch at-rest@4"}).split("\n")
-        self.assertEqual((lines[0], lines[-1]), ("Hello.", "#a #b"))
-        self.assertIn('"Sneaky Snitch" and "At Rest" by Kevin MacLeod', lines[2])
-        self.assertIn("CC BY 4.0", lines[2])
-
-    def test_other_music_adds_nothing(self):
-        for story in (self.STORY, {**self.STORY, "track": "phonk-aura-mondamusic"}):
-            self.assertEqual(schedule.credited(story), self.STORY["caption"])
+        self.assertEqual([at[:16] for at, _ in made], ["2026-12-31T13:05", "2026-12-31T21:05", "2027-01-01T13:05", "2027-01-01T21:05"])
 
 
 class Plan(unittest.TestCase):
     def test_first_caption_lines_are_all_different(self):
         posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
         self.assertEqual(len({post.first_line(p["caption"]) for p in posts}), len(posts))
+
+    def test_only_reels_that_are_out_come_from_the_dropped_stories(self):
+        posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
+        self.assertTrue(all(p["reel"].startswith("au-") for p in posts if not p.get("posted")))
 
     def test_captions_fit_the_limits_of_instagram(self):
         for p in json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]:

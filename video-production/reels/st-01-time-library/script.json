@@ -1,7 +1,7 @@
 {
  "title": "The library/that lends *time*",
  "slug": "time-library",
- "duration": 90.0,
+ "duration": 91.0,
  "fps": 30,
  "coverAt": 2.0,
  "beat": {
@@ -38,198 +38,1035 @@
   {
    "id": "n1",
    "who": "n",
-   "at": 0,
-   "max": 3.8,
-   "text": "In this college, the library lends you *time.*"
+   "at": 0.15,
+   "max": 2.835,
+   "text": "In this college, the library lends you *time.*",
+   "gap": 0.3,
+   "secs": 2.815
   },
   {
    "id": "n2",
    "who": "n",
-   "at": 0,
-   "max": 3.27,
-   "text": "Forgot an assignment? Borrow an *hour.*"
+   "at": 3.265,
+   "max": 2.541,
+   "text": "Forgot an assignment? Borrow an *hour.*",
+   "secs": 2.521
   },
   {
    "id": "n3",
    "who": "n",
-   "at": 0,
-   "max": 3.2,
-   "text": "Exam tomorrow? Borrow a whole *night.*"
+   "at": 6.085,
+   "max": 2.483,
+   "text": "Exam tomorrow? Borrow a whole *night.*",
+   "secs": 2.463
   },
   {
    "id": "n4",
    "who": "n",
-   "at": 0,
-   "max": 5.6,
-   "text": "The only catch: every hour gets taken back from your *last days* here."
+   "at": 8.848,
+   "max": 4.372,
+   "text": "The only catch: every hour gets taken back from your *last days* here.",
+   "gap": 0.4,
+   "secs": 4.352
   },
   {
    "id": "n5",
    "who": "n",
-   "at": 0,
-   "max": 2.98,
+   "at": 13.6,
+   "max": 1.937,
    "text": "Kabir borrowed more than *anyone.*",
-   "say": "Kabeer borrowed more than anyone."
+   "say": "Kabeer borrowed more than anyone.",
+   "secs": 1.917
   },
   {
    "id": "n6",
    "who": "n",
-   "at": 0,
-   "max": 5.15,
-   "text": "For assignments. For backlogs. For *five more minutes* of sleep."
+   "at": 15.817,
+   "max": 4.218,
+   "text": "For assignments. For backlogs. For *five more minutes* of sleep.",
+   "gap": 0.35,
+   "secs": 4.198
   },
   {
    "id": "n7",
    "who": "n",
-   "at": 0,
-   "max": 7.17,
-   "text": "His best friend Meera never borrowed a minute. She just *sat with him,* every single night."
+   "at": 20.365,
+   "max": 4.811,
+   "text": "His best friend Meera never borrowed a minute. She just *sat with him,* every single night.",
+   "gap": 0.5,
+   "secs": 4.791
   },
   {
    "id": "n8",
    "who": "n",
-   "at": 0,
-   "max": 4.4,
-   "text": "Then, in the last month of college, he got a *notice.*"
+   "at": 25.655,
+   "max": 3.299,
+   "text": "Then, in the last month of college, he got a *notice.*",
+   "gap": 0.45,
+   "secs": 3.279
   },
   {
    "id": "l1",
    "who": "lib",
-   "at": 0,
-   "max": 2.75,
+   "at": 29.384,
+   "max": 2.11,
    "text": "You owe us *seven days,* Kabir.",
-   "say": "You owe us seven days, Kabeer."
+   "say": "You owe us seven days, Kabeer.",
+   "gap": 0.25,
+   "secs": 2.09
   },
   {
    "id": "k1",
    "who": "kabir",
-   "at": 0,
-   "max": 2.75,
+   "at": 31.724,
+   "max": 1.899,
    "text": "But… that's the *farewell* week.",
-   "say": "But, that's the farewell week."
+   "say": "But, that's the farewell week.",
+   "gap": 0.35,
+   "secs": 1.879
   },
   {
    "id": "l2",
    "who": "lib",
-   "at": 0,
-   "max": 1.02,
-   "text": "I *know.*"
+   "at": 33.952,
+   "max": 0.516,
+   "text": "I *know.*",
+   "gap": 0.72,
+   "secs": 0.496
   },
   {
    "id": "n9",
    "who": "n",
-   "at": 0,
-   "max": 5.75,
-   "text": "At midnight, he would be gone. No farewell. No last photo. No *goodbye.*"
+   "at": 35.169,
+   "max": 4.426,
+   "text": "At midnight, he would be gone. No farewell. No last photo. No *goodbye.*",
+   "gap": 0.5,
+   "secs": 4.406
   },
   {
    "id": "n10",
    "who": "n",
-   "at": 0,
-   "max": 4.85,
-   "text": "So he packed his bag, and waited at the gate to *disappear.*"
+   "at": 40.075,
+   "max": 3.613,
+   "text": "So he packed his bag, and waited at the gate to *disappear.*",
+   "gap": 0.55,
+   "secs": 3.593
   },
   {
    "id": "n11",
    "who": "n",
-   "at": 0,
-   "max": 3.05,
+   "at": 44.218,
+   "max": 1.81,
    "text": "But at midnight… *nothing* happened.",
-   "say": "But at midnight, nothing happened."
+   "say": "But at midnight, nothing happened.",
+   "gap": 0.95,
+   "secs": 1.79
   },
   {
    "id": "k2",
    "who": "kabir",
-   "at": 0,
-   "max": 2.0,
-   "text": "Why am I still *here?*"
+   "at": 46.958,
+   "max": 1.331,
+   "text": "Why am I still *here?*",
+   "gap": 0.4,
+   "secs": 1.311
   },
   {
    "id": "l3",
    "who": "lib",
-   "at": 0,
-   "max": 2.15,
-   "text": "Somebody *paid* for you."
+   "at": 48.669,
+   "max": 1.657,
+   "text": "Somebody *paid* for you.",
+   "gap": 0.8,
+   "secs": 1.637
   },
   {
    "id": "n12",
    "who": "n",
-   "at": 0,
-   "max": 4.62,
-   "text": "For four years, Meera had been *saving* every spare hour."
+   "at": 51.107,
+   "max": 3.872,
+   "text": "For four years, Meera had been *saving* every spare hour.",
+   "gap": 0.3,
+   "secs": 3.852
   },
   {
    "id": "n13",
    "who": "n",
-   "at": 0,
-   "max": 3.12,
-   "text": "She wanted one extra week with *him.*"
+   "at": 55.258,
+   "max": 2.919,
+   "text": "She wanted one extra week with *him.*",
+   "gap": 0.7,
+   "secs": 2.899
   },
   {
    "id": "n14",
    "who": "n",
-   "at": 0,
-   "max": 6.72,
+   "at": 58.858,
+   "max": 4.797,
    "text": "She gave it all away. And when it was still one night short… she paid with *her own.*",
-   "say": "She gave it all away. And when it was still one night short, she paid with her own."
+   "say": "She gave it all away. And when it was still one night short, she paid with her own.",
+   "gap": 1.1,
+   "secs": 4.777
   },
   {
    "id": "n15",
    "who": "n",
-   "at": 0,
-   "max": 3.42,
-   "text": "On farewell night, her chair was *empty.*"
+   "at": 64.735,
+   "max": 2.537,
+   "text": "On farewell night, her chair was *empty.*",
+   "gap": 1.2,
+   "secs": 2.517
   },
   {
    "id": "k3",
    "who": "kabir",
-   "at": 0,
-   "max": 2.67,
-   "text": "How much time do I have *left?*"
+   "at": 68.453,
+   "max": 1.698,
+   "text": "How much time do I have *left?*",
+   "gap": 0.35,
+   "secs": 1.678
   },
   {
    "id": "l4",
    "who": "lib",
-   "at": 0,
-   "max": 1.25,
-   "text": "One *night.*"
+   "at": 70.48,
+   "max": 0.731,
+   "text": "One *night.*",
+   "gap": 0.7,
+   "secs": 0.711
   },
   {
    "id": "k4",
    "who": "kabir",
-   "at": 0,
-   "max": 1.93,
-   "text": "Then give her *half.*"
+   "at": 71.891,
+   "max": 1.127,
+   "text": "Then give her *half.*",
+   "gap": 0.9,
+   "secs": 1.107
   },
   {
    "id": "n16",
    "who": "n",
-   "at": 0,
-   "max": 4.92,
+   "at": 73.898,
+   "max": 4.243,
    "text": "So they got half a night, one terrace, and one cup of *chai.*",
-   "say": "So they got half a night, one terrace, and one cup of chai."
+   "say": "So they got half a night, one terrace, and one cup of chai.",
+   "gap": 1.0,
+   "secs": 4.223
   },
   {
    "id": "m1",
    "who": "meera",
-   "at": 0,
-   "max": 1.4,
-   "text": "You're *late.*"
+   "at": 79.121,
+   "max": 0.757,
+   "text": "You're *late.*",
+   "gap": 0.5,
+   "secs": 0.737
   },
   {
    "id": "k5",
    "who": "kabir",
-   "at": 0,
-   "max": 1.25,
-   "text": "Last *time.*"
+   "at": 80.358,
+   "max": 0.761,
+   "text": "Last *time.*",
+   "gap": 1.1,
+   "secs": 0.741
   },
   {
    "id": "n17",
    "who": "n",
-   "at": 0,
-   "max": 6.88,
+   "at": 82.199,
+   "max": 4.911,
    "text": "Kabir had borrowed time for four years. This was the first night he didn't *waste* it.",
-   "say": "Kabeer had borrowed time for four years. This was the first night he didn't waste it."
+   "say": "Kabeer had borrowed time for four years. This was the first night he didn't waste it.",
+   "secs": 4.891
   }
- ]
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.6,
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.184
+  },
+  {
+   "text": "the library lends you *time.*",
+   "at": 1.184,
+   "until": 3.185
+  },
+  {
+   "text": "Forgot an assignment?",
+   "at": 3.265,
+   "until": 4.645
+  },
+  {
+   "text": "Borrow an *hour.*",
+   "at": 4.645,
+   "until": 6.005
+  },
+  {
+   "text": "Exam tomorrow?",
+   "at": 6.085,
+   "until": 7.047
+  },
+  {
+   "text": "Borrow a whole *night.*",
+   "at": 7.047,
+   "until": 8.768
+  },
+  {
+   "text": "The only catch:",
+   "at": 8.848,
+   "until": 9.848
+  },
+  {
+   "text": "every hour gets taken back",
+   "at": 9.848,
+   "until": 11.494
+  },
+  {
+   "text": "from your *last days* here.",
+   "at": 11.494,
+   "until": 13.42
+  },
+  {
+   "text": "Kabir borrowed more",
+   "at": 13.6,
+   "until": 14.688
+  },
+  {
+   "text": "than *anyone.*",
+   "at": 14.688,
+   "until": 15.737
+  },
+  {
+   "text": "For assignments.",
+   "at": 15.817,
+   "until": 16.881
+  },
+  {
+   "text": "For backlogs.",
+   "at": 16.881,
+   "until": 17.768
+  },
+  {
+   "text": "For *five more*",
+   "at": 17.768,
+   "until": 18.773
+  },
+  {
+   "text": "*minutes* of sleep.",
+   "at": 18.773,
+   "until": 20.235
+  },
+  {
+   "text": "His best friend Meera",
+   "at": 20.365,
+   "until": 21.512
+  },
+  {
+   "text": "never borrowed a minute.",
+   "at": 21.512,
+   "until": 22.81
+  },
+  {
+   "text": "She just *sat with him,*",
+   "at": 22.81,
+   "until": 24.107
+  },
+  {
+   "text": "every single night.",
+   "at": 24.107,
+   "until": 25.375
+  },
+  {
+   "text": "Then, in the last month of college,",
+   "at": 25.655,
+   "until": 27.784
+  },
+  {
+   "text": "he got a *notice.*",
+   "at": 27.784,
+   "until": 29.154
+  },
+  {
+   "text": "You owe us *seven days,* Kabir.",
+   "at": 29.384,
+   "until": 31.694
+  },
+  {
+   "text": "But… that's the *farewell* week.",
+   "at": 31.724,
+   "until": 33.822
+  },
+  {
+   "text": "I *know.*",
+   "at": 33.952,
+   "until": 34.669
+  },
+  {
+   "text": "At midnight,",
+   "at": 35.169,
+   "until": 35.96
+  },
+  {
+   "text": "he would be gone.",
+   "at": 35.96,
+   "until": 37.033
+  },
+  {
+   "text": "No farewell.",
+   "at": 37.033,
+   "until": 37.824
+  },
+  {
+   "text": "No last photo.",
+   "at": 37.824,
+   "until": 38.727
+  },
+  {
+   "text": "No *goodbye.*",
+   "at": 38.727,
+   "until": 39.795
+  },
+  {
+   "text": "So he packed his bag,",
+   "at": 40.075,
+   "until": 41.366
+  },
+  {
+   "text": "and waited at the",
+   "at": 41.366,
+   "until": 42.433
+  },
+  {
+   "text": "gate to *disappear.*",
+   "at": 42.433,
+   "until": 43.888
+  },
+  {
+   "text": "But at midnight…",
+   "at": 44.218,
+   "until": 45.044
+  },
+  {
+   "text": "*nothing* happened.",
+   "at": 45.044,
+   "until": 46.228
+  },
+  {
+   "text": "Why am I still *here?*",
+   "at": 46.958,
+   "until": 48.489
+  },
+  {
+   "text": "Somebody *paid* for you.",
+   "at": 48.669,
+   "until": 50.527
+  },
+  {
+   "text": "For four years,",
+   "at": 51.107,
+   "until": 52.18
+  },
+  {
+   "text": "Meera had been *saving*",
+   "at": 52.18,
+   "until": 53.759
+  },
+  {
+   "text": "every spare hour.",
+   "at": 53.759,
+   "until": 55.178
+  },
+  {
+   "text": "She wanted one extra",
+   "at": 55.258,
+   "until": 56.853
+  },
+  {
+   "text": "week with *him.*",
+   "at": 56.853,
+   "until": 58.378
+  },
+  {
+   "text": "She gave it all away.",
+   "at": 58.858,
+   "until": 60.079
+  },
+  {
+   "text": "And when it was",
+   "at": 60.079,
+   "until": 60.981
+  },
+  {
+   "text": "still one night short…",
+   "at": 60.981,
+   "until": 62.255
+  },
+  {
+   "text": "she paid with *her own.*",
+   "at": 62.255,
+   "until": 63.855
+  },
+  {
+   "text": "On farewell night,",
+   "at": 64.735,
+   "until": 65.879
+  },
+  {
+   "text": "her chair was *empty.*",
+   "at": 65.879,
+   "until": 67.472
+  },
+  {
+   "text": "How much time do I have *left?*",
+   "at": 68.453,
+   "until": 70.35
+  },
+  {
+   "text": "One *night.*",
+   "at": 70.48,
+   "until": 71.411
+  },
+  {
+   "text": "Then give her *half.*",
+   "at": 71.891,
+   "until": 73.218
+  },
+  {
+   "text": "So they got half a night,",
+   "at": 73.898,
+   "until": 75.652
+  },
+  {
+   "text": "one terrace,",
+   "at": 75.652,
+   "until": 76.562
+  },
+  {
+   "text": "and one cup of *chai.*",
+   "at": 76.562,
+   "until": 78.341
+  },
+  {
+   "text": "You're *late.*",
+   "at": 79.121,
+   "until": 80.078
+  },
+  {
+   "text": "Last *time.*",
+   "at": 80.358,
+   "until": 81.319
+  },
+  {
+   "text": "Kabir had borrowed time",
+   "at": 82.199,
+   "until": 83.543
+  },
+  {
+   "text": "for four years.",
+   "at": 83.543,
+   "until": 84.456
+  },
+  {
+   "text": "This was the first night",
+   "at": 84.456,
+   "until": 85.854
+  },
+  {
+   "text": "he didn't *waste* it.",
+   "at": 85.854,
+   "until": 87.31
+  }
+ ],
+ "fx": [
+  {
+   "fx": "amb_quad",
+   "line": "n1",
+   "plus": -0.1,
+   "gain": 0.7,
+   "secs": 3.2,
+   "at": 0.05
+  },
+  {
+   "fx": "steps",
+   "line": "n1",
+   "plus": 0.2,
+   "gain": 0.16,
+   "at": 0.35
+  },
+  {
+   "fx": "whoosh",
+   "line": "n2",
+   "plus": -0.2,
+   "gain": 0.16,
+   "at": 3.065
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 0.3,
+   "gain": 0.16,
+   "secs": 0.7,
+   "at": 3.565
+  },
+  {
+   "fx": "ding",
+   "line": "n2",
+   "plus": 1.0,
+   "gain": 0.1,
+   "at": 4.265
+  },
+  {
+   "fx": "pop",
+   "line": "n2",
+   "plus": 1.55,
+   "gain": 0.22,
+   "at": 4.815
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": -0.2,
+   "gain": 0.16,
+   "at": 5.885
+  },
+  {
+   "fx": "riser",
+   "line": "n3",
+   "plus": 0.6,
+   "gain": 0.12,
+   "at": 6.685
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 1.5,
+   "gain": 0.22,
+   "at": 7.585
+  },
+  {
+   "fx": "boom",
+   "line": "n4",
+   "plus": -0.1,
+   "gain": 0.2,
+   "at": 8.748
+  },
+  {
+   "fx": "whoosh",
+   "line": "n4",
+   "plus": 1.2,
+   "gain": 0.14,
+   "at": 10.048
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 2.55,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 11.398
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 2.71,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 11.558
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 2.8699999999999997,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 11.718
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 3.03,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 11.878
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 3.19,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 12.038
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 3.3499999999999996,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 12.198
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 3.51,
+   "gain": 0.2,
+   "secs": 0.3,
+   "at": 12.358
+  },
+  {
+   "fx": "steps",
+   "line": "n5",
+   "plus": 0.0,
+   "gain": 0.18,
+   "at": 13.6
+  },
+  {
+   "fx": "whoosh",
+   "line": "n6",
+   "plus": -0.15,
+   "gain": 0.14,
+   "at": 15.667
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 0.1,
+   "gain": 0.2,
+   "secs": 0.6,
+   "at": 15.917
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 1.35,
+   "gain": 0.12,
+   "at": 17.167
+  },
+  {
+   "fx": "alarm",
+   "line": "n6",
+   "plus": 2.45,
+   "gain": 0.09,
+   "at": 18.267
+  },
+  {
+   "fx": "amb_room",
+   "line": "n7",
+   "plus": -0.1,
+   "gain": 0.9,
+   "secs": 5.0,
+   "at": 20.265
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 1.48,
+   "gain": 0.2,
+   "at": 21.845
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 2.8,
+   "gain": 0.2,
+   "at": 23.165
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 4.0,
+   "gain": 0.2,
+   "at": 24.365
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 0.0,
+   "gain": 0.3,
+   "secs": 0.9,
+   "at": 25.655
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 2.5,
+   "gain": 0.3,
+   "freq": 60,
+   "at": 28.155
+  },
+  {
+   "fx": "rustle",
+   "line": "l1",
+   "plus": 0.0,
+   "gain": 0.14,
+   "secs": 0.5,
+   "at": 29.384
+  },
+  {
+   "fx": "heart",
+   "line": "k1",
+   "plus": 0.1,
+   "gain": 0.2,
+   "at": 31.824
+  },
+  {
+   "fx": "click",
+   "line": "n9",
+   "plus": 0.05,
+   "gain": 0.4,
+   "at": 35.219
+  },
+  {
+   "fx": "shimmer",
+   "line": "n9",
+   "plus": 1.3,
+   "gain": 0.5,
+   "secs": 3.2,
+   "at": 36.469
+  },
+  {
+   "fx": "amb_night",
+   "line": "n10",
+   "plus": -0.1,
+   "gain": 1.3,
+   "secs": 8.2,
+   "at": 39.975
+  },
+  {
+   "fx": "steps",
+   "line": "n10",
+   "plus": 0.1,
+   "gain": 0.2,
+   "at": 40.175
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": -0.35,
+   "gain": 0.3,
+   "at": 43.868
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": -0.02999999999999997,
+   "gain": 0.3,
+   "at": 44.188
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": 0.29000000000000004,
+   "gain": 0.3,
+   "at": 44.508
+  },
+  {
+   "fx": "chime",
+   "line": "n11",
+   "plus": 0.62,
+   "gain": 0.3,
+   "at": 44.838
+  },
+  {
+   "fx": "chime",
+   "line": "n11",
+   "plus": 1.72,
+   "gain": 0.12,
+   "freq": 131,
+   "at": 45.938
+  },
+  {
+   "fx": "glass",
+   "line": "l3",
+   "plus": 1.2,
+   "gain": 0.05,
+   "at": 49.869
+  },
+  {
+   "fx": "boom",
+   "line": "l3",
+   "plus": 1.15,
+   "gain": 0.22,
+   "freq": 90,
+   "at": 49.819
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 0.4,
+   "gain": 0.05,
+   "at": 51.507
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 0.9500000000000001,
+   "gain": 0.05,
+   "at": 52.057
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 1.5,
+   "gain": 0.05,
+   "at": 52.607
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 2.0500000000000003,
+   "gain": 0.05,
+   "at": 53.157
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 2.6,
+   "gain": 0.05,
+   "at": 53.707
+  },
+  {
+   "fx": "ding",
+   "line": "n12",
+   "plus": 3.15,
+   "gain": 0.05,
+   "at": 54.257
+  },
+  {
+   "fx": "amb_room",
+   "line": "n13",
+   "plus": -0.1,
+   "gain": 0.9,
+   "secs": 3.6,
+   "at": 55.158
+  },
+  {
+   "fx": "rustle",
+   "line": "n14",
+   "plus": 0.1,
+   "gain": 0.22,
+   "secs": 0.9,
+   "at": 58.958
+  },
+  {
+   "fx": "whoosh",
+   "line": "n14",
+   "plus": 0.75,
+   "gain": 0.1,
+   "at": 59.608
+  },
+  {
+   "fx": "riser",
+   "line": "n14",
+   "plus": 3.0,
+   "gain": 0.1,
+   "at": 61.858
+  },
+  {
+   "fx": "shimmer",
+   "line": "n14",
+   "plus": 3.9,
+   "gain": 0.6,
+   "secs": 2.0,
+   "at": 62.758
+  },
+  {
+   "fx": "crowd",
+   "line": "n15",
+   "plus": -0.1,
+   "gain": 0.035,
+   "at": 64.635
+  },
+  {
+   "fx": "heart",
+   "line": "n15",
+   "plus": 1.6,
+   "gain": 0.2,
+   "at": 66.335
+  },
+  {
+   "fx": "riser",
+   "line": "k4",
+   "plus": -0.3,
+   "gain": 0.1,
+   "at": 71.591
+  },
+  {
+   "fx": "glass",
+   "line": "k4",
+   "plus": 0.88,
+   "gain": 0.16,
+   "at": 72.771
+  },
+  {
+   "fx": "shimmer",
+   "line": "k4",
+   "plus": 0.9,
+   "gain": 0.4,
+   "secs": 1.2,
+   "at": 72.791
+  },
+  {
+   "fx": "amb_night",
+   "line": "n16",
+   "plus": -0.1,
+   "gain": 1.4,
+   "secs": 5.0,
+   "at": 73.798
+  },
+  {
+   "fx": "shimmer",
+   "line": "n16",
+   "plus": 0.2,
+   "gain": 0.5,
+   "secs": 2.4,
+   "at": 74.098
+  },
+  {
+   "fx": "slurp",
+   "line": "n16",
+   "plus": 3.7,
+   "gain": 0.14,
+   "at": 77.598
+  },
+  {
+   "fx": "amb_night",
+   "line": "m1",
+   "plus": -0.2,
+   "gain": 1.3,
+   "secs": 3.3,
+   "at": 78.921
+  },
+  {
+   "fx": "amb_night",
+   "line": "n17",
+   "plus": -0.1,
+   "gain": 1.2,
+   "secs": 7.0,
+   "at": 82.099
+  }
+ ],
+ "song": {
+  "id": "V-M57Q",
+  "file": "time-bed.wav",
+  "parts": [
+   [
+    0,
+    35.4
+   ],
+   [
+    56.34,
+    95.35
+   ],
+   [
+    86.0973,
+    104.4
+   ]
+  ]
+ }
 }

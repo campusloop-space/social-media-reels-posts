@@ -12,6 +12,16 @@ export function drawCaptions(g, W, H, t, lines) {
     g.restore();
   }
 }
+// Small white captions for told stories; a starred word is golden.
+export function drawPlain(g, W, H, t, lines) {
+  const c = lines.find((q) => t >= q.at && t < q.until); if (!c) return; const S = W / 1080, words = parse(c.text); let open = false; const gap = 15 * S;
+  g.save(); g.font = `800 ${58 * S}px "Baloo 2"`; g.textBaseline = 'alphabetic'; g.lineJoin = 'round'; const rows = [[]]; let x = 0;
+  for (const p of words) { p.width = g.measureText(p.w).width; if (x + p.width > W * 0.82 && rows.at(-1).length) { rows.push([]); x = 0; } rows.at(-1).push(p); x += p.width + gap; }
+  const raw = c.text.split(/\s+/); words.forEach((p, i) => { const n = (raw[i].match(/\*/g) || []).length; p.gold = open || n > 0; if (n % 2) open = !open; });
+  const z = 0.94 + 0.06 * clamp((t - c.at) / 0.1); g.translate(W / 2, H * (c.y ?? 0.715)); g.scale(z, z); g.shadowColor = 'rgba(0,0,0,.65)';
+  rows.forEach((row, r) => { let cx = -(row.reduce((s, p) => s + p.width, 0) + gap * (row.length - 1)) / 2; const y = r * 66 * S; for (const p of row) { g.shadowBlur = 14 * S; g.strokeStyle = 'rgba(12,6,20,.95)'; g.lineWidth = 10 * S; g.strokeText(p.w, cx, y); g.shadowBlur = 0; g.fillStyle = p.gold ? '#ffd76a' : '#ffffff'; g.fillText(p.w, cx, y); cx += p.width + gap; } });
+  g.restore();
+}
 export function drawMark(g, W, H, logo, handle, alpha = 0.62) { const S = W / 1080; g.save(); g.globalAlpha = alpha; g.font = `800 ${27 * S}px "Baloo 2"`; const w = g.measureText(handle).width, x = W / 2 - (w + 44 * S) / 2, y = H * 0.093; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * S; g.drawImage(logo, 280, 250, 460, 470, x, y - 19 * S, 34 * S, 35 * S); g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(handle, x + 44 * S, y + 1 * S); g.restore(); }
 
 // Conversations: every speaker has a caption colour, and a name above the caption when the header gives one.

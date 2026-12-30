@@ -1,12 +1,12 @@
 import { cover, day, dayKey, h, number, STATUS, time } from '../dom.js';
 
 const PERIODS = ['13:05', '18:05', '21:05'];
-const SHOW = { all: 'Everything', coming: 'Still to come', posted: 'Posted', held: 'On hold or missed', series: 'ROOM 217', changed: 'Changed by you' };
+const SHOW = { all: 'Everything', coming: 'Still to come', posted: 'Posted', held: 'On hold or missed', changed: 'Changed by you' };
 let chosen = 'coming', searched = '';
 
 const fits = {
   all: () => true, coming: (r) => r.status !== 'posted', posted: (r) => r.status === 'posted', held: (r) => ['held', 'missed', 'checking'].includes(r.status),
-  series: (r) => r.season, changed: (r) => r.at !== r.plannedAt || r.caption !== r.plannedCaption || r.status === 'held',
+  changed: (r) => r.at !== r.plannedAt || r.caption !== r.plannedCaption || r.status === 'held',
 };
 
 const period = (r) => { const hour = Number(time(r.at).slice(0, 2)); return hour < 16 ? 0 : hour < 20 ? 1 : 2; };

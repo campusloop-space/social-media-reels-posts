@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { Post } from './post.js';
-import { drawCaptions, drawMark, drawWords, drawHook, drawCover, drawTag, drawRec, drawBadge, drawEnd } from './captions.js';
+import { drawCaptions, drawPlain, drawMark, drawWords, drawHook, drawCover, drawTag, drawRec, drawBadge, drawEnd } from './captions.js';
 
 const Q = new URLSearchParams(location.search), W = +Q.get('w') || 1080, H = +Q.get('h') || 1920, reel = Q.get('reel');
 const K = +Q.get('scale') || 1, w3 = Math.round(W * K), h3 = Math.round(H * K); // the 3D layer can be drawn smaller than the text layer
@@ -26,7 +26,7 @@ window.renderAt = (t, { cover = false } = {}) => {
     camera.updateMatrixWorld(); post.render(t, G); g.globalAlpha = 1 / (i + 1); g.drawImage(cv, 0, 0, W, H);
   }
   g.globalAlpha = 1; if (cover) { drawCover(g, W, H, script); if (script.series) drawBadge(g, W, H, script, 1.9, 0.27); drawMark(g, W, H, logo, script.handle || '@campusloop.space'); return 0; }
-  drawMark(g, W, H, logo, script.handle || '@campusloop.space'); if (script.captions) drawCaptions(g, W, H, t, script.captions); if (script.overlay === 'rec') drawRec(g, W, H, t); if (script.words) { drawTag(g, W, H, t, script); drawHook(g, W, H, t, script); drawWords(g, W, H, t, script); }
+  drawMark(g, W, H, logo, script.handle || '@campusloop.space'); if (script.captions) (script.plain ? drawPlain : drawCaptions)(g, W, H, t, script.captions); if (script.overlay === 'rec') drawRec(g, W, H, t); if (script.words) { drawTag(g, W, H, t, script); drawHook(g, W, H, t, script); drawWords(g, W, H, t, script); }
   if (script.series) { if (!script.shots.some((q) => q.big && t >= q.at && t < q.end)) drawBadge(g, W, H, script); drawEnd(g, W, H, t, script); }
   return R.shotAt ? R.shotAt(t) : 0;
 };
