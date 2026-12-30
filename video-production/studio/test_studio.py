@@ -4,6 +4,7 @@ usage: python studio/test_studio.py
 """
 import contextlib
 import http.client
+import io
 import json
 import os
 import socket
@@ -15,7 +16,7 @@ from pathlib import Path
 from unittest import mock
 
 ROOM = Path(tempfile.mkdtemp(prefix='studio-test-'))
-os.environ.update(REELS_STATE=str(ROOM / 'state'), STUDIO_CONFIG=str(ROOM / 'config'), STUDIO_CACHE=str(ROOM / 'cache'), COMPOSIO_KEY_FILE=str(ROOM / 'key'))
+os.environ.update(REELS_STATE=str(ROOM / 'state'), STUDIO_CONFIG=str(ROOM / 'config'), STUDIO_CACHE=str(ROOM / 'cache'), COMPOSIO_KEY_FILE=str(ROOM / 'key'), STUDIO_UPLOADS=str(ROOM / 'uploads'))
 
 import paths  # noqa: E402
 import auth  # noqa: E402
@@ -25,6 +26,7 @@ import desk  # noqa: E402
 import instagram  # noqa: E402
 import post  # noqa: E402
 import server  # noqa: E402
+import uploads  # noqa: E402
 
 NOW = datetime.fromisoformat('2027-01-02T15:00:00+05:30')
 PASSWORD = 'a long test password'
@@ -48,7 +50,7 @@ class Case(unittest.TestCase):
                 file.unlink()
         (ROOM / 'schedule.json').write_text(json.dumps({'account': 'campusloop.space', 'posts': POSTS}))
         (ROOM / 'reels-tried.json').unlink(missing_ok=True)
-        for patch in (mock.patch.object(post, 'HERE', ROOM), mock.patch.object(instagram, 'real_now', lambda: NOW),
+        for patch in (mock.patch.object(post, 'HERE', ROOM), mock.patch.object(paths, 'UPLOADS', ROOM / 'uploads' / self.id()), mock.patch.object(instagram, 'real_now', lambda: NOW),
                       mock.patch.object(board.Cron, 'read', classmethod(lambda cls: [(12, 50), (17, 50), (20, 50)]))):
             patch.start()
             self.addCleanup(patch.stop)
@@ -217,6 +219,61 @@ class Reading(unittest.TestCase):
         self.assertEqual(instagram.due(media, {k: {'read': v.isoformat()} for k, v in read.items()}, now), ['new', 'stale', 'unread'])
 
 
+class Uploads(Case):
+    def test_a_file_comes_in_parts_and_gets_an_id(self):
+        made = uploads.start('../My song.MP3', 10)
+        self.assertRegex(made['id'], uploads.ID)
+        self.assertEqual((made['id'][0], made['name']), ('M', 'My song.MP3'))
+        self.assertEqual(uploads.part(made['id'], 0, io.BytesIO(b'01234'), 5), 5)
+        self.assertFalse(uploads.read(made['id'])['done'])
+        self.assertEqual(uploads.part(made['id'], 5, io.BytesIO(b'56789'), 5), 10)
+        self.assertTrue(uploads.read(made['id'])['done'])
+        self.assertEqual(uploads.file_of(made).read_bytes(), b'0123456789')
+
+    def test_a_part_can_be_sent_again_but_none_may_be_left_out(self):
+        name = uploads.start('a.zip', 6)['id']
+        with self.assertRaises(ConnectionResetError):
+            uploads.part(name, 0, io.BytesIO(b'ab'), 4)
+        uploads.part(name, 0, io.BytesIO(b'abcd'), 4)
+        uploads.part(name, 0, io.BytesIO(b'ABCD'), 4)
+        for offset, length, words in ((5, 1, 'missing'), (4, 3, 'larger')):
+            with self.assertRaises(uploads.Refused) as caught:
+                uploads.part(name, offset, io.BytesIO(b'xxx'), length)
+            self.assertIn(words, str(caught.exception))
+        uploads.part(name, 4, io.BytesIO(b'ef'), 2)
+        self.assertEqual(uploads.file_of(uploads.read(name)).read_bytes(), b'ABCDef')
+
+    def test_what_cannot_be_uploaded(self):
+        for name, size, words in (('', 5, 'no name'), ('a/', 5, 'no name'), ('a', 0, 'empty'), ('a', '5', 'empty'), ('a', None, 'empty'), ('a', uploads.LARGEST + 1, '3 GB')):
+            with self.subTest(f'{name} {size}'), self.assertRaises(uploads.Refused) as caught:
+                uploads.start(name, size)
+            self.assertIn(words, str(caught.exception))
+        with mock.patch.object(uploads, 'ALL_TOGETHER', 4), self.assertRaises(uploads.Refused):
+            uploads.start('a', 5)
+
+    def test_an_upload_that_stopped_is_thrown_away_later(self):
+        with mock.patch.object(uploads.time, 'time', lambda: 1000.0):
+            old = uploads.start('a', 5)['id']
+        new = uploads.start('b', 5)['id']
+        self.assertEqual([i['id'] for i in uploads.everything()], [new])
+        self.assertNotEqual(old, new)
+
+    def test_a_strange_id_reaches_no_folder(self):
+        for name in ('../state', 'V-0000', '', 'M-AAAA/..', None):
+            with self.subTest(name), self.assertRaises(uploads.Refused):
+                uploads.remove(name)
+
+    def test_a_chat_finds_a_file_by_its_id(self):
+        song = ROOM / 'viral.mp3'
+        song.write_bytes(b'not really a song')
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            uploads.main(['--add', str(song), 'for', 'the', 'mess', 'reel'])
+            name = uploads.everything()[0]['id']
+            uploads.main([name.lower()])
+        found = out.getvalue().splitlines()[-2:]
+        self.assertEqual((Path(found[0].strip()).read_bytes(), found[1].strip()), (b'not really a song', 'note: for the mess reel'))
+
+
 class Unix(http.client.HTTPConnection):
     def connect(self):
         self.sock = socket.socket(socket.AF_UNIX)
@@ -331,6 +388,43 @@ class Web(Case):
         for asked, status, body in ((None, 200, b'0123456789'), ('bytes=0-', 206, b'0123456789'), ('bytes=2-4', 206, b'234'), ('bytes=-3', 206, b'789'), ('bytes=20-', 416, b'')):
             reply = self.ask('GET', '/media/reel/song.mp4', cookie=cookie, Range=asked)
             self.assertEqual((reply.status, reply.body), (status, body), asked)
+
+    def send_part(self, name, offset, body, **headers):
+        line = Unix('studio')
+        self.addCleanup(line.close)
+        line.request('POST', f'/api/part/{name}/{offset}', body, {'Host': paths.HOST, 'Origin': f'https://{paths.HOST}', 'Content-Type': 'application/octet-stream', **headers})
+        reply = line.getresponse()
+        reply.body = reply.read()
+        return reply
+
+    def test_an_upload_through_the_page(self):
+        cookie = self.cookie()
+        name = json.loads(self.ask('POST', '/api/upload', {'name': 'viral song.mp3', 'size': 6}, cookie=cookie).body)['id']
+        self.assertEqual(self.send_part(name, 0, b'abc').status, 401)
+        self.assertEqual(self.send_part(name, 0, b'abc', Cookie=cookie, Origin='https://t3.campusloop.space').status, 403)
+        self.assertEqual(self.send_part(name, 0, b'abc', Cookie=cookie, **{'Content-Type': 'text/plain'}).status, 403)
+        with mock.patch.object(uploads, 'PART', 2):
+            self.assertEqual(self.send_part(name, 0, b'abc', Cookie=cookie).status, 413)
+        self.assertEqual(json.loads(self.send_part(name, 0, b'abc', Cookie=cookie).body), {'have': 3})
+        self.assertEqual(json.loads(self.send_part(name, 3, b'def', Cookie=cookie).body), {'have': 6})
+        self.ask('POST', '/api/upload-note', {'id': name, 'note': 'for the hostel reel'}, cookie=cookie)
+        shown = json.loads(self.ask('GET', '/api/board', cookie=cookie).body)['uploads']
+        self.assertEqual([(u['id'], u['done'], u['note']) for u in shown], [(name, True, 'for the hostel reel')])
+        reply = self.ask('GET', f'/media/upload/{name}', cookie=cookie, Range='bytes=2-3')
+        self.assertEqual((reply.status, reply.body, reply.headers['Content-Type']), (206, b'cd', 'audio/mpeg'))
+        self.assertEqual(self.ask('GET', f'/media/upload/{name}').status, 401)
+        self.assertIn('viral%20song.mp3', self.ask('GET', f'/media/upload/{name}/download', cookie=cookie).headers['Content-Disposition'])
+        self.assertEqual(self.ask('POST', '/api/upload-remove', {'id': name}, cookie=cookie).status, 200)
+        self.assertEqual(self.ask('GET', f'/media/upload/{name}', cookie=cookie).status, 409)
+
+    def test_an_uploaded_page_never_runs_here(self):
+        cookie = self.cookie()
+        for file in ('page.html', 'drawing.svg', 'code.js', 'noending'):
+            name = json.loads(self.ask('POST', '/api/upload', {'name': file, 'size': 3}, cookie=cookie).body)['id']
+            self.send_part(name, 0, b'<b>', Cookie=cookie)
+            reply = self.ask('GET', f'/media/upload/{name}', cookie=cookie)
+            self.assertEqual((reply.status, reply.headers['Content-Type']), (200, 'application/octet-stream'), file)
+            self.assertTrue(reply.headers['Content-Disposition'].startswith('attachment'), file)
 
     def test_no_way_out_of_the_folders(self):
         cookie = self.cookie()

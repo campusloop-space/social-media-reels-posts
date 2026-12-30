@@ -13,6 +13,7 @@ HOST = os.environ.get('STUDIO_HOST', 'studio.campusloop.space')
 WEB = HERE / 'web'
 CONFIG = Path(os.environ.get('STUDIO_CONFIG', Path.home() / '.config/campusloop-studio'))
 CACHE = Path(os.environ.get('STUDIO_CACHE', Path.home() / '.cache/campusloop-studio'))
+UPLOADS = Path(os.environ.get('STUDIO_UPLOADS', Path.home() / '.local/share/campusloop-studio/uploads'))
 STATE = changes.STATE
 LOG = STATE / 'post.log'
 SYNCED = STATE / 'instagram.json'

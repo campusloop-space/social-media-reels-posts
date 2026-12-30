@@ -18,7 +18,7 @@ export function music(studio) {
   sound.addEventListener('ended', () => { if (playing) playing.textContent = 'Play'; playing = null; });
   return [
     h('h1', {}, 'Music'),
-    h('p.note', {}, `${tracks.length} tracks. The captions carry the credit where the licence asks for it.`), sound,
+    h('p.note', {}, `${tracks.length} tracks. The captions carry the credit where the licence asks for it. `, h('a', { href: '#uploads' }, 'Upload a song')), sound,
     h('ul.tracks', {}, tracks.map((t) => h('li', {},
       t.playable ? h('button', { 'aria-label': `Play or stop ${t.title}`, onclick: (e) => toggle(t, e.currentTarget) }, 'Play') : h('span.note', {}, 'No file'),
       h('div', {}, h('p.name', {}, t.title), h('p.note', {}, `${t.author}, ${t.licence}`), t.private && h('p.note', {}, 'Use it in reels only. Do not share the file.')),

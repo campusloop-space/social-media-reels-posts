@@ -10,6 +10,7 @@ The dashboard for the reels: https://studio.campusloop.space
 | Numbers | Accounts reached and new followers per day, views per reel, all posts in a table |
 | Comments | What people wrote under the last posts |
 | Music | Every track, its licence, and the reels it is in |
+| Uploads | Reference videos, songs and any other file. Each gets an ID, such as `V-7K3Q`, to paste in a chat |
 | Controls | Posting on or off, a test run that posts nothing, the poster's log, the password |
 
 A click on a reel opens it: move it to another slot, hold it, change its caption, or post it now.
@@ -38,6 +39,7 @@ It needs Python 3.12, `ffmpeg`, `cloudflared`, and these files, which are never 
 |---|---|
 | `~/.config/campusloop-studio/tunnel.json` | The credentials of the Cloudflare tunnel `campusloop-studio` |
 | `~/.config/campusloop-studio/sign-in.json` | The password's hash and the key that signs the sessions |
+| `~/.local/share/campusloop-studio/uploads/` | The uploads. `python3 studio/uploads.py V-7K3Q` says where a file is, `--add FILE NOTE` adds one from this computer |
 | `~/.config/composio/consumer-key` | The Composio key, used by the poster too |
 
 Logs: `studio.log` and `studio-tunnel.log` in `~/.local/state/campusloop-reels/`.

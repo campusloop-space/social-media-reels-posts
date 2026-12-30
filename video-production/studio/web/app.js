@@ -6,15 +6,16 @@ import { numbers } from './pages/numbers.js';
 import { closeReel, openReel } from './pages/reel.js';
 import { timetable } from './pages/timetable.js';
 import { today } from './pages/today.js';
+import { uploads } from './pages/uploads.js';
 import { watch } from './pages/watch.js';
 
-const PAGES = { today, timetable, watch, numbers, comments, music, controls, more };
+const PAGES = { today, timetable, watch, uploads, numbers, comments, music, controls, more };
 const page = document.querySelector('#page');
 const EVERY = 30000, BUSY = 3000; // how often the board is read, and while the poster or the sync works
 let board, shown, timer;
 
 function more() {
-  return [h('h1', {}, 'More'), h('div.more', {}, ['Comments', 'Music', 'Controls'].map((name) => h('a', { href: `#${name.toLowerCase()}` }, name)))];
+  return [h('h1', {}, 'More'), h('div.more', {}, ['Numbers', 'Comments', 'Music', 'Controls'].map((name) => h('a', { href: `#${name.toLowerCase()}` }, name)))];
 }
 
 const place = () => location.hash.slice(1).split('/');
@@ -46,7 +47,7 @@ function draw() {
   const [make, current] = PAGES[name] ? [PAGES[name], name] : [today, 'today'];
   page.replaceChildren(h(`div.page-${current}`, {}, make(studio, ...rest)));
   document.querySelectorAll('.rail a').forEach((a) => {
-    const here = a.hash === `#${current}` || (a.hash === '#more' && ['comments', 'music', 'controls'].includes(current));
+    const here = a.hash === `#${current}` || (a.hash === '#more' && ['numbers', 'comments', 'music', 'controls'].includes(current));
     if (here) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   shown = fingerprint();

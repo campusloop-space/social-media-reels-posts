@@ -10,6 +10,7 @@ import instagram
 import paths
 import post
 import previews
+import uploads
 import schedule
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -163,4 +164,4 @@ def show(sync, job):
         'others': [{'media': m['id'], 'title': post.first_line(m['caption']) or 'Without a caption', 'link': m['permalink'], 'postedAt': m['timestamp'],
                     'kind': m['media_product_type'], 'numbers': s.get('numbers', {}).get(m['id']) or {'likes': m['like_count'], 'comments': m['comments_count']}}
                    for m in plan.media if m['id'] not in ours],
-        'comments': s.get('comments', {}), 'clockBehind': s.get('offset', 0)}
+        'comments': s.get('comments', {}), 'clockBehind': s.get('offset', 0), 'uploads': uploads.everything()}

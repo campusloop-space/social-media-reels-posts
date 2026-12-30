@@ -11,12 +11,13 @@ import re
 import socketserver
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import auth
 import board
 import desk
 import paths
+import uploads
 
 COOKIE = '__Host-studio'  # the prefix stops the other campusloop.space sites from setting it
 BODY = 32 * 1024
@@ -74,7 +75,7 @@ class Handler(BaseHTTPRequestHandler):
     def refuse(self, text, status):
         self.tell({'error': text}, status)
 
-    def file(self, path, cache=FRESH):
+    def file(self, path, cache=FRESH, kind=None, **more):
         """A file, or the asked part of it, so that videos can be skipped through."""
         try:
             size = path.stat().st_size
@@ -82,13 +83,13 @@ class Handler(BaseHTTPRequestHandler):
         except OSError:
             return self.refuse('There is no such file.', 404)
         with source:
-            kind = mimetypes.guess_type(path.name)[0] or 'application/octet-stream'
+            kind = kind or mimetypes.guess_type(path.name)[0] or 'application/octet-stream'
             first, last = part(self.headers.get('Range'), size)
             if first is None:
                 return self.head(HTTPStatus.REQUESTED_RANGE_NOT_SATISFIABLE, {'Content-Range': f'bytes */{size}', 'Content-Length': 0})
             whole = 'Range' not in self.headers
             self.head(200 if whole else 206, {
-                'Content-Type': kind, 'Content-Length': last - first + 1, 'Accept-Ranges': 'bytes', 'Cache-Control': cache,
+                'Content-Type': kind, 'Content-Length': last - first + 1, 'Accept-Ranges': 'bytes', 'Cache-Control': cache, **more,
                 **({} if whole else {'Content-Range': f'bytes {first}-{last}/{size}'})})
             if self.command == 'HEAD':
                 return
@@ -127,7 +128,7 @@ class Handler(BaseHTTPRequestHandler):
             work()
         except (BrokenPipeError, ConnectionResetError, TimeoutError):
             self.close_connection = True
-        except (desk.Refused, auth.Refused) as reason:
+        except (desk.Refused, auth.Refused, uploads.Refused) as reason:
             self.refuse(str(reason), 409)
         except Exception as fault:  # the last stop: the visitor gets a plain answer, the log gets the reason
             print('fault:', self.command, urlsplit(self.path).path, repr(fault), flush=True)
@@ -150,14 +151,27 @@ class Handler(BaseHTTPRequestHandler):
         if found := re.fullmatch(rf'/media/music/({NAME})\.mp3', path):
             track = board.track_file(found[1])
             return self.file(track, KEPT) if track else self.refuse('There is no such track.', 404)
+        if found := re.fullmatch(r'/media/upload/([A-Z0-9-]{6})(/picture|/download)?', path):
+            return self.upload(uploads.read(found[1]), found[2])
         self.refuse('There is no such page.', 404)
+
+    def upload(self, info, wanted):
+        file, kind = uploads.file_of(info), uploads.kind_of(info)
+        if wanted == '/picture':
+            return self.file(file.with_name('picture.jpg'), KEPT)
+        if kind and not wanted:
+            return self.file(file, KEPT, kind)
+        self.file(file, FRESH, 'application/octet-stream', **{'Content-Disposition': f"attachment; filename*=UTF-8''{quote(info['name'], safe='')}"})
 
     # --- changes
 
     def post(self):
-        if self.headers.get('Origin') != f'https://{paths.HOST}' or self.headers.get_content_type() != 'application/json':
+        path, size = urlsplit(self.path).path, self.headers.get('Content-Length', '')
+        part_of = re.fullmatch(r'/api/part/([A-Z0-9-]{6})/(\d{1,12})', path)
+        if self.headers.get('Origin') != f'https://{paths.HOST}' or self.headers.get_content_type() != ('application/octet-stream' if part_of else 'application/json'):
             return self.refuse('This request did not come from the studio.', 403)
-        size = self.headers.get('Content-Length', '')
+        if part_of:
+            return self.part(part_of[1], int(part_of[2]), size)
         if not size.isdigit() or int(size) > BODY:
             return self.refuse('That is too much text.', 413)
         try:
@@ -166,13 +180,20 @@ class Handler(BaseHTTPRequestHandler):
             asked = None
         if not isinstance(asked, dict):
             return self.refuse('That request cannot be read.', 400)
-        path = urlsplit(self.path).path
         if path == '/api/sign-in':
             auth.check(str(asked.get('password', '')), self.headers.get('CF-Connecting-IP', ''))
             return self.tell({'done': True}, Set_Cookie=self.cookie(auth.new_session(), auth.DAYS * 86400))
         if not self.signed_in():
             return self.refuse('Sign in first.', 401)
         self.change(path, asked)
+
+    def part(self, name, offset, size):
+        """One part of a file on its way into the uploads."""
+        if not self.signed_in():
+            return self.refuse('Sign in first.', 401)
+        if not size.isdigit() or not 0 < int(size) <= uploads.PART:
+            return self.refuse('That part is too large.', 413)
+        self.tell({'have': uploads.part(name, offset, self.rfile, int(size))})
 
     def change(self, path, asked):
         reel, done = str(asked.get('reel', '')), {'done': True}
@@ -198,6 +219,12 @@ class Handler(BaseHTTPRequestHandler):
             self.server.poster.test()
         elif path == '/api/sync':
             self.server.sync.ask()
+        elif path == '/api/upload':
+            done = {'id': uploads.start(asked.get('name', ''), asked.get('size'))['id'], 'part': uploads.PART}
+        elif path == '/api/upload-note':
+            uploads.set_note(str(asked.get('id', '')), asked.get('note'))
+        elif path == '/api/upload-remove':
+            uploads.remove(str(asked.get('id', '')))
         else:
             return self.refuse('There is no such action.', 404)
         self.tell(done)
