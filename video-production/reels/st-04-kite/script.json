@@ -1,0 +1,372 @@
+{
+ "title": "The kite that/says it *for you*",
+ "slug": "kite",
+ "duration": 59.1,
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "tara": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, your kite carries the one thing you never *said.*",
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 4.218,
+   "max": 4.238
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "And whoever cuts it, gets to *read* it.",
+   "gap": 0.35,
+   "at": 4.668,
+   "secs": 2.544,
+   "max": 2.564
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So on Makar Sankranti, everybody flies. And everybody is *terrified.*",
+   "gap": 0.4,
+   "say": "So on Muh-kur Sun-kraan-ti, everybody flies. And everybody is terrified.",
+   "at": 7.562,
+   "secs": 4.404,
+   "max": 4.424
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One kite said: I ate your Maggi. *All semester.*",
+   "gap": 0.3,
+   "say": "One kite said: I ate your Maggie. All semester.",
+   "at": 12.366,
+   "secs": 3.102,
+   "max": 3.122
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "One said: Sir, I was never *sick.*",
+   "gap": 0.3,
+   "at": 15.768,
+   "secs": 2.234,
+   "max": 2.254
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The warden’s just said: I also want to go *home.*",
+   "gap": 0.5,
+   "say": "The warden's just said: I also want to go home.",
+   "at": 18.302,
+   "secs": 3.164,
+   "max": 3.184
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Tara cut them all. Four years. Never *lost.*",
+   "gap": 0.35,
+   "at": 21.966,
+   "secs": 2.854,
+   "max": 2.874
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Except Dev’s. She would come close, touch his string… and fly *away.*",
+   "gap": 0.55,
+   "say": "Except Dave's. She would come close, touch his string, and fly away.",
+   "at": 25.17,
+   "secs": 4.404,
+   "max": 4.424
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "In their last year, he finally *asked.*",
+   "gap": 0.35,
+   "at": 30.124,
+   "secs": 2.544,
+   "max": 2.564
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "Why don’t you ever cut *mine?*",
+   "gap": 0.7,
+   "say": "Why don't you ever cut mine?",
+   "at": 33.018,
+   "secs": 1.986,
+   "max": 2.006
+  },
+  {
+   "id": "t1",
+   "who": "tara",
+   "text": "Because if I cut it… I have to *answer* it.",
+   "gap": 1.2,
+   "say": "Because if I cut it, I have to answer it.",
+   "at": 35.704,
+   "secs": 2.792,
+   "max": 2.812
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He gave her more *string.*",
+   "gap": 0.5,
+   "at": 39.696,
+   "secs": 1.738,
+   "max": 1.758
+  },
+  {
+   "id": "d2",
+   "who": "dev",
+   "text": "Then cut it.",
+   "gap": 0.9,
+   "at": 41.934,
+   "secs": 0.994,
+   "max": 1.014
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "So she did. She read it once. And she didn’t say a *word.*",
+   "gap": 0.7,
+   "say": "So she did. She read it once. And she didn't say a word.",
+   "at": 43.828,
+   "secs": 3.722,
+   "max": 3.742
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Then her own kite, the one that never lost, came down at his *feet.*",
+   "gap": 0.7,
+   "at": 48.25,
+   "secs": 4.342,
+   "max": 4.362
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "It only had one word on it. *“Same.”*",
+   "gap": 0.2,
+   "say": "It only had one word on it. Same.",
+   "at": 53.292,
+   "secs": 2.42,
+   "max": 2.44
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2,
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.235
+  },
+  {
+   "text": "your kite carries the one",
+   "at": 1.235,
+   "until": 2.862
+  },
+  {
+   "text": "thing you never *said.*",
+   "at": 2.862,
+   "until": 4.588
+  },
+  {
+   "text": "And whoever cuts it,",
+   "at": 4.668,
+   "until": 6.001
+  },
+  {
+   "text": "gets to *read* it.",
+   "at": 6.001,
+   "until": 7.432
+  },
+  {
+   "text": "So on Makar Sankranti,",
+   "at": 7.562,
+   "until": 9.01
+  },
+  {
+   "text": "everybody flies.",
+   "at": 9.01,
+   "until": 10.096
+  },
+  {
+   "text": "And everybody is *terrified.*",
+   "at": 10.096,
+   "until": 12.186
+  },
+  {
+   "text": "One kite said:",
+   "at": 12.366,
+   "until": 13.32
+  },
+  {
+   "text": "I ate your Maggi.",
+   "at": 13.32,
+   "until": 14.454
+  },
+  {
+   "text": "*All semester.*",
+   "at": 14.454,
+   "until": 15.688
+  },
+  {
+   "text": "One said: Sir,",
+   "at": 15.768,
+   "until": 16.734
+  },
+  {
+   "text": "I was never *sick.*",
+   "at": 16.734,
+   "until": 18.222
+  },
+  {
+   "text": "The warden’s just said:",
+   "at": 18.302,
+   "until": 19.823
+  },
+  {
+   "text": "I also want to go *home.*",
+   "at": 19.823,
+   "until": 21.686
+  },
+  {
+   "text": "Tara cut them all.",
+   "at": 21.966,
+   "until": 23.155
+  },
+  {
+   "text": "Four years.",
+   "at": 23.155,
+   "until": 23.928
+  },
+  {
+   "text": "Never *lost.*",
+   "at": 23.928,
+   "until": 25.04
+  },
+  {
+   "text": "Except Dev’s.",
+   "at": 25.17,
+   "until": 26.063
+  },
+  {
+   "text": "She would come close,",
+   "at": 26.063,
+   "until": 27.432
+  },
+  {
+   "text": "touch his string…",
+   "at": 27.432,
+   "until": 28.562
+  },
+  {
+   "text": "and fly *away.*",
+   "at": 28.562,
+   "until": 29.794
+  },
+  {
+   "text": "In their last year,",
+   "at": 30.124,
+   "until": 31.396
+  },
+  {
+   "text": "he finally *asked.*",
+   "at": 31.396,
+   "until": 32.888
+  },
+  {
+   "text": "Why don’t you ever cut *mine?*",
+   "at": 33.018,
+   "until": 35.224
+  },
+  {
+   "text": "Because if I cut it…",
+   "at": 35.704,
+   "until": 37.039
+  },
+  {
+   "text": "I have to *answer* it.",
+   "at": 37.039,
+   "until": 38.716
+  },
+  {
+   "text": "He gave her more *string.*",
+   "at": 39.696,
+   "until": 41.654
+  },
+  {
+   "text": "Then cut it.",
+   "at": 41.934,
+   "until": 43.148
+  },
+  {
+   "text": "So she did.",
+   "at": 43.828,
+   "until": 44.608
+  },
+  {
+   "text": "She read it once.",
+   "at": 44.608,
+   "until": 45.749
+  },
+  {
+   "text": "And she didn’t say a *word.*",
+   "at": 45.749,
+   "until": 47.77
+  },
+  {
+   "text": "Then her own kite,",
+   "at": 48.25,
+   "until": 49.456
+  },
+  {
+   "text": "the one that never lost,",
+   "at": 49.456,
+   "until": 51.024
+  },
+  {
+   "text": "came down at his *feet.*",
+   "at": 51.024,
+   "until": 52.812
+  },
+  {
+   "text": "It only had one word on it. *“Same. ”*",
+   "at": 53.292,
+   "until": 55.912
+  }
+ ],
+ "fx": []
+}

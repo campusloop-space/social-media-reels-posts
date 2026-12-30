@@ -1,0 +1,433 @@
+{
+ "title": "Everything you/said *next year* to",
+ "slug": "next-year",
+ "duration": 67.06666666666666,
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "book": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 1
+  },
+  "papa": {
+   "ref": "am_onyx.wav",
+   "act": 0.5,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, everything you said “next year” to… *shows up* at midnight.",
+   "gap": 0.3,
+   "say": "In this college, everything you said next year to, shows up at midnight.",
+   "at": 0.15,
+   "secs": 4.838,
+   "max": 4.858
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "And Aarav had said it a *lot.*",
+   "gap": 0.4,
+   "say": "And Aarav had said it a lot.",
+   "at": 5.288,
+   "secs": 1.986,
+   "max": 2.006
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "First came the gym. Twelve months paid. Two visits. One was for the *selfie.*",
+   "gap": 0.35,
+   "at": 7.674,
+   "secs": 4.9,
+   "max": 4.92
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then the maths book. Still in its *plastic.*",
+   "gap": 0.25,
+   "at": 12.924,
+   "secs": 2.854,
+   "max": 2.874
+  },
+  {
+   "id": "b1",
+   "who": "book",
+   "text": "You said we start from *day one.*",
+   "gap": 0.2,
+   "at": 16.028,
+   "secs": 2.172,
+   "max": 2.192
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "Next *year.*",
+   "gap": 0.25,
+   "at": 18.4,
+   "secs": 0.87,
+   "max": 0.89
+  },
+  {
+   "id": "b2",
+   "who": "book",
+   "text": "It is in *four minutes.*",
+   "gap": 0.55,
+   "at": 19.52,
+   "secs": 1.614,
+   "max": 1.634
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Then a guitar. A diary. And six hundred *saved reels.*",
+   "gap": 0.35,
+   "at": 21.684,
+   "secs": 3.474,
+   "max": 3.494
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "By eleven fifty-eight, the queue went down *three floors.*",
+   "gap": 0.5,
+   "at": 25.508,
+   "secs": 3.722,
+   "max": 3.742
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "And at the very end stood something small. An old phone, *ringing.*",
+   "gap": 0.8,
+   "at": 29.73,
+   "secs": 4.28,
+   "max": 4.3
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Every New Year, Papa called. And every New Year, Aarav said the *same thing.*",
+   "gap": 0.35,
+   "say": "Every New Year, Papa called. And every New Year, Aarav said the same thing.",
+   "at": 34.81,
+   "secs": 4.9,
+   "max": 4.92
+  },
+  {
+   "id": "a2",
+   "who": "aarav",
+   "text": "Busy, Papa. I’ll come home *next year.*",
+   "gap": 0.6,
+   "say": "Busy, Papa. I'll come home next year.",
+   "at": 40.06,
+   "secs": 2.544,
+   "max": 2.564
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Four years. *Four calls.*",
+   "gap": 0.7,
+   "at": 43.204,
+   "secs": 1.676,
+   "max": 1.696
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "The gym could wait. The book could wait. He picked up the *phone.*",
+   "gap": 0.7,
+   "at": 45.58,
+   "secs": 4.218,
+   "max": 4.238
+  },
+  {
+   "id": "p1",
+   "who": "papa",
+   "text": "Happy New Year, beta! You must be busy. I’ll call *later.*",
+   "gap": 0.45,
+   "say": "Happy New Year, beta! You must be busy. I'll call later.",
+   "at": 50.498,
+   "secs": 3.722,
+   "max": 3.742
+  },
+  {
+   "id": "a3",
+   "who": "aarav",
+   "text": "No, Papa. I’m *free.*",
+   "gap": 1.1,
+   "say": "No, Papa. I'm free.",
+   "at": 54.67,
+   "secs": 1.428,
+   "max": 1.448
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And at midnight, the whole queue was *gone.*",
+   "gap": 0.5,
+   "at": 57.198,
+   "secs": 2.854,
+   "max": 2.874
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "It had only ever been waiting for *one* of them.",
+   "gap": 0.2,
+   "at": 60.552,
+   "secs": 3.102,
+   "max": 3.122
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2,
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.225
+  },
+  {
+   "text": "everything you said",
+   "at": 1.225,
+   "until": 2.479
+  },
+  {
+   "text": "“next year” to…",
+   "at": 2.479,
+   "until": 3.495
+  },
+  {
+   "text": "*shows up* at midnight.",
+   "at": 3.495,
+   "until": 5.208
+  },
+  {
+   "text": "And Aarav had said it a *lot.*",
+   "at": 5.288,
+   "until": 7.494
+  },
+  {
+   "text": "First came the gym.",
+   "at": 7.674,
+   "until": 8.929
+  },
+  {
+   "text": "Twelve months paid.",
+   "at": 8.929,
+   "until": 10.184
+  },
+  {
+   "text": "Two visits.",
+   "at": 10.184,
+   "until": 10.961
+  },
+  {
+   "text": "One was for the *selfie.*",
+   "at": 10.961,
+   "until": 12.794
+  },
+  {
+   "text": "Then the maths book.",
+   "at": 12.924,
+   "until": 14.26
+  },
+  {
+   "text": "Still in its *plastic.*",
+   "at": 14.26,
+   "until": 15.998
+  },
+  {
+   "text": "You said we start",
+   "at": 16.028,
+   "until": 17.174
+  },
+  {
+   "text": "from *day one.*",
+   "at": 17.174,
+   "until": 18.4
+  },
+  {
+   "text": "Next *year.*",
+   "at": 18.4,
+   "until": 19.49
+  },
+  {
+   "text": "It is in *four minutes.*",
+   "at": 19.52,
+   "until": 21.354
+  },
+  {
+   "text": "Then a guitar.",
+   "at": 21.684,
+   "until": 22.642
+  },
+  {
+   "text": "A diary.",
+   "at": 22.642,
+   "until": 23.241
+  },
+  {
+   "text": "And six hundred *saved reels.*",
+   "at": 23.241,
+   "until": 25.378
+  },
+  {
+   "text": "By eleven fifty-eight,",
+   "at": 25.508,
+   "until": 26.949
+  },
+  {
+   "text": "the queue went",
+   "at": 26.949,
+   "until": 27.909
+  },
+  {
+   "text": "down *three floors.*",
+   "at": 27.909,
+   "until": 29.45
+  },
+  {
+   "text": "And at the very",
+   "at": 29.73,
+   "until": 30.755
+  },
+  {
+   "text": "end stood something small.",
+   "at": 30.755,
+   "until": 32.443
+  },
+  {
+   "text": "An old phone, *ringing.*",
+   "at": 32.443,
+   "until": 34.23
+  },
+  {
+   "text": "Every New Year,",
+   "at": 34.81,
+   "until": 35.826
+  },
+  {
+   "text": "Papa called.",
+   "at": 35.826,
+   "until": 36.662
+  },
+  {
+   "text": "And every New Year,",
+   "at": 36.662,
+   "until": 37.917
+  },
+  {
+   "text": "Aarav said the *same thing.*",
+   "at": 37.917,
+   "until": 39.93
+  },
+  {
+   "text": "Busy, Papa.",
+   "at": 40.06,
+   "until": 40.847
+  },
+  {
+   "text": "I’ll come home *next year.*",
+   "at": 40.847,
+   "until": 42.824
+  },
+  {
+   "text": "Four years.",
+   "at": 43.204,
+   "until": 43.982
+  },
+  {
+   "text": "*Four calls.*",
+   "at": 43.982,
+   "until": 45.1
+  },
+  {
+   "text": "The gym could wait.",
+   "at": 45.58,
+   "until": 46.845
+  },
+  {
+   "text": "The book could wait.",
+   "at": 46.845,
+   "until": 48.171
+  },
+  {
+   "text": "He picked up the *phone.*",
+   "at": 48.171,
+   "until": 50.018
+  },
+  {
+   "text": "Happy New Year, beta!",
+   "at": 50.498,
+   "until": 51.879
+  },
+  {
+   "text": "You must be busy.",
+   "at": 51.879,
+   "until": 53.019
+  },
+  {
+   "text": "I’ll call *later.*",
+   "at": 53.019,
+   "until": 54.44
+  },
+  {
+   "text": "No, Papa.",
+   "at": 54.67,
+   "until": 55.324
+  },
+  {
+   "text": "I’m *free.*",
+   "at": 55.324,
+   "until": 56.318
+  },
+  {
+   "text": "And at midnight,",
+   "at": 57.198,
+   "until": 58.291
+  },
+  {
+   "text": "the whole queue was *gone.*",
+   "at": 58.291,
+   "until": 60.272
+  },
+  {
+   "text": "It had only ever been",
+   "at": 60.552,
+   "until": 61.951
+  },
+  {
+   "text": "waiting for *one* of them.",
+   "at": 61.951,
+   "until": 63.854
+  }
+ ],
+ "fx": []
+}

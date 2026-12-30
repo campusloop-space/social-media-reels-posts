@@ -1,0 +1,399 @@
+{
+ "title": "Every resolution/is born *alive*",
+ "slug": "resolutions",
+ "duration": 64.06666666666666,
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "warden": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  },
+  "zoya": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, every New Year resolution is born as a tiny *creature.*",
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 4.59,
+   "max": 4.61
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It lives for as long as you *keep* it.",
+   "gap": 0.3,
+   "at": 5.04,
+   "secs": 2.482,
+   "max": 2.502
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Most of them are dead by the *fourth* of January.",
+   "gap": 0.45,
+   "at": 7.822,
+   "secs": 3.164,
+   "max": 3.184
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "“Wake up at five” died at *five-oh-one.*",
+   "gap": 0.35,
+   "say": "Wake up at five, died at five oh one.",
+   "at": 11.436,
+   "secs": 2.606,
+   "max": 2.626
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "“No phone in bed” was last seen in bed. With the *phone.*",
+   "gap": 0.35,
+   "say": "No phone in bed, was last seen in bed. With the phone.",
+   "at": 14.392,
+   "secs": 3.66,
+   "max": 3.68
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "“Gym every day” is survived by one *protein shaker.*",
+   "gap": 0.5,
+   "say": "Gym every day, is survived by one protein shaker.",
+   "at": 18.402,
+   "secs": 3.35,
+   "max": 3.37
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "But in December, the warden found one still *alive.*",
+   "gap": 0.35,
+   "at": 22.252,
+   "secs": 3.35,
+   "max": 3.37
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Old. Grey. With a tiny *walking stick.*",
+   "gap": 0.45,
+   "at": 25.952,
+   "secs": 2.544,
+   "max": 2.564
+  },
+  {
+   "id": "w1",
+   "who": "warden",
+   "text": "Whose is *this?*",
+   "gap": 0.6,
+   "at": 28.946,
+   "secs": 1.118,
+   "max": 1.138
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "It was *Zoya’s.* She had never told anyone what it was.",
+   "gap": 0.45,
+   "say": "It was Zoya's. She had never told anyone what it was.",
+   "at": 30.664,
+   "secs": 3.536,
+   "max": 3.556
+  },
+  {
+   "id": "z1",
+   "who": "zoya",
+   "text": "Sit with whoever is eating *alone.*",
+   "gap": 0.7,
+   "at": 34.65,
+   "secs": 2.296,
+   "max": 2.316
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Every lunch. For a whole *year.*",
+   "gap": 0.6,
+   "at": 37.646,
+   "secs": 2.11,
+   "max": 2.13
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Then, on the last day of December, Zoya was the one eating *alone.*",
+   "gap": 0.6,
+   "at": 40.356,
+   "secs": 4.28,
+   "max": 4.3
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "So the old creature climbed down, and went from table… to table… to *table.*",
+   "gap": 0.7,
+   "say": "So the old creature climbed down, and went from table, to table, to table.",
+   "at": 45.236,
+   "secs": 4.838,
+   "max": 4.858
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "One plate sat down next to her. Then ten. Then the whole *mess.*",
+   "gap": 0.9,
+   "at": 50.774,
+   "secs": 4.094,
+   "max": 4.114
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Next morning, two hundred tiny creatures were born. All with the *same name.*",
+   "gap": 0.2,
+   "at": 55.768,
+   "secs": 4.9,
+   "max": 4.92
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2,
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.237
+  },
+  {
+   "text": "every New Year resolution is",
+   "at": 1.237,
+   "until": 3.049
+  },
+  {
+   "text": "born as a tiny *creature.*",
+   "at": 3.049,
+   "until": 4.96
+  },
+  {
+   "text": "It lives for as long",
+   "at": 5.04,
+   "until": 6.372
+  },
+  {
+   "text": "as you *keep* it.",
+   "at": 6.372,
+   "until": 7.742
+  },
+  {
+   "text": "Most of them are dead",
+   "at": 7.822,
+   "until": 9.221
+  },
+  {
+   "text": "by the *fourth* of January.",
+   "at": 9.221,
+   "until": 11.206
+  },
+  {
+   "text": "“Wake up at five”",
+   "at": 11.436,
+   "until": 12.587
+  },
+  {
+   "text": "died at *five-oh-one.*",
+   "at": 12.587,
+   "until": 14.262
+  },
+  {
+   "text": "“No phone in bed” was",
+   "at": 14.392,
+   "until": 15.772
+  },
+  {
+   "text": "last seen in bed.",
+   "at": 15.772,
+   "until": 16.912
+  },
+  {
+   "text": "With the *phone.*",
+   "at": 16.912,
+   "until": 18.272
+  },
+  {
+   "text": "“Gym every day” is survived",
+   "at": 18.402,
+   "until": 20.168
+  },
+  {
+   "text": "by one *protein shaker.*",
+   "at": 20.168,
+   "until": 21.972
+  },
+  {
+   "text": "But in December,",
+   "at": 22.252,
+   "until": 23.329
+  },
+  {
+   "text": "the warden found",
+   "at": 23.329,
+   "until": 24.406
+  },
+  {
+   "text": "one still *alive.*",
+   "at": 24.406,
+   "until": 25.822
+  },
+  {
+   "text": "Old. Grey.",
+   "at": 25.952,
+   "until": 26.679
+  },
+  {
+   "text": "With a tiny *walking stick.*",
+   "at": 26.679,
+   "until": 28.716
+  },
+  {
+   "text": "Whose is *this?*",
+   "at": 28.946,
+   "until": 30.284
+  },
+  {
+   "text": "It was *Zoya’s.*",
+   "at": 30.664,
+   "until": 31.743
+  },
+  {
+   "text": "She had never told",
+   "at": 31.743,
+   "until": 32.941
+  },
+  {
+   "text": "anyone what it was.",
+   "at": 32.941,
+   "until": 34.42
+  },
+  {
+   "text": "Sit with whoever",
+   "at": 34.65,
+   "until": 35.738
+  },
+  {
+   "text": "is eating *alone.*",
+   "at": 35.738,
+   "until": 37.166
+  },
+  {
+   "text": "Every lunch.",
+   "at": 37.646,
+   "until": 38.49
+  },
+  {
+   "text": "For a whole *year.*",
+   "at": 38.49,
+   "until": 39.976
+  },
+  {
+   "text": "Then, on the last day of December,",
+   "at": 40.356,
+   "until": 42.557
+  },
+  {
+   "text": "Zoya was the one eating *alone.*",
+   "at": 42.557,
+   "until": 44.856
+  },
+  {
+   "text": "So the old",
+   "at": 45.236,
+   "until": 45.944
+  },
+  {
+   "text": "creature climbed down,",
+   "at": 45.944,
+   "until": 47.36
+  },
+  {
+   "text": "and went from table…",
+   "at": 47.36,
+   "until": 48.658
+  },
+  {
+   "text": "to table…",
+   "at": 48.658,
+   "until": 49.307
+  },
+  {
+   "text": "to *table.*",
+   "at": 49.307,
+   "until": 50.294
+  },
+  {
+   "text": "One plate sat down",
+   "at": 50.774,
+   "until": 51.961
+  },
+  {
+   "text": "next to her.",
+   "at": 51.961,
+   "until": 52.791
+  },
+  {
+   "text": "Then ten.",
+   "at": 52.791,
+   "until": 53.444
+  },
+  {
+   "text": "Then the whole *mess.*",
+   "at": 53.444,
+   "until": 55.088
+  },
+  {
+   "text": "Next morning,",
+   "at": 55.768,
+   "until": 56.664
+  },
+  {
+   "text": "two hundred tiny",
+   "at": 56.664,
+   "until": 57.74
+  },
+  {
+   "text": "creatures were born.",
+   "at": 57.74,
+   "until": 59.055
+  },
+  {
+   "text": "All with the *same name.*",
+   "at": 59.055,
+   "until": 60.868
+  }
+ ],
+ "fx": []
+}
