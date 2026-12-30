@@ -3,6 +3,7 @@
 usage: python songcut.py <script.json> <songs folder> <out.wav>
 
 "song": {"file": "aura-3.mp3", "parts": [[from, to], ...]} in script.json, in seconds of the song.
+A told story may turn the music down with "level", 1 being as loud as in an aura reel.
 """
 import json
 import subprocess
@@ -35,7 +36,7 @@ def main(script_path, songs, out):
     if len(made) < length - RATE // 20:
         sys.exit(f"the parts are {len(made) / RATE:.2f}s long, the reel is {script['duration']}s")
     seconds = np.sqrt((made[: len(made) // RATE * RATE] ** 2).mean(1).reshape(-1, RATE).mean(1))
-    sf.write(out, made[:length] * LEVEL / np.percentile(seconds, 85), RATE, subtype="FLOAT")
+    sf.write(out, made[:length] * LEVEL * song.get("level", 1) / np.percentile(seconds, 85), RATE, subtype="FLOAT")
     print("cut", out, f"{len(made) / RATE:.2f}s")
 
 

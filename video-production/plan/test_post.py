@@ -155,7 +155,7 @@ class Plan(unittest.TestCase):
 
     def test_only_reels_that_are_out_come_from_the_dropped_stories(self):
         posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
-        self.assertTrue(all(p["reel"].startswith("au-") for p in posts if not p.get("posted")))
+        self.assertTrue(all(p["reel"].startswith(("au-", "st-")) for p in posts if not p.get("posted")))
 
     def test_captions_fit_the_limits_of_instagram(self):
         for p in json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]:

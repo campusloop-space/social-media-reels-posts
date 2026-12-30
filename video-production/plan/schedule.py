@@ -25,7 +25,8 @@ def opener():
 
 
 OUT = {"cl-01-semester-wrapped": ("2026-12-30T00:57:00+05:30", "https://www.instagram.com/reel/Dhi03FyB3KJ/"),
-       "tk-01-podcast-attendance": ("2026-12-30T13:10:00+05:30", "https://www.instagram.com/reel/DhkIr1gCwEO/")}  # stories that went out before the plan changed
+       "tk-01-podcast-attendance": ("2026-12-30T13:10:00+05:30", "https://www.instagram.com/reel/DhkIr1gCwEO/"),
+       "st-01-time-library": ("2026-12-30T21:05:00+05:30", None)}  # posted by hand, outside the two slots a day; None until the link is known
 
 
 def entry(n, at, name):
@@ -70,7 +71,7 @@ def build():
     start, names = date.fromisoformat(rows[0].split()[1]), [r.split()[0] for r in rows[1:]]
     if len(set(names) | set(OUT)) != len(names) + len(OUT):
         raise SystemExit("a reel is listed twice in order.txt, or it was already posted")
-    posts = [opener()] + [{**entry(i + 1, at, name), "posted": link} for i, (name, (at, link)) in enumerate(OUT.items())]
+    posts = [opener()] + [{**entry(i + 1, at, name), **({"posted": link} if link else {})} for i, (name, (at, link)) in enumerate(OUT.items())]
     return posts + [entry(len(posts) + i, at, name) for i, (at, name) in enumerate(slots(rows[1:], start))]
 
 
