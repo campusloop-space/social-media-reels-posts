@@ -67,6 +67,7 @@ class Choosing(unittest.TestCase):
         line = ["कभी नहीं यार, कभी नहीं"]
         good = hear_hi.judge("कभी नहीं यार कभी नहीं", line, 1.6, 2)
         self.assertEqual(good, 1)
+        self.assertEqual(hear_hi.judge("कभी नहीं यार कभी नहीं", line, 1.6), 1)
         self.assertLess(hear_hi.judge("कभी नहीं यार कभी नहीं", line, 3, 2), good)
         self.assertLess(hear_hi.judge("कभी नहीं यार कभी नहीं", line, 9, 20), good)
 
