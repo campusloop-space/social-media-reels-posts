@@ -1,0 +1,130 @@
+{
+ "title": "Not in the photo?/They *forget* you",
+ "slug": "camera-girl",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, if you are not in the photo, everybody *forgets* you.",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Our maths sir missed the class photo. We had no maths for four *months.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Dev jumps into every photo now. He is in nine strangers’ *weddings.*",
+   "gap": 0.45,
+   "say": "Dave jumps into every photo now. He is in nine strangers' weddings."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "And Nisha always held the *camera.*",
+   "gap": 0.35,
+   "say": "And Neesha always held the camera."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Every trip. Every *birthday.*",
+   "gap": 0.25
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Next morning, they asked: who took *this?*",
+   "gap": 0.3
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Must have been a *wall.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "So every Monday, she introduced herself *again.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "She knew the price. She just liked them when they *laughed.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "On the last night, Kabir looked at all the photos *together.*",
+   "gap": 0.4,
+   "say": "On the last night, Kabeer looked at all the photos together."
+  },
+  {
+   "id": "k2",
+   "who": "kabir",
+   "text": "Who are we all *laughing* at?",
+   "gap": 1.1
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He zoomed in. In his sunglasses, very small, stood a *girl.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "They found her at the bus *stop.*",
+   "gap": 0.4
+  },
+  {
+   "id": "k3",
+   "who": "kabir",
+   "text": "Come. Stand in the *middle.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "One phone. One brick. Ten *seconds.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "It was blurred. And everybody was *in* it.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

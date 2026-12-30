@@ -1,0 +1,143 @@
+{
+ "title": "Sunday ends when/you say *Monday*",
+ "slug": "endless-sunday",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "fresher": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, Sunday does not end until somebody says *Monday.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "So nobody says *it.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The warden says: the day after *today.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "This Sunday was nine days *old.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Dev had washed all his clothes. *Both* of them.",
+   "gap": 0.35,
+   "say": "Dave had washed all his clothes. Both of them."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Kabir had an assignment for that day. He had written his *name.*",
+   "gap": 0.35,
+   "say": "Kabeer had an assignment for that day. He had written his name."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "It was the best week of his *life.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Only one first year did not *play.*",
+   "gap": 0.2
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "He sat at the gate, in an ironed *shirt.*",
+   "gap": 0.35
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Who are you waiting *for?*",
+   "gap": 0.4
+  },
+  {
+   "id": "f1",
+   "who": "fresher",
+   "text": "My mother. She is coming on… that *day.*",
+   "gap": 1.1,
+   "say": "My mother. She is coming on, that day."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nine days. And the shirt was still *ironed.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Kabir went up to the roof. He looked at his empty *page.*",
+   "gap": 0.6,
+   "say": "Kabeer went up to the roof. He looked at his empty page."
+  },
+  {
+   "id": "k2",
+   "who": "kabir",
+   "text": "*Monday!*",
+   "gap": 0.45
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Two hundred slippers hit him. And the sun went *down.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "At seven in the morning, an auto stopped at the *gate.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Kabir got a zero. And six *parathas.*",
+   "gap": 0.2,
+   "say": "Kabeer got a zero. And six puh-rah-tahz."
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

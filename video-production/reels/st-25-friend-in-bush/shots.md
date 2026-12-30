@@ -1,0 +1,25 @@
+# Behind every proposal: one friend in a bush
+
+For Sunday 14 February, late in the evening, when the couples are back and the others are still awake.
+
+Places: `quad` by day and by night, `room`. People: Aarav = `gamer` without the headphones, Kabir = `me`, Dev = `dev`, couples = `her`, `her2`, `x0` to `x7`.
+Planted early: Aarav hums one song every time he waits. Nobody seems to hear it. In shot 13 it comes out of the speaker.
+New props: **the bush**, thick, round, with a gap for two eyes, grows a little friendlier each time; **the pigeon**, which lives in Aarav’s hair from shot 6 on and has opinions.
+
+Line | Place, size | What is seen | The joke in the picture | Camera | Sound
+
+1. n1 | `quad.dusk`, wide | A boy on one knee, a girl with both hands on her face, a perfect picture. Slide one metre to the left: a bush, two eyes, one arm with a speaker | The arm is asleep. The other arm holds it up | Slow push to the couple, then a quick slide to the bush on “bush” | violins; from the side we hear that they come from a small box
+2. n2 | `quad.dusk`, close | Inside the bush: Aarav, speaker on his shoulder, bag of petals in his teeth, phone between two toes. A bee sits down on his nose. He may not move. He hums | The bee also watches the proposal. It is touched | Very close, only the eyes follow the bee | hum of a song, hum of a bee
+3. n3 | `quad.day`, medium | Dev, alone, everything in two hands. He kneels, throws, and a phone flies in a high arc over the girl. He holds a fistful of petals in front of his eye and says “smile” | She catches the phone. She keeps the video | Follow the phone through the air, land on Dev’s face | whoosh, plop, one lonely note
+4. n4 | `quad.dusk`, medium | Eleven pictures, always the same frame: a new couple, the same bush, a “yes”. On the inside of the bush Aarav makes a chalk line for each one, and blows his nose | On the sixth he says “yes” together with her | Same frame, eleven quick cuts on the beat | yes, yes, yes, camera clicks
+5. n5 | `quad.night`, medium | The couple goes. Aarav wants to stand up. A branch lies on his shoulder like an arm. Another one picks a leaf from his hair and puts in a nicer one | He says “one minute” to the bush | Side view, he sits down again | leaves, a soft creak
+6. n6 | `room.night`, close | In front of the mirror. He pulls a leaf from behind his ear. A new one comes, plop. Then a pigeon looks out of his hair, sees the mirror, and does its feathers | He gives the pigeon his comb | Close, his patient face | plop, plop, coo
+7. n7 | `quad.day`, medium | Couple after couple claps him on the shoulder on the way past. Each clap costs him some leaves. He smiles each time | After the last one he waters himself from a bottle | Locked on him, hands come and go | clap, clap, clap, rustle
+8. n8 | `gate.dusk`, wide | Eleven couples walk out under paper lanterns. Kabir looks back once and pulls the others on by the sleeve. Aarav waves with a branch | The guard writes: 22 out, 0 bushes | From behind Aarav, they get smaller, the gate shuts | laughter goes away, barrier
+9. n9 | `quad.night`, wide | The empty lawn, one lamp. He walks up to his bush, moves the leaves aside like a curtain and sits down inside. He holds the speaker. It is off | He wipes his shoes first | Very wide, he is the only one; the leaves close | leaves, then crickets
+10. a1 | `quad.night`, close | Aarav to the pigeon, half a samosa for each. He hums the song, softly, all of it this time | The pigeon moves closer, one step | Close through the gap in the leaves. Hold one second | two breaths of cold air, the song, nearly too quiet
+11. n10 | `quad.night`, medium | His eyes go to the left. There was only one bush here yesterday. The new one has sports shoes | The pigeon knew. It looks at the ceiling that is not there | Slow pan from his eyes to the shoes | one cough, crickets stop
+12. n11 | `quad.night`, wide | A whole row of bushes, badly made, one is an umbrella with grass. One finger comes out and lies down on a mouth that is not there | One bush holds another one’s handbag | Slide along the row, count them: eleven | “shh”, a giggle, “shh”
+13. n12 | `quad.night`, wide | All of them jump up. Petals, far too many, straight into his face. The song he always hums, loud and wrong. The bee is there too | They have a sign. It is upside down | From behind Aarav, the light comes on, petals fly to us | his song from the speaker, a cheer, one bee
+14. k1 | `quad.night`, medium | Kabir on one knee, a box in his hand. He opens it: steam, eight momos. Behind him nobody breathes | He has practised. The ring finger is on the red sauce | Low, from beside the box up to Aarav’s face | music stops with a scratch, steam
+15. n13 | `quad.night`, wide | Aarav nods, he cannot speak, he has a petal in his mouth. They fall on him. All his leaves come off at once and go up like birds. The pigeon stays. In the old bush, behind the chalk lines, somebody adds the twelfth | In his place in the bush sits Dev, with the phone the right way round, and records it | Rise with the leaves, end on the gap in the bush: two eyes, one arm, one thumb up | leaves, twenty-three people laugh, coo

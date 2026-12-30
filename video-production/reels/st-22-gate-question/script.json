@@ -1,0 +1,141 @@
+{
+ "title": "This gate *asks*/before it opens",
+ "slug": "gate-question",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "vikram": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "gate": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the gate asks you one question before it *opens.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev went out for milk. It asked him *thermodynamics.*",
+   "gap": 0.3,
+   "say": "Dave went out for milk. It asked him thermodynamics."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "He has been inside since *October.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One wrong answer, and you go back one *third* of the road.",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The pizza boy got eleven right. He is now our *topper.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "In summer, the final years got out. With jobs. With *bags.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Only Vikram came back every night. One more year. One more *try.*",
+   "gap": 0.35,
+   "say": "Only Vick-rum came back every night. One more year. One more try."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "A hundred questions, under one *lamp.*",
+   "gap": 0.25
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "He thought the gate did not *like* him.",
+   "gap": 0.5
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Then came the morning of the exam. Fog. His hands were *shaking.*",
+   "gap": 0.4
+  },
+  {
+   "id": "v1",
+   "who": "vikram",
+   "text": "Go on. *Ask.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The gate took a long *time.*",
+   "gap": 1.0
+  },
+  {
+   "id": "g1",
+   "who": "gate",
+   "text": "What is two plus *two?*",
+   "gap": 0.8
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "It had never asked anybody something so *easy.*",
+   "gap": 0.4
+  },
+  {
+   "id": "v2",
+   "who": "vikram",
+   "text": "*Four.*",
+   "gap": 0.5
+  },
+  {
+   "id": "g2",
+   "who": "gate",
+   "text": "Go. And don’t come *back.*",
+   "gap": 0.9,
+   "say": "Go. And don't come back."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "On the road, he checked with the *calculator.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

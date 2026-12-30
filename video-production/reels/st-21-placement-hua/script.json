@@ -1,0 +1,142 @@
+{
+ "title": "“Placement *hua?*”/And you shrink",
+ "slug": "placement-hua",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "naina": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, you shrink every time somebody asks: “Placement *hua?*”",
+   "gap": 0.3,
+   "say": "In this college, you shrink every time somebody asks: Placement hoo-ah?"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One uncle, at one wedding. Ten *centimetres.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Naina’s dentist asked. With both hands in her *mouth.*",
+   "gap": 0.35,
+   "say": "Nay-nah's dentist asked. With both hands in her mouth."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then the college sent a form. She walked *under* it.",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "By January, she slept in a pencil *box.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The interviewer asked: where do you see yourself in five *years?*",
+   "gap": 0.3
+  },
+  {
+   "id": "a1",
+   "who": "naina",
+   "text": "Higher than this *pen,* sir.",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "They promised to get *back* to her.",
+   "gap": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Everybody was very kind. And everybody *asked.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then Meera opened the box, and asked something *else.*",
+   "gap": 0.35
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "There is a very fat dog behind the mess. Want to *see?*",
+   "gap": 1.0
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "In four months, it was the first *new* question.",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "It was a *very* fat dog.",
+   "gap": 0.5
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Naina laughed. And her shoes began to *fit.*",
+   "gap": 0.5,
+   "say": "Nay-nah laughed. And her shoes began to fit."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "No offer. No mail. Five foot *four.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "The phone rang. An uncle. “Placement *hua?*”",
+   "gap": 0.45,
+   "say": "The phone rang. An uncle. Placement hoo-ah?"
+  },
+  {
+   "id": "a2",
+   "who": "naina",
+   "text": "No, uncle. But you should see this *dog.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

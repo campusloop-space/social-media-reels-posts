@@ -1,0 +1,29 @@
+# This fire burns only while you sing
+
+For Lohri. Post on Wednesday 13 January; some calendars give the evening of the 14th in 2027, so nobody says a date.
+
+Places: `quad` at night with the fire in the middle, the hostel windows behind it; `home` for one memory. People: Simran = `her` with a phulkari dupatta, Dadi = `mom` with white hair, glasses and a shawl, the warden = `guard` without the cap, the crowd = `x0` to `x7`, `me`, `dev`, `gamer`.
+Right in the details: logs stacked like a small tower, plates with til, rewri, gajak, peanuts and popcorn; people walk round the fire and throw a handful in. No rubbish goes into this fire, no bottles stand near it. The song is Sundar Mundriye. We never sing more than a line under the voice, in our own recording.
+Planted early: Dadi’s old steel tin of gajak in Simran’s lap, the phone on top of it with one bar.
+New props: **the Lohri fire**, a log tower whose flame has a height we can set, from one coal to the third floor; **the plate of rewri, gajak and peanuts**.
+
+Line | Place, size | What is seen | The joke in the picture | Camera | Sound
+
+1. n1 | `quad.night`, wide | A fire as high as a man, two hundred students round it. A boy sings and stops to breathe. The fire stops too, and waits with him | He breathes in, the fire breathes in | Low through the plates of peanuts, push to the flame; it drops on “sings” | fire, one voice, then a gap
+2. n2 | `quad.night`, medium | A row of friends sings with great feeling. Then all mouths keep moving and nothing comes. They look at each other for help | One reads the words from another one’s lips, who reads them from his | Slide along the row of mouths | chorus that falls apart, crackle
+3. n3 | `quad.night`, wide | Two hundred fists go up. The whole campus shouts it. Popcorn jumps out of every plate | The guard at the far gate shouts it too, one second late | From above, the ring opens like a flower | a huge “Ho!”, echo
+4. n4 | `quad.night`, close | The flame looks at them. It goes down by half and leans on a log | It would cross its arms if it had any | Close on the flame, still | one dry crackle
+5. n5 | `quad.night`, medium | Kabir carries a speaker like a baby and holds it to the fire. The fire grows, dances, reaches the first floor. Then a cheerful voice sells a mattress. It falls back | A small flame turns to the speaker and shows it the door | Push with the growing flame, drop with it | drums, then a jingle cut in half
+6. n6 | `quad.night`, medium | The warden clears his throat, hand on his heart, and gives everything. One flame comes up like a finger and lies down on his lips | He nods. He has heard this before | Two-shot of the warden and the finger of fire | one brave note, hiss
+7. n7 | `quad.night`, close | Behind the last row Simran sits on a step, dupatta round her, the steel tin in her lap. Her lips move with each word. No sound | A first year next to her sings it wrong, and her eyebrow corrects him | Through the crowd, the bodies open, find her lips | the crowd goes soft
+8. n8 | `home.lamp`, wide | Memory. A small fire in a courtyard, Dadi with a shawl and a big voice. A tiny Simran in front of her waits, waits, waits, and jumps | She jumps so hard that her cap comes down over her eyes | Child’s height, warm, slow push | an old voice hums a line, a child: “Ho!”
+9. n9 | `quad.night`, close | Back. Simran opens the tin: one piece of gajak, wrapped in a page of a school copybook. She closes it again | On the paper, in Dadi’s hand: “for the FIRE. Not you.” | Insert, then her face | paper, wind
+10. n10 | `quad.night`, medium | The fire is as high as a finger. People hold their hands over it like over a sick bird. Simran steps away from the light and presses the phone to her ear | The phone has one bar. It holds on to the edge of the screen | Focus from the small flame to her behind it | ringing tone
+11. s1 | `quad.night`, close | She whispers and turns her back to everybody | She covers the phone so the fire does not hear it | Close, breath in the cold | cold air, line noise
+12. d1 | split: `home.lamp` and `quad.night`, close | Dadi, phone far from her face like a mirror, says it as if it was nothing | She is already putting her glasses back on to sleep | The two faces side by side, still | two words, clear as a bell
+13. n11 | `quad.night`, insert | The one bar lets go and falls off the screen. Dadi’s half of the picture goes black | The bar waves on its way down | Very close on the phone. Hold one second | three short tones, then nothing
+14. n12 | `quad.night`, wide | Two hundred grey faces, one red point in the middle. Then, one after another, they turn to the only person who stands | No joke | Very high, the red point is tiny | wind
+15. n13 | `quad.night`, close | Simran, tin under her arm, eyes shut. Her mouth opens. Light comes up on her chin from below | She holds the piece of gajak like a microphone | Slow push, the light on her face grows with the line | one young voice, no music, one line
+16. n14 | `quad.night`, very wide | The fire goes up past the first floor, the second, the third. In every window somebody comes out to get warm. She throws the gajak in | A boy on the third floor puts a papad out of the window. It is done | Rise with the flame along the hostel wall | fire roars, drums come in under her voice, two hundred people clap
+17. n15 | `quad.night`, insert | The phone in her hand lights up by itself. The bar climbs back up on the screen, out of breath | It has brought a friend: two bars | From the big fire down to the small screen | one soft ding, the crowd fades
+18. d2 | split: `home.lamp`, close, then `quad.night`, wide | Dadi, alone in her courtyard, fist in the air, exactly on the beat. Then the fire answers her with one last jump | She jumps so hard that her cap comes down over her eyes | Close on Dadi, cut to the fire, black | an old voice: “Ho!”, then the whole campus

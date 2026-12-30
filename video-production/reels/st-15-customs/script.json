@@ -1,0 +1,146 @@
+{
+ "title": "You come back/through *customs*",
+ "slug": "customs",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kiran": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "warden": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, you come back from home through *customs.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One boy declared four kilos of laddoos. *Three* came out.",
+   "gap": 0.3,
+   "say": "One boy declared four kilos of lud-dooz. Three came out."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One said: new year, new me. They checked the photo. *Same.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Everyone had taken their books home. No seal was *broken.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Kiran had nothing to declare. Her bag went *beep.*",
+   "gap": 0.35,
+   "say": "Kirrun had nothing to declare. Her bag went beep."
+  },
+  {
+   "id": "w1",
+   "who": "warden",
+   "text": "What is in this *jar?*",
+   "gap": 0.3
+  },
+  {
+   "id": "k1",
+   "who": "kiran",
+   "text": "*Home,* sir.",
+   "gap": 0.5
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "He opened it. A pressure *cooker.*",
+   "gap": 0.2
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Somebody shouting: who left the *geyser* on?",
+   "gap": 0.4
+  },
+  {
+   "id": "w2",
+   "who": "warden",
+   "text": "Close it. Don’t *waste* it.",
+   "gap": 0.55,
+   "say": "Close it. Don't waste it."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "If she was careful, it would last till *Holi.*",
+   "gap": 0.45,
+   "say": "If she was careful, it would last till Hoe-lee."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "That night, through the wall, a first year was *crying.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "So Kiran went into the corridor, and took the lid *off.*",
+   "gap": 0.7,
+   "say": "So Kirrun went into the corridor, and took the lid off."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "By morning, the jar was quiet. And the corridor was *not.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Nine o’clock. First class. Everybody came. Everybody *slept.*",
+   "gap": 0.5,
+   "say": "Nine o'clock. First class. Everybody came. Everybody slept."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "At Holi, she took the jar back to a very quiet *house.*",
+   "gap": 0.5,
+   "say": "At Hoe-lee, she took the jar back to a very quiet house."
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Maa opened it. Sixty girls were *laughing.*",
+   "gap": 0.2,
+   "say": "Mah opened it. Sixty girls were laughing."
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

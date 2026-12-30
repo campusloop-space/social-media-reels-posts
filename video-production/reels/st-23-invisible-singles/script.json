@@ -1,0 +1,150 @@
+{
+ "title": "Single people/turn *invisible*",
+ "slug": "invisible-singles",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "girl": {
+   "ref": "af_bella.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, in Valentine week, single people turn *invisible.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "On Rose Day, a couple sat down on *Dev.*",
+   "gap": 0.3,
+   "say": "On Rose Day, a couple sat down on Dave."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "On Propose Day, a boy went down on one knee. On Dev’s *foot.*",
+   "gap": 0.35,
+   "say": "On Propose Day, a boy went down on one knee. On Dave's foot."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "On Chocolate Day, he found the good *side.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The mess gives one gulab jamun per *person.*",
+   "gap": 0.2,
+   "say": "The mess gives one goo-lahb jah-moon per person."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "An invisible man is not a *person.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "On Promise Day, he promised to *stop.* At sixty-two.",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "On the fourteenth, everybody went out. The mess was *empty.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Only a hundred and forty *spoons,* in the air.",
+   "gap": 1.0
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nobody said a *word.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "In the tray, there was one last gulab *jamun.*",
+   "gap": 0.25,
+   "say": "In the tray, there was one last goo-lahb jah-moon."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Dev pulled. It pulled *back.*",
+   "gap": 0.45,
+   "say": "Dave pulled. It pulled back."
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "Who’s *there?*",
+   "gap": 0.4,
+   "say": "Who's there?"
+  },
+  {
+   "id": "g1",
+   "who": "girl",
+   "text": "Nobody. *You?*",
+   "gap": 0.5
+  },
+  {
+   "id": "d2",
+   "who": "dev",
+   "text": "Also *nobody.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "And slowly, two hands began to *show.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "They looked at each other for a long, long *time.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "Long enough for a *third* hand.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

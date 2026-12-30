@@ -1,0 +1,135 @@
+{
+ "title": "Hang up your *fear*/before the exam",
+ "slug": "fear-coat",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "ira": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, before the exam, you hang up your *fear* like a coat.",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One coat had nineteen pockets. All *Physics.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The topper’s was the heaviest. It broke the *hanger.*",
+   "gap": 0.35,
+   "say": "The topper's was the heaviest. It broke the hanger."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One boy’s was much too big for him. It was his *father’s.*",
+   "gap": 0.5,
+   "say": "One boy's was much too big for him. It was his father's."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And till you come out, a senior has to *wear* it.",
+   "gap": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Aarav took nine. He had already forgotten his own *name.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Ira came last. Two minutes left. And her coat would not come *off.*",
+   "gap": 0.35,
+   "say": "Eera came last. Two minutes left. And her coat would not come off."
+  },
+  {
+   "id": "i1",
+   "who": "ira",
+   "text": "Two years. What if it was for *nothing?*",
+   "gap": 0.45
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "I know this coat. I had the *same* one.",
+   "gap": 0.4
+  },
+  {
+   "id": "i2",
+   "who": "ira",
+   "text": "And did you *pass?*",
+   "gap": 0.5
+  },
+  {
+   "id": "a2",
+   "who": "aarav",
+   "text": "Not that *day.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The first button *opened.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "For three hours, he sat outside, and shook *for* her.",
+   "gap": 0.6
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Then the doors opened. She held out her *token.*",
+   "gap": 0.35
+  },
+  {
+   "id": "i3",
+   "who": "ira",
+   "text": "My *coat?*",
+   "gap": 0.8
+  },
+  {
+   "id": "a3",
+   "who": "aarav",
+   "text": "Sorry. I *lost* it.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Your ID card shows/the age you *feel*",
+ "slug": "felt-age",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "meera": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "amma": {
+   "ref": "af_bella.wav",
+   "act": 0.4,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, your ID card shows the age you *feel.*",
+   "gap": 0.3,
+   "say": "In this college, your I D card shows the age you feel."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One viva, and Kabir was *forty-six.*",
+   "gap": 0.3,
+   "say": "One vyva, and Kabeer was forty-six."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Aarav tells first years: “In our time…” *Seventy-one.*",
+   "gap": 0.35,
+   "say": "Aarav tells first years: in our time. Seventy-one."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "On Youth Day, the chief guest spoke about energy. For three *hours.*",
+   "gap": 0.2
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The whole hall turned *eighty.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Meera was twenty. Her card said *sixty-one.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She used to run everywhere. Now she only ran *late.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "And the old mess amma was sixty-one. Her card said *nine.*",
+   "gap": 0.4,
+   "say": "And the old mess um-mah was sixty-one. Her card said nine."
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Amma, *how?*",
+   "gap": 0.35,
+   "say": "Um-mah, how?"
+  },
+  {
+   "id": "a1",
+   "who": "amma",
+   "text": "Every winter, I learn one new *thing.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "This winter, it was a *bicycle.*",
+   "gap": 0.4
+  },
+  {
+   "id": "a2",
+   "who": "amma",
+   "text": "Hold the seat. Don’t let *go.*",
+   "gap": 0.4,
+   "say": "Hold the seat. Don't let go."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "So Meera ran. Past the mess. Past the library. Past the *hostel.*",
+   "gap": 0.35
+  },
+  {
+   "id": "a3",
+   "who": "amma",
+   "text": "Are you *holding?*",
+   "gap": 0.4
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "Amma. I let go at the *library.*",
+   "gap": 1.0,
+   "say": "Um-mah. I let go at the library."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Amma screamed. And did not *fall.*",
+   "gap": 0.7,
+   "say": "Um-mah screamed. And did not fall."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "In Meera’s pocket, the card was changing. Fifty. Thirty. *Twenty.*",
+   "gap": 0.6,
+   "say": "In Meera's pocket, the card was changing. Fifty. Thirty. Twenty."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "She was running too fast to *look.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

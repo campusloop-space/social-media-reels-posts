@@ -52,3 +52,16 @@ st-09-lift 2027-01-09 13:05
 # festivals
 st-04-kite 2027-01-14 18:05
 st-14-article-nine 2027-01-26 09:35
+# events and stories from NEXT.md
+st-15-customs 2027-01-10 13:05
+st-16-felt-age 2027-01-12 13:05
+st-17-lohri-fire 2027-01-13 13:05
+st-18-train-home 2027-01-15 09:35
+st-26-camera-girl 2027-01-16 21:05
+st-19-fear-coat 2027-01-19 21:05
+st-20-endless-sunday 2027-01-24 18:05
+st-21-placement-hua 2027-01-30 21:05
+st-22-gate-question 2027-02-05 18:05
+st-23-invisible-singles 2027-02-09 13:05
+st-24-two-shadows 2027-02-13 21:05
+st-25-friend-in-bush 2027-02-14 21:05

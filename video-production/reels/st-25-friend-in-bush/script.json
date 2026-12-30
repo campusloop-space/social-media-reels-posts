@@ -1,0 +1,131 @@
+{
+ "title": "Behind every proposal:/one friend in a *bush*",
+ "slug": "friend-in-bush",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, no proposal works without one friend in the *bush.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "He holds the speaker, the petals, the phone. And sometimes, a *bee.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Dev tried it alone. He threw the phone, and recorded the *petals.*",
+   "gap": 0.35,
+   "say": "Dave tried it alone. He threw the phone, and recorded the petals."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The best was Aarav. Eleven proposals. Eleven times *yes.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "But sit in a bush that often, and it starts to *like* you.",
+   "gap": 0.3
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "After the fourth, he had leaves. After the ninth, a *pigeon.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "They all said: bro, your turn will *come.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "On Valentine’s evening, eleven couples went out. Nobody needed a *bush.*",
+   "gap": 0.45,
+   "say": "On Valentine's evening, eleven couples went out. Nobody needed a bush."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "He went and sat in it *anyway.*",
+   "gap": 0.6
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "Just us, *pigeon.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "At nine o’clock, the next bush *coughed.*",
+   "gap": 0.5,
+   "say": "At nine o'clock, the next bush coughed."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And the one after that said: *“shh.”*",
+   "gap": 0.6,
+   "say": "And the one after that said: shush."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Out came eleven couples. One speaker. Petals. *His* song.",
+   "gap": 0.45
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Bro. Will you eat momos with *us?*",
+   "gap": 0.7,
+   "say": "Bro. Will you eat moe-moze with us?"
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Twelve proposals. Twelve times *yes.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

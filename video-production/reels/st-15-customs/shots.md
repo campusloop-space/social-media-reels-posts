@@ -1,0 +1,27 @@
+# You come back through customs
+
+For Sunday 10 January, the evening before the new semester. The last third plays on Monday 11 January and at Holi.
+
+Places: `corridor` with a customs desk at its mouth, `room`, `class`, `home`. People: Kiran = `sis`, the warden = `guard` without the cap, the first year = `fresher` with long hair, Maa = `mom`, travellers = `dev`, `me`, `x0` to `x7`.
+Planted early: the empty chair at the kitchen table inside the jar’s light. We see it again at the end.
+New props: **the jar**, an old pickle jar with a red lid, a half torn label MANGO and a small warm light inside that gets weaker with use; **the customs desk**, a table with a scanner made from a mess tray slide and one big rubber stamp.
+
+Line | Place, size | What is seen | The joke in the picture | Camera | Sound
+
+1. n1 | `corridor.tube`, wide | A hostel corridor with a customs desk across it: red line, green line, a scanner that eats bags. The warden stamps a boy’s forehead: ARRIVED FROM HOME | The green line has a cobweb. Nobody has ever used it | Front, low, bags slide towards us; the stamp lands on “customs” | scanner hum, stamp boom
+2. n2 | `corridor.tube`, medium | `dev` puts a steel tin on the belt. It goes through a curtain. It comes out with a neat round hole in the pile | The warden’s moustache is full of sugar. He is looking at the ceiling | Slide along with the tin, end on the moustache | belt, one quiet chew
+3. n3 | `corridor.tube`, close | `me` in sunglasses and a yoga mat. The warden holds the ID card next to his face, looks left, looks right | He takes the sunglasses off for him, gently. Stamp: SAME | Two-shot, small push in; cut to the stamp | paper, stamp boom
+4. n4 | `corridor.tube`, wide | A long line of students, each one lifts a pile of books with a string and a red wax seal round it. All seals shine | One book blinks in the light. It has not seen any since November | Slow slide along the seals | soft tick for each seal
+5. n5 | `corridor.tube`, medium | Kiran, one small bag, eyes on her shoes. The belt stops. A red light turns above her | Everybody else takes one step back, also the yoga mat | Stop dead on her when it beeps | two beeps, then room tone
+6. w1 | `corridor.tube`, insert | The warden holds the jar up against the tube light. It looks empty. It is a little warm: his glasses fog up | He shakes it next to his ear, like a coin box | Very close on the glass, his eye behind it, huge | a tiny whistle, far away
+7. k1 | `corridor.tube`, close | Kiran says it to her shoes | Her ears go red, not her face | Close, still | silence
+8. n6 | `corridor.tube`, close | The lid turns one finger. Yellow light, and in it, very small, a kitchen: a cooker, a table, one plate, one empty chair | The cooker’s steam puts a curl into his moustache | Very close, push over the rim into the light | lid, cooker whistle
+9. n7 | `corridor.tube`, close | The warden’s face in the yellow light. A mother’s voice comes out of the jar and is not pleased | He stands straight and looks for the geyser switch on the wall | Tilt from the jar up to his face | a mother’s voice through a wall, a scooter
+10. w2 | `corridor.tube`, close | He closes the lid with both hands and gives it back like a glass filled to the top. He stamps nothing | He wipes his glasses. It is not the fog | Close on two pairs of hands, then her face | lid, then quiet
+11. n8 | `room.night`, medium | Kiran in bed, blanket over her head, a small light inside. On the wall a calendar: she counts the days to Holi with a finger | She opens the lid for one second, like somebody who steals a biscuit | From the side, the blanket glows like a tent | one whistle, cut off
+12. n9 | `room.night`, close | The light goes out. She hears it. She looks at the wall. She looks at the jar | No joke. Let it land | Slow push to the wall, hold one second | very small crying, no music
+13. n10 | `corridor.night`, wide | Kiran sits down on the cold floor in the middle of the corridor. She turns the lid all the way. Light rolls out under every door | The lizard on the wall holds a hand over its eyes | From behind her, low; the light runs away from us | lid, whoosh of warm air, the whole kitchen
+14. n11 | `corridor.lamp`, wide | Morning. Sixty girls in blankets sit along both walls and tell each other what their mothers shout. The jar stands in the middle, dark. The first year does the voice best | The warden is in the row too. He does his own mother | Slow walk along the row, end on the first year laughing | crowd laughing, one cooker whistle made by mouth
+15. n12 | `class.day`, wide | All benches full, all foreheads on the desks. The prof writes WELCOME on the board and turns round | He puts a finger on his lips and tells the chalk to be quiet | Locked wide, one slow pan along the foreheads | chalk, sixty people breathing
+16. n13 | `home.day`, wide | Kiran at the kitchen door with colour on one cheek. Maa alone at the table, one plate, the empty chair. The house is so quiet that the clock is loud | Maa has set two plates anyway | Same picture as inside the jar in shot 8, now real | clock, tap drops
+17. n14 | `home.day`, close then wide | Maa turns the lid. Cold corridor light comes out, and with it sixty laughing girls. She steps back, then she pulls up the chair to listen | From inside, somebody shouts: who left the geyser on? Maa answers | Close on the lid, pull back, end wide: the jar at the head of the table | a corridor full of laughter fills the house

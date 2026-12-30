@@ -1,0 +1,152 @@
+{
+ "title": "This fire burns/only while you *sing*",
+ "slug": "lohri-fire",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "simran": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "dadi": {
+   "ref": "af_bella.wav",
+   "act": 0.4,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the Lohri fire only burns while somebody *sings.*",
+   "gap": 0.3,
+   "say": "In this college, the Low-ree fire only burns while somebody sings."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Everybody knew the first line. Nobody knew the *second.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So two hundred people sang the only word they were sure of. *“Ho!”*",
+   "gap": 0.3,
+   "say": "So two hundred people sang the only word they were sure of. Hoh!"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The fire was not *impressed.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "They tried a speaker. Then came the *advertisement.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The warden tried. The fire asked him to *stop.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Only Simran knew every word. She sat at the back, and said *nothing.*",
+   "gap": 0.35,
+   "say": "Only Simrun knew every word. She sat at the back, and said nothing."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "At home, Dadi sang. Simran only did the *“Ho!”*",
+   "gap": 0.35,
+   "say": "At home, Dah-dee sang. Simrun only did the, hoh!"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "This was her first Lohri *away.*",
+   "gap": 0.45,
+   "say": "This was her first Low-ree away."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "The fire was one finger high. She called *home.*",
+   "gap": 0.35
+  },
+  {
+   "id": "s1",
+   "who": "simran",
+   "text": "Dadi, nobody here knows the *words.*",
+   "gap": 0.4,
+   "say": "Dah-dee, nobody here knows the words."
+  },
+  {
+   "id": "d1",
+   "who": "dadi",
+   "text": "*You* do.",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And then, the hostel network *died.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Two hundred faces. One small red *coal.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "So Simran stood up, closed her eyes, and sang the second *line.*",
+   "gap": 0.5,
+   "say": "So Simrun stood up, closed her eyes, and sang the second line."
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Then the third. The fire climbed to the third *floor.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "And then, the network came *back.*",
+   "gap": 0.4
+  },
+  {
+   "id": "d2",
+   "who": "dadi",
+   "text": "*Ho!*",
+   "gap": 0.2,
+   "say": "Hoh!"
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

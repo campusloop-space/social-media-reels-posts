@@ -1,0 +1,138 @@
+{
+ "title": "Your shadow walks/with who you *love*",
+ "slug": "two-shadows",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "rhea": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "arjun": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, your shadow walks with the person you *love.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev’s has been sitting with the samosa man since *July.*",
+   "gap": 0.3,
+   "say": "Dave's has been sitting with the samosa man since July."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The strict maths sir has none. At four, it carries his wife’s *bags.*",
+   "gap": 0.35,
+   "say": "The strict maths sir has none. At four, it carries his wife's bags."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The cricket captain has *forty.*",
+   "gap": 0.2
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "In May, people sit around him for the *shade.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Only Arjun was normal. One boy, one *shadow.*",
+   "gap": 0.35,
+   "say": "Only Urjoon was normal. One boy, one shadow."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "So he loved nobody. Which was strange. Because there was *Rhea.*",
+   "gap": 0.45,
+   "say": "So he loved nobody. Which was strange. Because there was Ree-ah."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "And Rhea had one shadow *too.*",
+   "gap": 0.4,
+   "say": "And Ree-ah had one shadow too."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "So for two years, they shared a library table, and said *nothing.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Then, one evening, the sun was very low. Arjun *waved.*",
+   "gap": 0.5,
+   "say": "Then, one evening, the sun was very low. Urjoon waved."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "His shadow did *not.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "It was tying its *hair.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "And across the road, hers was wearing his stupid *cap.*",
+   "gap": 0.6
+  },
+  {
+   "id": "r1",
+   "who": "rhea",
+   "text": "Do you want it *back?*",
+   "gap": 0.5
+  },
+  {
+   "id": "a1",
+   "who": "arjun",
+   "text": "*No.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Their shadows had been holding hands for *years.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

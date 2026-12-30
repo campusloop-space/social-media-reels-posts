@@ -1,0 +1,132 @@
+{
+ "title": "The train stops where/someone *waits* for you",
+ "slug": "train-home",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kavin": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the train home stops wherever somebody *waits* for you.",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "For Dev, after two *minutes.*",
+   "gap": 0.15,
+   "say": "For Dave, after two minutes."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The canteen uncle was waiting. For his *money.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "For Nisha, four aunties. Each with the photo of a *boy.*",
+   "gap": 0.35,
+   "say": "For Neesha, four aunties. Each with the photo of a boy."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Aarav forgot to tell his mother. He has now seen all of *India.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Kavin lived two thousand kilometres away. He had never missed *Pongal.*",
+   "gap": 0.35,
+   "say": "Kuh-vin lived two thousand kilometres away. He had never missed Pong-gull."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "This year, his parents were away. The house was *locked.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "He got in anyway. All night, the train did not *stop.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then, at sunrise, the *brakes.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He looked out. It was the *hostel.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Four friends. One new clay pot. And a cooking video, at half *speed.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "The milk began to rise. Dev ran to *save* it.",
+   "gap": 0.25,
+   "say": "The milk began to rise. Dave ran to save it."
+  },
+  {
+   "id": "k1",
+   "who": "kavin",
+   "text": "No! Let it boil *over!*",
+   "gap": 0.6
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "It ran down the pot. And five people shouted: “Pongalo *Pongal!*”",
+   "gap": 0.35,
+   "say": "It ran down the pot. And five people shouted: Pong-gullo Pong-gull!"
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Four of them, completely *wrong.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "Behind them, the train still said: *Home.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}
