@@ -136,7 +136,7 @@ MAKERS = {
     **{"amb_" + k: (lambda e, k=k: ambience(k, e["secs"])) for k in ("room", "night", "cafe", "quad")},
     "rain": lambda e: rain(e["secs"] + 0.15),
     "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
-    "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "riser": lambda e: riser(), "glass": lambda e: glass(),
+    "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "school": lambda e: school(e.get("secs", 1.3)), "bird": lambda e: scatter(0.9, 0.2, bird, 5), "riser": lambda e: riser(), "glass": lambda e: glass(),
     "click": lambda e: tick(1500), "heart": lambda e: heart(), "crowd": lambda e: crowd(), "steps": lambda e: steps(), "chime": lambda e: bell(e.get("freq", 196), 3.4, 1.0), "shimmer": lambda e: scatter(e["secs"], 0.05, clink, 21) * np.linspace(1, 0.1, len(secs(e["secs"]))),
     "splash": lambda e: boom(0.5, 200) * 0.3 + band(noise(secs(0.5)), 700, 6000) * np.exp(-secs(0.5) * 9),
 }
