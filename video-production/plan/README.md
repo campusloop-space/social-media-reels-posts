@@ -15,15 +15,15 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 6 | Thu 31 Dec | 18:05 | [Everything you said next year to](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-02-next-year.mp4) | story | ready |
 | 7 | Thu 31 Dec | 21:05 | [New Year, same me](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-01-new-year.mp4) | aura | ready |
 | 8 | Fri 01 Jan | 09:35 | [You too.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-07-you-too.mp4) | phonk | ready |
-| 9 | Fri 01 Jan | 13:05 | [Spend his money and Papa appears](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-13-papa-appears.mp4) | score | in the making |
+| 9 | Fri 01 Jan | 13:05 | [Spend his money and Papa appears](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-13-papa-appears.mp4) | story | in the making |
 | 10 | Fri 01 Jan | 18:05 | [Every resolution is born alive](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-03-resolutions.mp4) | story | ready |
-| 11 | Fri 01 Jan | 21:05 | [Daksha S1 E1: The Parrot Who Knew My Name](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-101-the-parrot-who-knew-my-name.mp4) | score | in the making |
+| 11 | Fri 01 Jan | 21:05 | [Daksha S1 E1: The Parrot Who Knew My Name](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-101-the-parrot-who-knew-my-name.mp4) | daksha | in the making |
 | 12 | Sat 02 Jan | 09:35 | [Dal again? Achaar.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-03-dal.mp4) | phonk | ready |
-| 13 | Sat 02 Jan | 13:05 | [Whatever you tell Maa comes true](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-06-tell-maa.mp4) | story | in the making |
+| 13 | Sat 02 Jan | 13:05 | [Whatever you tell Maa comes true](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-06-tell-maa.mp4) | story | ready |
 | 14 | Sat 02 Jan | 18:05 | [Seventy-Five S1 E1: One Roll Number](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-101-one-roll-number.mp4) | score | in the making |
-| 15 | Sat 02 Jan | 21:05 | [Daksha S1 E2: Do Not Laugh](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-102-do-not-laugh.mp4) | score | in the making |
+| 15 | Sat 02 Jan | 21:05 | [Daksha S1 E2: Do Not Laugh](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-102-do-not-laugh.mp4) | story | in the making |
 | 16 | Sun 03 Jan | 09:35 | [WiFi died.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-08-wifi.mp4) | phonk | ready |
-| 17 | Sun 03 Jan | 13:05 | [Your backlogs live with you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-10-backlogs.mp4) | story | in the making |
+| 17 | Sun 03 Jan | 13:05 | [Your backlogs live with you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-10-backlogs.mp4) | story | ready |
 | 18 | Sun 03 Jan | 18:05 | [Seventy-Five S1 E2: Rohan](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-102-rohan.mp4) | score | in the making |
 | 19 | Sun 03 Jan | 21:05 | [Daksha S1 E3: Present, Sir](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-103-present-sir.mp4) | score | in the making |
 | 20 | Mon 04 Jan | 09:35 | [Who did the work?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-04-git-blame.mp4) | phonk | ready |
