@@ -165,10 +165,16 @@ def read_story(path):
     return meta, [l for l in body.splitlines() if l.strip() and not l.startswith("//")]
 
 
-def speaker_of(words, voices, cast):
+def people_of(rows):
+    """Everybody who is on screen at some point, so that they can also be heard from outside the picture."""
+    casts = [row.split("|")[2].split() for row in rows if row.count("|") == 4]
+    return {parse_cast(token)["who"] for cast in casts for token in cast if token not in {"-", "."}}
+
+
+def speaker_of(words, voices, people):
     """("pal", "Bro, stop.") for `pal: Bro, stop.`; lines without a name belong to the narrator."""
     spoken = re.match(r"^(\+?[\w%?]+):\s+(.*)$", words)
-    known = spoken and (spoken[1] in voices or spoken[1].startswith("+") or any(c["who"] == spoken[1].replace("_", " ") for c in cast))
+    known = spoken and (spoken[1] in voices or spoken[1].startswith("+") or spoken[1].replace("_", " ") in people)
     return (spoken[1], spoken[2]) if known else ("vo", words)
 
 
@@ -193,8 +199,8 @@ def pairs(text):
 class Reel:
     """Collects lines, captions and sounds while the shots are laid out one after the other."""
 
-    def __init__(self, meta, voice_dir):
-        self.voice_dir, self.talk = voice_dir, meta.get("style") == "talk"
+    def __init__(self, meta, voice_dir, people=()):
+        self.voice_dir, self.talk, self.people = voice_dir, meta.get("style") == "talk", people
         self.phone = set(meta.get("phone", "").split())
         self.voices = dict(VOICES)
         for who, spec in pairs(meta.get("voices")).items():
@@ -204,7 +210,7 @@ class Reel:
 
     def say(self, words, entry, now):
         """Place one spoken line (or a pause) at `now` and return when it is over."""
-        who, text = speaker_of(words, self.voices, entry["cast"])
+        who, text = speaker_of(words, self.voices, self.people)
         pause = re.fullmatch(r"\[([\d.]+)\]", text)
         if pause or not text:
             return now + (float(pause[1]) if pause else 1.2)
@@ -255,7 +261,7 @@ class Reel:
 
 def compile_story(folder, voice_dir=None):
     meta, rows = read_story(os.path.join(folder, "story.txt"))
-    mood, reel = meta["mood"], Reel(meta, voice_dir)
+    mood, reel = meta["mood"], Reel(meta, voice_dir, people_of(rows))
     step = FRAME if reel.talk else 30 / BPM[mood]  # a conversation follows the voices, everything else the beat
     shots, now, prev_set, cast_text = [], 0.0, None, ""
     for n, row in enumerate(rows):

@@ -4,6 +4,7 @@ usage: python engine/test_talk.py
 """
 import glob
 import os
+import re
 import tempfile
 import unittest
 
@@ -104,20 +105,25 @@ class Script(unittest.TestCase):
         self.assertEqual(lines[0]["speed"], 0.9)
         self.assertNotIn("speed", lines[1])
 
+    def test_somebody_outside_the_picture_is_heard_without_the_name(self):
+        lines = compiled("room.lamp | cu x5 0 | x5@bedL | - | x5: Hi.\n. | cu me 0 | me@bedR | - | x5: Look at me.")["lines"]
+        self.assertEqual(lines[1]["text"], "Look at me.")
+
     def test_absent_phone_voice_sounds_like_a_phone(self):
         lines = compiled("room.lamp | cu me 0 | me@bedL:phone | - | mom: Hello? // me: Maa.")["lines"]
         self.assertTrue(lines[0]["phone"])
         self.assertNotIn("phone", lines[1])
 
     def test_every_reel_compiles(self):
-        stories = sorted(glob.glob(os.path.join(REELS, "[ct][lk]-*", "story.txt")))
-        self.assertGreater(len(stories), 40)
+        stories = sorted(glob.glob(os.path.join(REELS, "[ctr][lkm]-*", "story.txt")))
+        self.assertGreater(len(stories), 70)
         for story in stories:
             with self.subTest(os.path.basename(os.path.dirname(story))):
                 script = timeline.compile_story(os.path.dirname(story))
                 ends = [s["end"] for s in script["shots"]]
                 self.assertEqual(ends, sorted(ends))
                 self.assertTrue(10 < script["duration"] < 90)
+                self.assertEqual([l["text"] for l in script["lines"] if re.match(r"\w+:", l["text"])], [], "a name is read aloud")
 
 
 class Gestures(unittest.TestCase):
