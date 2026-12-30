@@ -1,0 +1,31 @@
+{
+ "title": "11:59?/I *walk*", "slug": "deadline", "duration": 31.5, "fps": 30, "coverAt": 6.3,
+ "beat": { "first": 4.26, "interval": 0.35736, "drops": [4.26, 21.42], "silence": [15.88, 21.38] },
+ "song": { "id": "M-3YVX", "file": "aura-beat.wav", "parts": [[0, 12.837], [21.407, 40.12]] },
+ "voices": { "hero": { "ref": "am_michael.wav", "act": 0.5, "semitones": -1.0 }, "giant": { "ref": "am_onyx.wav", "act": 0.7, "semitones": -3.5, "giant": true, "gain": 1.2 }, "pal": { "ref": "am_puck.wav", "act": 0.6, "semitones": 0.5 } },
+ "lines": [
+  { "id": "l1", "who": "hero", "at": 0.05, "max": 0.95, "text": "Assignment due." },
+  { "id": "l2", "who": "hero", "at": 1.02, "max": 1.05, "text": "Everybody *runs.*" },
+  { "id": "l3", "who": "hero", "at": 2.45, "max": 0.8, "text": "I *walk.*" },
+  { "id": "l4", "who": "giant", "at": 16.5, "max": 1.9, "text": "TIME'S *UP.*", "say": "Time's up!" },
+  { "id": "l5", "who": "hero", "at": 19.25, "max": 1.0, "text": "*Extended.*" },
+  { "id": "l6", "who": "pal", "at": 27.6, "max": 1.25, "text": "So we start *today?*" },
+  { "id": "l7", "who": "hero", "at": 29.05, "max": 0.7, "text": "*Sunday.*" },
+  { "id": "l8", "who": "hero", "at": 29.85, "max": 1.2, "text": "*11:58.*", "say": "Eleven fifty-eight." }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "Assignment *due.*", "at": 0.05, "until": 0.95, "y": 0.72 },
+  { "text": "Everybody *runs.*", "at": 1.0, "until": 2.2, "y": 0.7 },
+  { "text": "I *walk.*", "at": 2.42, "until": 4.2, "y": 0.73 },
+  { "text": "TIME'S *UP.*", "at": 16.5, "until": 18.85, "y": 0.76, "size": 1.25 },
+  { "text": "*Extended.*", "at": 19.25, "until": 21.3, "y": 0.75 },
+  { "text": "So we start *today?*", "at": 27.6, "until": 28.95, "y": 0.72 },
+  { "text": "*Sunday.*", "at": 29.05, "until": 29.8, "y": 0.72 },
+  { "text": "*11:58.*", "at": 29.85, "until": 31.3, "y": 0.72, "size": 1.15 }
+ ],
+ "fx": [
+  { "fx": "tick", "at": 0.05, "gain": 0.2 }, { "fx": "tick", "at": 1.12, "gain": 0.2 }, { "fx": "tick", "at": 2.2, "gain": 0.2 }, { "fx": "tick", "at": 3.27, "gain": 0.2 }, { "fx": "steps", "at": 0.4, "gain": 0.12 }, { "fx": "rustle", "at": 1.0, "gain": 0.18, "secs": 1.2 }, { "fx": "boom", "at": 4.26, "gain": 0.35 },
+  { "fx": "slurp", "at": 13.6, "gain": 0.6 }, { "fx": "boom", "at": 16.3, "gain": 0.55 }, { "fx": "tick", "at": 17.8, "gain": 0.16 }, { "fx": "tick", "at": 18.3, "gain": 0.16 }, { "fx": "tick", "at": 18.8, "gain": 0.16 }, { "fx": "tick", "at": 19.3, "gain": 0.12 }, { "fx": "tick", "at": 19.8, "gain": 0.12 }, { "fx": "tick", "at": 20.3, "gain": 0.12 }, { "fx": "tick", "at": 20.8, "gain": 0.12 }, { "fx": "boom", "at": 21.42, "gain": 0.4, "secs": 1.4, "freq": 90 }, { "fx": "boom", "at": 25.4, "gain": 0.3 }
+ ]
+}

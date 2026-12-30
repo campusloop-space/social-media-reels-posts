@@ -17,3 +17,5 @@ video-production/.claude/skills/
 video-production/music/private/
 # Downloaded from the music-01 release when a story needs them.
 video-production/music/tracks/
+video-production/reels/au-*/*.mp4
+video-production/reels/au-*/cover.jpg

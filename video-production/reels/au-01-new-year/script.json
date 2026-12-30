@@ -1,0 +1,33 @@
+{
+ "title": "New Year,/same *me*", "slug": "new-year", "duration": 30.0, "fps": 30, "coverAt": 22.45,
+ "beat": { "first": 5.3333, "interval": 0.333333, "drops": [5.3333, 21.3333], "silence": [17.33, 21.33] },
+ "song": { "id": "M-UHJK", "file": "aura-3.mp3", "parts": [[18.0755, 35.4088], [67.4088, 80.1]] },
+ "voices": { "hero": { "ref": "am_michael.wav", "act": 0.5, "semitones": -1.0 }, "giant": { "ref": "am_onyx.wav", "act": 0.6, "semitones": -3.0, "giant": true, "gain": 1.15 }, "pal": { "ref": "am_puck.wav", "act": 0.7, "semitones": 0.5 } },
+ "lines": [
+  { "id": "l1", "who": "hero", "at": 0.05, "max": 0.95, "text": "Every New Year," },
+  { "id": "l2", "who": "hero", "at": 1.02, "max": 1.6, "text": "everybody becomes a *new person*" },
+  { "id": "l3", "who": "hero", "at": 2.7, "max": 1.2, "text": "for *four days.*" },
+  { "id": "l4", "who": "hero", "at": 4.1, "max": 1.0, "text": "Except *me.*" },
+  { "id": "l5", "who": "giant", "at": 17.45, "max": 1.2, "text": "*NEW YEAR.*", "say": "New year." },
+  { "id": "l6", "who": "giant", "at": 19.3, "max": 0.7, "text": "NEW *YOU?*", "say": "New you?" },
+  { "id": "l7", "who": "hero", "at": 20.08, "max": 0.85, "text": "Same *me.*" },
+  { "id": "l8", "who": "pal", "at": 24.62, "max": 1.05, "text": "Gym from *Monday?*" },
+  { "id": "l9", "who": "hero", "at": 25.95, "max": 0.95, "text": "*Which* Monday?" }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "Every New Year,", "at": 0.05, "until": 1.0, "y": 0.7 },
+  { "text": "everybody becomes a *new person*", "at": 1.0, "until": 2.66, "y": 0.69 },
+  { "text": "for *four days.*", "at": 2.68, "until": 4.0, "y": 0.7 },
+  { "text": "Except *me.*", "at": 4.08, "until": 5.33, "y": 0.72 },
+  { "text": "*NEW YEAR.*", "at": 17.45, "until": 18.6, "y": 0.74, "size": 1.05 },
+  { "text": "NEW *YOU?*", "at": 19.3, "until": 20.0, "y": 0.72, "size": 1.25 },
+  { "text": "Same *me.*", "at": 20.08, "until": 21.3, "y": 0.74 },
+  { "text": "Gym from *Monday?*", "at": 24.62, "until": 25.85, "y": 0.72 },
+  { "text": "*Which* Monday?", "at": 25.95, "until": 27.3, "y": 0.72 }
+ ],
+ "fx": [
+  { "fx": "boom", "at": 5.33, "gain": 0.35 }, { "fx": "boom", "at": 8.0, "gain": 0.25, "secs": 0.6 }, { "fx": "boom", "at": 8.667, "gain": 0.25, "secs": 0.6 }, { "fx": "boom", "at": 9.333, "gain": 0.25, "secs": 0.6 }, { "fx": "boom", "at": 10.0, "gain": 0.25, "secs": 0.6 },
+  { "fx": "slurp", "at": 11.9, "gain": 0.6 }, { "fx": "boom", "at": 21.36, "gain": 0.45, "secs": 1.4, "freq": 90 }, { "fx": "crowd", "at": 21.6, "gain": 0.16 }, { "fx": "boom", "at": 22.95, "gain": 0.3 }, { "fx": "boom", "at": 28.35, "gain": 0.3 }
+ ]
+}

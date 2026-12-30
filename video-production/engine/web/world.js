@@ -81,7 +81,7 @@ export function makeSky(scene) {
 }
 
 export function buildWorld(scene) {
-  const W = {}; W.paving = paving(scene); const far = group(scene), near = group(scene); mainBuilding(far);
+  const W = {}; W.paving = paving(scene); const far = group(scene), near = group(scene); mainBuilding(far); Object.assign(W, { far, near });
   const h = new Batch(), b = new Batch(), glows = { bulb: glow('#ffcf8a', 1.9), sprites: [] };
   hostel(h, far, -25, -20, 13, 14, 9, 0.42, 21, '#6d5a7c'); hostel(h, far, 25, -20, 13, 16, 9, -0.42, 22, '#7a5160'); hostel(h, far, -27, 0, 9, 11, 13, 0.05, 23, '#58597f'); hostel(h, far, 27, 1, 9, 12, 13, -0.05, 24, '#6a5478'); hostel(h, far, -24, 21, 12, 10, 9, 2.6, 25, '#6d5a7c'); hostel(h, far, 24, 22, 12, 13, 9, -2.6, 26, '#58597f'); hostel(h, far, 0, 40, 26, 12, 8, Math.PI, 27, '#7a5160');
   [[-13, -22, 1.5], [13, -23, 1.6], [-16, -9, 1.3], [16.5, -8, 1.4], [-15, 8, 1.35], [16, 10, 1.3], [-10, 24, 1.4], [11, 25, 1.5]].forEach(([x, z, s], i) => tree(b, x, z, s, 40 + i));
