@@ -23,7 +23,7 @@ def speak(line, spelling, seed, acted):
     controls = {**person, **(MOODS[line["mood"]] if acted else {})}
     with tempfile.TemporaryDirectory() as room:
         wav = os.path.join(room, "a.wav")
-        command = [program, os.path.join(folder, "backbone-ptq.gguf"), "--tts", line[spelling], wav, "--language", "hi", "--seed", str(seed),
+        command = [program, os.path.join(folder, "backbone-ptq.gguf"), "--tts", line[spelling], wav, "--seed", str(seed),
                    "--speaker-embedding", os.path.join(voices, voice + ".embedding.npy")]
         for name, dose in controls.items():
             command += ["--control", f"{name}={dose}"]
