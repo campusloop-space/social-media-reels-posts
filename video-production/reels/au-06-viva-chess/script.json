@@ -7,8 +7,8 @@
   { "id": "l1", "who": "she", "at": 0.05, "max": 0.98, "text": "In a *viva,*", "say": "In a vyva," },
   { "id": "l2", "who": "she", "at": 1.1, "max": 1.35, "text": "every student is a *pawn.*" },
   { "id": "l3", "who": "she", "at": 2.6, "max": 0.8, "text": "Not *me.*" },
-  { "id": "l4", "who": "giant", "at": 17.6, "max": 1.0, "text": "*CHECK.*", "say": "Check!" },
-  { "id": "l5", "who": "she", "at": 19.4, "max": 0.7, "text": "*Mate.*" },
+  { "id": "l4", "who": "giant", "at": 17.6, "max": 1.5, "text": "You're in *CHECK.*" },
+  { "id": "l5", "who": "she", "at": 19.4, "max": 0.95, "text": "*Checkmate.*" },
   { "id": "l6", "who": "prof", "at": 27.5, "max": 1.25, "text": "Who is your *guide?*" },
   { "id": "l7", "who": "she", "at": 29.1, "max": 1.4, "text": "My *senior's notes.*" }
  ],
@@ -17,8 +17,8 @@
   { "text": "In a *viva,*", "at": 0.05, "until": 1.05, "y": 0.73 },
   { "text": "every student is a *pawn.*", "at": 1.08, "until": 2.48, "y": 0.73 },
   { "text": "Not *me.*", "at": 2.55, "until": 4.2, "y": 0.75, "size": 1.1 },
-  { "text": "*CHECK.*", "at": 17.58, "until": 18.88, "y": 0.76, "size": 1.35 },
-  { "text": "*Mate.*", "at": 19.38, "until": 21.35, "y": 0.75, "size": 1.2 },
+  { "text": "You're in *CHECK.*", "at": 17.58, "until": 18.88, "y": 0.76, "size": 1.35 },
+  { "text": "*Checkmate.*", "at": 19.38, "until": 21.35, "y": 0.75, "size": 1.2 },
   { "text": "Who is your *guide?*", "at": 27.48, "until": 28.95, "y": 0.73 },
   { "text": "My *senior's notes.*", "at": 29.05, "until": 31.2, "y": 0.73 }
  ],

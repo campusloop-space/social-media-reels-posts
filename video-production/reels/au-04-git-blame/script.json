@@ -8,9 +8,9 @@
   { "id": "l2", "who": "her", "at": 1.08, "max": 0.95, "text": "Four *members.*" },
   { "id": "l3", "who": "her", "at": 2.15, "max": 1.0, "text": "One *works.*" },
   { "id": "l4", "who": "giant", "at": 17.85, "max": 1.15, "text": "Who did the *WORK?*" },
-  { "id": "l5", "who": "gamer", "at": 19.02, "max": 0.35, "text": "*ME!*", "say": "Me!" },
-  { "id": "l6", "who": "pal", "at": 19.3, "max": 0.35, "text": "*ME!*", "say": "Me!" },
-  { "id": "l7", "who": "senior", "at": 19.58, "max": 0.35, "text": "*ME!*", "say": "Me!" },
+  { "id": "l5", "who": "gamer", "at": 19.02, "max": 0.35, "act": 0.55, "text": "*ME!*", "say": "Me!" },
+  { "id": "l6", "who": "pal", "at": 19.3, "max": 0.35, "act": 0.55, "text": "*ME!*", "say": "Me!" },
+  { "id": "l7", "who": "senior", "at": 19.58, "max": 0.35, "act": 0.55, "text": "*ME!*", "say": "Me!" },
   { "id": "l8", "who": "her", "at": 20.0, "max": 0.85, "text": "Git *blame.*" },
   { "id": "l9", "who": "pal", "at": 25.35, "max": 1.4, "text": "Can you add *my name?*" },
   { "id": "l10", "who": "her", "at": 27.0, "max": 1.5, "text": "In the *thank you* slide." }
