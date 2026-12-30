@@ -1,0 +1,100 @@
+{
+ "name": "story-night",
+ "file": "story-night.mp3",
+ "seconds": 83.0,
+ "loop": false,
+ "key": "E minor, G major from the turn",
+ "bpm": [
+  69,
+  64
+ ],
+ "turn": 51.0,
+ "melody": "B A B G, B A D A",
+ "use": "2 a.m., empty places, somebody alone who does not stay alone",
+ "sections": [
+  {
+   "name": "room",
+   "start": 0.0,
+   "end": 7.079,
+   "what": "tape noise, a pad, three piano notes"
+  },
+  {
+   "name": "alone",
+   "start": 7.079,
+   "end": 28.0,
+   "what": "felt piano alone with the tune"
+  },
+  {
+   "name": "question",
+   "start": 28.0,
+   "end": 42.483,
+   "what": "higher, less and less sure"
+  },
+  {
+   "name": "stairs",
+   "start": 42.483,
+   "end": 51.0,
+   "what": "two single notes, then nothing"
+  },
+  {
+   "name": "two",
+   "start": 51.0,
+   "end": 69.354,
+   "what": "a viola takes the tune, the piano answers"
+  },
+  {
+   "name": "quiet-end",
+   "start": 69.354,
+   "end": 83.0,
+   "what": "the tune once more, a low viola note under the last chord"
+  }
+ ],
+ "hits": [
+  {
+   "at": 51.0,
+   "what": "the second voice enters"
+  },
+  {
+   "at": 76.88,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 48.22,
+   "to": 51.0,
+   "what": "only the tape and what is left of one note"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 83
+  }
+ ],
+ "bars": [
+  0.0,
+  3.579,
+  7.079,
+  10.541,
+  14.003,
+  17.465,
+  20.927,
+  24.389,
+  28.0,
+  31.597,
+  35.193,
+  38.79,
+  42.483,
+  46.377,
+  51.0,
+  54.74,
+  58.445,
+  62.191,
+  65.677,
+  69.354,
+  73.025,
+  76.875,
+  80.911
+ ]
+}

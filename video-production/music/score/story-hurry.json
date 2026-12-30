@@ -1,0 +1,130 @@
+{
+ "name": "story-hurry",
+ "file": "story-hurry.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "C minor, E flat major from the turn",
+ "bpm": [
+  132,
+  65
+ ],
+ "turn": 49.0,
+ "melody": "G C D Eb D C, D G",
+ "use": "exams, placements, running late, and then somebody is kind",
+ "sections": [
+  {
+   "name": "clock",
+   "start": 0.0,
+   "end": 7.272,
+   "what": "a clock, a low string that looks at it"
+  },
+  {
+   "name": "late",
+   "start": 7.272,
+   "end": 21.816,
+   "what": "running strings, light drums, short tune"
+  },
+  {
+   "name": "later",
+   "start": 21.816,
+   "end": 36.36,
+   "what": "the violins push over it"
+  },
+  {
+   "name": "rush",
+   "start": 36.36,
+   "end": 47.0,
+   "what": "the clock runs twice as fast, everything climbs"
+  },
+  {
+   "name": "wall",
+   "start": 47.0,
+   "end": 49.0,
+   "what": "one dry blow in the middle of a chord, silence"
+  },
+  {
+   "name": "answer",
+   "start": 49.0,
+   "end": 67.962,
+   "what": "the same tune slowly, felt piano and strings"
+  },
+  {
+   "name": "rest",
+   "start": 67.962,
+   "end": 80.0,
+   "what": "the last chord rings, no clock"
+  }
+ ],
+ "hits": [
+  {
+   "at": 21.82,
+   "what": "violins enter"
+  },
+  {
+   "at": 36.36,
+   "what": "double speed"
+  },
+  {
+   "at": 47.0,
+   "what": "the wall"
+  },
+  {
+   "at": 49.0,
+   "what": "the gentle answer"
+  },
+  {
+   "at": 71.82,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 47.17,
+   "to": 49.0,
+   "what": "silence"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 80
+  }
+ ],
+ "bars": [
+  0.0,
+  1.818,
+  3.636,
+  5.454,
+  7.272,
+  9.09,
+  10.908,
+  12.726,
+  14.544,
+  16.362,
+  18.18,
+  19.998,
+  21.816,
+  23.634,
+  25.452,
+  27.27,
+  29.088,
+  30.906,
+  32.724,
+  34.542,
+  36.36,
+  38.167,
+  39.959,
+  41.739,
+  43.506,
+  45.259,
+  47.0,
+  49.0,
+  52.792,
+  56.585,
+  60.456,
+  64.091,
+  67.962,
+  71.824,
+  75.833
+ ]
+}

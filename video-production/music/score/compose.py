@@ -19,8 +19,8 @@ sys.path.insert(0, HERE)
 import stage  # noqa: E402
 from engine import SR  # noqa: E402
 
-CUES = ['story-tender', 'seventyfive-comedy', 'seventyfive-love', 'daksha-lonely', 'daksha-wonder', 'daksha-dark',
-        'daksha-battle', 'daksha-farewell']
+CUES = ['story-tender', 'story-mischief', 'story-night', 'story-festive', 'story-hurry', 'story-romance',
+        'seventyfive-comedy', 'seventyfive-love', 'daksha-lonely', 'daksha-wonder', 'daksha-dark', 'daksha-battle', 'daksha-farewell']
 
 
 def render(name, wav_dir=None):

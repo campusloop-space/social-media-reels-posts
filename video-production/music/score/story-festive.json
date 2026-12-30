@@ -1,0 +1,126 @@
+{
+ "name": "story-festive",
+ "file": "story-festive.mp3",
+ "seconds": 83.0,
+ "loop": false,
+ "key": "G with a flat seventh",
+ "bpm": [
+  100,
+  86,
+  102
+ ],
+ "turn": 48.5,
+ "melody": "D G B A G B, D B G",
+ "use": "Lohri, kites, Pongal, wedding halls",
+ "sections": [
+  {
+   "name": "call",
+   "start": 0.0,
+   "end": 4.821,
+   "what": "a high plucked string and claps"
+  },
+  {
+   "name": "dance",
+   "start": 4.821,
+   "end": 24.053,
+   "what": "shuffle on the big drum, plucked strings and harmonium have the tune"
+  },
+  {
+   "name": "kites",
+   "start": 24.053,
+   "end": 43.199,
+   "what": "small drums, a wooden flute with long notes"
+  },
+  {
+   "name": "lift",
+   "start": 43.199,
+   "end": 48.5,
+   "what": "everything pushes up and stops"
+  },
+  {
+   "name": "one-string",
+   "start": 48.5,
+   "end": 64.643,
+   "what": "one bowed string over a harmonium drone"
+  },
+  {
+   "name": "all-again",
+   "start": 64.643,
+   "end": 78.388,
+   "what": "the drums return, everybody has the tune"
+  },
+  {
+   "name": "last-blow",
+   "start": 78.388,
+   "end": 83.0,
+   "what": "one blow, one chord, it rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 4.82,
+   "what": "the dance begins"
+  },
+  {
+   "at": 21.65,
+   "what": "three claps together"
+  },
+  {
+   "at": 64.64,
+   "what": "the drums return"
+  },
+  {
+   "at": 78.39,
+   "what": "last blow"
+  }
+ ],
+ "stops": [
+  {
+   "from": 47.82,
+   "to": 48.5,
+   "what": "everybody stops, only the hall rings"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 83
+  }
+ ],
+ "bars": [
+  0.0,
+  2.411,
+  4.821,
+  7.23,
+  9.637,
+  12.043,
+  14.448,
+  16.851,
+  19.253,
+  21.653,
+  24.053,
+  26.451,
+  28.847,
+  31.243,
+  33.637,
+  36.029,
+  38.421,
+  40.811,
+  43.199,
+  45.605,
+  48.5,
+  51.218,
+  53.958,
+  56.72,
+  59.459,
+  62.136,
+  64.643,
+  66.972,
+  69.255,
+  71.538,
+  73.822,
+  76.105,
+  78.388,
+  80.683
+ ]
+}

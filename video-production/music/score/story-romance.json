@@ -1,0 +1,110 @@
+{
+ "name": "story-romance",
+ "file": "story-romance.mp3",
+ "seconds": 84.0,
+ "loop": false,
+ "key": "D major",
+ "bpm": [
+  74,
+  70
+ ],
+ "turn": 52.8,
+ "melody": "F# E D A F#, G F# E B A",
+ "use": "slow, shy love",
+ "sections": [
+  {
+   "name": "plucks",
+   "start": 0.0,
+   "end": 6.567,
+   "what": "picked steel strings, nothing else"
+  },
+  {
+   "name": "tune",
+   "start": 6.567,
+   "end": 32.6,
+   "what": "the tune plucked, with small tremolos, strings like breath"
+  },
+  {
+   "name": "low-answer",
+   "start": 32.6,
+   "end": 45.446,
+   "what": "a cello line, a little braver"
+  },
+  {
+   "name": "almost",
+   "start": 45.446,
+   "end": 52.8,
+   "what": "plucks that stop in the middle of a sentence"
+  },
+  {
+   "name": "together",
+   "start": 52.8,
+   "end": 72.678,
+   "what": "all strings with the tune, harp under it"
+  },
+  {
+   "name": "soft-end",
+   "start": 72.678,
+   "end": 84.0,
+   "what": "the first line once more, last chord rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 6.57,
+   "what": "the tune begins"
+  },
+  {
+   "at": 52.8,
+   "what": "all strings"
+  },
+  {
+   "at": 62.77,
+   "what": "top of the melody"
+  },
+  {
+   "at": 76.43,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 50.4,
+   "to": 52.8,
+   "what": "one plucked note dies away"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 84
+  }
+ ],
+ "bars": [
+  0.0,
+  3.306,
+  6.567,
+  9.889,
+  13.046,
+  16.202,
+  19.644,
+  22.965,
+  26.122,
+  29.278,
+  32.6,
+  35.893,
+  39.023,
+  42.152,
+  45.446,
+  48.795,
+  52.8,
+  56.211,
+  59.397,
+  62.769,
+  66.123,
+  69.255,
+  72.678,
+  76.43,
+  80.154
+ ]
+}
