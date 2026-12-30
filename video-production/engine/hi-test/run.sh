@@ -10,11 +10,11 @@ venv() { python -m venv "$room/env" && . "$room/env/bin/activate" && pip install
 get() { local repo=$1 commit=$2 folder=$3; shift 3; for file in "$@"; do mkdir -p "$folder/$(dirname "$file")"; curl -fsSL --retry 4 -o "$folder/$file" "https://huggingface.co/$repo/resolve/$commit/$file"; done; }
 
 case $candidate in
-  maya)
+  maya|maya-cast)
     venv torch==2.8.0 --index-url $cpu && pip install -q transformers==5.6.2 safetensors tokenizers numpy soundfile
     get maya-research/maya2-native 87a83efdd6551e038246b6b37836a6264713eec3 maya backbone/config.json backbone/tokenizer.json model.safetensors.index.json model-00001-of-00002.safetensors model-00002-of-00002.safetensors
     get kyutai/mimi 89091b3e466eb6a9d11e537bf26b144f194978f7 maya/mimi config.json model.safetensors preprocessor_config.json
-    python "$here/gen_maya.py" "$out" maya ;;
+    if [ $candidate = maya ]; then python "$here/gen_maya.py" "$out" maya; else python "$here/gen_cast.py" "$out" maya; fi ;;
   voxcpm)
     venv torch==2.8.0 torchaudio==2.8.0 --index-url $cpu && pip install -q voxcpm==2.0.3
     get openbmb/VoxCPM2 7936080b41163874f38610f46f438e2c0757f9fd vox config.json audiovae.pth model.safetensors special_tokens_map.json tokenizer.json tokenizer_config.json
