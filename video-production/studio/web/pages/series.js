@@ -62,6 +62,17 @@ function state(e) {
     e.status === 'posted' && e.views !== null && h('span', {}, `${number(e.views)} views.`)];
 }
 
+const DAY = 24 * 60 * 60 * 1000;
+
+/** Who can watch an episode on campusloop.space, and from when. */
+function onWebsite({ website: w }) {
+  if (!w) return null;
+  const opens = new Date(w.at).getTime();
+  if (!w.ready) return 'On campusloop.space: the video is not there yet.';
+  if (Date.now() >= opens) return 'On campusloop.space: open for everybody.';
+  return Date.now() >= opens - DAY ? `On campusloop.space: members can watch it now, everybody from ${whenInText(w.at)}.` : `On campusloop.space: members from ${whenInText(new Date(opens - DAY).toISOString())}, everybody a day later.`;
+}
+
 function row(show, e) {
   return h('li', {}, h('a', { href: link(show, e) }, cover(e),
     h('span.about', {}, h('span.name', {}, `${e.episode}. ${e.title}`), h('span.logline', {}, e.logline), h('span.state', {}, state(e)))));
@@ -71,9 +82,10 @@ function episodePage(studio, show, e) {
   const at = show.episodes.indexOf(e);
   const near = (step, text) => { const other = show.episodes[at + step]; return other ? h('a.button', { href: link(show, other) }, text) : h('button', { disabled: true }, text); };
   return [
-    h('header.top', {}, h('a.back', { href: link(show) }, `${show.title}, season ${e.season}`), h('h1', {}, `${e.episode}. ${e.title}`), h('p.promise', {}, e.logline), h('p.state', {}, state(e))),
+    h('header.top', {}, h('a.back', { href: link(show) }, `${show.title}, season ${e.season}`), h('h1', {}, `${e.episode}. ${e.title}`), h('p.promise', {}, e.logline), h('p.state', {}, state(e)), onWebsite(e) && h('p.note', {}, onWebsite(e))),
     h('div.episode', {},
-      h('div.stage', {}, player(e), h('div.row', {}, near(-1, 'Previous'), near(1, 'Next'), e.planned && h('button', { onclick: () => studio.open(e.reel) }, 'Edit or move'), e.link && h('a.button', { href: e.link, target: '_blank', rel: 'noopener' }, 'Open on Instagram'))),
+      h('div.stage', {}, player(e), h('div.row', {}, near(-1, 'Previous'), near(1, 'Next'), e.planned && h('button', { onclick: () => studio.open(e.reel) }, 'Edit or move'), e.link && h('a.button', { href: e.link, target: '_blank', rel: 'noopener' }, 'Open on Instagram'),
+        e.website && h('a.button', { href: e.website.link, target: '_blank', rel: 'noopener' }, 'Open on campusloop.space'))),
       h('div.pages', {}, storyboard(e), e.reel ? script(e.reel, e.edited, ending) : h('p.wait', {}, 'Its reel folder is not made yet, so there is no script to show.'))),
   ];
 }

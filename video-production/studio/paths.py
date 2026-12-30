@@ -12,6 +12,7 @@ import changes  # noqa: E402  (needs the path above)
 HOST = os.environ.get('STUDIO_HOST', 'studio.campusloop.space')
 WEB = HERE / 'web'
 REELS, SERIES, PLAYBOOK = PROJECT / 'reels', PROJECT / 'series', PROJECT / 'plan' / 'PLAYBOOK.md'
+WEBSITE = PROJECT / 'plan' / 'originals.json'  # what campusloop.space/originals reads
 CONFIG = Path(os.environ.get('STUDIO_CONFIG', Path.home() / '.config/campusloop-studio'))
 CACHE = Path(os.environ.get('STUDIO_CACHE', Path.home() / '.cache/campusloop-studio'))
 UPLOADS = Path(os.environ.get('STUDIO_UPLOADS', Path.home() / '.local/share/campusloop-studio/uploads'))

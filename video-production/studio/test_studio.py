@@ -58,7 +58,7 @@ class Case(unittest.TestCase):
         (ROOM / 'schedule.json').write_text(json.dumps({'account': 'campusloop.space', 'posts': POSTS}))
         (ROOM / 'reels-tried.json').unlink(missing_ok=True)
         for patch in (mock.patch.object(post, 'HERE', ROOM), mock.patch.object(paths, 'UPLOADS', ROOM / 'uploads' / self.id()), mock.patch.object(instagram, 'real_now', lambda: NOW),
-                      mock.patch.multiple(paths, REELS=self.work / 'reels', SERIES=self.work / 'series', PLAYBOOK=self.work / 'PLAYBOOK.md'),
+                      mock.patch.multiple(paths, REELS=self.work / 'reels', SERIES=self.work / 'series', PLAYBOOK=self.work / 'PLAYBOOK.md', WEBSITE=self.work / 'plan/originals.json'),
                       mock.patch.object(board.Cron, 'read', classmethod(lambda cls: [(12, 50), (17, 50), (20, 50)]))):
             patch.start()
             self.addCleanup(patch.stop)
@@ -430,6 +430,14 @@ class Series(Case):
         self.assertIsNone(self.shown()['daksha']['poster'])
         self.put('reels/dk-102-two/cover.jpg')
         self.assertEqual(self.shown()['daksha']['poster'], 'dk-102-two')
+
+    def test_says_whether_the_website_has_the_video(self):
+        self.assertIsNone(self.shown()['daksha']['episodes'][0]['website'])
+        rows = [{'episode': 1, 'at': '2027-01-01T21:05:00+05:30', 'video': 'https://x.test/a.mp4'}, {'episode': 2, 'at': '2027-01-02T21:05:00+05:30', 'video': None}]
+        self.put('plan/originals.json', {'shows': [{'slug': 'daksha', 'episodes': rows}]})
+        one, two = (e['website'] for e in self.shown()['daksha']['episodes'][:2])
+        self.assertEqual(one, {'link': 'https://campusloop.space/originals/daksha/1', 'at': '2027-01-01T21:05:00+05:30', 'ready': True})
+        self.assertFalse(two['ready'])
 
     def test_a_damaged_episode_does_not_close_the_studio(self):
         self.put('series/daksha/e02.json', '{"title": "Tw')

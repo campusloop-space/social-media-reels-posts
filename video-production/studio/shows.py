@@ -102,6 +102,12 @@ def _state(reel, made):
     return {'status': 'finished' if made['draft'] else 'making', 'at': None, 'link': None, 'views': None, 'version': None, 'planned': False, 'making': True}
 
 
+def _on_website():
+    """{(series, episode): its page and whether the video is there} for campusloop.space/originals."""
+    return {(show['slug'], e['episode']): {'link': f"https://campusloop.space/originals/{show['slug']}/{e['episode']}", 'at': e['at'], 'ready': bool(e.get('video'))}
+            for show in making.read(paths.WEBSITE).get('shows', []) for e in show['episodes']}
+
+
 def _episode(file, said, name, reels):
     reel = reels.get(name)
     made = making.made(name, finished=bool(reel) and not reel['making'])
@@ -113,9 +119,9 @@ def _episode(file, said, name, reels):
 
 def everything(reels):
     """Every series with its episodes. `reels` are the reels of the plan by name."""
-    shown = []
+    shown, website = [], _on_website()
     for folder in _folders():
-        episodes = [_episode(*e, reels) for e in _episodes(folder)]
+        episodes = [{**e, 'website': website.get((folder.name, e['episode']))} for e in (_episode(*x, reels) for x in _episodes(folder))]
         poster = next((e for e in episodes if e['version'] or e['made']['cover']), None)
         shown.append({'id': folder.name, **bible(folder), 'episodes': episodes, 'poster': poster and poster['reel']})
     return shown
