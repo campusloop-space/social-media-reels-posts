@@ -1,0 +1,187 @@
+{
+ "slug": "it-always-stops-in-the-middle",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "*WHO* AM/I TELLING?",
+ "name": "It Always Stops in the Middle",
+ "series": "DAKSHA",
+ "episode": "S1 E12",
+ "next": "TO BE CONTINUED/Season 2 is coming",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Every morning, my class lies for a girl nobody *remembers.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "There is one extra name in the register. Sir calls it. *Daksha.*",
+   "gap": 0.5,
+   "say": "There is one extra name in the register. Sir calls it. Duksha.",
+   "act": 0.45
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Present, *sir.*",
+   "gap": 0.4,
+   "act": 0.6
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "Who *is* she?",
+   "gap": 0.2,
+   "act": 0.55
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "No idea, yaar. But silence feels *rude.*",
+   "gap": 0.5,
+   "say": "No idea, yaahr. But silence feels rude.",
+   "act": 0.6
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "My uncle still covers two *plates.* He blames his age.",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One year. Only I remember you. All I have is this small green *stone.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Tonight I cried on it. It lit up. It was *listening.*",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "A voice, telling a story. That is how you knew my *name.*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "If I say nothing, you never hear it. You never come. You *live.*",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "You told me it always stops in the middle. You *lied.* You knew the end.",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "And you *came.*",
+   "gap": 1.2,
+   "act": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "So listen. This is how it *begins.*",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The parrot told me my own *name.* I had not said it.",
+   "gap": 1.1,
+   "act": 0.45
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "Question. Why is she still *breathing?*",
+   "gap": 1.2,
+   "act": 0.25
+  }
+ ]
+}

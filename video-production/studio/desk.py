@@ -10,8 +10,9 @@ import board
 import changes
 import paths
 import post
+import schedule
 
-TIMES = ('13:05', '18:05', '21:05')
+TIMES = schedule.TIMES
 SOONEST = timedelta(minutes=5)
 CAPTION, HASHTAGS = 2200, 30  # Instagram's limits
 STAMP = re.compile(r'^[\d-]{10} [\d:]{8} ')

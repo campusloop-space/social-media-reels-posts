@@ -1,0 +1,200 @@
+{
+ "slug": "four-minutes-at-sunset",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "THE *FEATHER*/IS CALLING",
+ "name": "Four Minutes at Sunset",
+ "series": "DAKSHA",
+ "episode": "S1 E7",
+ "next": "TO BE CONTINUED/Episode 8 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "A *feather* called me every evening. It was complicated.",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "The girl I love is not from this world. Her own people hunted her, so she had to *hide.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "She left me one feather. It carried her voice, only at *sunset,* for four minutes.",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Did the dal have *lentils* today?",
+   "gap": 0.2,
+   "say": "Did the daal have lentils today?",
+   "act": 0.45
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "*One.*",
+   "gap": 0.5,
+   "act": 0.55
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "*Congratulate* it.",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "So you are dating a *feather.*",
+   "gap": 0.2,
+   "act": 0.6
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "It is long *distance.*",
+   "gap": 0.3,
+   "act": 0.55
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "I put her name in our register. She has better *attendance* than you.",
+   "gap": 0.5,
+   "act": 0.6
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Before her, sunset was a time. Now it was a *person.*",
+   "gap": 0.6,
+   "act": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "On the tenth day, ten minutes before sunset, somebody *knocked.*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "I came *back.*",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Her eyes. Her voice. My blue ribbon on her *wrist.* I forgot how to stand.",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "z2",
+   "who": "zyn",
+   "text": "You do not need the feather now. *Give* it to me.",
+   "gap": 0.4,
+   "act": 0.25
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I was so happy. I was already holding it *out.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then the sun went down. And the feather *called.*",
+   "gap": 1.2,
+   "act": 0.45
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Prince? Who is *breathing* next to you?",
+   "gap": 0.8,
+   "act": 0.45
+  }
+ ]
+}

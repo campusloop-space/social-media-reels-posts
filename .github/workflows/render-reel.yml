@@ -1,4 +1,5 @@
 name: Render reel
+run-name: Render ${{ inputs.reel }}
 
 # Renders one reel's frames in parallel and joins them into one silent video. Audio is mixed locally and never sent here.
 on:
@@ -84,7 +85,7 @@ jobs:
           npx playwright install --with-deps --only-shell chromium
           sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2 > /dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2)
           node render.mjs "$REEL" --cover
-          node render.mjs "$REEL" --join --silent
+          node render.mjs "$REEL" --join --silent --maxrate 7M --bufsize 14M
       - uses: actions/upload-artifact@v4
         with:
           name: video

@@ -1,0 +1,207 @@
+{
+ "slug": "present-sir",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "MY PARROT/GAVE *PROXY*",
+ "name": "Present, Sir",
+ "series": "DAKSHA",
+ "episode": "S1 E3",
+ "next": "TO BE CONTINUED/Episode 4 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "My parrot marked twelve students present. Only *one* was there.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I needed one more *attendance,* or no exam. And Veer had locked me on the roof.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "From up there, I heard sir call my name. *Silence.*",
+   "gap": 0.9,
+   "act": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then, from the tree, in my own *voice*:",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Present, *sir.*",
+   "gap": 0.6,
+   "act": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She could have stopped there. She did *not.*",
+   "gap": 0.2,
+   "act": 0.45
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "Present, sir. Present, sir. Yes, *sir.*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Full attendance. Sir had to sit *down.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then she borrowed the head of department's *voice.*",
+   "gap": 0.25,
+   "act": 0.45
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "Veer. My office. Bring your *father.*",
+   "gap": 0.5,
+   "act": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Our class rep came up and opened the *door.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "I'm Meera. Your bird gave my proxy. I was *sitting* there.",
+   "gap": 0.3,
+   "act": 0.6
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "Question. Why say present for someone who is *absent?*",
+   "gap": 0.3,
+   "act": 0.25
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "That's not cheating, yaar. That's *friendship.*",
+   "gap": 0.5,
+   "say": "That's not cheating, yaahr. That's friendship.",
+   "act": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Nobody had ever said present for *me* before.",
+   "gap": 0.8,
+   "act": 0.35
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "But Meera had filmed it. By lunch, forty thousand *views.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Then a new number joined our class group. No name. No *photo.*",
+   "gap": 1.1,
+   "act": 0.35
+  },
+  {
+   "id": "s1",
+   "who": "scout",
+   "text": "Do not move the *bird.*",
+   "gap": 0.8,
+   "act": 0.3
+  }
+ ]
+}

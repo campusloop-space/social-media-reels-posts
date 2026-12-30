@@ -1,4 +1,5 @@
 name: Speak reel
+run-name: Speak ${{ inputs.reels }}
 
 # Speaks the lines of some reels with Chatterbox and keeps the take that speech recognition understands best.
 on:

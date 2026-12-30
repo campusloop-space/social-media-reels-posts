@@ -1,0 +1,29 @@
+# The Parrot Who Knew My Name
+
+A lonely first-year goes into the jungle at night for his notebook and finds a hurt parrot who already knows his name.
+
+Planted: the open shoelace (10 and 11); 'I am inspecting the ground' (10); the blue ID ribbon, always on her left side (7, 10, 12); 'You will.' (6 and 12); the green light that goes out at the end of every episode (12)
+Hangs on: Threat: his laugh has given them away. Who heard it?
+
+1. **n1** “The parrot told me my own *name*. I had not said it.” (clearing, night 22:30, close, holds still, tiny push in): A parrot's face fills the frame. One amber eye opens. Her feathers give off their own green light. The beak moves: we can read the word 'Prince' on it. Sound: jungle insects, one soft wing beat
+2. **n1** “The parrot told me my own *name*. I had not said it.” (clearing, night 22:30, close, holds): Prince, 19, thin, white college shirt, phone torch under his chin. He has stopped in the middle of a step. Only his eyes move. Sound: insects, his breath stops
+3. **p1** “Prince. Your shoelace is *open*.” (clearing, night 22:30, insert, tilts down to the shoe): A muddy canvas shoe in the torch circle. The lace lies in the wet leaves like a small snake. Sound: torch hum, a drop of water
+4. **n2** “I had come for my notebook. A senior, Veer, had thrown it into the *jungle*.” (edge, dusk 18:10, wide, static, like a memory): A notebook flies over the last wall of the college and into the trees, pages open like wings. Veer's arm finishes the throw at the left edge. Prince does not shout. He watches where it lands. Sound: pages flapping, one school bell
+5. **n2** “I had come for my notebook. A senior, Veer, had thrown it into the *jungle*.” (path, night 22:10, medium, follows him from behind): Prince walks between black trunks and moves his torch over the ground. The town lights are small behind him. Sound: leaves under shoes
+6. **a1** “You can *talk*?” (clearing, night 22:30, medium, quick step back with him): He falls back against a log. The torch shakes over both of them. The parrot waits for him to finish. Sound: short scream, bats leave a tree
+7. **p2** “So can you. I did not *scream*.” (clearing, night 22:30, close, holds): The parrot looks at him the way a bank clerk looks at a wrong form. She blinks once. Sound: insects return
+8. **p3** “My wing is *broken*. Leave me here.” (clearing, night 22:30, medium, slides to her side): Her left wing hangs wrong. She turns her back on him so that he does not see it. He has seen it. Sound: a feather scrapes on moss
+9. **a2** “There are *leopards* here.” (clearing, night 22:30, over-shoulder, from behind the parrot): Prince crouches and lowers his voice. Behind him there is only black between the trees. Sound: far away, something heavy moves
+10. **p4** “Question. Are they worse than *people*?” (clearing, night 22:30, close, slow push in): Her head tilts to the left until it is almost sideways. She really wants to know. Sound: insects
+11. **a3** “Depends on the *college*.” (clearing, night 22:30, close, holds): Prince thinks about it seriously. One shoulder goes up. The corner of his mouth does not. Sound: insects, a small wind
+12. **n3** “I tied her wing with the *ribbon* of my ID card. First time it helped anyone.” (clearing, night 22:33, insert, close on the hands): He pulls the blue ribbon out of his ID card. The plastic card with his unhappy photo drops on the moss. Sound: a plastic click
+13. **n3** “I tied her wing with the *ribbon* of my ID card. First time it helped anyone.” (clearing, night 22:34, medium, slow half circle): He ties the blue ribbon around her wing, with great care. She is not watching the wing. She is watching his hands. Sound: cloth, his calm breath
+14. **a4** “How do you know my *name*? I never told you.” (clearing, night 22:35, over-shoulder, past his shoulder to her): His hands stop on the knot. Her green light lies on his chin and his eyes. Sound: insects thin out
+15. **p5** “You *will*.” (clearing, night 22:35, close, holds, very still): She looks at him like someone at a railway station who has found the right face at last. Then she looks away. Sound: one low warm note
+16. **n4** “Then she stood up, very proud, took one step, and fell on her *face*.” (clearing, night 22:36, wide, low, heroic): On top of the log lies his lost notebook. The parrot stands up on it, chest out, ribbon like a medal, moon behind her. Sound: a proud little breath
+17. **n4** “Then she stood up, very proud, took one step, and fell on her *face*.” (clearing, night 22:36, medium, does not move, which is the joke): One step. She tips over like a book and lands face first in the moss. Her tail points at the moon. Sound: a soft flat thud
+18. **p6** “I am *inspecting* the ground.” (clearing, night 22:36, close, at moss height): Half of her face is in the moss. One eye looks at us with full dignity. Sound: muffled voice
+19. **n5** “I laughed. My first laugh in a whole *year*.” (clearing, night 22:36, close, tiny handheld shake): The laugh breaks out of Prince before he can stop it. His whole face changes. He looks his age for the first time. Sound: his laugh, bright, it echoes
+20. **n6** “And every insect in the jungle *stopped*.” (clearing, night 22:37, wide, slow pull back): The fireflies go out, all of them, together. The two are a small green dot in the dark. His laugh dies. Sound: every insect cuts out at once
+21. **p7** “In my world, that sound is a *crime*.” (clearing, night 22:37, close, holds): Her eye becomes thin. The end of the ribbon lifts, but there is no wind. Sound: nothing at all
+22. **p8** “Now they know where I *am*.” (sky, night 22:37, wide, looks up through the leaves): Between two branches a thin silver line opens in the night sky, like an eye, and closes. Her green light goes out and leaves black. Sound: a cold glass note, then the green light goes out with a breath

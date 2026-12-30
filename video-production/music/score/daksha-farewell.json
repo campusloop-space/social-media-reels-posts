@@ -1,0 +1,100 @@
+{
+ "name": "daksha-farewell",
+ "file": "daksha-farewell.mp3",
+ "seconds": 90.0,
+ "loop": false,
+ "key": "D minor that ends in D major",
+ "bpm": 60,
+ "meter": "3/4",
+ "melody": "D G A D C A G E",
+ "use": "the goodbye",
+ "sections": [
+  {
+   "name": "alone",
+   "start": 0.0,
+   "end": 24.0,
+   "what": "the melody on felt piano, nothing else"
+  },
+  {
+   "name": "beside-her",
+   "start": 24.0,
+   "end": 48.0,
+   "what": "flute, then violins, everybody comes in"
+  },
+  {
+   "name": "everything",
+   "start": 48.0,
+   "end": 68.74,
+   "what": "the full orchestra, the peak at the start and at 60 s"
+  },
+  {
+   "name": "leaving",
+   "start": 68.74,
+   "end": 73.016,
+   "what": "the last chord goes"
+  },
+  {
+   "name": "one-violin",
+   "start": 73.016,
+   "end": 90.0,
+   "what": "a single held violin note, F sharp, into silence"
+  }
+ ],
+ "hits": [
+  {
+   "at": 48.0,
+   "what": "everything"
+  },
+  {
+   "at": 59.46,
+   "what": "second wave"
+  },
+  {
+   "at": 72.0,
+   "what": "only the violin is left"
+  }
+ ],
+ "stops": [],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 34
+  },
+  {
+   "from": 73,
+   "to": 90
+  }
+ ],
+ "bars": [
+  0.0,
+  3.238,
+  6.051,
+  8.827,
+  12.178,
+  15.247,
+  17.971,
+  20.684,
+  24.0,
+  27.135,
+  30.022,
+  32.89,
+  35.968,
+  39.008,
+  41.843,
+  44.661,
+  48.0,
+  50.919,
+  53.705,
+  56.502,
+  59.456,
+  62.503,
+  65.42,
+  68.74,
+  72.0,
+  75.043,
+  78.068,
+  81.076,
+  84.068,
+  87.042
+ ]
+}

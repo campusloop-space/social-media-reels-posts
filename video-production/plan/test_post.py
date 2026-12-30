@@ -5,7 +5,7 @@ usage: python plan/test_post.py
 import json
 import tempfile
 import unittest
-from datetime import date, datetime
+from datetime import datetime
 from pathlib import Path
 from unittest import mock
 
@@ -68,6 +68,20 @@ class Episodes(unittest.TestCase):
     def test_no_episode_overtakes_one_whose_publish_gave_no_clear_answer(self):
         self.assertIsNone(best(self.PLAN, ["cl-late"], "2027-01-05T21:07:00+05:30", unclear={"rm-104"}))
         self.assertEqual(best(self.PLAN, [], "2027-01-05T21:07:00+05:30", unclear={"rm-104"}), "cl-late")
+
+
+class Making(unittest.TestCase):
+    """Reels that are planned but whose video is not finished."""
+
+    def test_an_unfinished_reel_is_passed_by_and_a_missed_one_takes_its_slot(self):
+        plan = [reel("au-1", "2027-01-01T09:35:00+05:30"), reel("st-1", "2027-01-01T13:05:00+05:30", making=True)]
+        self.assertEqual(best(plan, [], "2027-01-01T13:07:00+05:30"), "au-1")
+        self.assertIsNone(best(plan, ["au-1"], "2027-01-01T13:07:00+05:30"))
+
+    def test_an_unfinished_episode_keeps_the_later_ones_of_its_series_back(self):
+        plan = [reel("dk-101", "2027-01-01T21:05:00+05:30", making=True), reel("dk-102", "2027-01-02T21:05:00+05:30"), reel("sf-101", "2027-01-02T18:05:00+05:30")]
+        self.assertEqual(best(plan, [], "2027-01-02T21:07:00+05:30"), "sf-101")
+        self.assertIsNone(best(plan, ["sf-101"], "2027-01-02T21:07:00+05:30"))
 
 
 class Publish(unittest.TestCase):
@@ -135,22 +149,24 @@ class Send(unittest.TestCase):
 
 
 class Slots(unittest.TestCase):
-    START = date(2026, 12, 30)
+    START = "2026-12-30T13:05"
+
+    def test_four_reels_a_day_from_the_start_on(self):
+        made = schedule.slots(["a", "b", "c", "d"], self.START)
+        self.assertEqual([at[:16] for at, _ in made], ["2026-12-30T13:05", "2026-12-30T18:05", "2026-12-30T21:05", "2026-12-31T09:35"])
 
     def test_a_fixed_reel_keeps_its_slot_and_the_others_flow_around_it(self):
-        made = schedule.slots(["a", "b", "new-year 2026-12-31 13:05", "c"], self.START)
-        self.assertEqual([name for _, name in made], ["a", "b", "new-year", "c"])
-        made = schedule.slots(["new-year 2026-12-31 21:05", "a", "b", "c"], self.START)
-        self.assertEqual([(at[:16], name) for at, name in made][3], ("2026-12-31T21:05", "new-year"))
+        made = schedule.slots(["a", "b", "new-year 2026-12-30 18:05", "c"], self.START)
+        self.assertEqual([name for _, name in made], ["a", "new-year", "b", "c"])
 
-    def test_a_slot_cannot_be_taken_twice_or_lie_outside_the_plan(self):
-        for rows in (["a 2026-12-30 13:05", "b 2026-12-30 13:05"], ["a 2027-06-01 13:05"], ["a 2026-12-30 14:00"]):
+    def test_a_festival_may_lie_weeks_ahead(self):
+        made = schedule.slots(["a", "kite 2027-01-14 18:05"], self.START)
+        self.assertEqual([(at[:16], name) for at, name in made], [("2026-12-30T13:05", "a"), ("2027-01-14T18:05", "kite")])
+
+    def test_a_slot_cannot_be_taken_twice_lie_before_the_start_or_have_another_hour(self):
+        for rows in (["a 2026-12-30 13:05", "b 2026-12-30 13:05"], ["a 2026-12-30 09:35"], ["a 2026-12-30 14:00"]):
             with self.subTest(rows), self.assertRaises(SystemExit):
                 schedule.slots(rows, self.START)
-
-    def test_two_reels_a_day(self):
-        made = schedule.slots(["a", "b", "c", "d"], date(2026, 12, 31))
-        self.assertEqual([at[:16] for at, _ in made], ["2026-12-31T13:05", "2026-12-31T21:05", "2027-01-01T13:05", "2027-01-01T21:05"])
 
 
 class Plan(unittest.TestCase):
@@ -160,13 +176,14 @@ class Plan(unittest.TestCase):
 
     def test_only_reels_that_are_out_come_from_the_dropped_stories(self):
         posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]
-        self.assertTrue(all(p["reel"].startswith(("au-", "st-")) for p in posts if not p.get("posted")))
+        self.assertTrue(all(p["reel"].startswith(("au-", "st-", "dk-", "sf-")) for p in posts if not p.get("posted")))
 
     def test_captions_fit_the_limits_of_instagram(self):
         for p in json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]:
             with self.subTest(p["reel"]):
                 self.assertLessEqual(len(p["caption"]), 2200)
-                self.assertLessEqual(p["caption"].count("#"), 30)
+                if not p.get("posted"):
+                    self.assertLessEqual(p["caption"].count("#"), 5)
 
     def test_reels_are_at_least_two_hours_apart_and_never_share_a_slot(self):
         posts = json.loads((post.HERE / "schedule.json").read_text(encoding="utf-8"))["posts"]

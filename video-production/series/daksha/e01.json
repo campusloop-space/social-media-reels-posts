@@ -1,0 +1,345 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 1,
+ "title": "The Parrot Who Knew My Name",
+ "cover": "IT KNEW MY *NAME*",
+ "logline": "A lonely first-year goes into the jungle at night for his notebook and finds a hurt parrot who already knows his name.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The parrot told me my own *name*. I had not said it.",
+   "gap": 0.3,
+   "feel": "quiet, still cannot believe it"
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Prince. Your shoelace is *open*.",
+   "gap": 0.5,
+   "feel": "flat, a clerk reading forms"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had come for my notebook. A senior, Veer, had thrown it into the *jungle*.",
+   "gap": 0.3,
+   "feel": "plain, not asking for pity"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "You can *talk*?",
+   "gap": 0.25,
+   "feel": "half a scream, voice cracks"
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "So can you. I did not *scream*.",
+   "gap": 0.5,
+   "feel": "dry, mildly disappointed"
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "My wing is *broken*. Leave me here.",
+   "gap": 0.3,
+   "feel": "hides pain, gives an order"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "There are *leopards* here.",
+   "gap": 0.25,
+   "feel": "whispers, looks behind him"
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "Question. Are they worse than *people*?",
+   "gap": 0.35,
+   "feel": "honest question, wants data"
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "Depends on the *college*.",
+   "gap": 0.5,
+   "feel": "tired, true, no joke intended"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I tied her wing with the *ribbon* of my ID card. First time it helped anyone.",
+   "gap": 0.3,
+   "feel": "small smile in the voice"
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "How do you know my *name*? I never told you.",
+   "gap": 0.6,
+   "feel": "soft, a little afraid"
+  },
+  {
+   "id": "p5",
+   "who": "parrot",
+   "text": "You *will*.",
+   "gap": 0.8,
+   "feel": "certain, almost tender"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then she stood up, very proud, took one step, and fell on her *face*.",
+   "gap": 0.2,
+   "feel": "builds it up, then drops"
+  },
+  {
+   "id": "p6",
+   "who": "parrot",
+   "text": "I am *inspecting* the ground.",
+   "gap": 0.3,
+   "feel": "muffled, full of dignity"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "I laughed. My first laugh in a whole *year*.",
+   "gap": 0.5,
+   "feel": "warm, surprised at himself"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And every insect in the jungle *stopped*.",
+   "gap": 0.8,
+   "feel": "slower, the smile goes"
+  },
+  {
+   "id": "p7",
+   "who": "parrot",
+   "text": "In my world, that sound is a *crime*.",
+   "gap": 1.1,
+   "feel": "very low, no humour left"
+  },
+  {
+   "id": "p8",
+   "who": "parrot",
+   "text": "Now they know where I *am*.",
+   "gap": 0.8,
+   "feel": "a fact, and it is late"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "close",
+   "camera": "holds still, tiny push in",
+   "see": "A parrot's face fills the frame. One amber eye opens. Her feathers give off their own green light. The beak moves: we can read the word 'Prince' on it.",
+   "sound": "jungle insects, one soft wing beat"
+  },
+  {
+   "line": "n1",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince, 19, thin, white college shirt, phone torch under his chin. He has stopped in the middle of a step. Only his eyes move.",
+   "sound": "insects, his breath stops"
+  },
+  {
+   "line": "p1",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "insert",
+   "camera": "tilts down to the shoe",
+   "see": "A muddy canvas shoe in the torch circle. The lace lies in the wet leaves like a small snake.",
+   "sound": "torch hum, a drop of water"
+  },
+  {
+   "line": "n2",
+   "place": "edge",
+   "time": "dusk 18:10",
+   "size": "wide",
+   "camera": "static, like a memory",
+   "see": "A notebook flies over the last wall of the college and into the trees, pages open like wings. Veer's arm finishes the throw at the left edge. Prince does not shout. He watches where it lands.",
+   "sound": "pages flapping, one school bell"
+  },
+  {
+   "line": "n2",
+   "place": "path",
+   "time": "night 22:10",
+   "size": "medium",
+   "camera": "follows him from behind",
+   "see": "Prince walks between black trunks and moves his torch over the ground. The town lights are small behind him.",
+   "sound": "leaves under shoes"
+  },
+  {
+   "line": "a1",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "medium",
+   "camera": "quick step back with him",
+   "see": "He falls back against a log. The torch shakes over both of them. The parrot waits for him to finish.",
+   "sound": "short scream, bats leave a tree"
+  },
+  {
+   "line": "p2",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "close",
+   "camera": "holds",
+   "see": "The parrot looks at him the way a bank clerk looks at a wrong form. She blinks once.",
+   "sound": "insects return"
+  },
+  {
+   "line": "p3",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "medium",
+   "camera": "slides to her side",
+   "see": "Her left wing hangs wrong. She turns her back on him so that he does not see it. He has seen it.",
+   "sound": "a feather scrapes on moss"
+  },
+  {
+   "line": "a2",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "over-shoulder",
+   "camera": "from behind the parrot",
+   "see": "Prince crouches and lowers his voice. Behind him there is only black between the trees.",
+   "sound": "far away, something heavy moves"
+  },
+  {
+   "line": "p4",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "Her head tilts to the left until it is almost sideways. She really wants to know.",
+   "sound": "insects"
+  },
+  {
+   "line": "a3",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince thinks about it seriously. One shoulder goes up. The corner of his mouth does not.",
+   "sound": "insects, a small wind"
+  },
+  {
+   "line": "n3",
+   "place": "clearing",
+   "time": "night 22:33",
+   "size": "insert",
+   "camera": "close on the hands",
+   "see": "He pulls the blue ribbon out of his ID card. The plastic card with his unhappy photo drops on the moss.",
+   "sound": "a plastic click"
+  },
+  {
+   "line": "n3",
+   "place": "clearing",
+   "time": "night 22:34",
+   "size": "medium",
+   "camera": "slow half circle",
+   "see": "He ties the blue ribbon around her wing, with great care. She is not watching the wing. She is watching his hands.",
+   "sound": "cloth, his calm breath"
+  },
+  {
+   "line": "a4",
+   "place": "clearing",
+   "time": "night 22:35",
+   "size": "over-shoulder",
+   "camera": "past his shoulder to her",
+   "see": "His hands stop on the knot. Her green light lies on his chin and his eyes.",
+   "sound": "insects thin out"
+  },
+  {
+   "line": "p5",
+   "place": "clearing",
+   "time": "night 22:35",
+   "size": "close",
+   "camera": "holds, very still",
+   "see": "She looks at him like someone at a railway station who has found the right face at last. Then she looks away.",
+   "sound": "one low warm note"
+  },
+  {
+   "line": "n4",
+   "place": "clearing",
+   "time": "night 22:36",
+   "size": "wide",
+   "camera": "low, heroic",
+   "see": "On top of the log lies his lost notebook. The parrot stands up on it, chest out, ribbon like a medal, moon behind her.",
+   "sound": "a proud little breath"
+  },
+  {
+   "line": "n4",
+   "place": "clearing",
+   "time": "night 22:36",
+   "size": "medium",
+   "camera": "does not move, which is the joke",
+   "see": "One step. She tips over like a book and lands face first in the moss. Her tail points at the moon.",
+   "sound": "a soft flat thud"
+  },
+  {
+   "line": "p6",
+   "place": "clearing",
+   "time": "night 22:36",
+   "size": "close",
+   "camera": "at moss height",
+   "see": "Half of her face is in the moss. One eye looks at us with full dignity.",
+   "sound": "muffled voice"
+  },
+  {
+   "line": "n5",
+   "place": "clearing",
+   "time": "night 22:36",
+   "size": "close",
+   "camera": "tiny handheld shake",
+   "see": "The laugh breaks out of Prince before he can stop it. His whole face changes. He looks his age for the first time.",
+   "sound": "his laugh, bright, it echoes"
+  },
+  {
+   "line": "n6",
+   "place": "clearing",
+   "time": "night 22:37",
+   "size": "wide",
+   "camera": "slow pull back",
+   "see": "The fireflies go out, all of them, together. The two are a small green dot in the dark. His laugh dies.",
+   "sound": "every insect cuts out at once"
+  },
+  {
+   "line": "p7",
+   "place": "clearing",
+   "time": "night 22:37",
+   "size": "close",
+   "camera": "holds",
+   "see": "Her eye becomes thin. The end of the ribbon lifts, but there is no wind.",
+   "sound": "nothing at all"
+  },
+  {
+   "line": "p8",
+   "place": "sky",
+   "time": "night 22:37",
+   "size": "wide",
+   "camera": "looks up through the leaves",
+   "see": "Between two branches a thin silver line opens in the night sky, like an eye, and closes. Her green light goes out and leaves black.",
+   "sound": "a cold glass note, then the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the open shoelace (10 and 11)",
+  "'I am inspecting the ground' (10)",
+  "the blue ID ribbon, always on her left side (7, 10, 12)",
+  "'You will.' (6 and 12)",
+  "the green light that goes out at the end of every episode (12)"
+ ],
+ "hangs_on": "Threat: his laugh has given them away. Who heard it?",
+ "caption": "A parrot said my name in the dark. I had never told it.\n\nBe honest: would you run, or would you answer?\n\nEpisode 1 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #collegelife #storytime #hindistories"
+}

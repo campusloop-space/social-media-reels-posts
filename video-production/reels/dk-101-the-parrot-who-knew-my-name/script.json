@@ -1,0 +1,206 @@
+{
+ "slug": "the-parrot-who-knew-my-name",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "IT KNEW/MY *NAME*",
+ "name": "The Parrot Who Knew My Name",
+ "series": "DAKSHA",
+ "episode": "S1 E1",
+ "next": "TO BE CONTINUED/Episode 2 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The parrot told me my own *name.* I had not said it.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Prince. Your shoelace is *open.*",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had come for my notebook. A senior, Veer, had thrown it into the *jungle.*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "You can *talk?*",
+   "gap": 0.25,
+   "act": 0.7
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "So can you. I did not *scream.*",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "My wing is *broken.* Leave me here.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "There are *leopards* here.",
+   "gap": 0.25,
+   "act": 0.45
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "Question. Are they worse than *people?*",
+   "gap": 0.35,
+   "act": 0.35
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "Depends on the *college.*",
+   "gap": 0.5,
+   "act": 0.55
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I tied her wing with the *ribbon* of my ID card. First time it helped anyone.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "How do you know my *name?* I never told you.",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "p5",
+   "who": "parrot",
+   "text": "You *will.*",
+   "gap": 0.8,
+   "act": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then she stood up, very proud, took one step, and fell on her *face.*",
+   "gap": 0.2,
+   "act": 0.45
+  },
+  {
+   "id": "p6",
+   "who": "parrot",
+   "text": "I am *inspecting* the ground.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "I laughed. My first laugh in a whole *year.*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And every insect in the jungle *stopped.*",
+   "gap": 0.8,
+   "act": 0.35
+  },
+  {
+   "id": "p7",
+   "who": "parrot",
+   "text": "In my world, that sound is a *crime.*",
+   "gap": 1.1,
+   "act": 0.25
+  },
+  {
+   "id": "p8",
+   "who": "parrot",
+   "text": "Now they know where I *am.*",
+   "gap": 0.8,
+   "act": 0.35
+  }
+ ]
+}

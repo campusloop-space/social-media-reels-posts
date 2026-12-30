@@ -13,6 +13,7 @@ import argparse
 import fcntl
 import json
 import os
+import re
 import sys
 import time
 import unicodedata
@@ -30,7 +31,8 @@ KEY_FILE = Path(os.environ.get('COMPOSIO_KEY_FILE', Path.home() / '.config/compo
 TRIED = KEY_FILE.parent / 'reels-tried.json'
 ENDPOINT = 'https://connect.composio.dev/mcp'
 MIN_GAP = timedelta(hours=2)
-SERIES = 'rm-'  # the episodes of ROOM 217
+MAX_A_DAY = 5  # in any 24 hours, also when missed reels catch up
+SERIES = re.compile(r'(rm|dk|sf)-\d')  # the episodes of a series: ROOM 217, Daksha, Seventy-Five
 PAGES = 5  # 200 posts, more than the account makes while the plan runs
 READ_TIMEOUT, WRITE_TIMEOUT, READ_TRIES = 25, 340, 4
 SETTLE = timedelta(hours=6)  # a reel whose publish gave no clear answer is left alone this long
@@ -71,8 +73,8 @@ def remember(reel, now):
 
 def serial(post):
     """The story that this reel is a part of, or None."""
-    if post['reel'].startswith(SERIES):
-        return SERIES
+    if found := SERIES.match(post['reel']):
+        return found[1]
     return 'doomsday' if 'doomsday' in post['reel'] else None
 
 
@@ -90,14 +92,15 @@ def choices(posts, live_captions, now, unclear=()):
     """
     live = {first_line(c) for c in live_captions}
     todo = [p for p in posts if not p.get('posted') and first_line(p['caption']) not in live]
+    # A reel that is not finished yet cannot go out, and neither can the later parts of its serial.
     at = lambda p: datetime.fromisoformat(p['at'])
     due = [p for p in todo if now - LATE <= at(p) <= now + EARLY]
     missed = [p for p in todo if at(p) < now]
-    due.sort(key=lambda p: serial(p) != SERIES)  # an episode is announced for its hour, so a late reel lets it go first
+    due.sort(key=lambda p: not SERIES.match(p['reel']))  # an episode is announced for its hour, so a late reel lets it go first
     found = {}
     for p in due + missed:
         first = next(q for q in todo if serial(q) == serial(p)) if serial(p) else p
-        if first['reel'] not in unclear:
+        if first['reel'] not in unclear and not first.get('making'):
             found.setdefault(first['reel'], (first, p in due))
     return list(found.values())
 
@@ -253,6 +256,8 @@ def post_due(options):
     newest = max(datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z') for m in media)
     if composio.now - newest < MIN_GAP:
         raise Stop(f"{picks[0][0]['reel']} waits: the last post is less than 2 hours old")
+    if sum(composio.now - datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z') < timedelta(days=1) for m in media) >= MAX_A_DAY:
+        raise Stop(f"{picks[0][0]['reel']} waits: {MAX_A_DAY} posts went out in the last 24 hours")
     if options.dry_run:
         print('would post', picks[0][0]['n'], picks[0][0]['reel'])
         return

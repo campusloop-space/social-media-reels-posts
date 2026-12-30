@@ -1,0 +1,402 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 2,
+ "title": "Rohan",
+ "cover": "Rohan does not *exist*",
+ "logline": "With Kabir out of business, amateurs give the proxies. Sir sets a trap with a student he made up at breakfast, and hands the register to the only two who stayed quiet.",
+ "percent": {
+  "meher": [
+   52.5,
+   56.6
+  ],
+  "kabir": [
+   49.5,
+   54.0
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 52.5,
+   "kabir": 49.5,
+   "attended": [
+    53,
+    50
+   ],
+   "held": 101,
+   "why": "end of episode 1"
+  },
+  {
+   "line": "n3",
+   "meher": 57.1,
+   "kabir": 54.5,
+   "attended": [
+    64,
+    61
+   ],
+   "held": 112,
+   "why": "eleven classes together since then"
+  },
+  {
+   "line": "n4",
+   "meher": 56.6,
+   "kabir": 54.0,
+   "attended": [
+    64,
+    61
+   ],
+   "held": 113,
+   "why": "everybody absent today"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Thirty-one students in class. Fifty-eight said *present.*",
+   "say": "Thirty-one students in class. Fifty-eight said present.",
+   "en": "Thirty-one students in class. Fifty-eight said *present.*",
+   "gap": 0.25,
+   "feel": "Two numbers side by side. Let the viewer do the subtraction."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "*Priya?*",
+   "say": "प्रिया?",
+   "en": "*Priya?*",
+   "gap": 0.15,
+   "feel": "Hopeful. Almost kind."
+  },
+  {
+   "id": "x1",
+   "who": "x",
+   "voice": "boy-deep",
+   "text": "Present, *sir.*",
+   "say": "Present, sir.",
+   "en": "Present, *sir.*",
+   "gap": 0.3,
+   "feel": "A big boy with a deep voice who has made a terrible decision."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Kabir used to do all the voices. He retired. The amateurs took *over.*",
+   "say": "Kabeer used to do all the voices. He retired. The amateurs took over.",
+   "en": "Kabir used to do all the voices. He retired. The amateurs took *over.*",
+   "gap": 0.25,
+   "feel": "An old craftsman looking at modern work."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "He and Meher are one roll number now. One absent, both *absent.*",
+   "say": "He and Meh-her are one roll number now. One absent, both absent.",
+   "en": "He and Meher are one roll number now. One absent, both *absent.*",
+   "gap": 0.25,
+   "feel": "Quick and clear, this is for people who came late."
+  },
+  {
+   "id": "p2",
+   "who": "p",
+   "text": "Roll number sixty-one. *Rohan?*",
+   "say": "Roll number sixty-one. रोहन?",
+   "en": "Roll number sixty-one. *Rohan?*",
+   "gap": 0.1,
+   "feel": "Softer than usual. Bait."
+  },
+  {
+   "id": "x2",
+   "who": "x",
+   "voice": "boy-eager",
+   "text": "*Present,* sir!",
+   "say": "Present, sir!",
+   "en": "*Present,* sir!",
+   "gap": 0.0,
+   "feel": "Eager boy, front left."
+  },
+  {
+   "id": "x3",
+   "who": "x",
+   "voice": "boy-cold",
+   "text": "Present, *sir.*",
+   "say": "Present, sir.",
+   "en": "Present, *sir.*",
+   "gap": 0.0,
+   "feel": "Bored boy, back right, on top of the first."
+  },
+  {
+   "id": "x4",
+   "who": "x",
+   "voice": "girl-sleepy",
+   "text": "*Yes,* sir!",
+   "say": "Yes, sir!",
+   "en": "*Yes,* sir!",
+   "gap": 0.5,
+   "feel": "A girl, proud of being quick. Then she hears the other two."
+  },
+  {
+   "id": "p3",
+   "who": "p",
+   "text": "Rohan hai hi nahi. Maine subah *banaya.*",
+   "say": "रोहन है ही नहीं. मैंने सुबह बनाया.",
+   "en": "There is no Rohan. I *invented* him this morning.",
+   "gap": 0.4,
+   "feel": "He has waited thirty years to say this. Enjoy it, quietly."
+  },
+  {
+   "id": "p4",
+   "who": "p",
+   "text": "Aaj sab absent. *Rohan* ko chhod ke.",
+   "say": "आज सब absent. रोहन को छोड़ के.",
+   "en": "Today, everybody is absent. Except *Rohan.*",
+   "gap": 0.3,
+   "feel": "Closing the case."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "He does not exist. And he is still above *seventy-five.*",
+   "say": "He does not exist. And he is still above seventy-five.",
+   "en": "He does not exist. And he is still above *seventy-five.*",
+   "gap": 0.35,
+   "feel": "Envy."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Sir. Hum dono *chup* the.",
+   "say": "Sir. हम दोनों चुप थे.",
+   "en": "Sir. We two were *quiet.*",
+   "gap": 0.3,
+   "feel": "She hates speaking up. She says it to the bench."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "We two. I heard it. He heard it *louder.*",
+   "say": "We two. I heard it. He heard it louder.",
+   "en": "We two. I heard it. He heard it *louder.*",
+   "gap": 0.5,
+   "feel": "Quiet, close to the ear."
+  },
+  {
+   "id": "p5",
+   "who": "p",
+   "text": "Isliye register ab *tum* laoge.",
+   "say": "इसलिए register अब तुम लाओगे.",
+   "en": "So now *you* carry the register.",
+   "gap": 0.15,
+   "feel": "A reward that sounds like a sentence."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "He gave them me. He kept the *pen.*",
+   "say": "He gave them me. He kept the pen.",
+   "en": "He gave them me. He kept the *pen.*",
+   "gap": 0.3,
+   "feel": "The register notes who has the power."
+  },
+  {
+   "id": "t1",
+   "who": "t",
+   "text": "Hi. CR. Unpaid customer care. Late mat *hona.*",
+   "say": "Hi. C.R. Unpaid customer care. Late मत होना.",
+   "en": "Hi. CR. Unpaid customer care. Don't be *late.*",
+   "gap": 0.3,
+   "feel": "Fast, polite, dead inside. She is on two other calls."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I am the attendance register. I spent that night in his bag. On half a *samosa.*",
+   "say": "I am the attendance register. I spent that night in his bag. On half a samosa.",
+   "en": "I am the attendance register. I spent that night in his bag. On half a *samosa.*",
+   "gap": 0.3,
+   "feel": "A guest complaining about the hotel."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "At two a.m., he took me to the *mirror.*",
+   "say": "At two A.M., he took me to the mirror.",
+   "en": "At two a.m., he took me to the *mirror.*",
+   "gap": 2.0,
+   "feel": "Drop every joke. Then two full seconds of nothing."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Thirty voices. None for his own *name.*",
+   "say": "Thirty voices. None for his own name.",
+   "en": "Thirty voices. None for his own *name.*",
+   "gap": 0.7,
+   "feel": "Not sad. Puzzled. This does not fit in a column."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "from sir's desk, slow push in",
+   "see": "A half-empty classroom with very innocent faces. Sir counts heads with the tip of his pen, reaches the last bench, stops, and starts again from the front.",
+   "sound": "pen taps, one per head"
+  },
+  {
+   "line": "p1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "Sir raises one eyebrow by one millimetre.",
+   "sound": "page turns"
+  },
+  {
+   "line": "x1",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "A boy with a full moustache, eyes shut in shame, hand half up. The boy next to him turns his whole body to look at him.",
+   "sound": "a cough that was a laugh"
+  },
+  {
+   "line": "n2",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "still",
+   "see": "Kabir in the second row, fingers on his temples, a singer hearing his own song at karaoke. He corrects the boy's hand from a distance: elbow higher.",
+   "sound": "a pencil drops"
+  },
+  {
+   "line": "n3",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "two-shot from the front, small slide",
+   "see": "Kabir and Meher next to each other. Between them the two stapled slips. She holds her eyelids open with two fingers. Counter rolls 52.5 to 57.1 and 49.5 to 54.5.",
+   "sound": "counter ticks like a taxi meter"
+  },
+  {
+   "line": "p2",
+   "place": "classroom",
+   "size": "close",
+   "camera": "locked",
+   "see": "Sir turns to a fresh page. A smile appears in the left corner of his mouth and is sent back.",
+   "sound": "silence, too polite"
+  },
+  {
+   "line": "x2",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "high, the whole room, snap zoom out on the third voice",
+   "see": "A hand shoots up front left. A second one, lazy, back right. A third in the middle. The three owners of one name discover each other. All three hands sink at the same speed.",
+   "sound": "chair scrape, then somebody whispers: oh no"
+  },
+  {
+   "line": "p3",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "Sir puts the cap back on his pen. Click. Behind him on the board, a stick figure labelled ROHAN with a tie and neat hair.",
+   "sound": "click"
+  },
+  {
+   "line": "p4",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "top down, slides down the page",
+   "see": "The pen comes back and writes A, A, A, A down the page like a sewing machine. At the bottom: 61 ROHAN, P.",
+   "sound": "sewing-machine scratch"
+  },
+  {
+   "line": "n4",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked",
+   "see": "Beside the page the counter falls: 56.6 and 54.0. Under it a new line appears, green: ROHAN 100.0.",
+   "sound": "falling tick, then a cheerful ding"
+  },
+  {
+   "line": "m1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "still",
+   "see": "Meher stands. Hoodie sleeves over her hands. One finger comes out of a sleeve, points at herself, then at Kabir, without looking at him.",
+   "sound": "bench creaks"
+  },
+  {
+   "line": "n5",
+   "place": "classroom",
+   "size": "close",
+   "camera": "very slow push in",
+   "see": "Kabir looks at the finger. He looks at it a little too long.",
+   "sound": "the fan ticks"
+  },
+  {
+   "line": "p5",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "follows sir down the aisle",
+   "see": "Sir lays the red register in Kabir's arms like a newborn and turns its cover the right way up. Fifty-eight heads turn with it.",
+   "sound": "fifty-eight chairs"
+  },
+  {
+   "line": "n6",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The pen swings on its cord against the grey vest, just out of reach.",
+   "sound": "cord against wool"
+  },
+  {
+   "line": "t1",
+   "place": "corridor",
+   "size": "medium",
+   "camera": "walks backwards in front of her",
+   "see": "Tanvi steps into their way: a phone at each ear, a home-made badge CUSTOMER CARE. On one screen we can read her own attendance: 71.2. She says it to them, then into the left phone, then into the right one.",
+   "sound": "two ringtones fight"
+  },
+  {
+   "line": "n7",
+   "place": "hostel room",
+   "size": "insert",
+   "camera": "inside the bag, dark, zip light",
+   "see": "The register lies on half a samosa. A stain of oil slowly grows at one corner of the cover.",
+   "sound": "zip closes, stomach-like creak"
+  },
+  {
+   "line": "n8",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "from behind, he and the mirror",
+   "see": "The washroom mirror, one tube light deciding whether to live. Kabir opens the register at his own row and stands it on the tap.",
+   "sound": "drip, tube light hum"
+  },
+  {
+   "line": "n8",
+   "place": "hostel corridor",
+   "size": "close",
+   "camera": "in the mirror, locked for the whole silence",
+   "see": "He wets his lips. He opens his mouth. His throat works. No sound comes. He tries again and only fogs the glass.",
+   "sound": "one drip, his breath, nothing"
+  },
+  {
+   "line": "n9",
+   "place": "hostel corridor",
+   "size": "insert",
+   "camera": "slow push in",
+   "see": "In the register, his thumb covers the name KABIR. Only the number 49 is left to see.",
+   "sound": "tube light goes out"
+  }
+ ],
+ "planted": [
+  "Rohan, who will do better than all of them (4, 8, 11, season 2)",
+  "thirty voices, none for himself (7, 8, 12)",
+  "the oil stain on the register",
+  "‘we two’",
+  "Tanvi serves everybody, and her own attendance is only 71.2 (6, 12)"
+ ],
+ "hangs_on": "A name: why can the boy with thirty voices not say his own?",
+ "caption": "31 students in class. 58 said present. One of them was Rohan, and Rohan does not exist.\n\nWho is the Rohan of your class?\n\nSeventy-Five, a CampusLoop Original. Episode 2 of 12.\nEpisode 3 is a day early on campusloop.space.\n\n#SeventyFive #proxy #collegelife #attendance #webseries"
+}

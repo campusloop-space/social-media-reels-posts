@@ -1,0 +1,421 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 4,
+ "title": "Exhibit Plus Four",
+ "cover": "Arrested for playing *Uno*",
+ "logline": "Thrown out of the hostel over a card game, Kabir follows the owl to a night cafe and finds the topper behind the counter. Then sir comes in for tea.",
+ "percent": {
+  "meher": [
+   60.8,
+   64.0
+  ],
+  "kabir": [
+   58.4,
+   61.8
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 60.8,
+   "kabir": 58.4,
+   "attended": [
+    76,
+    73
+   ],
+   "held": 125,
+   "why": "end of episode 3"
+  },
+  {
+   "line": "n2",
+   "meher": 64.0,
+   "kabir": 61.8,
+   "attended": [
+    87,
+    84
+   ],
+   "held": 136,
+   "why": "eleven classes since then"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this hostel, Uno is a *crime.*",
+   "say": "In this hostel, Uno is a crime.",
+   "en": "In this hostel, Uno is a *crime.*",
+   "gap": 0.2,
+   "feel": "The first line of a crime documentary."
+  },
+  {
+   "id": "g1",
+   "who": "g",
+   "text": "Saboot: ek plus four. *Fine:* paanch sau.",
+   "say": "सबूत: एक plus four. Fine: पाँच सौ.",
+   "en": "Evidence: one plus four. *Fine:* five hundred.",
+   "gap": 0.2,
+   "feel": "Reading a charge sheet. Very serious man."
+  },
+  {
+   "id": "g2",
+   "who": "g",
+   "text": "Kaun kaun *khela?*",
+   "say": "कौन कौन खेला?",
+   "en": "Who all *played?*",
+   "gap": 0.15,
+   "feel": "Torch in the eyes."
+  },
+  {
+   "id": "v1",
+   "who": "v",
+   "text": "Main. Kabir. Aur... *Rohan.*",
+   "say": "मैं. कबीर. और... रोहन.",
+   "en": "Me. Kabir. And... *Rohan.*",
+   "gap": 0.5,
+   "feel": "A man who has just had a brilliant idea."
+  },
+  {
+   "id": "n1b",
+   "who": "n",
+   "text": "The geyser has been missing for two years. This, they *investigate.*",
+   "say": "The geyser has been missing for two years. This, they investigate.",
+   "en": "The geyser has been missing for two years. This, they *investigate.*",
+   "gap": 0.3,
+   "feel": "Old resentment of an employee who also wants hot water."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One a.m. Thrown out. Class at eight. If one oversleeps, both are *absent.*",
+   "say": "One A.M. Thrown out. Class at eight. If one oversleeps, both are absent.",
+   "en": "One a.m. Thrown out. Class at eight. If one oversleeps, both are *absent.*",
+   "gap": 0.25,
+   "feel": "Time, fact, danger."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So Kabir followed an *owl.*",
+   "say": "So Kabeer followed an owl.",
+   "en": "So Kabir followed an *owl.*",
+   "gap": 0.4,
+   "feel": "As if that was a normal sentence."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "And there she was. The topper. Nine point four CGPA. In an *apron.*",
+   "say": "And there she was. The topper. Nine point four C.G.P.A. In an apron.",
+   "en": "And there she was. The topper. Nine point four CGPA. In an *apron.*",
+   "gap": 0.3,
+   "feel": "Each fact a step down the stairs."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Order ke liye *naam?*",
+   "say": "Order के लिए नाम?",
+   "en": "Name for the *order?*",
+   "gap": 0.6,
+   "feel": "Night-shift voice, does not look up."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "*Batman.*",
+   "say": "Batman.",
+   "en": "*Batman.*",
+   "gap": 0.35,
+   "feel": "The first thing on the wall behind her. Panic, dressed as a joke."
+  },
+  {
+   "id": "a1",
+   "who": "maa",
+   "text": "Beta, khaana *khaya?*",
+   "say": "बेटा, खाना खाया?",
+   "en": "Beta, have you *eaten?*",
+   "gap": 0.15,
+   "feel": "Small phone speaker. Warm, sleepy, the only question she ever asks."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Haan, Maa. *Library* mein hoon.",
+   "say": "हाँ, माँ. Library में हूँ.",
+   "en": "Yes, Maa. I'm in the *library.*",
+   "gap": 0.4,
+   "feel": "Suddenly bright, a daughter's voice. She turns a page near the phone."
+  },
+  {
+   "id": "m3",
+   "who": "m",
+   "text": "Poochoge nahi, main yahan *kyun?*",
+   "say": "पूछोगे नहीं, मैं यहाँ क्यों?",
+   "en": "You won't ask why I'm *here?*",
+   "gap": 0.25,
+   "feel": "Ready for a fight."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "text": "Tum poochogi, Batman *kyun?*",
+   "say": "तुम पूछोगी, Batman क्यों?",
+   "en": "Will you ask why *Batman?*",
+   "gap": 0.4,
+   "feel": "Gentle. An offer."
+  },
+  {
+   "id": "m4",
+   "who": "m",
+   "text": "*Nahi.*",
+   "say": "नहीं.",
+   "en": "*No.*",
+   "gap": 0.5,
+   "feel": "The beginning of a smile, only in the voice."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Two secrets, one paper cup. He took the mop. She slept for nine whole *minutes.*",
+   "say": "Two secrets, one paper cup. He took the mop. She slept for nine whole minutes.",
+   "en": "Two secrets, one paper cup. He took the mop. She slept for nine whole *minutes.*",
+   "gap": 1.6,
+   "feel": "Lower the voice so that you do not wake her."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "At four forty-nine, the door *opened.*",
+   "say": "At four forty-nine, the door opened.",
+   "en": "At four forty-nine, the door *opened.*",
+   "gap": 0.3,
+   "feel": "Straight back to danger."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "Ek chai. *Dhaai* chammach cheeni.",
+   "say": "एक चाय. ढाई चम्मच चीनी.",
+   "en": "One tea. *Two-and-a-half* sugars.",
+   "gap": 0.3,
+   "feel": "To the clock, not to a person."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Hostel rule nine: work at night, lose your *room.*",
+   "say": "Hostel rule nine: work at night, lose your room.",
+   "en": "Hostel rule nine: work at night, lose your *room.*",
+   "gap": 0.35,
+   "feel": "Fast, under the breath."
+  },
+  {
+   "id": "p2",
+   "who": "p",
+   "text": "Kabir. Yahan *kaam* karte ho?",
+   "say": "कबीर. यहाँ काम करते हो?",
+   "en": "Kabir. Do you *work* here?",
+   "gap": 1.2,
+   "feel": "Mild. That is what makes it frightening."
+  },
+  {
+   "id": "k3",
+   "who": "k",
+   "text": "Haan, sir. *Main* karta hoon.",
+   "say": "हाँ, sir. मैं करता हूँ.",
+   "en": "Yes, sir. *I* do.",
+   "gap": 0.8,
+   "feel": "He looks at sir, not down. Calm for once. The weight is on 'I'."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "hostel corridor",
+   "size": "insert",
+   "camera": "torch beam, slow push in",
+   "see": "A pair of tweezers lifts a wild plus-four card off the floor and lowers it into a plastic bag marked EVIDENCE.",
+   "sound": "plastic, one low note"
+  },
+  {
+   "line": "g1",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "tilts up from the bag to the guard",
+   "see": "The guard with his thick register. Behind him two students in shorts and slippers stand with their faces to the wall, hands up, still holding cards.",
+   "sound": "pen on paper"
+  },
+  {
+   "line": "g2",
+   "place": "hostel corridor",
+   "size": "close",
+   "camera": "torch straight into the lens",
+   "see": "The guard looks over his glasses into the light.",
+   "sound": "torch click"
+  },
+  {
+   "line": "v1",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "pans to an empty place",
+   "see": "Vicky, blazer over pyjamas, points at the empty space next to Kabir. The guard shines his torch at nobody, nods, and writes it down.",
+   "sound": "pen, pen, pen: R-O-H-A-N"
+  },
+  {
+   "line": "n1b",
+   "place": "hostel corridor",
+   "size": "insert",
+   "camera": "slides along the wall",
+   "see": "On the same wall: two empty screws, a pale square where a geyser never hung, and a sticker, GEYSER, PLEASE USE WITH CARE.",
+   "sound": "one dry tap"
+  },
+  {
+   "line": "n2",
+   "place": "gate",
+   "size": "wide",
+   "camera": "still",
+   "see": "The gate shuts behind Kabir and Vicky. 1:00 on the clock. Vicky lies down on the guard's bench and is asleep before the bolt closes. Counter rolls to 64.0 and 61.8.",
+   "sound": "bolt, crickets"
+  },
+  {
+   "line": "n3",
+   "place": "road",
+   "size": "medium",
+   "camera": "from behind his hand",
+   "see": "Kabir holds up the umbrella. The owl on the handle fits exactly over a neon owl across the road.",
+   "sound": "neon hum"
+  },
+  {
+   "line": "n4",
+   "place": "night cafe",
+   "size": "wide",
+   "camera": "follows him through the door, stops at the counter",
+   "see": "A tiny cafe, three tables, a hand-painted poster of a man in a bat mask. Meher in a brown apron and an owl cap pours a perfect line of milk with both eyes shut. No crash, no spill.",
+   "sound": "door bell, milk foam"
+  },
+  {
+   "line": "m1",
+   "place": "night cafe",
+   "size": "close",
+   "camera": "locked",
+   "see": "Marker on the paper cup, ready. She still has not opened her eyes.",
+   "sound": "marker cap"
+  },
+  {
+   "line": "k1",
+   "place": "night cafe",
+   "size": "close",
+   "camera": "locked, hold the pause",
+   "see": "Kabir opens his mouth, looks for a word, finds the poster. Her eyes open. They look at each other over the cup.",
+   "sound": "the milk machine stops"
+  },
+  {
+   "line": "a1",
+   "place": "night cafe",
+   "size": "insert",
+   "camera": "locked",
+   "see": "Phone on the counter: MAA, 1:40 AM.",
+   "sound": "small speaker, a ceiling fan at home behind the voice"
+  },
+  {
+   "line": "m2",
+   "place": "night cafe",
+   "size": "medium",
+   "camera": "small slide",
+   "see": "She stands straight, puts on a daughter's face, holds the menu next to the phone and turns its page loudly. Kabir, without being asked, goes: shhh.",
+   "sound": "library page, library shhh"
+  },
+  {
+   "line": "m3",
+   "place": "night cafe",
+   "size": "close",
+   "camera": "over the counter",
+   "see": "She pulls off the cap. Chin up. A night's worth of excuses is ready behind her teeth.",
+   "sound": "fridge hum"
+  },
+  {
+   "line": "k2",
+   "place": "night cafe",
+   "size": "over-shoulder",
+   "camera": "over her shoulder",
+   "see": "He turns the cup to her. She has not written Batman on it. She has written 49.",
+   "sound": "cup on wood"
+  },
+  {
+   "line": "m4",
+   "place": "night cafe",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "She looks at the number. One corner of her mouth goes up and she sends it back.",
+   "sound": "neon hum, warmer"
+  },
+  {
+   "line": "n5",
+   "place": "night cafe",
+   "size": "wide",
+   "camera": "locked, time runs, the clock hand moves",
+   "see": "He mops the whole floor around her. She sleeps on her folded arms on the counter, the register for a pillow.",
+   "sound": "slow mop, soft snore"
+  },
+  {
+   "line": "n5",
+   "place": "night cafe",
+   "size": "close",
+   "camera": "same height as her face, hold",
+   "see": "He lifts her elbow with two fingers, wipes under it, and lays it down again exactly where it was.",
+   "sound": "cloth, nothing else"
+  },
+  {
+   "line": "n6",
+   "place": "night cafe",
+   "size": "medium",
+   "camera": "from behind the counter to the door",
+   "see": "4:49 on the clock. Grey vest, polished shoes. Meher, still asleep, slides down behind the counter in one practised move. She has done this every morning for a year.",
+   "sound": "door bell, one soft knee"
+  },
+  {
+   "line": "p1",
+   "place": "night cafe",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "Sir compares his watch with the cafe clock and corrects the cafe clock. He puts his coins on the counter, ten rupees too many, exactly above her head.",
+   "sound": "coins, one by one"
+  },
+  {
+   "line": "n7",
+   "place": "night cafe",
+   "size": "insert",
+   "camera": "tilts down behind the counter",
+   "see": "Below the counter: Meher, wide awake now, cap pressed to her chest. The counter on the screen flickers: 0.0. 0.0.",
+   "sound": "her heart, small"
+  },
+  {
+   "line": "p2",
+   "place": "night cafe",
+   "size": "over-shoulder",
+   "camera": "over sir's shoulder at Kabir, slow push in",
+   "see": "Kabir with a mop in his hand. Sir looks at the mop. At the cup with 49 on it. At Kabir.",
+   "sound": "the milk machine drips"
+  },
+  {
+   "line": "k3",
+   "place": "night cafe",
+   "size": "medium",
+   "camera": "a line down the frame: above the counter, below the counter",
+   "see": "Below, she holds on to her apron. His hand comes down, takes it from her, and ties it on. Then he answers. She looks up at him.",
+   "sound": "apron string pulled tight"
+  }
+ ],
+ "planted": [
+  "he says he works here, so now he must (5)",
+  "‘khaana khaya?’ (9, 12)",
+  "she calls him 49",
+  "sir comes at 4:49 every morning and pays ten rupees too much above her hiding place: he knows (season 2)",
+  "Rohan in the guard's register",
+  "the coffee ring on the register"
+ ],
+ "hangs_on": "A choice: he takes her secret on himself. What does it cost him?",
+ "caption": "Fined ₹500 for playing Uno. Evidence: one plus four.\n\nWhat is the strangest thing your hostel has banned?\n\nSeventy-Five, a CampusLoop Original. Episode 4 of 12.\nEpisode 5 is a day early on campusloop.space.\n\n#SeventyFive #hostellife #uno #collegelife #webseries"
+}

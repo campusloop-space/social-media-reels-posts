@@ -1,0 +1,230 @@
+{
+ "slug": "do-not-laugh",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "DO *NOT*/LAUGH",
+ "name": "Do Not Laugh",
+ "series": "DAKSHA",
+ "episode": "S1 E2",
+ "next": "TO BE CONTINUED/Episode 3 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "If I laughed, *aliens* would find us.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "And I was living with a very funny *parrot.*",
+   "gap": 0.4,
+   "act": 0.6
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "My world deleted all *feelings.* It was a Tuesday.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "*All* of them?",
+   "gap": 0.25,
+   "act": 0.55
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "We kept irritation. For *meetings.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I bit my *pillow.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then my uncle opened the door. He does not allow *pets.*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "Quick. Say *mithu.*",
+   "gap": 0.25,
+   "say": "Quick. Say mittoo.",
+   "act": 0.7
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "I have read nine *million* books.",
+   "gap": 0.25,
+   "act": 0.25
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "*Please.*",
+   "gap": 0.5,
+   "act": 0.55
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "*Mithu.*",
+   "gap": 0.5,
+   "say": "Mittoo.",
+   "act": 0.25
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "*Hm.*",
+   "gap": 0.6,
+   "say": "Hmm.",
+   "act": 0.4
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "He left my dinner. Covered with a plate, like every night. He never said a *word.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "When I turned around, she was reading my *notebook.* My letters to a tree.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "Don't. It is *stupid.*",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "p5",
+   "who": "parrot",
+   "text": "You ask the tree one question, forty-one times. If I am *absent,* will anyone notice?",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I looked at the *floor.*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "p6",
+   "who": "parrot",
+   "text": "The tree did not answer. *I* would notice.",
+   "gap": 0.9,
+   "act": 0.35
+  },
+  {
+   "id": "a5",
+   "who": "prince",
+   "text": "Why did your world throw you *out?*",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "p7",
+   "who": "parrot",
+   "text": "I did the *worst* thing you can do there.",
+   "gap": 1.1,
+   "act": 0.25
+  },
+  {
+   "id": "p8",
+   "who": "parrot",
+   "text": "I *missed* someone.",
+   "gap": 0.8,
+   "act": 0.25
+  }
+ ]
+}

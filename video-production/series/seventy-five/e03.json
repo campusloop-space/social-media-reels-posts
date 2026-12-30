@@ -1,0 +1,431 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 3,
+ "title": "The Swimming Pool",
+ "cover": "The pool finally *arrived*",
+ "logline": "The campus road is a river, class is open, and there is one umbrella for two people and a register made of paper.",
+ "percent": {
+  "meher": [
+   56.6,
+   60.8
+  ],
+  "kabir": [
+   54.0,
+   58.4
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 56.6,
+   "kabir": 54.0,
+   "attended": [
+    64,
+    61
+   ],
+   "held": 113,
+   "why": "end of episode 2"
+  },
+  {
+   "line": "n2",
+   "meher": 60.5,
+   "kabir": 58.1,
+   "attended": [
+    75,
+    72
+   ],
+   "held": 124,
+   "why": "eleven classes since then"
+  },
+  {
+   "line": "m3",
+   "meher": 60.8,
+   "kabir": 58.4,
+   "attended": [
+    76,
+    73
+   ],
+   "held": 125,
+   "why": "present, wet"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The college brochure promised a swimming *pool.*",
+   "say": "The college brochure promised a swimming pool.",
+   "en": "The college brochure promised a swimming *pool.*",
+   "gap": 0.2,
+   "feel": "Reading an advertisement. Respectful."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Today, it *arrived.*",
+   "say": "Today, it arrived.",
+   "en": "Today, it *arrived.*",
+   "gap": 0.5,
+   "feel": "Two words, dry as a biscuit."
+  },
+  {
+   "id": "g1",
+   "who": "g",
+   "text": "Road band hai. Class *chalu* hai.",
+   "say": "Road बंद है. Class चालू है.",
+   "en": "Road is closed. Class is *open.*",
+   "gap": 0.25,
+   "feel": "Both facts are equally normal to him."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Twelve minutes to class. If one is late, both are absent. And I am made of *paper.*",
+   "say": "Twelve minutes to class. If one is late, both are absent. And I am made of paper.",
+   "en": "Twelve minutes to class. If one is late, both are absent. And I am made of *paper.*",
+   "gap": 0.3,
+   "feel": "Rule first, then the personal problem. Real fear in the last word."
+  },
+  {
+   "id": "v1",
+   "who": "v",
+   "text": "Trust me. Bench *tairti* hai.",
+   "say": "Trust me. Bench तैरती है.",
+   "en": "Trust me. Benches *float.*",
+   "gap": 0.7,
+   "feel": "Total confidence. He has never been right."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The bench did not float. The *blazer* did.",
+   "say": "The bench did not float. The blazer did.",
+   "en": "The bench did not float. The *blazer* did.",
+   "gap": 0.3,
+   "feel": "A line from an accident report."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "Main tumhe utha *loon?*",
+   "say": "मैं तुम्हें उठा लूँ?",
+   "en": "Should I carry *you?*",
+   "gap": 0.2,
+   "feel": "Tries to sound as if he offers this to everybody."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "*Register* ko uthao.",
+   "say": "Register को उठाओ.",
+   "en": "Carry the *register.*",
+   "gap": 0.2,
+   "feel": "No pause. She has already decided."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Finally. Somebody with *priorities.*",
+   "say": "Finally. Somebody with priorities.",
+   "en": "Finally. Somebody with *priorities.*",
+   "gap": 0.35,
+   "feel": "Deeply moved, hides it."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big *enough.*",
+   "say": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big enough.",
+   "en": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big *enough.*",
+   "gap": 0.3,
+   "feel": "Slower, walking pace."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Tum bheeg toh nahi *rahe?*",
+   "say": "तुम भीग तो नहीं रहे?",
+   "en": "You're not getting wet, *right?*",
+   "gap": 0.25,
+   "feel": "Eyes on the road. She asks as if it was about the bag."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "text": "*Bilkul* nahi.",
+   "say": "बिल्कुल नहीं.",
+   "en": "Not at *all.*",
+   "gap": 0.4,
+   "feel": "Too quick. Teeth almost chatter."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Nine fifty-nine. Sir was completely *dry.*",
+   "say": "Nine fifty-nine. Sir was completely dry.",
+   "en": "Nine fifty-nine. Sir was completely *dry.*",
+   "gap": 0.2,
+   "feel": "Suspicious."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "Main kal raat se *yahin* hoon.",
+   "say": "मैं कल रात से यहीं हूँ.",
+   "en": "I have been here since last *night.*",
+   "gap": 0.3,
+   "feel": "This is what any reasonable person would do."
+  },
+  {
+   "id": "m3",
+   "who": "m",
+   "text": "Present, sir. *Dono.*",
+   "say": "Present, sir. दोनों.",
+   "en": "Present, sir. *Both.*",
+   "gap": 0.4,
+   "feel": "Out of breath, pleased with herself."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "I am paper. I notice *water.*",
+   "say": "I am paper. I notice water.",
+   "en": "I am paper. I notice *water.*",
+   "gap": 0.35,
+   "feel": "Lean in. This is evidence."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Her side was dry. His side was a *river.*",
+   "say": "Her side was dry. His side was a river.",
+   "en": "Her side was dry. His side was a *river.*",
+   "gap": 0.35,
+   "feel": "Two columns, compared."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He had held it over her the whole *way.*",
+   "say": "He had held it over her the whole way.",
+   "en": "He had held it over her the whole *way.*",
+   "gap": 1.6,
+   "feel": "Plain. Do not add sugar. Then leave room for her hands."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "I have two columns, present and absent. That goes in *neither.*",
+   "say": "I have two columns, present and absent. That goes in neither.",
+   "en": "I have two columns, present and absent. That goes in *neither.*",
+   "gap": 0.4,
+   "feel": "Slightly annoyed, because it is true."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Then he saw the handle. An *owl.*",
+   "say": "Then he saw the handle. An owl.",
+   "en": "Then he saw the handle. An *owl.*",
+   "gap": 0.5,
+   "feel": "The case opens again."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "And an *address.*",
+   "say": "And an address.",
+   "en": "And an *address.*",
+   "gap": 0.7,
+   "feel": "Three words. Stop dead."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "road",
+   "size": "insert",
+   "camera": "locked: the brochure in a hand, the real road blurred behind it",
+   "see": "A glossy brochure held up in the rain: a blue pool, a laughing student with a towel, OLYMPIC SIZE, COMING SOON. Around its edges we already see brown water, a lot of it.",
+   "sound": "advert jingle, rain"
+  },
+  {
+   "line": "n2",
+   "place": "road",
+   "size": "wide",
+   "camera": "the brochure drops, the focus jumps to the same view behind it",
+   "see": "The campus road, knee-deep and brown. A plastic chair drifts past with a dry, offended cat on it. Counter rolls 56.6 to 60.5 and 54.0 to 58.1.",
+   "sound": "rain, big and flat"
+  },
+  {
+   "line": "g1",
+   "place": "gate",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "The guard sits on his table with rolled trousers, feet in the water. A board hangs next to him: ROAD CLOSED, CLASS OPEN. In his REASON column: SWIMMING.",
+   "sound": "whistle with water in it"
+  },
+  {
+   "line": "n3",
+   "place": "gate",
+   "size": "medium",
+   "camera": "two-shot, still",
+   "see": "Kabir and Meher on the last dry step. He hugs his bag. She counts the metres to the class building with one finger and runs out of finger.",
+   "sound": "rain on tin"
+  },
+  {
+   "line": "n3",
+   "place": "gate",
+   "size": "insert",
+   "camera": "macro, the zip of the bag",
+   "see": "A corner of the register looks out. One drop lands on its cover. The corner goes back in.",
+   "sound": "a tiny wet gasp of cloth"
+  },
+  {
+   "line": "v1",
+   "place": "road",
+   "size": "medium",
+   "camera": "low, heroic",
+   "see": "Vicky stands on a classroom bench in the flood: blazer, tie, shorts, slippers, a folder of CVs under his arm, one hand forward like a statue.",
+   "sound": "proud wind"
+  },
+  {
+   "line": "n4",
+   "place": "road",
+   "size": "wide",
+   "camera": "locked, no cut",
+   "see": "The bench goes straight down. Vicky salutes until only the hand is left. The blazer opens around him and floats off alone, still buttoned, overtaking the cat.",
+   "sound": "one long bubble"
+  },
+  {
+   "line": "k1",
+   "place": "road",
+   "size": "medium",
+   "camera": "from the side",
+   "see": "Kabir turns his back to her and bends his knees, looking at the sky so that it does not look like an offer.",
+   "sound": "rain"
+  },
+  {
+   "line": "m1",
+   "place": "road",
+   "size": "close",
+   "camera": "locked",
+   "see": "Meher takes the bag off his shoulder and puts it on top of his head.",
+   "sound": "bag thump"
+  },
+  {
+   "line": "n5",
+   "place": "road",
+   "size": "insert",
+   "camera": "slow push in, low angle, almost royal",
+   "see": "The register looks out of the zip on Kabir's head, high above the water, a king on an elephant.",
+   "sound": "one tired trumpet note"
+  },
+  {
+   "line": "n6",
+   "place": "road",
+   "size": "wide",
+   "camera": "from behind, follows them slowly",
+   "see": "One umbrella, four legs, a bag on a head. Every lamp has a twin in the water. They step at the same time without noticing.",
+   "sound": "rain on cloth, close; the rest far away"
+  },
+  {
+   "line": "m2",
+   "place": "road",
+   "size": "medium",
+   "camera": "from the front, walks backwards",
+   "see": "Under the umbrella. She looks ahead, he looks ahead. The frame ends at his neck, so that we see only his dry face.",
+   "sound": "two pairs of feet in water"
+  },
+  {
+   "line": "k2",
+   "place": "road",
+   "size": "close",
+   "camera": "starts on his smile, drops to his elbow",
+   "see": "A calm smile. Below it, water runs off his left elbow like a tap that nobody closed.",
+   "sound": "tap sound, exactly"
+  },
+  {
+   "line": "n7",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "from the last row",
+   "see": "Clock 9:59. They burst in with a wave. Sir sits at his desk, dry to the socks, a blanket folded into a perfect square, a toothbrush in his vest pocket.",
+   "sound": "wave, then silence"
+  },
+  {
+   "line": "p1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "still",
+   "see": "He pours tea from a flask, exactly half a cup, holds it against the light and gives back one drop.",
+   "sound": "pour, one drop"
+  },
+  {
+   "line": "m3",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "two-shot",
+   "see": "Her hand goes up. Half a litre of rain comes out of her sleeve. Counter: 60.8 and 58.4.",
+   "sound": "splash, counter tick"
+  },
+  {
+   "line": "n9",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "straight on, symmetrical, a line down the middle",
+   "see": "The two on their bench. Her half: dry hoodie, dry book. His half: hair flat, shirt dark, a puddle that belongs only to him.",
+   "sound": "drip, drip, on his side"
+  },
+  {
+   "line": "n10",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in, keep it silent",
+   "see": "Meher looks at the puddle. At the umbrella. At his left shoulder. She understands, and does not smile.",
+   "sound": "rain moves far away"
+  },
+  {
+   "line": "n10",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "close on hands",
+   "see": "She takes his wet sleeve and wrings it out, once, twice, like laundry at home. Kabir studies the blackboard. There is nothing on it.",
+   "sound": "water on the floor"
+  },
+  {
+   "line": "n11",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "top down",
+   "see": "The open page. P and P in two neat boxes, and between them the paper has gone wavy.",
+   "sound": "paper creaks"
+  },
+  {
+   "line": "n12",
+   "place": "classroom",
+   "size": "close",
+   "camera": "from his face down to the handle, then locked",
+   "see": "The umbrella hangs on the bench. The handle is an owl, the same as the stamp on her wrist, which is right next to it.",
+   "sound": "drip, an owl far off"
+  },
+  {
+   "line": "n13",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "macro, the tag turns to us",
+   "see": "The tag on the string: NIGHT OWL CAFE, STATION ROAD. STAFF ONLY.",
+   "sound": "tag spins, stops"
+  }
+ ],
+ "planted": [
+  "the owl umbrella with the cafe address (4)",
+  "the wavy pages of the register",
+  "Vicky's blazer, which he never takes off, just in case HR calls (5, 9)",
+  "‘I have two columns’ (11, 12)",
+  "sir is always already there"
+ ],
+ "hangs_on": "An object: the umbrella says where she goes at night.",
+ "caption": "The brochure said swimming pool. The road said: here you go.\n\nOne umbrella, two people. Who gets wet, you or them?\n\nSeventy-Five, a CampusLoop Original. Episode 3 of 12.\nEpisode 4 is a day early on campusloop.space.\n\n#SeventyFive #collegelife #monsoon #hostellife #webseries"
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "one-tear",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "MY DOCTOR WAS/A *PARROT*",
+ "name": "One Tear",
+ "series": "DAKSHA",
+ "episode": "S1 E4",
+ "next": "TO BE CONTINUED/Episode 5 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "My doctor that night was a *parrot.*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had a very high fever. My uncle was on night duty. The clinic opens on *Monday.*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Your family group says, put an *onion* in your socks.",
+   "gap": 0.25,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "That is not *medicine.*",
+   "gap": 0.25,
+   "act": 0.55
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "It was forwarded many *times.*",
+   "gap": 0.8,
+   "act": 0.35
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "You are still sick. Now you also *smell.*",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I wanted to laugh. But my eyes closed, and I could not *open* them.",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "Prince. This is not *funny.* Prince?",
+   "gap": 0.9,
+   "act": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Something warm fell on my forehead. She was *crying.* And the tear was shining.",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The fever just *left.*",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "You were so angry. I mean, *she* was so angry.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "p5",
+   "who": "parrot",
+   "text": "You were right here, and you were *absent.* I did not like it.",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "Your tears can *heal?*",
+   "gap": 0.25,
+   "act": 0.55
+  },
+  {
+   "id": "p6",
+   "who": "parrot",
+   "text": "Each tear takes one *memory* from me.",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "What did you *forget?*",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "p7",
+   "who": "parrot",
+   "text": "I do not know. That is how *forgetting* works.",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "In the morning, there was a wet cloth on my forehead. Folded *neatly.*",
+   "gap": 1.1,
+   "act": 0.35
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "*Parrots* do not have hands.",
+   "gap": 0.8,
+   "act": 0.35
+  }
+ ]
+}

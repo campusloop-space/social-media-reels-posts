@@ -1,0 +1,208 @@
+{
+ "slug": "the-wrong-one-passed",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "WHICH ONE/IS *REAL*?",
+ "name": "The Wrong One Passed",
+ "series": "DAKSHA",
+ "episode": "S1 E8",
+ "next": "TO BE CONTINUED/Episode 9 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two girls told me they were the *same* girl. One of them was a feather.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had four minutes. Then the feather would go *silent.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "It is a trap. *Break* it.",
+   "gap": 0.2,
+   "act": 0.25
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Do not break me. That is *rude.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Then Meera came in with my *assignment.*",
+   "gap": 0.2,
+   "act": 0.35
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Twins? I watch serials. The evil one has more *eyeliner.*",
+   "gap": 0.5,
+   "act": 0.6
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Nobody was wearing *eyeliner.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "What did you say when my uncle *caught* us?",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "z2",
+   "who": "zyn",
+   "text": "*Mithu.*",
+   "gap": 0.4,
+   "say": "Mittoo.",
+   "act": 0.25
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Correct. *One* minute left.",
+   "gap": 0.3,
+   "act": 0.6
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "I do not. I do not *know.*",
+   "gap": 0.7,
+   "act": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "So the feather was the *liar.* I took it in both hands.",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Question. Did you *eat* today?",
+   "gap": 1.2,
+   "act": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "One of them had every answer. The other one had a *question.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "You are not *her.*",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "z3",
+   "who": "zyn",
+   "text": "No. I am *Zyn.* When she cries for you, she forgets. We keep what she forgets. I am made of it.",
+   "gap": 0.4,
+   "say": "No. I am Zin. When she cries for you, she forgets. We keep what she forgets. I am made of it.",
+   "act": 0.25
+  },
+  {
+   "id": "z4",
+   "who": "zyn",
+   "text": "I remember you better than she does. I feel *nothing.*",
+   "gap": 1.0,
+   "act": 0.25
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "Then why are you *crying?*",
+   "gap": 0.8,
+   "act": 0.6
+  }
+ ]
+}

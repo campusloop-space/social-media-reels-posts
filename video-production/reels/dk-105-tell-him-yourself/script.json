@@ -1,0 +1,216 @@
+{
+ "slug": "tell-him-yourself",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "WHAT MY UNCLE/*TAUGHT* IT",
+ "name": "Tell Him Yourself",
+ "series": "DAKSHA",
+ "episode": "S1 E5",
+ "next": "TO BE CONTINUED/Episode 6 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "My uncle was talking to my *parrot.* At two at night.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "That month he had said eleven words to me. Four were, switch off the *fan.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "If he hated her, she was *gone.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "Say *mithu.*",
+   "gap": 0.5,
+   "say": "Say mittoo.",
+   "act": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "She speaks nine thousand languages. She looked at him like the word was *new.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "u2",
+   "who": "uncle",
+   "text": "Okay. Then say, all the best, *beta.*",
+   "gap": 0.4,
+   "say": "Okay. Then say, all the best, bayta.",
+   "act": 0.4
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "My exam was in the *morning.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "u3",
+   "who": "uncle",
+   "text": "Say, your fees are paid. Don't say it was *me.*",
+   "gap": 1.0,
+   "act": 0.4
+  },
+  {
+   "id": "u4",
+   "who": "uncle",
+   "text": "Say, your mother would be *proud.*",
+   "gap": 0.8,
+   "act": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "She was not allowed to speak to anyone. She *spoke.*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Tell him *yourself.*",
+   "gap": 1.0,
+   "act": 0.25
+  },
+  {
+   "id": "u5",
+   "who": "uncle",
+   "text": "I need *sleep.*",
+   "gap": 0.5,
+   "act": 0.3
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "He stood at my door. A full *minute.*",
+   "gap": 0.7,
+   "act": 0.45
+  },
+  {
+   "id": "u6",
+   "who": "uncle",
+   "text": "Eat. All the best, *beta.*",
+   "gap": 0.5,
+   "say": "Eat. All the best, bayta.",
+   "act": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Sixteen words now. A *record.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "And I knew who had sat with me, the night I was *sick.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "u7",
+   "who": "uncle",
+   "text": "A man outside wants your bird. I said you have *exams.*",
+   "gap": 0.2,
+   "act": 0.4
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "What *man?*",
+   "gap": 1.1,
+   "act": 0.55
+  },
+  {
+   "id": "u8",
+   "who": "uncle",
+   "text": "He has not *blinked* since Monday.",
+   "gap": 0.8,
+   "act": 0.4
+  }
+ ]
+}

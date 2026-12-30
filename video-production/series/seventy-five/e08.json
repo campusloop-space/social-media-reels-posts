@@ -1,0 +1,398 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 8,
+ "title": "One Star",
+ "cover": "You can *read* through it",
+ "logline": "The hostel cook goes on strike over a bad review written by a student who does not exist. Kabir has to be that student, and then he has to answer Meher.",
+ "percent": {
+  "meher": [
+   69.9,
+   71.9
+  ],
+  "kabir": [
+   68.2,
+   70.3
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 69.9,
+   "kabir": 68.2,
+   "attended": [
+    121,
+    118
+   ],
+   "held": 173,
+   "why": "end of episode 7"
+  },
+  {
+   "line": "n3",
+   "meher": 71.7,
+   "kabir": 70.1,
+   "attended": [
+    132,
+    129
+   ],
+   "held": 184,
+   "why": "eleven classes since then"
+  },
+  {
+   "line": "n8",
+   "meher": 71.9,
+   "kabir": 70.3,
+   "attended": [
+    133,
+    130
+   ],
+   "held": 185,
+   "why": "present, by two knocks"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "This is dal. Please read the notice *through* it.",
+   "say": "This is dal. Please read the notice through it.",
+   "en": "This is dal. Please read the notice *through* it.",
+   "gap": 0.4,
+   "feel": "A museum guide."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It says: the cook is on *strike.*",
+   "say": "It says: the cook is on strike.",
+   "en": "It says: the cook is on *strike.*",
+   "gap": 0.3,
+   "feel": "The museum has burned down."
+  },
+  {
+   "id": "x1",
+   "who": "x",
+   "voice": "cook",
+   "text": "“Dal itni saaf, *RTI* ki zaroorat nahi.” Ek star.",
+   "say": "दाल इतनी साफ़, R.T.I. की ज़रूरत नहीं. एक star.",
+   "en": "“Dal so clear, you don't need an *RTI.*” One star.",
+   "gap": 0.3,
+   "feel": "The cook, a big man, reading his own review. His voice cracks on 'star'."
+  },
+  {
+   "id": "x2",
+   "who": "x",
+   "voice": "cook",
+   "text": "*Rohan* sorry bolega. Tab khaana banega.",
+   "say": "रोहन sorry बोलेगा. तब खाना बनेगा.",
+   "en": "First *Rohan* says sorry. Then I cook.",
+   "gap": 0.25,
+   "feel": "A man of honour."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not *exist.*",
+   "say": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not exist.",
+   "en": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not *exist.*",
+   "gap": 0.3,
+   "feel": "Three problems. The third one is philosophical."
+  },
+  {
+   "id": "v1",
+   "who": "v",
+   "text": "Main Rohan hoon. Yahan *vacancy* hai?",
+   "say": "मैं रोहन हूँ. यहाँ vacancy है?",
+   "en": "I am Rohan. Is there a *vacancy?*",
+   "gap": 0.7,
+   "feel": "Sincere apology for one second, then the CV comes out."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Next, they sent the boy with thirty *voices.*",
+   "say": "Next, they sent the boy with thirty voices.",
+   "en": "Next, they sent the boy with thirty *voices.*",
+   "gap": 0.25,
+   "feel": "Bring in the specialist."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "voice": "rohan",
+   "text": "Bhaiya, Rohan. Dal... *achchi* thi.",
+   "say": "भैया, रोहन. दाल... अच्छी थी.",
+   "en": "Bhaiya, it's Rohan. The dal was... *good.*",
+   "gap": 0.4,
+   "feel": "A new voice, small and guilty, through a closed hatch. The name comes out easily. That is the point."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And just like that, the gas came back *on.*",
+   "say": "And just like that, the gas came back on.",
+   "en": "And just like that, the gas came back *on.*",
+   "gap": 0.25,
+   "feel": "Peace treaty signed."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Forty minutes. Nine kilos of potatoes. And one *question.*",
+   "say": "Forty minutes. Nine kilos of potatoes. And one question.",
+   "en": "Forty minutes. Nine kilos of potatoes. And one *question.*",
+   "gap": 0.35,
+   "feel": "A list again, the last item is heavier."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Rohan bol diya. *Kabir* kyun nahi?",
+   "say": "रोहन बोल दिया. कबीर क्यों नहीं?",
+   "en": "You can say Rohan. Why not *Kabir?*",
+   "gap": 0.7,
+   "feel": "To the potato. She makes it small so that he can refuse."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "text": "Koi word atke, toh main *badal* deta hoon.",
+   "say": "कोई word अटके, तो मैं बदल देता हूँ.",
+   "en": "When a word gets stuck, I use *another* one.",
+   "gap": 0.5,
+   "feel": "Own voice. Practical, as if he explained a tap."
+  },
+  {
+   "id": "k3",
+   "who": "k",
+   "text": "Naam... badal nahi *sakta.*",
+   "say": "नाम... बदल नहीं सकता.",
+   "en": "My name... has no *other* word.",
+   "gap": 1.7,
+   "feel": "Simple. He is not asking for anything. Leave the silence alone."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She did not say sorry. She is a topper. She found a *method.*",
+   "say": "She did not say sorry. She is a topper. She found a method.",
+   "en": "She did not say sorry. She is a topper. She found a *method.*",
+   "gap": 0.4,
+   "feel": "Pride, almost a father's."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "*Kabir?*",
+   "say": "कबीर?",
+   "en": "*Kabir?*",
+   "gap": 1.3,
+   "feel": "As every morning for two years. Then he waits a little longer than usual."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Two knocks. Sir looked at the bench. And he wrote, *present.*",
+   "say": "Two knocks. Sir looked at the bench. And he wrote, present.",
+   "en": "Two knocks. Sir looked at the bench. And he wrote, *present.*",
+   "gap": 0.5,
+   "feel": "Hold it back. Only the last word may shine."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Do hafte. Phir *seventy-five.*",
+   "say": "दो हफ़्ते. फिर seventy-five.",
+   "en": "Two weeks. Then *seventy-five.*",
+   "gap": 0.5,
+   "feel": "Happy, counting on her fingers."
+  },
+  {
+   "id": "k4",
+   "who": "k",
+   "text": "Aur seventy-five ke *baad?*",
+   "say": "और seventy-five के बाद?",
+   "en": "And after *seventy-five?*",
+   "gap": 1.2,
+   "feel": "It slips out. He hears it at the same time as she does."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "canteen",
+   "size": "insert",
+   "camera": "locked, a glass bowl fills the frame",
+   "see": "A glass bowl of mess dal held in front of the lens. Through it, large and perfectly sharp, a paper on the wall: COOK ON STRIKE. One single lentil swims past the word COOK.",
+   "sound": "one lentil touches glass"
+  },
+  {
+   "line": "n2",
+   "place": "canteen",
+   "size": "wide",
+   "camera": "the bowl sinks out of frame",
+   "see": "Behind it: sixty students with empty steel plates, and a locked kitchen hatch.",
+   "sound": "sixty stomachs, one plate falls"
+  },
+  {
+   "line": "x1",
+   "place": "canteen",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "The cook, moustache, reading glasses, ladle on a string around his neck, holds a phone at arm's length: ONE STAR, ROHAN. His chin is not steady.",
+   "sound": "ladle against a button"
+  },
+  {
+   "line": "x2",
+   "place": "canteen",
+   "size": "medium",
+   "camera": "still",
+   "see": "He pulls down the hatch, hangs the ladle on it like a flag at half mast, and folds his arms behind the glass.",
+   "sound": "hatch, bolt"
+  },
+  {
+   "line": "n3",
+   "place": "canteen",
+   "size": "wide",
+   "camera": "slides along the queue to the clock",
+   "see": "1:10. Tanvi searches all her phones for ROHAN. Sixty students look at the two who carry the register. Counter rolls to 71.7 and 70.1.",
+   "sound": "plates begin to tap, slowly"
+  },
+  {
+   "line": "v1",
+   "place": "canteen",
+   "size": "medium",
+   "camera": "from inside the kitchen, through the hatch",
+   "see": "Vicky's face in the hatch, hair combed with water, hand on his heart. The other hand slides a CV through.",
+   "sound": "paper on steel"
+  },
+  {
+   "line": "v1",
+   "place": "canteen",
+   "size": "insert",
+   "camera": "same frame, short",
+   "see": "The CV comes back out. It has been used as a plate.",
+   "sound": "wet paper"
+  },
+  {
+   "line": "n4",
+   "place": "canteen",
+   "size": "medium",
+   "camera": "the crowd opens in the middle",
+   "see": "The queue parts. At the far end Kabir sits with a glucose biscuit halfway into his tea. The biscuit breaks.",
+   "sound": "plop"
+  },
+  {
+   "line": "k1",
+   "place": "canteen",
+   "size": "over-shoulder",
+   "camera": "from inside, over the cook's shoulder at the closed hatch",
+   "see": "Only Kabir's eyes in the slit. On this side the cook listens, lifts his glasses, and dries his eyes with the strike notice.",
+   "sound": "a small, guilty voice"
+  },
+  {
+   "line": "n5",
+   "place": "canteen",
+   "size": "insert",
+   "camera": "locked",
+   "see": "A blue ring of gas flame jumps up. The whole mess cheers off screen.",
+   "sound": "whoosh, a stadium"
+  },
+  {
+   "line": "n6",
+   "place": "canteen",
+   "size": "medium",
+   "camera": "low, two upturned buckets",
+   "see": "Kabir and Meher in the middle of a mountain of potatoes, two peelers, one bowl. Steam behind them, warm light. Everybody else is far away and busy.",
+   "sound": "peelers, a pressure cooker whistles"
+  },
+  {
+   "line": "m1",
+   "place": "canteen",
+   "size": "close",
+   "camera": "locked",
+   "see": "Meher does not look up. Her peeler gets slower.",
+   "sound": "one peeler stops"
+  },
+  {
+   "line": "k2",
+   "place": "canteen",
+   "size": "close",
+   "camera": "locked on his hands, tilts to his face",
+   "see": "He takes off the peel in one long, perfect ribbon. He is proud of the ribbon. It is easier to talk to.",
+   "sound": "peel, peel"
+  },
+  {
+   "line": "k3",
+   "place": "canteen",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The ribbon breaks. It hangs from the knife.",
+   "sound": "nothing at all"
+  },
+  {
+   "line": "k3",
+   "place": "canteen",
+   "size": "medium",
+   "camera": "two-shot, hold",
+   "see": "She does not touch his arm and does not make a sad face. She takes the next potato and knocks it on the bucket to get the soil off. Tok, tok. She stops. She looks at the potato as if it had spoken.",
+   "sound": "tok, tok"
+  },
+  {
+   "line": "n7",
+   "place": "canteen",
+   "size": "close",
+   "camera": "small push in",
+   "see": "Meher knocks again, on purpose, and raises her eyebrows at him. Kabir begins to understand.",
+   "sound": "tok, tok"
+  },
+  {
+   "line": "p1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "Sir, pen up, eyes on the page. Meher's hand twitches to answer for both. She sits on it.",
+   "sound": "the fan"
+  },
+  {
+   "line": "n8",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked on his knuckles",
+   "see": "Kabir's knuckles on the wood, where they have been since the first day. Now they move. Tok, tok.",
+   "sound": "two knocks, the room goes still"
+  },
+  {
+   "line": "n8",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in on sir",
+   "see": "Sir looks at the bench, not at Kabir, as if the bench had finally learned to speak. He writes. Counter: 71.9 and 70.3.",
+   "sound": "one soft pen stroke"
+  },
+  {
+   "line": "m2",
+   "place": "corridor",
+   "size": "medium",
+   "camera": "walks backwards in front of them",
+   "see": "Meher counts classes on her fingers, walking backwards, turmeric up to the wrists. She reaches the last finger and holds it up like a trophy.",
+   "sound": "corridor noise, a bell"
+  },
+  {
+   "line": "k4",
+   "place": "corridor",
+   "size": "close",
+   "camera": "stops with her",
+   "see": "Her raised finger comes down slowly. They stand in the middle of the corridor and people walk around them.",
+   "sound": "the corridor goes quiet"
+  }
+ ],
+ "planted": [
+  "two knocks mean present (9, 10, 11, 12)",
+  "Rohan is easy to say because he is nobody",
+  "the turmeric thumbprint on the register",
+  "the question after 75 (10, 11)"
+ ],
+ "hangs_on": "A number they have started to fear.",
+ "caption": "Our mess dal is transparent. No RTI needed.\n\nRate your mess dal: how many stars?\n\nSeventy-Five, a CampusLoop Original. Episode 8 of 12.\nEpisode 9 is a day early on campusloop.space.\n\n#SeventyFive #messfood #hostellife #collegelife #webseries"
+}

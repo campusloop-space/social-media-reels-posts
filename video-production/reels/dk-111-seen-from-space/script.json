@@ -1,0 +1,209 @@
+{
+ "slug": "seen-from-space",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "THE KISS/*SPACE* SAW",
+ "name": "Seen From Space",
+ "series": "DAKSHA",
+ "episode": "S1 E11",
+ "next": "TO BE CONTINUED/Episode 12 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Our first kiss was seen from *space.*",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "That night, a golden face filled the sky. At *sunrise* he would empty our town.",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I ran to the jungle. My uncle came behind me, with two covered *plates.*",
+   "gap": 0.2,
+   "act": 0.45
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "The sky can wait. *Eat.*",
+   "gap": 0.4,
+   "act": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then Daksha came. Her cold *copy* was holding her hand.",
+   "gap": 0.3,
+   "say": "Then Duksha came. Her cold copy was holding her hand.",
+   "act": 0.45
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "I stole her. One memory of you is *left.*",
+   "gap": 0.5,
+   "act": 0.25
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Question. Do I *know* you?",
+   "gap": 0.7,
+   "act": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "I had no answer. Then she looked *down.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "Your shoelace is *open.*",
+   "gap": 0.9,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Of everything, she had kept *that.*",
+   "gap": 0.5,
+   "act": 0.6
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "If I kiss you, my whole world will *feel* it. They will stop.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "And *you?*",
+   "gap": 0.3,
+   "act": 0.55
+  },
+  {
+   "id": "d4",
+   "who": "daksha",
+   "text": "If I am absent, will anyone *notice?*",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "*I* would notice.",
+   "gap": 0.6,
+   "act": 0.55
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "So she *kissed* me.",
+   "gap": 1.2,
+   "act": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The sky closed. My arms were around *light.* My tears were gold.",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Meera found me. I said, Daksha is *gone.*",
+   "gap": 1.0,
+   "say": "Meera found me. I said, Duksha is gone.",
+   "act": 0.45
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Who is *Daksha?*",
+   "gap": 0.8,
+   "say": "Who is Duksha?",
+   "act": 0.6
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 10,
+ "title": "Nobody Complained About the Dal",
+ "cover": "NOBODY COULD *LAUGH*",
+ "logline": "One Monday the whole college has no feelings left, and the only weapon Prince has is the most embarrassing moment of his life.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "On Monday, nobody in my college could *laugh*.",
+   "gap": 0.4,
+   "feel": "low, like a ghost story"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "The mess served dal. Nobody *complained*. That is how I knew.",
+   "say": "The mess served daal. Nobody complained. That is how I knew.",
+   "gap": 0.4,
+   "feel": "horrified, completely serious"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The sky had cracks. A world without feelings was taking *ours*.",
+   "gap": 0.3,
+   "feel": "looks up, keeps it simple"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "They had promised to *spare* us. But forty thousand people had smiled at one parrot.",
+   "gap": 0.3,
+   "feel": "bitter, it was so small"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Sir took attendance. Everybody was present. Nobody was *there*.",
+   "gap": 0.5,
+   "feel": "slow, lets it be true"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "I told Meera my best *joke*.",
+   "gap": 0.2,
+   "feel": "hopeful, one last try"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "*Noted*.",
+   "gap": 0.6,
+   "feel": "empty, polite, terrible"
+  },
+  {
+   "id": "v1",
+   "who": "veer",
+   "text": "I looked at you and I could not even *hate* you. What is wrong with me?",
+   "gap": 0.4,
+   "feel": "bully's voice, scared child inside"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "And I was forgetting too. Even the girl I *love*.",
+   "gap": 0.4,
+   "feel": "feels for it, finds less"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "I ran to the court to scream. I stepped on my own *shoelace*.",
+   "gap": 0.2,
+   "feel": "builds up, then trips"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "I fell on my face, in front of the whole *college*.",
+   "gap": 0.8,
+   "feel": "flat, as he lies there"
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nobody laughed. Last month, that was my *dream*.",
+   "gap": 0.4,
+   "feel": "dry, then sad"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "I am *inspecting* the ground.",
+   "gap": 1.2,
+   "feel": "into the dust, full dignity"
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And Meera made a *sound*. Very small. Like a hiccup.",
+   "gap": 0.4,
+   "feel": "hardly dares to say it"
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Then Veer. Then *everyone*. And the sky began to close.",
+   "gap": 0.4,
+   "feel": "rises, laughs while he talks"
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "All the cracks. Except *one*.",
+   "gap": 1.0,
+   "feel": "the laugh runs out"
+  },
+  {
+   "id": "c1",
+   "who": "chronos",
+   "text": "Who taught them *that*?",
+   "gap": 0.8,
+   "feel": "huge, slow, not angry, curious"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "court",
+   "time": "morning 09:00",
+   "size": "wide",
+   "camera": "slides along the rows",
+   "see": "Two hundred students cross the court at the same speed and with the same step. All faces are smooth. A football rolls between them. Nobody kicks it.",
+   "sound": "two hundred shoes in one rhythm"
+  },
+  {
+   "line": "n2",
+   "place": "canteen",
+   "time": "noon 13:00",
+   "size": "medium",
+   "camera": "slow push along the table",
+   "see": "A long table. Everybody lifts the spoon, swallows the yellow water and nods.",
+   "sound": "spoons, all together"
+  },
+  {
+   "line": "n2",
+   "place": "canteen",
+   "time": "noon 13:00",
+   "size": "close",
+   "camera": "holds",
+   "see": "The cook stands behind his pot with his arms ready for the daily fight. Nobody comes. His lip shakes, and then that stops as well.",
+   "sound": "ladle drips"
+  },
+  {
+   "line": "n3",
+   "place": "sky",
+   "time": "noon 13:10",
+   "size": "wide",
+   "camera": "looks straight up",
+   "see": "The blue sky is cracked like a phone screen. From every head in the court a thin thread of colour rises and disappears into the silver.",
+   "sound": "glass under load, a deep hum"
+  },
+  {
+   "line": "n4",
+   "place": "shelter",
+   "time": "dawn 05:15",
+   "size": "close",
+   "camera": "a memory from episode 9",
+   "see": "The grey figure behind the starlight curtain makes the offer. His mouth is half a second late.",
+   "sound": "a voice without a room"
+  },
+  {
+   "line": "n4",
+   "place": "canteen",
+   "time": "noon 13:12",
+   "size": "insert",
+   "camera": "slides in",
+   "see": "An old phone on the table still plays the video: tree, parrot, 'Present, sir'. The laughing faces under it turn grey, one after another.",
+   "sound": "the small happy sound gets thinner"
+  },
+  {
+   "line": "n5",
+   "place": "class",
+   "time": "morning 10:00",
+   "size": "wide",
+   "camera": "from the lecturer's desk",
+   "see": "Every seat is taken. Sixty hands on sixty desks. Sixty mouths open at the same time.",
+   "sound": "'Present, sir' in one single voice"
+  },
+  {
+   "line": "n6",
+   "place": "corridor",
+   "time": "noon 13:20",
+   "size": "medium",
+   "camera": "both, from the side",
+   "see": "Prince tells it with his whole body, arms, eyebrows, a voice for the parrot. Meera waits until he has finished.",
+   "sound": "his voice, echo"
+  },
+  {
+   "line": "m1",
+   "place": "corridor",
+   "time": "noon 13:20",
+   "size": "close",
+   "camera": "holds too long",
+   "see": "Meera writes it down in a small book. Two pens in her hair. She walks on.",
+   "sound": "pen, dot, steps"
+  },
+  {
+   "line": "v1",
+   "place": "corridor",
+   "time": "noon 13:22",
+   "size": "medium",
+   "camera": "comes in close",
+   "see": "Veer holds Prince by the collar, as always. But his hand has no strength. He looks at the hand and does not understand it.",
+   "sound": "a locker door swings"
+  },
+  {
+   "line": "v1",
+   "place": "corridor",
+   "time": "noon 13:22",
+   "size": "close",
+   "camera": "holds",
+   "see": "For the first time Veer is only a boy of nineteen. He straightens Prince's collar and lets go.",
+   "sound": "cloth"
+  },
+  {
+   "line": "n7",
+   "place": "corridor",
+   "time": "noon 13:24",
+   "size": "insert",
+   "camera": "push in",
+   "see": "The feather in Prince's shirt pocket turns grey from the top down. He puts his hand on it.",
+   "sound": "her voice, one word, breaking up"
+  },
+  {
+   "line": "n8",
+   "place": "court",
+   "time": "noon 13:25",
+   "size": "wide",
+   "camera": "runs beside him",
+   "see": "He runs, mouth already open for the scream. The same shoe as in the first episode, the same lace, a long white snake behind it.",
+   "sound": "running, wind"
+  },
+  {
+   "line": "n8",
+   "place": "court",
+   "time": "noon 13:25",
+   "size": "insert",
+   "camera": "slow motion, ground level",
+   "see": "His other foot comes down on the lace.",
+   "sound": "a small tight 'tk'"
+  },
+  {
+   "line": "n9",
+   "place": "court",
+   "time": "noon 13:25",
+   "size": "wide",
+   "camera": "does not move, which is the joke",
+   "see": "He goes over like a book, exactly as the parrot did. Dust. His legs point at the sky.",
+   "sound": "a flat thud, then nothing"
+  },
+  {
+   "line": "n9",
+   "place": "court",
+   "time": "noon 13:25",
+   "size": "wide",
+   "camera": "from above",
+   "see": "Two hundred smooth faces stand in a circle and look down at him.",
+   "sound": "nothing at all"
+  },
+  {
+   "line": "n10",
+   "place": "court",
+   "time": "noon 13:26",
+   "size": "close",
+   "camera": "at ground level",
+   "see": "Half of his face is in the dust. One eye looks at us.",
+   "sound": "one fly"
+  },
+  {
+   "line": "a1",
+   "place": "court",
+   "time": "noon 13:26",
+   "size": "close",
+   "camera": "holds",
+   "see": "He remembers something. The eye becomes dignified. He says it exactly in the parrot's voice.",
+   "sound": "his voice, no echo, then a full second of silence"
+  },
+  {
+   "line": "n11",
+   "place": "court",
+   "time": "noon 13:26",
+   "size": "close",
+   "camera": "slow push",
+   "see": "Meera. Nothing. Nothing. Then one corner of her mouth jumps, and she puts her hand on it as if it had bitten her.",
+   "sound": "a hiccup"
+  },
+  {
+   "line": "n12",
+   "place": "court",
+   "time": "noon 13:27",
+   "size": "medium",
+   "camera": "quick, from face to face",
+   "see": "Veer snorts. Friend one bends over. The lecturer wipes his glasses. The cook hits his pot with the ladle. Colour runs back into every face.",
+   "sound": "one laugh, five, two hundred"
+  },
+  {
+   "line": "n12",
+   "place": "sky",
+   "time": "noon 13:27",
+   "size": "wide",
+   "camera": "rises with the sound",
+   "see": "The laugh goes up like birds. Where it hits, the silver cracks close one by one with a sound like zips.",
+   "sound": "laughter, zips, wind"
+  },
+  {
+   "line": "n13",
+   "place": "sky",
+   "time": "noon 13:28",
+   "size": "wide",
+   "camera": "slow tilt further up",
+   "see": "The highest crack does not close. It opens, wider and wider, and there is gold behind it.",
+   "sound": "laughter dies from the outside in"
+  },
+  {
+   "line": "c1",
+   "place": "sky",
+   "time": "noon 13:28",
+   "size": "wide",
+   "camera": "holds, then black",
+   "see": "A golden face as big as the sky looks down. Smooth, old, beautiful, without any lines, because it has never been used. The green light goes out.",
+   "sound": "a voice that makes the windows shake, the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the shoelace from episode 1 (11)",
+  "'I am inspecting the ground' from episode 1 is paid here",
+  "Veer and the collar: he is not a monster any more",
+  "Chronos is curious, not angry (season 2)"
+ ],
+ "hangs_on": "Threat with a face: the one who deleted all feelings has seen them. What does he want?",
+ "caption": "The mess served dal and nobody said a word. That is when I got scared.\n\nWhat does your mess serve that should be illegal?\n\nEpisode 10 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #hostellife #messfood #storytime"
+}

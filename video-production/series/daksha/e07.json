@@ -1,0 +1,356 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 7,
+ "title": "Four Minutes at Sunset",
+ "cover": "THE *FEATHER* IS CALLING",
+ "logline": "The girl he loves is in hiding and calls him through a feather at sunset, until one evening she knocks on his door ten minutes early.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "A *feather* called me every evening. It was complicated.",
+   "gap": 0.4,
+   "feel": "dry, like a relationship status"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "The girl I love is not from this world. Her own people hunted her, so she had to *hide*.",
+   "gap": 0.3,
+   "feel": "simple, no drama, just facts"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "She left me one feather. It carried her voice, only at *sunset*, for four minutes.",
+   "gap": 0.4,
+   "feel": "tender, looks at the thing"
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Did the dal have *lentils* today?",
+   "say": "Did the daal have lentils today?",
+   "gap": 0.2,
+   "feel": "far away, serious enquiry"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "*One*.",
+   "gap": 0.5,
+   "feel": "reports it, hides a grin"
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "*Congratulate* it.",
+   "gap": 0.5,
+   "feel": "dead serious, warm underneath"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "So you are dating a *feather*.",
+   "gap": 0.2,
+   "feel": "not judging, only checking"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "It is long *distance*.",
+   "gap": 0.3,
+   "feel": "defends himself, mouth full"
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "I put her name in our register. She has better *attendance* than you.",
+   "gap": 0.5,
+   "feel": "proud of her own crime"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Before her, sunset was a time. Now it was a *person*.",
+   "gap": 0.6,
+   "feel": "slow, means every word"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "On the tenth day, ten minutes before sunset, somebody *knocked*.",
+   "gap": 0.5,
+   "feel": "holds back, something is coming"
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "I came *back*.",
+   "gap": 0.5,
+   "feel": "Daksha's voice, a little smooth"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Her eyes. Her voice. My blue ribbon on her *wrist*. I forgot how to stand.",
+   "gap": 0.4,
+   "feel": "breathless, happy, does not think"
+  },
+  {
+   "id": "z2",
+   "who": "zyn",
+   "text": "You do not need the feather now. *Give* it to me.",
+   "gap": 0.4,
+   "feel": "gentle, one hand already open"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I was so happy. I was already holding it *out*.",
+   "gap": 0.3,
+   "feel": "smiles, and hears himself"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then the sun went down. And the feather *called*.",
+   "gap": 1.2,
+   "feel": "each word lands alone"
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Prince? Who is *breathing* next to you?",
+   "gap": 0.8,
+   "feel": "small, close, afraid for him"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "roof",
+   "time": "sunset 18:21",
+   "size": "close",
+   "camera": "holds, tiny push",
+   "see": "A green feather stands upright on Prince's palm and glows. He holds it to his ear like a phone, one finger up to us: wait.",
+   "sound": "a soft ring made of wind"
+  },
+  {
+   "line": "n2",
+   "place": "lake",
+   "time": "dawn 05:40",
+   "size": "wide",
+   "camera": "still, a memory",
+   "see": "The morning after the falling stars. The tall woman in green shrinks into a parrot in the first sunlight. She looks back once and flies into the jungle.",
+   "sound": "wings, water"
+  },
+  {
+   "line": "n2",
+   "place": "path",
+   "time": "dawn 05:50",
+   "size": "medium",
+   "camera": "slides past the trunks",
+   "see": "Three tall people in grey suits walk between the trees in one line. Their feet do not move the leaves.",
+   "sound": "a thin metal hum"
+  },
+  {
+   "line": "n3",
+   "place": "roof",
+   "time": "dawn 06:00",
+   "size": "insert",
+   "camera": "follows it down",
+   "see": "One green feather sinks out of an empty sky and lands in his open notebook.",
+   "sound": "paper, one warm note"
+  },
+  {
+   "line": "n3",
+   "place": "roof",
+   "time": "sunset 18:20",
+   "size": "wide",
+   "camera": "slow push from behind",
+   "see": "Prince sits on the wall with his legs crossed. The sun touches the jungle. The feather in his hand lights up at exactly that moment.",
+   "sound": "evening birds, wind ring"
+  },
+  {
+   "line": "d1",
+   "place": "roof",
+   "time": "sunset 18:21",
+   "size": "close",
+   "camera": "holds on the feather",
+   "see": "Every small thread of the feather trembles with her voice.",
+   "sound": "her voice through wind"
+  },
+  {
+   "line": "a1",
+   "place": "canteen",
+   "time": "evening 19:30",
+   "size": "insert",
+   "camera": "from straight above",
+   "see": "A steel bowl of yellow water. In the exact middle lies one lentil. A spoon moves it, with respect.",
+   "sound": "spoon on steel"
+  },
+  {
+   "line": "d2",
+   "place": "roof",
+   "time": "sunset 18:22",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince bows his head to the feather, as one does at a ceremony. His shoulders shake a little.",
+   "sound": "wind"
+  },
+  {
+   "line": "m1",
+   "place": "canteen",
+   "time": "day 13:05",
+   "size": "medium",
+   "camera": "holds",
+   "see": "Meera, one elbow on the table, samosa in the air, looks at the feather that sticks out of his shirt pocket.",
+   "sound": "canteen noise"
+  },
+  {
+   "line": "a2",
+   "place": "canteen",
+   "time": "day 13:05",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince puts his hand over the pocket, so that the feather does not hear this.",
+   "sound": "plates"
+  },
+  {
+   "line": "m2",
+   "place": "canteen",
+   "time": "day 13:06",
+   "size": "insert",
+   "camera": "slides along the row",
+   "see": "The register. Last line, in Meera's round handwriting: 'Daksha'. Next to it a perfect row of P, P, P, P. In the line above, Prince: A, P, A, A.",
+   "sound": "a pen clicks, very pleased"
+  },
+  {
+   "line": "m2",
+   "place": "canteen",
+   "time": "day 13:06",
+   "size": "close",
+   "camera": "holds",
+   "see": "Meera blows on the wet ink, very pleased with herself. Prince looks at his own line, then at the ceiling.",
+   "sound": "canteen noise"
+  },
+  {
+   "line": "n4",
+   "place": "roof",
+   "time": "sunset 18:10",
+   "size": "insert",
+   "camera": "slides along the wall",
+   "see": "On the wall of the roof there are nine short pencil lines, one for every evening. He draws the next one.",
+   "sound": "pencil on cement"
+  },
+  {
+   "line": "n4",
+   "place": "roof",
+   "time": "sunset 18:15",
+   "size": "wide",
+   "camera": "still",
+   "see": "His shape on the roof against an orange sky. Beside him he has put a second cushion. On it lies the feather.",
+   "sound": "far temple bell, birds going home"
+  },
+  {
+   "line": "n5",
+   "place": "room",
+   "time": "evening 18:11",
+   "size": "insert",
+   "camera": "push in",
+   "see": "The clock says eleven past six. The feather lies dark in the open notebook.",
+   "sound": "clock, then three even knocks"
+  },
+  {
+   "line": "n5",
+   "place": "room",
+   "time": "evening 18:11",
+   "size": "medium",
+   "camera": "follows his back to the door",
+   "see": "Prince gets up slowly. Under the door there is light, and in the light the shadow of two feet that do not move.",
+   "sound": "one floorboard"
+  },
+  {
+   "line": "z1",
+   "place": "room",
+   "time": "evening 18:12",
+   "size": "medium",
+   "camera": "door opens, light comes in",
+   "see": "She stands there: tall, green dress, amber eyes, small stars under her skin. Exactly her. Not one hair moves in the wind from the stairs.",
+   "sound": "all street noise falls away"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "evening 18:12",
+   "size": "close",
+   "camera": "moves from her eyes to her hand",
+   "see": "Amber eyes. The mouth he knows. A blue ribbon around her right wrist. The camera stays on it one beat longer than it should.",
+   "sound": "his heart"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "evening 18:12",
+   "size": "close",
+   "camera": "holds on him",
+   "see": "His face comes undone. He laughs without a sound. He puts one hand on the door frame.",
+   "sound": "his breath"
+  },
+  {
+   "line": "z2",
+   "place": "room",
+   "time": "evening 18:16",
+   "size": "medium",
+   "camera": "slides to the side",
+   "see": "She stands too straight in the middle of the room. Her open hand comes out, palm up, and waits. She does not look at him. She looks at the notebook.",
+   "sound": "clock, louder"
+  },
+  {
+   "line": "n7",
+   "place": "room",
+   "time": "evening 18:19",
+   "size": "insert",
+   "camera": "very slow push",
+   "see": "The feather travels from his hand to hers. Two fingers of space. One finger.",
+   "sound": "clock slows"
+  },
+  {
+   "line": "n8",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "wide",
+   "camera": "still",
+   "see": "The sun goes behind the jungle in the window. The orange light on the wall turns red and begins to climb.",
+   "sound": "a crow, then nothing"
+  },
+  {
+   "line": "n8",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "insert",
+   "camera": "snaps to focus",
+   "see": "Between the two hands the feather lights up green.",
+   "sound": "the wind ring, once"
+  },
+  {
+   "line": "d3",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "close",
+   "camera": "focus moves from him to her, then black",
+   "see": "Prince's face, green from below. The smile is still on it, but nobody lives in it now. Behind his shoulder, out of focus, the other one tilts her head. The green light goes out.",
+   "sound": "one slow breath that is not his, the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the blue ribbon is on the wrong wrist: right, not left",
+  "a human shape without falling stars",
+  "she gives answers and orders, never a question (8)",
+  "Daksha's name in the register (12)"
+ ],
+ "hangs_on": "Danger in the room: if she is calling, who is standing here?",
+ "caption": "She called me every day at sunset. That day somebody knocked first.\n\nIn a long distance relationship, who calls first: you or them?\n\nEpisode 7 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #longdistance #storytime #collegelife"
+}

@@ -1,0 +1,364 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 8,
+ "title": "The Wrong One Passed",
+ "cover": "WHICH ONE IS *REAL*?",
+ "logline": "Two voices claim to be the girl he loves, he has four minutes to find the liar, and the real one fails the test.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two girls told me they were the *same* girl. One of them was a feather.",
+   "gap": 0.3,
+   "feel": "fast, already in trouble"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had four minutes. Then the feather would go *silent*.",
+   "gap": 0.3,
+   "feel": "counts, keeps his voice down"
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "It is a trap. *Break* it.",
+   "gap": 0.2,
+   "feel": "Daksha's voice, calm, sure"
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Do not break me. That is *rude*.",
+   "gap": 0.4,
+   "feel": "offended before she is afraid"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Then Meera came in with my *assignment*.",
+   "gap": 0.2,
+   "feel": "worst moment, says it plainly"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Twins? I watch serials. The evil one has more *eyeliner*.",
+   "gap": 0.5,
+   "feel": "expert, not worried at all"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Nobody was wearing *eyeliner*.",
+   "gap": 0.4,
+   "feel": "flat, he did check"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "What did you say when my uncle *caught* us?",
+   "gap": 0.4,
+   "feel": "firm, shaking underneath"
+  },
+  {
+   "id": "z2",
+   "who": "zyn",
+   "text": "*Mithu*.",
+   "say": "Mittoo.",
+   "gap": 0.4,
+   "feel": "at once, perfect"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Correct. *One* minute left.",
+   "gap": 0.3,
+   "feel": "relief, almost a laugh"
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "I do not. I do not *know*.",
+   "gap": 0.7,
+   "feel": "searches, finds an empty place"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "So the feather was the *liar*. I took it in both hands.",
+   "gap": 0.5,
+   "feel": "cold, hates to do it"
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Question. Did you *eat* today?",
+   "gap": 1.2,
+   "feel": "has stopped defending herself, only cares"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "One of them had every answer. The other one had a *question*.",
+   "gap": 0.4,
+   "feel": "it opens up in him"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "You are not *her*.",
+   "gap": 0.4,
+   "feel": "to the one in front"
+  },
+  {
+   "id": "z3",
+   "who": "zyn",
+   "text": "No. I am *Zyn*. When she cries for you, she forgets. We keep what she forgets. I am made of it.",
+   "say": "No. I am Zin. When she cries for you, she forgets. We keep what she forgets. I am made of it.",
+   "gap": 0.4,
+   "feel": "the warmth switches off"
+  },
+  {
+   "id": "z4",
+   "who": "zyn",
+   "text": "I remember you better than she does. I feel *nothing*.",
+   "gap": 1.0,
+   "feel": "states it, one word slips"
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "Then why are you *crying*?",
+   "gap": 0.8,
+   "feel": "no joke now, really asks"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "wide",
+   "camera": "still, perfectly even",
+   "see": "Prince in the middle. On his left stands the girl in green. On his right, in his raised hand, glows the feather. He looks from one to the other as at a tennis match.",
+   "sound": "wind ring, clock"
+  },
+  {
+   "line": "n1",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "close",
+   "camera": "quick, from one to the other",
+   "see": "Her amber eyes, waiting. The glowing feather, waiting. Neither of them helps him.",
+   "sound": "wind ring, clock"
+  },
+  {
+   "line": "n2",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "insert",
+   "camera": "snap to the window, then the clock",
+   "see": "Four thin fingers of red light are left on the wall. Second hand of the clock, too loud.",
+   "sound": "ticks"
+  },
+  {
+   "line": "z1",
+   "place": "room",
+   "time": "sunset 18:20",
+   "size": "close",
+   "camera": "slow push",
+   "see": "Her face, calm like still water. She has not blinked since the door opened.",
+   "sound": "her voice is clean, no room in it"
+  },
+  {
+   "line": "d1",
+   "place": "room",
+   "time": "sunset 18:21",
+   "size": "close",
+   "camera": "holds on the feather",
+   "see": "The feather stands up straight, like somebody who has been insulted at a counter.",
+   "sound": "her voice through wind"
+  },
+  {
+   "line": "n3",
+   "place": "room",
+   "time": "sunset 18:21",
+   "size": "medium",
+   "camera": "whips to the door",
+   "see": "The door flies open. Meera with a pile of paper under her chin, talking already, stops.",
+   "sound": "door, papers slide"
+  },
+  {
+   "line": "m1",
+   "place": "room",
+   "time": "sunset 18:21",
+   "size": "medium",
+   "camera": "follows her walk",
+   "see": "Meera walks once around the girl in green, very near, and studies her eyes like someone buying a mango.",
+   "sound": "her bangles, slow steps"
+  },
+  {
+   "line": "n4",
+   "place": "room",
+   "time": "sunset 18:21",
+   "size": "close",
+   "camera": "holds, all three look",
+   "see": "Meera, Prince and even the feather lean in to check. Nothing. Meera is disappointed.",
+   "sound": "a small 'hm'"
+  },
+  {
+   "line": "a1",
+   "place": "room",
+   "time": "sunset 18:22",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince asks it to the space between the two. He does not trust his own eyes any more.",
+   "sound": "clock"
+  },
+  {
+   "line": "z2",
+   "place": "room",
+   "time": "sunset 18:22",
+   "size": "close",
+   "camera": "holds",
+   "see": "The answer comes before his mouth is closed. Her lips make the word exactly the way the parrot made it.",
+   "sound": "a dry claw tap, from memory"
+  },
+  {
+   "line": "n5",
+   "place": "room",
+   "time": "sunset 18:23",
+   "size": "insert",
+   "camera": "push in",
+   "see": "One finger of red light left on the wall. It is getting thinner.",
+   "sound": "ticks get faster"
+  },
+  {
+   "line": "d2",
+   "place": "room",
+   "time": "sunset 18:23",
+   "size": "insert",
+   "camera": "very near",
+   "see": "The feather's light flickers like a tube light, looks for something, and goes weaker.",
+   "sound": "wind, a gap in it"
+  },
+  {
+   "line": "d2",
+   "place": "room",
+   "time": "sunset 18:23",
+   "size": "close",
+   "camera": "on Meera",
+   "see": "Meera is not smiling now. She looks at Prince's hands.",
+   "sound": "silence"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "sunset 18:23",
+   "size": "insert",
+   "camera": "slow push",
+   "see": "His two hands close around the feather and begin to bend it. The green light comes out between his fingers.",
+   "sound": "the feather creaks"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "sunset 18:23",
+   "size": "medium",
+   "camera": "holds",
+   "see": "Behind him the girl in green leans forward by one centimetre. It is the first thing she has wanted.",
+   "sound": "a metal hum starts"
+  },
+  {
+   "line": "d3",
+   "place": "room",
+   "time": "sunset 18:24",
+   "size": "close",
+   "camera": "stays on his face",
+   "see": "His hands stop. He looks to the side. On the stool stands the covered plate, still covered.",
+   "sound": "all sound out, one second of nothing"
+  },
+  {
+   "line": "n7",
+   "place": "room",
+   "time": "sunset 18:24",
+   "size": "close",
+   "camera": "focus moves from the feather to her",
+   "see": "He starts to smile and his eyes fill. The hands open. The feather is a little bent. It is all right.",
+   "sound": "one warm chord"
+  },
+  {
+   "line": "n7",
+   "place": "room",
+   "time": "sunset 18:24",
+   "size": "insert",
+   "camera": "slow push",
+   "see": "The covered plate on the stool. A thin line of steam still comes out from under the cover.",
+   "sound": "the lid ticks"
+  },
+  {
+   "line": "a2",
+   "place": "room",
+   "time": "sunset 18:24",
+   "size": "over-shoulder",
+   "camera": "past him to her",
+   "see": "He steps in front of the feather, small and thin, between her and it.",
+   "sound": "the last red light goes"
+  },
+  {
+   "line": "z3",
+   "place": "room",
+   "time": "dusk 18:25",
+   "size": "close",
+   "camera": "light changes on her face",
+   "see": "The amber drains out of her eyes and leaves silver. The stars under her skin stop turning.",
+   "sound": "glass that cools and cracks"
+  },
+  {
+   "line": "z3",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "insert",
+   "camera": "moves along the shelf",
+   "see": "Small glowing drops in a row of glass tubes. In each one a tiny scene: a boy laughs, a plate, a fever, a door. A cold hand picks them up one after another.",
+   "sound": "single glass notes"
+  },
+  {
+   "line": "z4",
+   "place": "room",
+   "time": "dusk 18:26",
+   "size": "medium",
+   "camera": "slow circle",
+   "see": "She says it to the wall. Behind her in the window a silver crack runs down the evening sky, straight to the jungle.",
+   "sound": "far thunder without weather"
+  },
+  {
+   "line": "z4",
+   "place": "room",
+   "time": "dusk 18:26",
+   "size": "over-shoulder",
+   "camera": "past Meera to Zyn",
+   "see": "Meera has taken one step nearer, not away. She points with one small finger at her own cheek, to show the place.",
+   "sound": "nobody breathes"
+  },
+  {
+   "line": "m2",
+   "place": "room",
+   "time": "dusk 18:26",
+   "size": "close",
+   "camera": "holds, then black",
+   "see": "Zyn touches her face and looks at the wet finger. She has no word for it. The green light goes out.",
+   "sound": "the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "'Question.' is how he knows the real one (12)",
+  "Zyn is made of the memories that Daksha paid for him (11, 12)",
+  "the silver crack points to Daksha's hiding place (9)",
+  "'Did you eat?' is how love talks in this story (11)"
+ ],
+ "hangs_on": "Reversal: the cold copy cries. Whose side will she be on?",
+ "caption": "One of them knew everything about me. The other one failed the test.\n\nWhat is one question that only your best friend can answer?\n\nEpisode 8 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #plottwist #storytime #bestfriend"
+}

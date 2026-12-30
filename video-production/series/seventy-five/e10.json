@@ -1,0 +1,390 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 10,
+ "title": "The Slowest Walk",
+ "cover": "Late for class. On *purpose.*",
+ "logline": "One more class and Meher is free and the deal is over. Both of them walk to it as slowly as two people can, and then Kabir tells the truth.",
+ "percent": {
+  "meher": [
+   73.0,
+   74.1
+  ],
+  "kabir": [
+   71.5,
+   73.6
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 73.0,
+   "kabir": 71.5,
+   "attended": [
+    146,
+    143
+   ],
+   "held": 200,
+   "why": "end of episode 9"
+  },
+  {
+   "line": "n2",
+   "meher": 74.9,
+   "kabir": 73.5,
+   "attended": [
+    161,
+    158
+   ],
+   "held": 215,
+   "why": "fifteen classes since then"
+  },
+  {
+   "line": "n7",
+   "meher": 75.0,
+   "kabir": 73.6,
+   "attended": [
+    162,
+    159
+   ],
+   "held": 216,
+   "why": "the class came to them"
+  },
+  {
+   "line": "n8",
+   "meher": 74.1,
+   "kabir": 73.6,
+   "attended": [
+    160,
+    159
+   ],
+   "held": 216,
+   "why": "two old proxies struck off"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The slowest walk to class in the history of this *college.*",
+   "say": "The slowest walk to class in the history of this college.",
+   "en": "The slowest walk to class in the history of this *college.*",
+   "gap": 0.25,
+   "feel": "Sports commentator at a very quiet match."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Seventy-four point nine percent. No exam. No *respect.*",
+   "say": "Seventy-four point nine percent. No exam. No respect.",
+   "en": "Seventy-four point nine percent. No exam. No *respect.*",
+   "gap": 0.3,
+   "feel": "The most useless number in India, read with sympathy."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Exam form bhara. Ek minute mein: not *eligible.*",
+   "say": "Exam form भरा. एक minute में: not eligible.",
+   "en": "I filled the exam form. One minute later: not *eligible.*",
+   "gap": 0.35,
+   "feel": "Flat, showing him the phone. She is almost impressed by the speed."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One more class, and she can sit the exam. And she won't need *him* anymore.",
+   "say": "One more class, and she can sit the exam. And she won't need him anymore.",
+   "en": "One more class, and she can sit the exam. And she won't need *him* anymore.",
+   "gap": 0.35,
+   "feel": "First half cheerful. The second half arrives by itself."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "So Meher tied her laces. She was wearing *slippers.*",
+   "say": "So Meh-her tied her laces. She was wearing slippers.",
+   "en": "So Meher tied her laces. She was wearing *slippers.*",
+   "gap": 0.35,
+   "feel": "Reports it without comment."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "*Paani* pi loon?",
+   "say": "पानी पी लूँ?",
+   "en": "Can I drink some *water?*",
+   "gap": 0.15,
+   "feel": "Innocent."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Teesri bottle hai. *Aaram* se.",
+   "say": "तीसरी bottle है. आराम से.",
+   "en": "That's bottle three. Take your *time.*",
+   "gap": 0.35,
+   "feel": "Kind. Much too kind."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "They helped the guard cross the road. He had not *asked.*",
+   "say": "They helped the guard cross the road. He had not asked.",
+   "en": "They helped the guard cross the road. He had not *asked.*",
+   "gap": 0.35,
+   "feel": "Dry. A crime with good manners."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "text": "Bhaiya, print. *Kuch* bhi.",
+   "say": "भैया, print. कुछ भी.",
+   "en": "Bhaiya, one print. *Anything.*",
+   "gap": 0.5,
+   "feel": "At the xerox shop, as if this was a normal order."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And at nine sharp, the class came to *them.*",
+   "say": "And at nine sharp, the class came to them.",
+   "en": "And at nine sharp, the class came to *them.*",
+   "gap": 0.3,
+   "feel": "The horror music is only in the word 'them'."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "Jahan main hoon, *class* wahan hai.",
+   "say": "जहाँ मैं हूँ, class वहाँ है.",
+   "en": "Where I am, there is *class.*",
+   "gap": 0.4,
+   "feel": "The same sentence as in the lift, a little prouder."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Seventy-five point zero. He took out the red pen. One line, and she is *done.*",
+   "say": "Seventy-five point zero. He took out the red pen. One line, and she is done.",
+   "en": "Seventy-five point zero. He took out the red pen. One line, and she is *done.*",
+   "gap": 1.5,
+   "feel": "Slower and slower. Then the cap of the pen."
+  },
+  {
+   "id": "k3",
+   "who": "k",
+   "text": "Sir. Do attendance *galat* hain.",
+   "say": "Sir. दो attendance ग़लत हैं.",
+   "en": "Sir. Two of those are *wrong.*",
+   "gap": 0.5,
+   "feel": "Own voice, too loud, before he can stop himself."
+  },
+  {
+   "id": "k4",
+   "who": "k",
+   "text": "August. Woh so rahi thi. *Maine* bola tha.",
+   "say": "August. वो सो रही थी. मैंने बोला था.",
+   "en": "August. She was asleep. *I* said it.",
+   "gap": 0.5,
+   "feel": "Quieter. Looking at the page and not at her."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Minus two. Seventy-four point one. *Eight* more classes.",
+   "say": "Minus two. Seventy-four point one. Eight more classes.",
+   "en": "Minus two. Seventy-four point one. *Eight* more classes.",
+   "gap": 0.35,
+   "feel": "Should sound like bad news. Does not."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "The most honest thing he ever said. And the most *selfish.*",
+   "say": "The most honest thing he ever said. And the most selfish.",
+   "en": "The most honest thing he ever said. And the most *selfish.*",
+   "gap": 0.5,
+   "feel": "Smile through it."
+  },
+  {
+   "id": "m3",
+   "who": "m",
+   "text": "Tum August se mera *naam* bol rahe ho?",
+   "say": "तुम August से मेरा नाम बोल रहे हो?",
+   "en": "You've been saying my *name* since August?",
+   "gap": 1.0,
+   "feel": "She should be angry. The voice has not decided yet."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "road",
+   "size": "wide",
+   "camera": "long lens, very long path, still",
+   "see": "Meher and Kabir walk side by side towards the class building with the smallest steps in the world. A grandmother overtakes them. A toddler overtakes them. A snail on the kerb is level with them, and is pulling ahead.",
+   "sound": "birds, one slipper per second"
+  },
+  {
+   "line": "n2",
+   "place": "road",
+   "size": "insert",
+   "camera": "the counter fills the whole frame",
+   "see": "74.9 in huge figures, 73.5 below. A fly sits down on the 9 and is not impressed either.",
+   "sound": "cricket"
+  },
+  {
+   "line": "m1",
+   "place": "road",
+   "size": "medium",
+   "camera": "walking backwards in front of them, very slowly",
+   "see": "Her phone: APPLICATION RECEIVED 8:41. Below it: NOT ELIGIBLE 8:42.",
+   "sound": "two phone pings, very close together"
+  },
+  {
+   "line": "n3",
+   "place": "road",
+   "size": "over-shoulder",
+   "camera": "over their shoulders to the far door",
+   "see": "At the end of the path the classroom door, sir in it, very small, the red pen already in his pocket. They both take half a step back.",
+   "sound": "gravel"
+  },
+  {
+   "line": "n4",
+   "place": "road",
+   "size": "insert",
+   "camera": "locked, low",
+   "see": "Her fingers tie an invisible bow on a rubber slipper. Then a double knot, for safety. Then the other foot.",
+   "sound": "nothing where laces should be"
+  },
+  {
+   "line": "k1",
+   "place": "corridor",
+   "size": "medium",
+   "camera": "still",
+   "see": "Water cooler. Kabir drinks with great attention. Two empty bottles stand next to his shoes.",
+   "sound": "glug, glug"
+  },
+  {
+   "line": "m2",
+   "place": "corridor",
+   "size": "close",
+   "camera": "locked",
+   "see": "Meher holds his bag and nods at every swallow, like a nurse. Her watch is right in front of her face. She turns it to the inside of her wrist.",
+   "sound": "glug"
+  },
+  {
+   "line": "n5",
+   "place": "gate",
+   "size": "wide",
+   "camera": "still, one take",
+   "see": "Each of them has one of the guard's elbows. His feet hardly touch the road. On the other side they put him down, bow and leave. He looks back at his chair.",
+   "sound": "one confused whistle"
+  },
+  {
+   "line": "n5",
+   "place": "gate",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The gate register. REASON: KIDNAPPED.",
+   "sound": "pen, pen"
+  },
+  {
+   "line": "k2",
+   "place": "xerox shop",
+   "size": "medium",
+   "camera": "still",
+   "see": "Kabir lays an empty sheet on the glass. Meher asks with her hands: on both sides. The xerox man has stopped being surprised years ago.",
+   "sound": "lid"
+  },
+  {
+   "line": "k2",
+   "place": "xerox shop",
+   "size": "close",
+   "camera": "green light travels over their faces",
+   "see": "They watch the copy of nothing come out, line by line, like parents at a school play. For one second they look at each other and not at the paper.",
+   "sound": "the long hum of the machine"
+  },
+  {
+   "line": "n6",
+   "place": "xerox shop",
+   "size": "wide",
+   "camera": "the paper comes down and shows what is behind it",
+   "see": "Behind the xerox machine: sir, and behind him fifty-eight students in a silent line down the whole street, with their bags on.",
+   "sound": "the machine stops"
+  },
+  {
+   "line": "p1",
+   "place": "xerox shop",
+   "size": "medium",
+   "camera": "still",
+   "see": "Sir opens the register on the warm glass. The green light goes past under it.",
+   "sound": "page"
+  },
+  {
+   "line": "n7",
+   "place": "xerox shop",
+   "size": "insert",
+   "camera": "slow push in on the red nib",
+   "see": "Counter: 75.0 and 73.6. The red pen loses its cap. A steel ruler lies down under the name MEHER.",
+   "sound": "pop of the cap"
+  },
+  {
+   "line": "n7",
+   "place": "xerox shop",
+   "size": "close",
+   "camera": "slides from her face to his, hold",
+   "see": "Meher looks at the number that she has wanted for two years. It is a very small smile, and it is for sir. Kabir looks at the ruler. His knuckles are on the glass.",
+   "sound": "street sound fades away"
+  },
+  {
+   "line": "k3",
+   "place": "xerox shop",
+   "size": "medium",
+   "camera": "still",
+   "see": "Kabir's hand comes down flat between the ruler and the pen. Fifty-eight people breathe in.",
+   "sound": "hand on glass"
+  },
+  {
+   "line": "k4",
+   "place": "xerox shop",
+   "size": "insert",
+   "camera": "the page turns back to August and becomes a memory",
+   "see": "Two old P's in the August column. In them for a moment: Meher asleep with paper eyes, and under the bench Kabir, hand at his mouth, saying her name to nobody.",
+   "sound": "a soft girl's voice from far away: present, sir"
+  },
+  {
+   "line": "n8",
+   "place": "xerox shop",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The red pen crosses out one P, then the other. The counter falls: 74.1. A new small number appears next to it: 8.",
+   "sound": "two strokes, falling tick"
+  },
+  {
+   "line": "n9",
+   "place": "xerox shop",
+   "size": "close",
+   "camera": "still",
+   "see": "Sir puts the red pen back into his vest and pats the pocket. He has never been so happy to cross something out.",
+   "sound": "pat, pat"
+  },
+  {
+   "line": "m3",
+   "place": "xerox shop",
+   "size": "close",
+   "camera": "slow push in, then hold on her",
+   "see": "Everybody walks away behind them. Meher has not moved. She is still holding the copy of nothing.",
+   "sound": "the machine copies one more page on its own"
+  }
+ ],
+ "planted": [
+  "he said her name before they ever met (1)",
+  "eight more classes (11)",
+  "‘Where I am, there is class’ comes back from 6",
+  "the red pen (11)",
+  "the blank copy, which she keeps in the register"
+ ],
+ "hangs_on": "A name: he has been saying hers since August.",
+ "caption": "74.9%. No exam, no respect. So why are they walking so slowly?\n\nWhat is your attendance today, honestly?\n\nSeventy-Five, a CampusLoop Original. Episode 10 of 12.\nEpisode 11 is a day early on campusloop.space.\n\n#SeventyFive #attendance #collegelife #examform #webseries"
+}

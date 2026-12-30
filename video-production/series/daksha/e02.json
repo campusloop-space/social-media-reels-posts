@@ -1,0 +1,386 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 2,
+ "title": "Do Not Laugh",
+ "cover": "DO *NOT* LAUGH",
+ "logline": "Prince has to hide the funniest creature he ever met, and one laugh will bring the hunters.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "If I laughed, *aliens* would find us.",
+   "gap": 0.3,
+   "feel": "fast, whispered, dead serious"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "And I was living with a very funny *parrot*.",
+   "gap": 0.4,
+   "feel": "helpless, wants to laugh now"
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "My world deleted all *feelings*. It was a Tuesday.",
+   "gap": 0.3,
+   "feel": "like reading out a notice"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "*All* of them?",
+   "gap": 0.25,
+   "feel": "careful, holds his face still"
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "We kept irritation. For *meetings*.",
+   "gap": 0.4,
+   "feel": "completely serious, a little proud"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I bit my *pillow*.",
+   "gap": 0.4,
+   "feel": "short, through his teeth"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then my uncle opened the door. He does not allow *pets*.",
+   "gap": 0.3,
+   "feel": "drops to a whisper"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "Quick. Say *mithu*.",
+   "say": "Quick. Say mittoo.",
+   "gap": 0.25,
+   "feel": "lips barely move, panic"
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "I have read nine *million* books.",
+   "gap": 0.25,
+   "feel": "deeply insulted, still quiet"
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "*Please*.",
+   "gap": 0.5,
+   "feel": "begging with one breath"
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "*Mithu*.",
+   "say": "Mittoo.",
+   "gap": 0.5,
+   "feel": "dead inside, one flat word"
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "*Hm*.",
+   "say": "Hmm.",
+   "gap": 0.6,
+   "feel": "tired grunt, gives nothing away"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "He left my dinner. Covered with a plate, like every night. He never said a *word*.",
+   "gap": 0.4,
+   "feel": "matter of fact, misses it"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "When I turned around, she was reading my *notebook*. My letters to a tree.",
+   "gap": 0.3,
+   "feel": "caught, face going hot"
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "Don't. It is *stupid*.",
+   "gap": 0.4,
+   "feel": "small, already ashamed"
+  },
+  {
+   "id": "p5",
+   "who": "parrot",
+   "text": "You ask the tree one question, forty-one times. If I am *absent*, will anyone notice?",
+   "gap": 0.5,
+   "feel": "reads it with respect"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I looked at the *floor*.",
+   "gap": 0.5,
+   "feel": "almost no voice"
+  },
+  {
+   "id": "p6",
+   "who": "parrot",
+   "text": "The tree did not answer. *I* would notice.",
+   "gap": 0.9,
+   "feel": "simple, a promise not comfort"
+  },
+  {
+   "id": "a5",
+   "who": "prince",
+   "text": "Why did your world throw you *out*?",
+   "gap": 0.4,
+   "feel": "gentle, moves a little closer"
+  },
+  {
+   "id": "p7",
+   "who": "parrot",
+   "text": "I did the *worst* thing you can do there.",
+   "gap": 1.1,
+   "feel": "looks away, lower"
+  },
+  {
+   "id": "p8",
+   "who": "parrot",
+   "text": "I *missed* someone.",
+   "gap": 0.8,
+   "feel": "confesses, nearly a whisper"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "room",
+   "time": "night 23:40",
+   "size": "close",
+   "camera": "holds, trembles with him",
+   "see": "Prince on his bed, both hands pressed over his mouth. His face is red, his eyes are wet, his shoulders jump. Green light on one cheek.",
+   "sound": "a choked snort, the ceiling fan"
+  },
+  {
+   "line": "n2",
+   "place": "room",
+   "time": "night 23:40",
+   "size": "medium",
+   "camera": "slow slide right",
+   "see": "On a tower of textbooks sits the parrot, blue ribbon on her wing, straight as a professor in front of a class.",
+   "sound": "fan, claws on paper"
+  },
+  {
+   "line": "p1",
+   "place": "room",
+   "time": "night 23:41",
+   "size": "close",
+   "camera": "holds",
+   "see": "She explains the end of all feeling like a change in the bus timetable.",
+   "sound": "fan, a distant scooter"
+  },
+  {
+   "line": "a1",
+   "place": "room",
+   "time": "night 23:41",
+   "size": "over-shoulder",
+   "camera": "from behind the parrot",
+   "see": "Prince leans forward with his lips pressed together. He knows that the next answer will be dangerous.",
+   "sound": "bed creaks"
+  },
+  {
+   "line": "p2",
+   "place": "room",
+   "time": "night 23:41",
+   "size": "close",
+   "camera": "holds one beat too long",
+   "see": "One of her eyes closes halfway. That is irritation. She lets him see it.",
+   "sound": "silence after the line"
+  },
+  {
+   "line": "n3",
+   "place": "room",
+   "time": "night 23:41",
+   "size": "close",
+   "camera": "drops down with him",
+   "see": "He falls sideways and bites the pillow. One foot kicks the wall.",
+   "sound": "muffled squeak, a kick"
+  },
+  {
+   "line": "n4",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "medium",
+   "camera": "low, from the bed",
+   "see": "The handle turns and a bar of yellow light climbs the bed. Uncle fills the door in his night guard uniform, a steel plate in his hand. His eyes find the green thing on the books.",
+   "sound": "handle, old hinge, keys on a belt"
+  },
+  {
+   "line": "a2",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "close",
+   "camera": "creeps in",
+   "see": "Prince smiles at his uncle and speaks through the smile without moving his lips.",
+   "sound": "fan sounds louder"
+  },
+  {
+   "line": "p3",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "close",
+   "camera": "holds",
+   "see": "The parrot does not turn her head. Only her eye rolls down to him, full of nine hundred years.",
+   "sound": "fan"
+  },
+  {
+   "line": "a3",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "medium",
+   "camera": "both in one frame",
+   "see": "Prince's eyes beg. The parrot shuts hers. We see her pride leave the body.",
+   "sound": "one long breath"
+  },
+  {
+   "line": "p4",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "close",
+   "camera": "holds",
+   "see": "She says it to the wall. Something in her has died. One claw taps the book under her.",
+   "sound": "one dry tap of a claw"
+  },
+  {
+   "line": "u1",
+   "place": "room",
+   "time": "night 23:42",
+   "size": "over-shoulder",
+   "camera": "past the parrot to Uncle",
+   "see": "Uncle looks at her for a second longer than normal people look at parrots. Then he nods, as if to a colleague.",
+   "sound": "keys"
+  },
+  {
+   "line": "n5",
+   "place": "room",
+   "time": "night 23:43",
+   "size": "insert",
+   "camera": "slow push on the plate",
+   "see": "He puts the plate on the stool, a second plate on top so that it stays hot. His hand rests on it for a moment before it lets go.",
+   "sound": "steel on steel"
+  },
+  {
+   "line": "n5",
+   "place": "room",
+   "time": "night 23:43",
+   "size": "medium",
+   "camera": "the light goes narrow",
+   "see": "The door closes. The yellow bar becomes a line and is gone. Prince breathes out. He does not look at the plate.",
+   "sound": "hinge, steps going away"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "night 23:44",
+   "size": "medium",
+   "camera": "turns with him",
+   "see": "He turns back. The parrot is turning a page with her beak. It is the notebook, still with mud on it.",
+   "sound": "dry pages"
+  },
+  {
+   "line": "n6",
+   "place": "room",
+   "time": "night 23:44",
+   "size": "insert",
+   "camera": "moves down the page",
+   "see": "Small handwriting. 'Dear tree,' and drawings of stars in the corner, all of them with faces.",
+   "sound": "page"
+  },
+  {
+   "line": "a4",
+   "place": "room",
+   "time": "night 23:44",
+   "size": "close",
+   "camera": "holds",
+   "see": "His hand goes out for the book and stops in the air. He pulls it back to himself.",
+   "sound": "fan slows in the mix"
+  },
+  {
+   "line": "p5",
+   "place": "room",
+   "time": "night 23:45",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "She reads aloud and does not make it small. Her light falls on the paper.",
+   "sound": "her voice only"
+  },
+  {
+   "line": "p5",
+   "place": "room",
+   "time": "night 23:45",
+   "size": "insert",
+   "camera": "slides down the lines",
+   "see": "The same sentence again and again, in different pens, on different days: 'If I am absent, will anyone notice?'",
+   "sound": "pen scratches from memory"
+  },
+  {
+   "line": "n7",
+   "place": "room",
+   "time": "night 23:45",
+   "size": "wide",
+   "camera": "very still",
+   "see": "The room is small and Prince sits on the floor against the bed. For once the frame shows how much empty space there is.",
+   "sound": "fan, far train"
+  },
+  {
+   "line": "p6",
+   "place": "room",
+   "time": "night 23:46",
+   "size": "close",
+   "camera": "holds",
+   "see": "She lifts her eyes from the page to him. Her green light becomes warmer, almost gold, and she does not notice it.",
+   "sound": "one warm low note"
+  },
+  {
+   "line": "a5",
+   "place": "room",
+   "time": "night 23:47",
+   "size": "medium",
+   "camera": "both at the window",
+   "see": "Prince has moved next to her. Two heads, one human and one bird, look at the same piece of night sky.",
+   "sound": "night, a dog"
+  },
+  {
+   "line": "p7",
+   "place": "room",
+   "time": "night 23:47",
+   "size": "close",
+   "camera": "from outside, through the glass",
+   "see": "Stars lie on the window over her face. She is looking for one of them.",
+   "sound": "the fan stops"
+  },
+  {
+   "line": "p8",
+   "place": "room",
+   "time": "night 23:47",
+   "size": "close",
+   "camera": "holds, then black",
+   "see": "She turns and looks straight at him, a little too long. The green light goes out.",
+   "sound": "the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the covered plate (5 and 11)",
+  "'Mithu' (gone from her in 5, in the wrong mouth in 8)",
+  "the notebook question: will anyone notice? (11)",
+  "the person she missed (6)"
+ ],
+ "hangs_on": "Secret: her crime was missing someone. Who?",
+ "caption": "One rule in my room: nobody laughs. My parrot makes it impossible.\n\nWho in your group can make you laugh at the worst time? Tag them.\n\nEpisode 2 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #hostellife #storytime #collegelife"
+}

@@ -1,0 +1,372 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 5,
+ "title": "Tell Him Yourself",
+ "cover": "WHAT MY UNCLE *TAUGHT* IT",
+ "logline": "Prince catches his silent uncle teaching the parrot to talk at two at night, and hears what the lessons are for.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "My uncle was talking to my *parrot*. At two at night.",
+   "gap": 0.3,
+   "feel": "whispers, does not understand it"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "That month he had said eleven words to me. Four were, switch off the *fan*.",
+   "gap": 0.4,
+   "feel": "dry, has really counted"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "If he hated her, she was *gone*.",
+   "gap": 0.4,
+   "feel": "tight, holds his breath"
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "Say *mithu*.",
+   "say": "Say mittoo.",
+   "gap": 0.5,
+   "feel": "gruff, serious, like a teacher"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "She speaks nine thousand languages. She looked at him like the word was *new*.",
+   "gap": 0.3,
+   "feel": "amused, then a bit puzzled"
+  },
+  {
+   "id": "u2",
+   "who": "uncle",
+   "text": "Okay. Then say, all the best, *beta*.",
+   "say": "Okay. Then say, all the best, bayta.",
+   "gap": 0.4,
+   "feel": "clears throat, tries it out"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "My exam was in the *morning*.",
+   "gap": 0.4,
+   "feel": "it reaches him slowly"
+  },
+  {
+   "id": "u3",
+   "who": "uncle",
+   "text": "Say, your fees are paid. Don't say it was *me*.",
+   "gap": 1.0,
+   "feel": "brisk, hides behind the business"
+  },
+  {
+   "id": "u4",
+   "who": "uncle",
+   "text": "Say, your mother would be *proud*.",
+   "gap": 0.8,
+   "feel": "voice gives way at the end"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "She was not allowed to speak to anyone. She *spoke*.",
+   "gap": 0.5,
+   "feel": "holds, then lets it go"
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Tell him *yourself*.",
+   "gap": 1.0,
+   "feel": "soft, clear, not unkind"
+  },
+  {
+   "id": "u5",
+   "who": "uncle",
+   "text": "I need *sleep*.",
+   "gap": 0.5,
+   "feel": "to himself, perfectly calm"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "He stood at my door. A full *minute*.",
+   "gap": 0.7,
+   "feel": "gentle, gives him time"
+  },
+  {
+   "id": "u6",
+   "who": "uncle",
+   "text": "Eat. All the best, *beta*.",
+   "say": "Eat. All the best, bayta.",
+   "gap": 0.5,
+   "feel": "rough, speaks to the door"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Sixteen words now. A *record*.",
+   "gap": 0.4,
+   "feel": "smiles, throat is tight"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "And I knew who had sat with me, the night I was *sick*.",
+   "gap": 0.4,
+   "feel": "very quiet, very sure"
+  },
+  {
+   "id": "u7",
+   "who": "uncle",
+   "text": "A man outside wants your bird. I said you have *exams*.",
+   "gap": 0.2,
+   "feel": "casual, nothing special"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "What *man*?",
+   "gap": 1.1,
+   "feel": "the smile is gone"
+  },
+  {
+   "id": "u8",
+   "who": "uncle",
+   "text": "He has not *blinked* since Monday.",
+   "gap": 0.8,
+   "feel": "looks out, only now worried"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "roof",
+   "time": "night 02:00",
+   "size": "wide",
+   "camera": "still, like a painting",
+   "see": "A house roof under stars. Uncle sits on an upturned bucket. The parrot sits on the wall in front of him. They look like two old friends at a tea stall.",
+   "sound": "crickets, a far truck"
+  },
+  {
+   "line": "n1",
+   "place": "roof",
+   "time": "night 02:00",
+   "size": "close",
+   "camera": "behind the water tank",
+   "see": "One of Prince's eyes at the edge of the black tank.",
+   "sound": "water drips in the tank"
+  },
+  {
+   "line": "n2",
+   "place": "room",
+   "time": "day 13:00",
+   "size": "medium",
+   "camera": "static, a memory",
+   "see": "Uncle walks past the open door, points at the fan without stopping, and is gone.",
+   "sound": "fan, slippers"
+  },
+  {
+   "line": "n2",
+   "place": "room",
+   "time": "day 13:00",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince looks at the fan. The fan is off.",
+   "sound": "silence"
+  },
+  {
+   "line": "n3",
+   "place": "roof",
+   "time": "night 02:01",
+   "size": "medium",
+   "camera": "squeezed in with him",
+   "see": "Prince stands flat between the tank and the wall. He holds his own ID card so that it does not click.",
+   "sound": "his breath, crickets"
+  },
+  {
+   "line": "u1",
+   "place": "roof",
+   "time": "night 02:01",
+   "size": "medium",
+   "camera": "at eye height with the bird",
+   "see": "Uncle bends forward with a peanut between two fingers and speaks slowly, as one speaks to a small child or a foreigner.",
+   "sound": "peanut shell"
+  },
+  {
+   "line": "n4",
+   "place": "roof",
+   "time": "night 02:02",
+   "size": "close",
+   "camera": "holds",
+   "see": "The parrot tilts her head. Nothing in her eye. She has said this word once, and it is not there any more.",
+   "sound": "one small cold note"
+  },
+  {
+   "line": "n4",
+   "place": "roof",
+   "time": "night 02:02",
+   "size": "over-shoulder",
+   "camera": "past the parrot to Uncle",
+   "see": "Uncle nods to help her and makes the word with his lips, no sound. He gives her the peanut anyway.",
+   "sound": "shell cracks"
+  },
+  {
+   "line": "u2",
+   "place": "roof",
+   "time": "night 02:03",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "He looks left and right to be sure that he is alone. Then he says it like someone trying on a new shirt.",
+   "sound": "crickets go quiet"
+  },
+  {
+   "line": "n5",
+   "place": "roof",
+   "time": "night 02:03",
+   "size": "close",
+   "camera": "holds",
+   "see": "Behind the tank, Prince's face changes. He understands what kind of lesson this is.",
+   "sound": "far temple bell"
+  },
+  {
+   "line": "u3",
+   "place": "roof",
+   "time": "night 02:04",
+   "size": "medium",
+   "camera": "holds",
+   "see": "Uncle rubs his knee and talks to his knee. There is a folded college receipt in his shirt pocket.",
+   "sound": "cloth"
+  },
+  {
+   "line": "u3",
+   "place": "roof",
+   "time": "night 02:04",
+   "size": "wide",
+   "camera": "from low, much sky",
+   "see": "He stops and looks at the sky for a long time. The parrot does not move.",
+   "sound": "wind over the roof"
+  },
+  {
+   "line": "u4",
+   "place": "roof",
+   "time": "night 02:05",
+   "size": "close",
+   "camera": "does not move",
+   "see": "Uncle's face. He gets to the last word and has to look away from a parrot.",
+   "sound": "his breath catches"
+  },
+  {
+   "line": "n6",
+   "place": "roof",
+   "time": "night 02:05",
+   "size": "close",
+   "camera": "holds",
+   "see": "The parrot opens her beak. She closes it. She thinks of the rule. She opens it again.",
+   "sound": "crickets stop"
+  },
+  {
+   "line": "p1",
+   "place": "roof",
+   "time": "night 02:05",
+   "size": "medium",
+   "camera": "both of them, side view",
+   "see": "She says it. Uncle's hand with the next peanut stays in the air. Nobody moves for a whole second.",
+   "sound": "complete silence"
+  },
+  {
+   "line": "u5",
+   "place": "roof",
+   "time": "night 02:06",
+   "size": "medium",
+   "camera": "holds",
+   "see": "Uncle looks into his tea glass. He puts it down on the floor, far away from himself, and gets up.",
+   "sound": "glass on cement"
+  },
+  {
+   "line": "n7",
+   "place": "room",
+   "time": "morning 07:10",
+   "size": "medium",
+   "camera": "from inside, towards the door",
+   "see": "Uncle stands in the door with a covered plate. Morning light behind him. He breathes in to speak. He does not speak. The wall clock moves.",
+   "sound": "clock, milk boy's bell"
+  },
+  {
+   "line": "u6",
+   "place": "room",
+   "time": "morning 07:11",
+   "size": "close",
+   "camera": "holds",
+   "see": "He says it to the door frame and only then looks at Prince, for half a second.",
+   "sound": "clock"
+  },
+  {
+   "line": "n8",
+   "place": "room",
+   "time": "morning 07:11",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince's spoon has stopped on the way to his mouth. He nods much too often.",
+   "sound": "spoon on steel"
+  },
+  {
+   "line": "n9",
+   "place": "room",
+   "time": "morning 07:12",
+   "size": "insert",
+   "camera": "slow tilt up",
+   "see": "A pale stripe on Uncle's wrist where a watch should be. The steel watch lies on Prince's pillow.",
+   "sound": "watch ticks"
+  },
+  {
+   "line": "n9",
+   "place": "room",
+   "time": "night 04:10",
+   "size": "wide",
+   "camera": "slow push, a memory",
+   "see": "The night of the fever. Uncle sleeps sitting on the floor beside the bed, in uniform. His hand still holds the white cloth on Prince's forehead.",
+   "sound": "rain drops, slow breath"
+  },
+  {
+   "line": "u7",
+   "place": "room",
+   "time": "morning 07:13",
+   "size": "medium",
+   "camera": "follows him to the window",
+   "see": "Uncle moves the curtain with one finger, the way he checks the gate at work.",
+   "sound": "curtain rings"
+  },
+  {
+   "line": "a1",
+   "place": "room",
+   "time": "morning 07:13",
+   "size": "over-shoulder",
+   "camera": "past both heads to the street",
+   "see": "Across the road, in the rain, stands a tall man in a grey suit. The rain falls all around him. He is dry.",
+   "sound": "rain, no traffic"
+  },
+  {
+   "line": "u8",
+   "place": "room",
+   "time": "morning 07:13",
+   "size": "close",
+   "camera": "long lens, then black",
+   "see": "The man's face. Silver eyes. A drop runs over the open eye and he does not care. The green light goes out.",
+   "sound": "a thin metal hum, the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the covered plate is how he says it (11)",
+  "she does not know the word 'Mithu' any more (8)",
+  "the man in the grey suit (7 and 9)",
+  "the steel watch from episode 4 is paid here"
+ ],
+ "hangs_on": "Arrival: a man outside who never blinks. How long do they have?",
+ "caption": "I thought my uncle did not care. Then I heard what he was teaching my parrot.\n\nWho at home loves you without ever saying it?\n\nEpisode 5 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #indianfamily #storytime #examseason"
+}

@@ -1,0 +1,408 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 7,
+ "title": "Attendance Side",
+ "cover": "200 uncles. One *road.*",
+ "logline": "A wedding procession blocks the road to an evening class. Kabir clears it with one sentence, and then somebody asks him his name on a microphone.",
+ "percent": {
+  "meher": [
+   68.5,
+   69.9
+  ],
+  "kabir": [
+   66.7,
+   68.2
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 68.5,
+   "kabir": 66.7,
+   "attended": [
+    111,
+    108
+   ],
+   "held": 162,
+   "why": "end of episode 6"
+  },
+  {
+   "line": "n2",
+   "meher": 70.3,
+   "kabir": 68.6,
+   "attended": [
+    121,
+    118
+   ],
+   "held": 172,
+   "why": "ten classes since then"
+  },
+  {
+   "line": "n10",
+   "meher": 69.9,
+   "kabir": 68.2,
+   "attended": [
+    121,
+    118
+   ],
+   "held": 173,
+   "why": "one minute late"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two hundred dancing uncles. One road. Nine *minutes.*",
+   "say": "Two hundred dancing uncles. One road. Nine minutes.",
+   "en": "Two hundred dancing uncles. One road. Nine *minutes.*",
+   "gap": 0.25,
+   "feel": "A military report."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Meher and Kabir share one attendance. Class at six. At six-oh-one, both are *absent.*",
+   "say": "Meh-her and Kabeer share one attendance. Class at six. At six-oh-one, both are absent.",
+   "en": "Meher and Kabir share one attendance. Class at six. At six-oh-one, both are *absent.*",
+   "gap": 0.25,
+   "feel": "Quick, over the brass band."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "*Side* se nikalte hain.",
+   "say": "Side से निकलते हैं.",
+   "en": "We go around the *side.*",
+   "gap": 0.2,
+   "feel": "A topper with a plan."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "There is no side. There is a *horse.*",
+   "say": "There is no side. There is a horse.",
+   "en": "There is no side. There is a *horse.*",
+   "gap": 0.35,
+   "feel": "The last two words like bad news from a doctor."
+  },
+  {
+   "id": "x1",
+   "who": "x",
+   "voice": "uncle",
+   "text": "Ladki wale ya *ladke* wale?",
+   "say": "लड़की वाले या लड़के वाले?",
+   "en": "Bride's side, or *groom's* side?",
+   "gap": 0.25,
+   "feel": "A happy uncle with a whistle, blocking the road with both arms."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "*Attendance* wale.",
+   "say": "Attendance वाले.",
+   "en": "*Attendance* side.",
+   "gap": 0.4,
+   "feel": "Completely serious. She shows the register like a police badge."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "They were given turbans. In this crowd, that is a *contract.*",
+   "say": "They were given turbans. In this crowd, that is a contract.",
+   "en": "They were given turbans. In this crowd, that is a *contract.*",
+   "gap": 0.25,
+   "feel": "Legal advice, too late."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Meher laughed. A month in that bag, and I had never *heard* it.",
+   "say": "Meh-her laughed. A month in that bag, and I had never heard it.",
+   "en": "Meher laughed. A month in that bag, and I had never *heard* it.",
+   "gap": 0.45,
+   "feel": "The first sentence that forgets to be sarcastic."
+  },
+  {
+   "id": "x2",
+   "who": "x",
+   "voice": "aunty",
+   "text": "Jodi *achchi* hai.",
+   "say": "जोड़ी अच्छी है.",
+   "en": "What a *couple.*",
+   "gap": 0.4,
+   "feel": "An aunty, straight to the point, in love with the idea."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Nobody corrected her. It was very *loud.*",
+   "say": "Nobody corrected her. It was very loud.",
+   "en": "Nobody corrected her. It was very *loud.*",
+   "gap": 0.35,
+   "feel": "Covering for them. Badly."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "voice": "uncle",
+   "text": "Khaana *lag* gaya hai!",
+   "say": "खाना लग गया है!",
+   "en": "Dinner is *served,* everybody!",
+   "gap": 0.3,
+   "feel": "On the microphone. The rich, round voice of every wedding host in India. Not his own."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Two hundred uncles. Gone before the echo came *back.*",
+   "say": "Two hundred uncles. Gone before the echo came back.",
+   "en": "Two hundred uncles. Gone before the echo came *back.*",
+   "gap": 0.4,
+   "feel": "Respect."
+  },
+  {
+   "id": "x3",
+   "who": "x",
+   "voice": "bandmaster",
+   "text": "Kya awaaz hai! Beta, *naam* bolo!",
+   "say": "क्या आवाज़ है! बेटा, नाम बोलो!",
+   "en": "What a voice! Son, your *name,* please!",
+   "gap": 0.35,
+   "feel": "The bandmaster, thrilled, pushing the mic back to him."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Four minutes left. The gate was open. And he could not *move.*",
+   "say": "Four minutes left. The gate was open. And he could not move.",
+   "en": "Four minutes left. The gate was open. And he could not *move.*",
+   "gap": 1.6,
+   "feel": "Three short steps down. Then the silence is the line."
+  },
+  {
+   "id": "m3",
+   "who": "m",
+   "text": "*Kabir.* Iska naam Kabir hai.",
+   "say": "कबीर. इसका नाम कबीर है.",
+   "en": "*Kabir.* His name is Kabir.",
+   "gap": 0.6,
+   "feel": "Into the microphone, looking at him. Clear, warm, not one bit sorry for him."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "She said it on six loudspeakers. The whole street knows him *now.*",
+   "say": "She said it on six loudspeakers. The whole street knows him now.",
+   "en": "She said it on six loudspeakers. The whole street knows him *now.*",
+   "gap": 0.6,
+   "feel": "Lets the echo finish first."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Six-oh-one. *Absent.* Neither of them looked at me.",
+   "say": "Six-oh-one. Absent. Neither of them looked at me.",
+   "en": "Six-oh-one. *Absent.* Neither of them looked at me.",
+   "gap": 0.35,
+   "feel": "Pretends to be offended."
+  },
+  {
+   "id": "g1",
+   "who": "g",
+   "text": "Badhai ho. *Reason?*",
+   "say": "बधाई हो. Reason?",
+   "en": "Congratulations. *Reason?*",
+   "gap": 0.5,
+   "feel": "He has seen the turbans. He still needs something for the column."
+  },
+  {
+   "id": "m4",
+   "who": "m",
+   "text": "Tumne khud kyun nahi *bola?*",
+   "say": "तुमने खुद क्यों नहीं बोला?",
+   "en": "Why didn't you say it *yourself?*",
+   "gap": 0.8,
+   "feel": "Quiet, no accusation. She really wants to know."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "road",
+   "size": "wide",
+   "camera": "from behind their heads, slow crane up",
+   "see": "Evening. The road to the college is wall to wall uncles in shiny suits, arms up, tube lights on heads, a brass band. Far behind them, very small, the college gate.",
+   "sound": "brass band, too many drums"
+  },
+  {
+   "line": "n2",
+   "place": "road",
+   "size": "medium",
+   "camera": "two-shot, still",
+   "see": "Kabir and Meher stop dead. The gate clock over the crowd: 5:51. Counter rolls to 70.3 and 68.6.",
+   "sound": "band under the voice"
+  },
+  {
+   "line": "m1",
+   "place": "road",
+   "size": "medium",
+   "camera": "pans where she points",
+   "see": "Meher points left with the confidence of 9.4 CGPA.",
+   "sound": "trumpet slides up"
+  },
+  {
+   "line": "n3",
+   "place": "road",
+   "size": "close",
+   "camera": "the pan ends here, locked",
+   "see": "In the only gap stands a white horse in gold cloth, chewing. It looks at them. It has no plans.",
+   "sound": "chewing"
+  },
+  {
+   "line": "x1",
+   "place": "road",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "An uncle, tie around his forehead, handkerchief between his teeth, spreads both arms like a goalkeeper.",
+   "sound": "whistle"
+  },
+  {
+   "line": "m2",
+   "place": "road",
+   "size": "close",
+   "camera": "locked",
+   "see": "Meher holds up the red register like a badge. Behind her Kabir nods like a bodyguard.",
+   "sound": "the band misses one beat"
+  },
+  {
+   "line": "n4",
+   "place": "road",
+   "size": "medium",
+   "camera": "hands enter from all sides",
+   "see": "Two pink turbans land on them from left and right. Kabir's slides over his eyes. They are pulled into the crowd backwards, still running forwards.",
+   "sound": "drums, cloth, a happy scream"
+  },
+  {
+   "line": "n5",
+   "place": "road",
+   "size": "close",
+   "camera": "turns with her, coloured light over her face",
+   "see": "Meher copies an uncle's shoulder step with the register on her head. She gets it wrong. She laughs out loud and covers her mouth, as if it had fallen out.",
+   "sound": "her laugh in front of everything"
+  },
+  {
+   "line": "n5",
+   "place": "road",
+   "size": "close",
+   "camera": "locked on Kabir",
+   "see": "Kabir pushes the turban up to see. He forgets to dance. Two uncles dance him anyway.",
+   "sound": "the band goes soft, only for him"
+  },
+  {
+   "line": "x2",
+   "place": "road",
+   "size": "medium",
+   "camera": "still",
+   "see": "An aunty throws marigold petals on both and folds her hands under her chin. One petal lands on the register.",
+   "sound": "petals, bangles"
+  },
+  {
+   "line": "n6",
+   "place": "road",
+   "size": "medium",
+   "camera": "two-shot, still",
+   "see": "Both open their mouths to correct her. A trumpet plays exactly there. Both close their mouths.",
+   "sound": "one rude trumpet note"
+  },
+  {
+   "line": "k1",
+   "place": "road",
+   "size": "close",
+   "camera": "low, slow push in",
+   "see": "Kabir has the band's microphone. He pushes out his stomach, puts a hand on it, and becomes the uncle who paid for all this.",
+   "sound": "mic squeal, then six loudspeakers"
+  },
+  {
+   "line": "n7",
+   "place": "road",
+   "size": "wide",
+   "camera": "same frame as the first shot, locked",
+   "see": "The street empties like a sink. One shoe, one drumstick still rolling, the horse. The way to the gate is completely free.",
+   "sound": "two hundred pairs of shoes, a drumstick rolls"
+  },
+  {
+   "line": "x3",
+   "place": "road",
+   "size": "medium",
+   "camera": "fast slide in with him",
+   "see": "The bandmaster runs up, delighted, and points the microphone back at Kabir's mouth. The band, six loudspeakers on a cart and the horse all wait.",
+   "sound": "loudspeakers hum"
+  },
+  {
+   "line": "n8",
+   "place": "road",
+   "size": "wide",
+   "camera": "still, the gate in the depth between them",
+   "see": "The open gate forty metres behind him, the clock at 5:57. Meher is already running. She notices that she is alone and stops.",
+   "sound": "hum"
+  },
+  {
+   "line": "n8",
+   "place": "road",
+   "size": "close",
+   "camera": "macro: microphone and lips, hold",
+   "see": "He knows this word better than any other word. His lips close for it. Nothing. The turban trembles a little. The bandmaster's smile begins to wait.",
+   "sound": "hum, one drum skin settling"
+  },
+  {
+   "line": "m3",
+   "place": "road",
+   "size": "close",
+   "camera": "she leans into the frame",
+   "see": "Meher comes into the picture and bends to the microphone. She does not look at the band. She says it to him.",
+   "sound": "her voice, and then six times her voice"
+  },
+  {
+   "line": "n9",
+   "place": "road",
+   "size": "wide",
+   "camera": "high, over the roofs",
+   "see": "The name runs down the street. Windows light up, one after the other. The horse turns its head.",
+   "sound": "Kabir... Kabir... Kabir..."
+  },
+  {
+   "line": "n10",
+   "place": "gate",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The gate clock jumps to 6:01. The counter falls to 69.9 and 68.2. On the page a petal sticks next to the A.",
+   "sound": "falling tick, very small"
+  },
+  {
+   "line": "g1",
+   "place": "gate",
+   "size": "over-shoulder",
+   "camera": "over the guard's shoulder",
+   "see": "The guard stands up for the two turbans and salutes. Then he sits, writes MARRIAGE, thinks, and adds a question mark.",
+   "sound": "pen, pen"
+  },
+  {
+   "line": "m4",
+   "place": "gate",
+   "size": "close",
+   "camera": "slow push in on both",
+   "see": "Under the gate lamp she takes the turban off his head and holds it. His hair stands up. He looks at the petal, because it is easier.",
+   "sound": "the band, far away, starts again"
+  }
+ ],
+ "planted": [
+  "his name, said out loud by her (12)",
+  "the petal in the register",
+  "‘Khaana lag gaya’: food moves everybody (8)",
+  "she waited instead of running"
+ ],
+ "hangs_on": "A question he cannot joke away.",
+ "caption": "200 uncles between them and class. He moved all of them with one sentence.\n\nWhat would you have shouted?\n\nSeventy-Five, a CampusLoop Original. Episode 7 of 12.\nEpisode 8 is a day early on campusloop.space.\n\n#SeventyFive #baraat #collegelife #attendance #webseries"
+}

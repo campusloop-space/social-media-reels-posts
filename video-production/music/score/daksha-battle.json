@@ -1,0 +1,180 @@
+{
+ "name": "daksha-battle",
+ "file": "daksha-battle.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "D minor (E minor from 24 s to 40 s)",
+ "bpm": 180,
+ "meter": "3/4, one bar is one second",
+ "melody": "D G A D C A G E",
+ "use": "Daksha fights",
+ "sections": [
+  {
+   "name": "march-in",
+   "start": 0.0,
+   "end": 8.0,
+   "what": "low spiccato and big drums"
+  },
+  {
+   "name": "horns",
+   "start": 8.0,
+   "end": 24.0,
+   "what": "horns with the melody"
+  },
+  {
+   "name": "higher",
+   "start": 24.0,
+   "end": 40.0,
+   "what": "a step up, violins with the melody, horns push"
+  },
+  {
+   "name": "break",
+   "start": 40.0,
+   "end": 48.0,
+   "what": "a heartbeat drum and one flute"
+  },
+  {
+   "name": "return",
+   "start": 48.0,
+   "end": 64.0,
+   "what": "the melody twice as slow and twice as big"
+  },
+  {
+   "name": "charge",
+   "start": 64.0,
+   "end": 78.0,
+   "what": "full speed, everybody, climbing"
+  },
+  {
+   "name": "last-blow",
+   "start": 78.0,
+   "end": 80.0,
+   "what": "one chord, one blow, the hall"
+  }
+ ],
+ "hits": [
+  {
+   "at": 8.0,
+   "what": "horns enter"
+  },
+  {
+   "at": 24.0,
+   "what": "a step higher"
+  },
+  {
+   "at": 40.0,
+   "what": "blow, then the break"
+  },
+  {
+   "at": 48.0,
+   "what": "the big return"
+  },
+  {
+   "at": 64.0,
+   "what": "full speed"
+  },
+  {
+   "at": 78.0,
+   "what": "last blow"
+  }
+ ],
+ "stops": [
+  {
+   "from": 40.4,
+   "to": 47.9,
+   "what": "break: only heart, flute and a growing chord"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 8
+  },
+  {
+   "from": 40.3,
+   "to": 46
+  }
+ ],
+ "bars": [
+  0.0,
+  1.0,
+  2.0,
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  7.0,
+  8.0,
+  9.0,
+  10.0,
+  11.0,
+  12.0,
+  13.0,
+  14.0,
+  15.0,
+  16.0,
+  17.0,
+  18.0,
+  19.0,
+  20.0,
+  21.0,
+  22.0,
+  23.0,
+  24.0,
+  25.0,
+  26.0,
+  27.0,
+  28.0,
+  29.0,
+  30.0,
+  31.0,
+  32.0,
+  33.0,
+  34.0,
+  35.0,
+  36.0,
+  37.0,
+  38.0,
+  39.0,
+  40.0,
+  41.0,
+  42.0,
+  43.0,
+  44.0,
+  45.0,
+  46.0,
+  47.0,
+  48.0,
+  49.0,
+  50.0,
+  51.0,
+  52.0,
+  53.0,
+  54.0,
+  55.0,
+  56.0,
+  57.0,
+  58.0,
+  59.0,
+  60.0,
+  61.0,
+  62.0,
+  63.0,
+  64.0,
+  65.0,
+  66.0,
+  67.0,
+  68.0,
+  69.0,
+  70.0,
+  71.0,
+  72.0,
+  73.0,
+  74.0,
+  75.0,
+  76.0,
+  77.0,
+  78.0,
+  79.0
+ ]
+}

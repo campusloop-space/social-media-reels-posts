@@ -1,0 +1,452 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 1,
+ "title": "One Roll Number",
+ "cover": "This boy is *five* people",
+ "logline": "Kabir answers for the whole class and never for himself. Sir ties his attendance to Meher, who sleeps through mornings, and somebody has to wake her.",
+ "percent": {
+  "meher": [
+   52.0,
+   52.5
+  ],
+  "kabir": [
+   49.0,
+   49.5
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 52.0,
+   "kabir": 49.0,
+   "attended": [
+    52,
+    49
+   ],
+   "held": 100,
+   "why": "start of the season: 100 class hours held"
+  },
+  {
+   "line": "n9",
+   "meher": 52.5,
+   "kabir": 49.5,
+   "attended": [
+    53,
+    50
+   ],
+   "held": 101,
+   "why": "first class together"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "This boy is *five* people.",
+   "say": "This boy is five people.",
+   "en": "This boy is *five* people.",
+   "gap": 0.1,
+   "feel": "A fact, read from a file. No wink."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "voice": "boy-cold",
+   "text": "*Present,* sir!",
+   "say": "Present, sir!",
+   "en": "*Present,* sir!",
+   "gap": 0.05,
+   "feel": "Blocked nose. Kabir pretending to be a boy with a cold."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "voice": "boy-deep",
+   "text": "Present, *sir.*",
+   "say": "Present, sir.",
+   "en": "Present, *sir.*",
+   "gap": 0.05,
+   "feel": "Very deep, bored. A second boy."
+  },
+  {
+   "id": "k3",
+   "who": "k",
+   "voice": "girl-sleepy",
+   "text": "Present... *sir.*",
+   "say": "Present... sir.",
+   "en": "Present... *sir.*",
+   "gap": 0.15,
+   "feel": "A sleepy girl, half a second too late."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "*Kabir?*",
+   "say": "कबीर?",
+   "en": "*Kabir?*",
+   "gap": 0.5,
+   "feel": "Exactly as flat as the other names. He already knows."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "But never *himself.* Forty-nine percent.",
+   "say": "But never himself. Forty-nine percent.",
+   "en": "But never *himself.* Forty-nine percent.",
+   "gap": 0.3,
+   "feel": "Drop the voice on 'himself', then read the number like a price."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "This is Meher. Topper. Fifty-two. *Asleep.*",
+   "say": "This is Meh-her. Topper. Fifty-two. Asleep.",
+   "en": "This is Meher. Topper. Fifty-two. *Asleep.*",
+   "gap": 0.3,
+   "feel": "A list of four stamps. The last one is the joke, throw it away."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Below seventy-five, you cannot sit the *exam.*",
+   "say": "Below seventy-five, you cannot sit the exam.",
+   "en": "Below seventy-five, you cannot sit the *exam.*",
+   "gap": 0.2,
+   "feel": "The rule on the wall. Tired of saying it."
+  },
+  {
+   "id": "n4b",
+   "who": "n",
+   "text": "Sir counts to one decimal. He has never rounded *up.*",
+   "say": "Sir counts to one decimal. He has never rounded up.",
+   "en": "Sir counts to one decimal. He has never rounded *up.*",
+   "gap": 0.2,
+   "feel": "A warning from somebody who has worked with him for thirty years."
+  },
+  {
+   "id": "p2",
+   "who": "p",
+   "text": "Aaj se tum dono ek roll *number.*",
+   "say": "आज से तुम दोनों एक roll number.",
+   "en": "From today, you two are one roll *number.*",
+   "gap": 0.15,
+   "feel": "Not angry. A man solving a sum."
+  },
+  {
+   "id": "p3",
+   "who": "p",
+   "text": "Ek absent, toh dono *absent.*",
+   "say": "एक absent, तो दोनों absent.",
+   "en": "One absent, then both *absent.*",
+   "gap": 0.35,
+   "feel": "Each word its own tap of the pen."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "I am the attendance register. I have seen weddings with less *commitment.*",
+   "say": "I am the attendance register. I have seen weddings with less commitment.",
+   "en": "I am the attendance register. I have seen weddings with less *commitment.*",
+   "gap": 0.35,
+   "feel": "The first time it speaks about itself. Dry, a little proud of its age."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Next morning. Class in six minutes. She did not *wake* up.",
+   "say": "Next morning. Class in six minutes. She did not wake up.",
+   "en": "Next morning. Class in six minutes. She did not *wake* up.",
+   "gap": 0.2,
+   "feel": "Quicker. The clock has started."
+  },
+  {
+   "id": "g1",
+   "who": "g",
+   "text": "Ladke andar nahi jaate. *Reason?*",
+   "say": "लड़के अंदर नहीं जाते. Reason?",
+   "en": "Boys can't go in. *Reason?*",
+   "gap": 0.15,
+   "feel": "He has asked this every day for twenty years and means it every time."
+  },
+  {
+   "id": "k4",
+   "who": "k",
+   "text": "*Attendance.*",
+   "say": "Attendance.",
+   "en": "*Attendance.*",
+   "gap": 0.2,
+   "feel": "Own voice. Honest, out of breath."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "He wrote it down. In quotation *marks.*",
+   "say": "He wrote it down. In quotation marks.",
+   "en": "He wrote it down. In quotation *marks.*",
+   "gap": 0.3,
+   "feel": "Professional contempt for the gate register."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Eleven calls. Two pebbles. One wrong window. One very awake *warden.*",
+   "say": "Eleven calls. Two pebbles. One wrong window. One very awake warden.",
+   "en": "Eleven calls. Two pebbles. One wrong window. One very awake *warden.*",
+   "gap": 0.2,
+   "feel": "Items on a bill, each one worse."
+  },
+  {
+   "id": "k5",
+   "who": "k",
+   "voice": "p",
+   "text": "Roll number fifty-two! Khadi ho *jao!*",
+   "say": "Roll number fifty-two! खड़ी हो जाओ!",
+   "en": "Roll number fifty-two! Stand *up,* please!",
+   "gap": 0.15,
+   "feel": "Kabir doing sir, perfectly. It must sound like the real sir, a little farther away."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Present, *sir!*",
+   "say": "Present, sir!",
+   "en": "Present, *sir!*",
+   "gap": 0.35,
+   "feel": "Asleep. Pure reflex, very loud."
+  },
+  {
+   "id": "p4",
+   "who": "p",
+   "text": "Forty-nine? *Fifty-two?*",
+   "say": "Forty-nine? Fifty-two?",
+   "en": "Forty-nine? *Fifty-two?*",
+   "gap": 0.2,
+   "feel": "He looks at the clock, not at them."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Present, sir. *Dono.*",
+   "say": "Present, sir. दोनों.",
+   "en": "Present, sir. *Both.*",
+   "gap": 0.9,
+   "feel": "Yawning. She does not know that she has just done something."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "In two years, nobody had ever said it for *him.*",
+   "say": "In two years, nobody had ever said it for him.",
+   "en": "In two years, nobody had ever said it for *him.*",
+   "gap": 1.5,
+   "feel": "Slower. The joke leaves the room. Let 'him' land and stop."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "She was asleep again. On her wrist, a *stamp.*",
+   "say": "She was asleep again. On her wrist, a stamp.",
+   "en": "She was asleep again. On her wrist, a *stamp.*",
+   "gap": 0.3,
+   "feel": "Lean in. A secret between the register and the viewer."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "An owl. And a time. Four fifty *a.m.*",
+   "say": "An owl. And a time. Four fifty A.M.",
+   "en": "An owl. And a time. Four fifty *a.m.*",
+   "gap": 0.6,
+   "feel": "One item at a time. No question mark, the viewer asks it."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "low, slides along the last row at bench height",
+   "see": "Five seats, five school bags propped upright, each wearing a cap. Under the benches Kabir crawls from bag to bag on his elbows like a soldier. Counter lower left: MEHER 52.0, KABIR 49.0, both red.",
+   "sound": "roll call murmur, a fan with one bad blade"
+  },
+  {
+   "line": "k1",
+   "place": "classroom",
+   "size": "close",
+   "camera": "locked, face fills the frame, two hard cuts inside, one per voice",
+   "see": "Kabir under the bench. Nose pinched: a boy with a cold. Cut. Chin in his neck: a big bored boy. Cut. Eyes half shut, twirling hair he does not have: a sleepy girl. Each time a hand goes up next to another bag.",
+   "sound": "three voices, one echo under the wood"
+  },
+  {
+   "line": "p1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "straight on, still",
+   "see": "Sir at his desk: grey sweater vest, pen on a cord around his neck, a pencil stub behind his ear that nobody has ever seen him use. He does not look up.",
+   "sound": "one page turns"
+  },
+  {
+   "line": "n2",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "Kabir, now on his own seat. His knuckles rest on the bench as if he was about to knock. His mouth opens, closes. He looks out of the window. KABIR 49.0 blinks.",
+   "sound": "the room holds its breath, the fan ticks"
+  },
+  {
+   "line": "n3",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "whip pan to the front bench, then still",
+   "see": "Meher sits perfectly straight in a mustard hoodie, a pencil through her bun, eyes wide open. The eyes are drawn on two sticky notes on her glasses. Behind them she sleeps. MEHER 52.0 blinks.",
+   "sound": "soft snore"
+  },
+  {
+   "line": "n4",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked",
+   "see": "The wall notice in big print: NO EXAM BELOW 75.",
+   "sound": "a drop of glue lands"
+  },
+  {
+   "line": "n4b",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "same frame, closer",
+   "see": "Sir's pen comes in and corrects it to 75.0. He adds the full stop twice, to be sure.",
+   "sound": "pen scratch"
+  },
+  {
+   "line": "p2",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "top down",
+   "see": "Two attendance slips, 49 and 52. Sir lines up the corners, puts them on the red register and staples straight through. Thunk.",
+   "sound": "stapler like a door bolt"
+  },
+  {
+   "line": "p3",
+   "place": "classroom",
+   "size": "over-shoulder",
+   "camera": "over sir's shoulder, small push in",
+   "see": "Meher wakes at the thunk, one paper eye falls off. She looks left, Kabir looks right. They have never seen each other before.",
+   "sound": "paper eye lands, tick"
+  },
+  {
+   "line": "n5",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "slow push in on the cover",
+   "see": "The narrator: a fat red cloth register, white label SEM 1 TO 8, corners worn round, a fresh staple in its cover like a wedding ring.",
+   "sound": "a dusty sigh"
+  },
+  {
+   "line": "n6",
+   "place": "hostel room",
+   "size": "medium",
+   "camera": "from above, slow turn",
+   "see": "Meher face down in the same hoodie, one shoe on. Her phone crawls across the floor, ringing. The alarm clock is gagged with a sock.",
+   "sound": "buzzing phone, choked alarm"
+  },
+  {
+   "line": "g1",
+   "place": "gate",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "Girls' hostel gate. The guard's palm fills half the frame, a whistle in his teeth. His gate register is thick as a brick and tied to the table with string.",
+   "sound": "short whistle"
+  },
+  {
+   "line": "k4",
+   "place": "gate",
+   "size": "over-shoulder",
+   "camera": "over the guard's shoulder at Kabir",
+   "see": "Kabir bends over his knees, hair wet, shirt buttoned one hole wrong, bag open.",
+   "sound": "panting"
+  },
+  {
+   "line": "n7",
+   "place": "gate",
+   "size": "insert",
+   "camera": "locked on the page",
+   "see": "Column REASON. The guard writes ATTENDANCE, looks up at Kabir, looks down, and slowly adds two quotation marks.",
+   "sound": "pen, pen. Pen, pen."
+  },
+  {
+   "line": "n8",
+   "place": "gate",
+   "size": "wide",
+   "camera": "still, Kabir small under a wall of windows",
+   "see": "He throws a pebble. The wrong window lights up: the warden in a face mask. Kabir becomes a bicycle behind the bicycles.",
+   "sound": "tick of a pebble, window latch"
+  },
+  {
+   "line": "k5",
+   "place": "gate",
+   "size": "close",
+   "camera": "low, slow push in",
+   "see": "Kabir puts his chin in, pulls his shoulders narrow and turns into sir. He even straightens a pen that is not there.",
+   "sound": "his voice slaps back from the walls"
+  },
+  {
+   "line": "m1",
+   "place": "gate",
+   "size": "medium",
+   "camera": "from below, up at the window",
+   "see": "A window flies open. Meher stands to attention, toothbrush in her mouth, eyes shut.",
+   "sound": "shutter bang, pigeons"
+  },
+  {
+   "line": "p4",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "from the last row to the door",
+   "see": "Wall clock 7:59:50. The two fall through the door. Her slippers are on the wrong feet, he carries her bag and his.",
+   "sound": "running steps stop dead"
+  },
+  {
+   "line": "m2",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "two-shot, still",
+   "see": "She puts up one hand without lifting her head from the bench. He turns to her, slowly.",
+   "sound": "the fan"
+  },
+  {
+   "line": "n9",
+   "place": "classroom",
+   "size": "close",
+   "camera": "very slow push in, nothing else moves",
+   "see": "Kabir's face. He is waiting for a joke and no joke comes. The counter rolls to 52.5 and 49.5 and he does not look at it. Hold after the line.",
+   "sound": "room tone only, one breath"
+  },
+  {
+   "line": "n10",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "two-shot, slides down to the bench",
+   "see": "Meher is asleep again on her folded arm. Her sleeve has slipped. Kabir notices something and leans in.",
+   "sound": "soft snore, slower now"
+  },
+  {
+   "line": "n11",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked on the wrist",
+   "see": "A blue ink stamp: an owl and 04:50 AM. Kabir looks around to see if anybody saw it, and pulls the sleeve back over it with one finger.",
+   "sound": "cloth on cloth, a far-off owl"
+  }
+ ],
+ "planted": [
+  "the staple in the cover (each episode leaves one mark on the register)",
+  "the owl stamp, 04:50 (umbrella in 3, cafe in 4)",
+  "sir's pencil stub (6, 12)",
+  "Kabir's knuckles on the wood (8, 12)",
+  "Kabir calling up to her window in somebody else's voice (12 turns it around)",
+  "sir never rounds up: 75 becomes 75.0"
+ ],
+ "hangs_on": "Secret: where does the topper come from at 4:50 in the morning?",
+ "caption": "He says “present” for everyone. Nobody has ever said it for him.\n\nHow many proxies have you given this month?\n\nSeventy-Five, a CampusLoop Original. Episode 1 of 12.\nEpisode 2 is a day early on campusloop.space.\n\n#SeventyFive #attendance #collegelife #hostellife #webseries"
+}

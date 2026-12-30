@@ -1,14 +1,42 @@
-# Posting order, one reel per line. Two a day at 13:05 and 21:05 IST.
+# Posting order, one reel per line. Up to four a day at 09:35, 13:05, 18:05 and 21:05 IST.
 # A reel with a day and a time keeps that slot, the others fill the free slots in order.
+# A reel that is not finished yet stays in the plan and is passed by until its video is in the release.
 # Reels that are already out are listed in schedule.py. The earlier stories and the series ROOM 217 were dropped on 2026-12-30.
-start 2026-12-31
-au-02-deadline
+start 2026-12-31 13:05
+au-05-stand-up 2026-12-31 13:05
+st-02-next-year 2026-12-31 18:05
 au-01-new-year 2026-12-31 21:05
-au-07-you-too 2027-01-01 13:05
-au-05-stand-up
-au-03-dal
-au-08-wifi
-au-04-git-blame
-au-06-viva-chess
-au-09-extra-sheet
-au-10-weakness
+# 21:05 is the hour of Daksha, 18:05 the hour of Seventy-Five
+st-03-resolutions 2027-01-01 18:05
+dk-101-the-parrot-who-knew-my-name 2027-01-01 21:05
+dk-102-do-not-laugh 2027-01-02 21:05
+dk-103-present-sir 2027-01-03 21:05
+dk-104-one-tear 2027-01-04 21:05
+dk-105-tell-him-yourself 2027-01-05 21:05
+dk-106-elbows 2027-01-06 21:05
+dk-107-four-minutes-at-sunset 2027-01-07 21:05
+dk-108-the-wrong-one-passed 2027-01-08 21:05
+dk-109-things-i-must-not-forget 2027-01-09 21:05
+dk-110-nobody-complained-about-the-dal 2027-01-10 21:05
+dk-111-seen-from-space 2027-01-11 21:05
+dk-112-it-always-stops-in-the-middle 2027-01-12 21:05
+# told stories and aura reels
+au-07-you-too 2027-01-01 09:35
+st-13-papa-appears 2027-01-01 13:05
+au-03-dal 2027-01-02 09:35
+st-06-tell-maa 2027-01-02 13:05
+au-08-wifi 2027-01-03 09:35
+st-10-backlogs 2027-01-03 13:05
+au-04-git-blame 2027-01-04 09:35
+st-11-chairs 2027-01-04 13:05
+au-06-viva-chess 2027-01-05 09:35
+st-12-extra-line 2027-01-05 13:05
+au-09-extra-sheet 2027-01-06 09:35
+st-07-after-two 2027-01-06 13:05
+au-10-weakness 2027-01-07 09:35
+st-08-dal 2027-01-07 13:05
+st-05-gate-lies 2027-01-08 13:05
+st-09-lift 2027-01-09 13:05
+# festivals
+st-04-kite 2027-01-14 18:05
+st-14-article-nine 2027-01-26 09:35

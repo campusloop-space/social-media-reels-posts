@@ -1,0 +1,139 @@
+{
+ "name": "seventyfive-comedy",
+ "file": "seventyfive-comedy.mp3",
+ "seconds": 75.0,
+ "loop": true,
+ "key": "A minor",
+ "bpm": 128,
+ "melody": "A E D C B C A G#",
+ "use": "comedy of seventyfive; loops from 75.0 s to 0",
+ "sections": [
+  {
+   "name": "tiptoe",
+   "start": 0.0,
+   "end": 15.0,
+   "what": "bassoon tune over bass and snaps"
+  },
+  {
+   "name": "two-of-them",
+   "start": 15.0,
+   "end": 30.0,
+   "what": "clarinet and pizzicato tune, hand drums"
+  },
+  {
+   "name": "chase",
+   "start": 30.0,
+   "end": 45.0,
+   "what": "major key, flute and clarinet run"
+  },
+  {
+   "name": "whisper",
+   "start": 45.0,
+   "end": 60.0,
+   "what": "only fingers, bass and a low bassoon"
+  },
+  {
+   "name": "everybody",
+   "start": 60.0,
+   "end": 75.0,
+   "what": "the full band, then back to the top"
+  }
+ ],
+ "hits": [
+  {
+   "at": 13.125,
+   "what": "stop chord"
+  },
+  {
+   "at": 26.25,
+   "what": "stop chord"
+  },
+  {
+   "at": 43.125,
+   "what": "stop chord"
+  },
+  {
+   "at": 56.25,
+   "what": "stop chord"
+  },
+  {
+   "at": 73.125,
+   "what": "stop chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 13.406,
+   "to": 15.0,
+   "what": "silence for a joke"
+  },
+  {
+   "from": 26.531,
+   "to": 30.0,
+   "what": "silence for a joke, one low bassoon note at 28.36 s"
+  },
+  {
+   "from": 43.406,
+   "to": 45.0,
+   "what": "silence for a joke"
+  },
+  {
+   "from": 56.531,
+   "to": 60.0,
+   "what": "silence for a joke"
+  },
+  {
+   "from": 73.406,
+   "to": 75.0,
+   "what": "silence for a joke"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 75
+  }
+ ],
+ "bars": [
+  0.0,
+  1.875,
+  3.75,
+  5.625,
+  7.5,
+  9.375,
+  11.25,
+  13.125,
+  15.0,
+  16.875,
+  18.75,
+  20.625,
+  22.5,
+  24.375,
+  26.25,
+  28.125,
+  30.0,
+  31.875,
+  33.75,
+  35.625,
+  37.5,
+  39.375,
+  41.25,
+  43.125,
+  45.0,
+  46.875,
+  48.75,
+  50.625,
+  52.5,
+  54.375,
+  56.25,
+  58.125,
+  60.0,
+  61.875,
+  63.75,
+  65.625,
+  67.5,
+  69.375,
+  71.25,
+  73.125
+ ]
+}

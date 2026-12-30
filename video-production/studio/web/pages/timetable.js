@@ -1,6 +1,6 @@
 import { cover, day, dayKey, h, number, STATUS, time } from '../dom.js';
 
-const PERIODS = ['13:05', '18:05', '21:05'];
+const PERIODS = ['09:35', '13:05', '18:05', '21:05'];
 const SHOW = { all: 'Everything', coming: 'Still to come', posted: 'Posted', held: 'On hold or missed', changed: 'Changed by you' };
 let chosen = 'coming', searched = '';
 

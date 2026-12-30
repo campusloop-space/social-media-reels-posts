@@ -1,0 +1,31 @@
+# Things I Must Not Forget
+
+He reaches her hiding place an hour before the hunters and finds that she has written him on leaves, so that she does not lose him.
+
+Planted: she knows that she will lose more memories (11); second slip from 'her' to 'you' (12); the promise that the town is safe (broken in 10); she lies when it hurts (12)
+Hangs on: A found line turns the goodbye around: she lied. Can he reach her in time?
+
+1. **n1** “The girl I love had to read my name from a *leaf*.” (shelter, dawn 05:10, insert, tiny push): A large leaf, held by a hand with stars under the skin. One word is scratched on it in crooked letters: PRINCE. Sound: leaf, wind in roots
+2. **n1** “The girl I love had to read my name from a *leaf*.” (shelter, dawn 05:10, close, holds): Daksha, a grown woman with stars under her skin, holds a big leaf like a passport. Her eyes go from the leaf to him, and back to the leaf. Sound: leaf, wind in roots
+3. **n2** “I had run all night to reach her before the *hunters* did.” (path, night 04:30, wide, races beside him): Prince runs through black jungle, phone torch in one fist, the dark feather in the other. Above the trees a silver crack points the way. Sound: breath, branches, far hum
+4. **n2** “I had run all night to reach her before the *hunters* did.” (shelter, dawn 05:08, wide, low, slow push): Giant roots stand like the walls of a church. Between them hangs a curtain of caught starlight. He falls through it onto his knees. Sound: leaves, then sudden quiet
+5. **n3** “Each time she cried, she lost a memory. So she had written me *down*.” (shelter, dawn 05:09, wide, slow turn, all around): Inside, hundreds of leaves hang from the roots on threads, and every one has writing on it. A parrot walks in under them, and in the starlight she becomes a woman. Sound: dry leaves like small bells
+6. **n3** “Each time she cried, she lost a memory. So she had written me *down*.” (shelter, dawn 05:09, insert, moves past the leaves): Drawings: a shoe with an open lace. A plate with a cover. A boy laughing. Under this one, three lines, so that she does not miss it. Sound: leaves turning
+7. **d1** “This is Prince. Do not *bite*.” (shelter, dawn 05:10, medium, both in frame): She compares him with the drawing on the leaf, which has big ears. She decides that it is him. She does not bite. Sound: one leaf
+8. **d2** “He says, I am fine. He is not *fine*.” (shelter, dawn 05:11, close, slow push): She reads the second leaf. At the last word she looks up at his face and sees that the leaf is right. Sound: one low warm note
+9. **a1** “Come with me. We can *hide*.” (shelter, dawn 05:11, medium, quick, with him): He takes her hand and pulls towards the way out. She does not move. She is not heavy. She has decided. Sound: steps, cloth
+10. **d3** “Question. They find me when you laugh. How long can you live without *laughing*?” (shelter, dawn 05:12, close, holds): She asks as she always asks, head tilted, as if this were about somebody else. Sound: leaves stop
+11. **d3** “Question. They find me when you laugh. How long can you live without *laughing*?” (shelter, dawn 05:12, insert, slides over): The drawing of the laughing boy with the three lines under it. Behind it, between the roots, the silver crack in the sky has come nearer. Sound: a thin hum
+12. **a2** “My whole *life*.” (shelter, dawn 05:12, close, holds): Prince. No smile. He would do it. We see that he would do it. Sound: his breath
+13. **d4** “That is what I am *afraid* of.” (shelter, dawn 05:12, close, tiny push): She lays her hand on his cheek. Her thumb lies next to his mouth, where the laugh would be. Sound: heart, two of them
+14. **d5** “Also, love grows in *absence*. I measured it.” (shelter, dawn 05:13, medium, holds): She takes the hand away, straightens her back and points at a leaf with a very bad graph on it. Sound: leaf taps on wood
+15. **a3** “On how many *people*?” (shelter, dawn 05:13, insert, push in on the leaf): The graph has one axis called 'days without him', one line that goes straight up, and a single dot. Sound: a pencil dot
+16. **d6** “*One*.” (shelter, dawn 05:13, close, holds): She looks at the dot. Then at him. She is the dot. Sound: quiet, a bird wakes
+17. **n4** “Then the roots turned *silver*.” (shelter, dawn 05:14, wide, slow tilt up): Silver runs up the roots like frost on glass. The hanging leaves curl. The birds stop in the middle of a song. Sound: ice sounds, metal hum
+18. **s1** “Keeper. Come home, and the town is *safe*.” (shelter, dawn 05:14, medium, still): Three tall figures in grey stand behind the starlight curtain. The first one speaks. His mouth is half a second late. Sound: a voice without a room
+19. **a4** “Stay. Please. Will you even *miss* me?” (shelter, dawn 05:15, close, handheld, near): Prince holds her sleeve with two fingers, like a child at a station. Sound: only his voice
+20. **d7** “*No*.” (shelter, dawn 05:15, close, does not move): Her face shows nothing at all. It is perfect. She opens his fingers, one after the other. Sound: total silence
+21. **n5** “She walked into the light. For one minute I hated *you*. Her. I hated her.” (shelter, dawn 05:16, wide, from behind him): She walks into the white light with a straight back and does not turn. The curtain closes. He stands in a dark room full of leaves. Sound: light goes out like a held note
+22. **n5** “She walked into the light. For one minute I hated *you*. Her. I hated her.” (shelter, dawn 05:17, close, holds): He tears one leaf from its thread and wants to throw it. He sees that it is the drawing of his shoe. He cannot throw it. Sound: his breath, too fast
+23. **n6** “On the floor lay one more *leaf*. Her handwriting.” (shelter, dawn 05:18, insert, slow tilt down): By his open shoe lies one leaf. It is still wet. His hand comes into the picture, picks it up and turns it over. Sound: a drop on a leaf
+24. **d8** “If he asks me to stay, I *lie*.” (shelter, dawn 05:02, close, very slow push, then black): Before he came. She sits alone under the leaves and writes, and wipes her cheek with the back of her hand. She practises the face with nothing in it. The green light goes out. Sound: a thorn writes on a leaf, the green light goes out with a breath

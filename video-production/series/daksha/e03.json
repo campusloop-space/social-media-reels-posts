@@ -1,0 +1,345 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 3,
+ "title": "Present, Sir",
+ "cover": "MY PARROT GAVE *PROXY*",
+ "logline": "Locked on the roof with one attendance missing, Prince hears his own voice answer the roll call from a tree.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "My parrot marked twelve students present. Only *one* was there.",
+   "gap": 0.3,
+   "feel": "proud and ashamed at once"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I needed one more *attendance*, or no exam. And Veer had locked me on the roof.",
+   "gap": 0.3,
+   "feel": "quick, the clock is running"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "From up there, I heard sir call my name. *Silence*.",
+   "gap": 0.9,
+   "feel": "lets the last word sink"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then, from the tree, in my own *voice*:",
+   "gap": 0.3,
+   "feel": "slow, sets the surprise"
+  },
+  {
+   "id": "p1",
+   "who": "parrot",
+   "text": "Present, *sir*.",
+   "gap": 0.6,
+   "feel": "perfect copy of Prince, sleepy"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She could have stopped there. She did *not*.",
+   "gap": 0.2,
+   "feel": "already knows the damage"
+  },
+  {
+   "id": "p2",
+   "who": "parrot",
+   "text": "Present, sir. Present, sir. Yes, *sir*.",
+   "gap": 0.3,
+   "feel": "three voices: high, bored, deep"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Full attendance. Sir had to sit *down*.",
+   "gap": 0.4,
+   "feel": "deadpan, soft on 'down'"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then she borrowed the head of department's *voice*.",
+   "gap": 0.25,
+   "feel": "delighted, tries to hide it"
+  },
+  {
+   "id": "p3",
+   "who": "parrot",
+   "text": "Veer. My office. Bring your *father*.",
+   "gap": 0.5,
+   "feel": "big angry man, echoing"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Our class rep came up and opened the *door*.",
+   "gap": 0.3,
+   "feel": "relief, light steps"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "I'm Meera. Your bird gave my proxy. I was *sitting* there.",
+   "gap": 0.3,
+   "feel": "rapid, offended, enjoying it"
+  },
+  {
+   "id": "p4",
+   "who": "parrot",
+   "text": "Question. Why say present for someone who is *absent*?",
+   "gap": 0.3,
+   "feel": "flat, truly curious"
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "That's not cheating, yaar. That's *friendship*.",
+   "say": "That's not cheating, yaahr. That's friendship.",
+   "gap": 0.5,
+   "feel": "easy, as if everybody knows"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Nobody had ever said present for *me* before.",
+   "gap": 0.8,
+   "feel": "quiet, looks away"
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "But Meera had filmed it. By lunch, forty thousand *views*.",
+   "gap": 0.3,
+   "feel": "the fun turns sharp"
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Then a new number joined our class group. No name. No *photo*.",
+   "gap": 1.1,
+   "feel": "slower with every short sentence"
+  },
+  {
+   "id": "s1",
+   "who": "scout",
+   "text": "Do not move the *bird*.",
+   "gap": 0.8,
+   "feel": "no feeling, no breath, metal"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "court",
+   "time": "morning 10:15",
+   "size": "close",
+   "camera": "through leaves, slow push",
+   "see": "Deep in a neem tree, among green leaves, a green parrot with a blue ribbon on her leg. Her beak opens wide like a singer's.",
+   "sound": "morning birds, a pen clicks"
+  },
+  {
+   "line": "n1",
+   "place": "court",
+   "time": "morning 10:15",
+   "size": "wide",
+   "camera": "high, looking down",
+   "see": "A class sits on mats under the tree because the building smells of fresh paint. Between the students there are eleven neat empty places.",
+   "sound": "murmur, a paint brush"
+  },
+  {
+   "line": "n2",
+   "place": "court",
+   "time": "morning 10:15",
+   "size": "insert",
+   "camera": "follows the finger",
+   "see": "The register. A finger moves down a row of red marks and stops at the total: 74.",
+   "sound": "finger on paper"
+  },
+  {
+   "line": "n2",
+   "place": "roof",
+   "time": "morning 10:15",
+   "size": "medium",
+   "camera": "shakes with the door",
+   "see": "Prince pulls at the iron roof door. The lock is on the other side. His ID card now hangs from a shoelace.",
+   "sound": "iron rattles"
+  },
+  {
+   "line": "n3",
+   "place": "roof",
+   "time": "morning 10:16",
+   "size": "over-shoulder",
+   "camera": "from behind him",
+   "see": "He stands at the chest-high wall. Far below, the class is as small as a chess board. He hears his name come up on the wind.",
+   "sound": "a thin far voice: his name"
+  },
+  {
+   "line": "n3",
+   "place": "roof",
+   "time": "morning 10:16",
+   "size": "close",
+   "camera": "holds",
+   "see": "His mouth opens to shout. He knows that nobody will hear. He closes it again.",
+   "sound": "wind only"
+  },
+  {
+   "line": "n4",
+   "place": "court",
+   "time": "morning 10:16",
+   "size": "close",
+   "camera": "leaves part",
+   "see": "Two leaves move aside. One amber eye looks down at the lecturer's bald head.",
+   "sound": "leaves"
+  },
+  {
+   "line": "p1",
+   "place": "court",
+   "time": "morning 10:16",
+   "size": "insert",
+   "camera": "snaps to the pen",
+   "see": "A pen writes a neat P next to the name Prince.",
+   "sound": "pen, one dry tick"
+  },
+  {
+   "line": "n5",
+   "place": "roof",
+   "time": "morning 10:16",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "Prince has stopped breathing. A smile starts, and he puts his hand on it, because laughing is not allowed.",
+   "sound": "wind drops"
+  },
+  {
+   "line": "p2",
+   "place": "court",
+   "time": "morning 10:17",
+   "size": "close",
+   "camera": "three quick cuts on the same face",
+   "see": "The parrot turns left, right and up. Each time she becomes a different student: neck long, eyes sleepy, chest out.",
+   "sound": "three clear voices"
+  },
+  {
+   "line": "n6",
+   "place": "court",
+   "time": "morning 10:17",
+   "size": "medium",
+   "camera": "gentle",
+   "see": "The lecturer lowers himself onto a plastic chair. He takes off his glasses and wipes them. It is a big day for him.",
+   "sound": "chair creaks, one sniff"
+  },
+  {
+   "line": "n7",
+   "place": "corridor",
+   "time": "morning 10:18",
+   "size": "medium",
+   "camera": "slides along the pillars",
+   "see": "Veer leans on a pillar and spins the roof key on his finger. Friend one and friend two laugh at something on a phone.",
+   "sound": "key ring, laughter"
+  },
+  {
+   "line": "p3",
+   "place": "corridor",
+   "time": "morning 10:18",
+   "size": "wide",
+   "camera": "low, speaker in the foreground",
+   "see": "The voice booms down the corridor. Veer's back goes straight. The key falls and he runs. The parrot sits behind the old loudspeaker.",
+   "sound": "echo, a key on stone, running shoes"
+  },
+  {
+   "line": "n8",
+   "place": "roof",
+   "time": "morning 10:21",
+   "size": "medium",
+   "camera": "door opens into the light",
+   "see": "The iron door swings open. Meera stands there with the key, a phone, two pens in her hair, out of breath and very interested.",
+   "sound": "bolt, hinge"
+  },
+  {
+   "line": "m1",
+   "place": "roof",
+   "time": "morning 10:21",
+   "size": "close",
+   "camera": "holds",
+   "see": "Meera counts the points on her fingers and leaves one finger pointing at herself.",
+   "sound": "wind, her bangles"
+  },
+  {
+   "line": "p4",
+   "place": "roof",
+   "time": "morning 10:21",
+   "size": "medium",
+   "camera": "the two of them in one frame",
+   "see": "The parrot lands on the water tank and tilts her head at Meera. Meera is not surprised that it talks. She is only thinking of an answer.",
+   "sound": "claws on plastic"
+  },
+  {
+   "line": "m2",
+   "place": "roof",
+   "time": "morning 10:22",
+   "size": "close",
+   "camera": "tiny push in",
+   "see": "Meera shrugs. For her this is as clear as water. Sun behind her hair.",
+   "sound": "one warm chord"
+  },
+  {
+   "line": "n9",
+   "place": "roof",
+   "time": "morning 10:22",
+   "size": "close",
+   "camera": "holds in profile",
+   "see": "Prince looks at the town so that they do not see his eyes. The ID card on its shoelace turns in the wind.",
+   "sound": "wind, a far train horn"
+  },
+  {
+   "line": "n10",
+   "place": "canteen",
+   "time": "noon 13:02",
+   "size": "insert",
+   "camera": "pushes into the phone",
+   "see": "A phone on a steel table with rings of tea. The video plays: tree, parrot, 'Present, sir'. The number of views runs like a taxi meter.",
+   "sound": "small phone sound, ticks"
+  },
+  {
+   "line": "n11",
+   "place": "canteen",
+   "time": "noon 13:04",
+   "size": "insert",
+   "camera": "holds",
+   "see": "The class group on the screen. A grey empty circle. 'Joined using this group's link.'",
+   "sound": "one message ping"
+  },
+  {
+   "line": "n11",
+   "place": "canteen",
+   "time": "noon 13:04",
+   "size": "wide",
+   "camera": "slow pull back",
+   "see": "Every phone in the canteen lights up in the same second. All heads go down. Only the fan moves.",
+   "sound": "twenty pings as one"
+  },
+  {
+   "line": "s1",
+   "place": "canteen",
+   "time": "noon 13:04",
+   "size": "insert",
+   "camera": "holds, then black",
+   "see": "The message appears one letter at a time. In the dark glass we see the reflection of the parrot on Prince's shoulder. The green light goes out.",
+   "sound": "the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "proxy as love (7 and 12)",
+  "the attendance register (12)",
+  "Meera's video, which brings the hunters (5 and 10)",
+  "his ID card hangs on a shoelace, so one shoe stays open (10 and 11)"
+ ],
+ "hangs_on": "Message from an unknown: somebody is watching the bird. From where?",
+ "caption": "I was locked on the roof. My attendance was in class.\n\nWho gives your proxy? Tag them before sir does.\n\nEpisode 3 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #proxy #attendance #collegelife"
+}

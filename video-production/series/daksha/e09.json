@@ -1,0 +1,369 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 9,
+ "title": "Things I Must Not Forget",
+ "cover": "SHE WROTE ME *DOWN*",
+ "logline": "He reaches her hiding place an hour before the hunters and finds that she has written him on leaves, so that she does not lose him.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The girl I love had to read my name from a *leaf*.",
+   "gap": 0.4,
+   "feel": "quiet, still hurts, half smile"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had run all night to reach her before the *hunters* did.",
+   "gap": 0.3,
+   "feel": "out of breath, in a hurry"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Each time she cried, she lost a memory. So she had written me *down*.",
+   "gap": 0.4,
+   "feel": "careful, as with thin glass"
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "This is Prince. Do not *bite*.",
+   "gap": 0.4,
+   "feel": "reads the label, checks him"
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "He says, I am fine. He is not *fine*.",
+   "gap": 0.5,
+   "feel": "reads slower, looks up"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "Come with me. We can *hide*.",
+   "gap": 0.25,
+   "feel": "fast, already pulling"
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Question. They find me when you laugh. How long can you live without *laughing*?",
+   "gap": 0.3,
+   "feel": "calm, has thought it through"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "My whole *life*.",
+   "gap": 0.4,
+   "feel": "no pause, he means it"
+  },
+  {
+   "id": "d4",
+   "who": "daksha",
+   "text": "That is what I am *afraid* of.",
+   "gap": 0.6,
+   "feel": "very soft, looks at his mouth"
+  },
+  {
+   "id": "d5",
+   "who": "daksha",
+   "text": "Also, love grows in *absence*. I measured it.",
+   "gap": 0.2,
+   "feel": "back to science, too bright"
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "On how many *people*?",
+   "gap": 0.2,
+   "feel": "cannot help it, nearly smiles"
+  },
+  {
+   "id": "d6",
+   "who": "daksha",
+   "text": "*One*.",
+   "gap": 0.6,
+   "feel": "caught, and honest about it"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then the roots turned *silver*.",
+   "gap": 0.3,
+   "feel": "drops, no air left"
+  },
+  {
+   "id": "s1",
+   "who": "scout",
+   "text": "Keeper. Come home, and the town is *safe*.",
+   "gap": 0.4,
+   "feel": "no feeling, reads the offer"
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "Stay. Please. Will you even *miss* me?",
+   "gap": 0.7,
+   "feel": "stops being brave"
+  },
+  {
+   "id": "d7",
+   "who": "daksha",
+   "text": "*No*.",
+   "gap": 1.1,
+   "feel": "clear, cold, a door closing"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She walked into the light. For one minute I hated *you*. Her. I hated her.",
+   "gap": 0.5,
+   "feel": "slips, voice shakes, corrects it"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "On the floor lay one more *leaf*. Her handwriting.",
+   "gap": 1.0,
+   "feel": "slow, afraid to read"
+  },
+  {
+   "id": "d8",
+   "who": "daksha",
+   "text": "If he asks me to stay, I *lie*.",
+   "gap": 0.8,
+   "feel": "writes it to herself, alone"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "shelter",
+   "time": "dawn 05:10",
+   "size": "insert",
+   "camera": "tiny push",
+   "see": "A large leaf, held by a hand with stars under the skin. One word is scratched on it in crooked letters: PRINCE.",
+   "sound": "leaf, wind in roots"
+  },
+  {
+   "line": "n1",
+   "place": "shelter",
+   "time": "dawn 05:10",
+   "size": "close",
+   "camera": "holds",
+   "see": "Daksha, a grown woman with stars under her skin, holds a big leaf like a passport. Her eyes go from the leaf to him, and back to the leaf.",
+   "sound": "leaf, wind in roots"
+  },
+  {
+   "line": "n2",
+   "place": "path",
+   "time": "night 04:30",
+   "size": "wide",
+   "camera": "races beside him",
+   "see": "Prince runs through black jungle, phone torch in one fist, the dark feather in the other. Above the trees a silver crack points the way.",
+   "sound": "breath, branches, far hum"
+  },
+  {
+   "line": "n2",
+   "place": "shelter",
+   "time": "dawn 05:08",
+   "size": "wide",
+   "camera": "low, slow push",
+   "see": "Giant roots stand like the walls of a church. Between them hangs a curtain of caught starlight. He falls through it onto his knees.",
+   "sound": "leaves, then sudden quiet"
+  },
+  {
+   "line": "n3",
+   "place": "shelter",
+   "time": "dawn 05:09",
+   "size": "wide",
+   "camera": "slow turn, all around",
+   "see": "Inside, hundreds of leaves hang from the roots on threads, and every one has writing on it. A parrot walks in under them, and in the starlight she becomes a woman.",
+   "sound": "dry leaves like small bells"
+  },
+  {
+   "line": "n3",
+   "place": "shelter",
+   "time": "dawn 05:09",
+   "size": "insert",
+   "camera": "moves past the leaves",
+   "see": "Drawings: a shoe with an open lace. A plate with a cover. A boy laughing. Under this one, three lines, so that she does not miss it.",
+   "sound": "leaves turning"
+  },
+  {
+   "line": "d1",
+   "place": "shelter",
+   "time": "dawn 05:10",
+   "size": "medium",
+   "camera": "both in frame",
+   "see": "She compares him with the drawing on the leaf, which has big ears. She decides that it is him. She does not bite.",
+   "sound": "one leaf"
+  },
+  {
+   "line": "d2",
+   "place": "shelter",
+   "time": "dawn 05:11",
+   "size": "close",
+   "camera": "slow push",
+   "see": "She reads the second leaf. At the last word she looks up at his face and sees that the leaf is right.",
+   "sound": "one low warm note"
+  },
+  {
+   "line": "a1",
+   "place": "shelter",
+   "time": "dawn 05:11",
+   "size": "medium",
+   "camera": "quick, with him",
+   "see": "He takes her hand and pulls towards the way out. She does not move. She is not heavy. She has decided.",
+   "sound": "steps, cloth"
+  },
+  {
+   "line": "d3",
+   "place": "shelter",
+   "time": "dawn 05:12",
+   "size": "close",
+   "camera": "holds",
+   "see": "She asks as she always asks, head tilted, as if this were about somebody else.",
+   "sound": "leaves stop"
+  },
+  {
+   "line": "d3",
+   "place": "shelter",
+   "time": "dawn 05:12",
+   "size": "insert",
+   "camera": "slides over",
+   "see": "The drawing of the laughing boy with the three lines under it. Behind it, between the roots, the silver crack in the sky has come nearer.",
+   "sound": "a thin hum"
+  },
+  {
+   "line": "a2",
+   "place": "shelter",
+   "time": "dawn 05:12",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince. No smile. He would do it. We see that he would do it.",
+   "sound": "his breath"
+  },
+  {
+   "line": "d4",
+   "place": "shelter",
+   "time": "dawn 05:12",
+   "size": "close",
+   "camera": "tiny push",
+   "see": "She lays her hand on his cheek. Her thumb lies next to his mouth, where the laugh would be.",
+   "sound": "heart, two of them"
+  },
+  {
+   "line": "d5",
+   "place": "shelter",
+   "time": "dawn 05:13",
+   "size": "medium",
+   "camera": "holds",
+   "see": "She takes the hand away, straightens her back and points at a leaf with a very bad graph on it.",
+   "sound": "leaf taps on wood"
+  },
+  {
+   "line": "a3",
+   "place": "shelter",
+   "time": "dawn 05:13",
+   "size": "insert",
+   "camera": "push in on the leaf",
+   "see": "The graph has one axis called 'days without him', one line that goes straight up, and a single dot.",
+   "sound": "a pencil dot"
+  },
+  {
+   "line": "d6",
+   "place": "shelter",
+   "time": "dawn 05:13",
+   "size": "close",
+   "camera": "holds",
+   "see": "She looks at the dot. Then at him. She is the dot.",
+   "sound": "quiet, a bird wakes"
+  },
+  {
+   "line": "n4",
+   "place": "shelter",
+   "time": "dawn 05:14",
+   "size": "wide",
+   "camera": "slow tilt up",
+   "see": "Silver runs up the roots like frost on glass. The hanging leaves curl. The birds stop in the middle of a song.",
+   "sound": "ice sounds, metal hum"
+  },
+  {
+   "line": "s1",
+   "place": "shelter",
+   "time": "dawn 05:14",
+   "size": "medium",
+   "camera": "still",
+   "see": "Three tall figures in grey stand behind the starlight curtain. The first one speaks. His mouth is half a second late.",
+   "sound": "a voice without a room"
+  },
+  {
+   "line": "a4",
+   "place": "shelter",
+   "time": "dawn 05:15",
+   "size": "close",
+   "camera": "handheld, near",
+   "see": "Prince holds her sleeve with two fingers, like a child at a station.",
+   "sound": "only his voice"
+  },
+  {
+   "line": "d7",
+   "place": "shelter",
+   "time": "dawn 05:15",
+   "size": "close",
+   "camera": "does not move",
+   "see": "Her face shows nothing at all. It is perfect. She opens his fingers, one after the other.",
+   "sound": "total silence"
+  },
+  {
+   "line": "n5",
+   "place": "shelter",
+   "time": "dawn 05:16",
+   "size": "wide",
+   "camera": "from behind him",
+   "see": "She walks into the white light with a straight back and does not turn. The curtain closes. He stands in a dark room full of leaves.",
+   "sound": "light goes out like a held note"
+  },
+  {
+   "line": "n5",
+   "place": "shelter",
+   "time": "dawn 05:17",
+   "size": "close",
+   "camera": "holds",
+   "see": "He tears one leaf from its thread and wants to throw it. He sees that it is the drawing of his shoe. He cannot throw it.",
+   "sound": "his breath, too fast"
+  },
+  {
+   "line": "n6",
+   "place": "shelter",
+   "time": "dawn 05:18",
+   "size": "insert",
+   "camera": "slow tilt down",
+   "see": "By his open shoe lies one leaf. It is still wet. His hand comes into the picture, picks it up and turns it over.",
+   "sound": "a drop on a leaf"
+  },
+  {
+   "line": "d8",
+   "place": "shelter",
+   "time": "dawn 05:02",
+   "size": "close",
+   "camera": "very slow push, then black",
+   "see": "Before he came. She sits alone under the leaves and writes, and wipes her cheek with the back of her hand. She practises the face with nothing in it. The green light goes out.",
+   "sound": "a thorn writes on a leaf, the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "she knows that she will lose more memories (11)",
+  "second slip from 'her' to 'you' (12)",
+  "the promise that the town is safe (broken in 10)",
+  "she lies when it hurts (12)"
+ ],
+ "hangs_on": "A found line turns the goodbye around: she lied. Can he reach her in time?",
+ "caption": "I asked her if she would miss me. She said one word.\n\nWho is the one person you would write down, so that you never forget them?\n\nEpisode 9 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #lovestory #storytime #heartbreak"
+}

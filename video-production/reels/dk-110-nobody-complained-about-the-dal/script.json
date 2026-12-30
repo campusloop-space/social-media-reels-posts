@@ -1,0 +1,200 @@
+{
+ "slug": "nobody-complained-about-the-dal",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "NOBODY COULD/*LAUGH*",
+ "name": "Nobody Complained About the Dal",
+ "series": "DAKSHA",
+ "episode": "S1 E10",
+ "next": "TO BE CONTINUED/Episode 11 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "On Monday, nobody in my college could *laugh.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "The mess served dal. Nobody *complained.* That is how I knew.",
+   "gap": 0.4,
+   "say": "The mess served daal. Nobody complained. That is how I knew.",
+   "act": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The sky had cracks. A world without feelings was taking *ours.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "They had promised to *spare* us. But forty thousand people had smiled at one parrot.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Sir took attendance. Everybody was present. Nobody was *there.*",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "I told Meera my best *joke.*",
+   "gap": 0.2,
+   "act": 0.45
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "*Noted.*",
+   "gap": 0.6,
+   "act": 0.5
+  },
+  {
+   "id": "v1",
+   "who": "veer",
+   "text": "I looked at you and I could not even *hate* you. What is wrong with me?",
+   "gap": 0.4,
+   "act": 0.6
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "And I was forgetting too. Even the girl I *love.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "I ran to the court to scream. I stepped on my own *shoelace.*",
+   "gap": 0.2,
+   "act": 0.45
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "I fell on my face, in front of the whole *college.*",
+   "gap": 0.8,
+   "act": 0.35
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nobody laughed. Last month, that was my *dream.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "I am *inspecting* the ground.",
+   "gap": 1.2,
+   "act": 0.55
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And Meera made a *sound.* Very small. Like a hiccup.",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Then Veer. Then *everyone.* And the sky began to close.",
+   "gap": 0.4,
+   "act": 0.6
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "All the cracks. Except *one.*",
+   "gap": 1.0,
+   "act": 0.6
+  },
+  {
+   "id": "c1",
+   "who": "chronos",
+   "text": "Who taught them *that?*",
+   "gap": 0.8,
+   "act": 0.5
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "name": "daksha-dark",
+ "file": "daksha-dark.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "D with E flat and A flat",
+ "bpm": 96,
+ "melody": "D G# A D C Ab G Eb (the Daksha melody, bent)",
+ "use": "the villain, machines, danger",
+ "sections": [
+  {
+   "name": "pulse",
+   "start": 0.0,
+   "end": 15.0,
+   "what": "metal pulse, low tremolo, scrapes"
+  },
+  {
+   "name": "machine",
+   "start": 15.0,
+   "end": 30.0,
+   "what": "spiccato engine, bent melody in tremolo violas"
+  },
+  {
+   "name": "closer",
+   "start": 30.0,
+   "end": 45.0,
+   "what": "basses join, cellos crawl after the melody"
+  },
+  {
+   "name": "it-is-here",
+   "start": 45.0,
+   "end": 60.0,
+   "what": "clusters climb, everything grows"
+  },
+  {
+   "name": "hit",
+   "start": 60.0,
+   "end": 65.0,
+   "what": "gong, drums, silence of the machine"
+  },
+  {
+   "name": "empty",
+   "start": 65.0,
+   "end": 80.0,
+   "what": "one slow metal beat, cold bells"
+  }
+ ],
+ "hits": [
+  {
+   "at": 60.0,
+   "what": "the hit"
+  }
+ ],
+ "stops": [
+  {
+   "from": 59.66,
+   "to": 60.0,
+   "what": "a gasp of silence before the hit"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 44
+  },
+  {
+   "from": 62,
+   "to": 80
+  }
+ ],
+ "bars": [
+  0.0,
+  2.5,
+  5.0,
+  7.5,
+  10.0,
+  12.5,
+  15.0,
+  17.5,
+  20.0,
+  22.5,
+  25.0,
+  27.5,
+  30.0,
+  32.5,
+  35.0,
+  37.5,
+  40.0,
+  42.5,
+  45.0,
+  47.5,
+  50.0,
+  52.5,
+  55.0,
+  57.5,
+  60.0,
+  62.5,
+  65.0,
+  67.5,
+  70.0,
+  72.5,
+  75.0,
+  77.5
+ ]
+}

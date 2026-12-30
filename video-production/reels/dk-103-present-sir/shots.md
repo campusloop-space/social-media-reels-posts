@@ -1,0 +1,29 @@
+# Present, Sir
+
+Locked on the roof with one attendance missing, Prince hears his own voice answer the roll call from a tree.
+
+Planted: proxy as love (7 and 12); the attendance register (12); Meera's video, which brings the hunters (5 and 10); his ID card hangs on a shoelace, so one shoe stays open (10 and 11)
+Hangs on: Message from an unknown: somebody is watching the bird. From where?
+
+1. **n1** “My parrot marked twelve students present. Only *one* was there.” (court, morning 10:15, close, through leaves, slow push): Deep in a neem tree, among green leaves, a green parrot with a blue ribbon on her leg. Her beak opens wide like a singer's. Sound: morning birds, a pen clicks
+2. **n1** “My parrot marked twelve students present. Only *one* was there.” (court, morning 10:15, wide, high, looking down): A class sits on mats under the tree because the building smells of fresh paint. Between the students there are eleven neat empty places. Sound: murmur, a paint brush
+3. **n2** “I needed one more *attendance*, or no exam. And Veer had locked me on the roof.” (court, morning 10:15, insert, follows the finger): The register. A finger moves down a row of red marks and stops at the total: 74. Sound: finger on paper
+4. **n2** “I needed one more *attendance*, or no exam. And Veer had locked me on the roof.” (roof, morning 10:15, medium, shakes with the door): Prince pulls at the iron roof door. The lock is on the other side. His ID card now hangs from a shoelace. Sound: iron rattles
+5. **n3** “From up there, I heard sir call my name. *Silence*.” (roof, morning 10:16, over-shoulder, from behind him): He stands at the chest-high wall. Far below, the class is as small as a chess board. He hears his name come up on the wind. Sound: a thin far voice: his name
+6. **n3** “From up there, I heard sir call my name. *Silence*.” (roof, morning 10:16, close, holds): His mouth opens to shout. He knows that nobody will hear. He closes it again. Sound: wind only
+7. **n4** “Then, from the tree, in my own *voice*:” (court, morning 10:16, close, leaves part): Two leaves move aside. One amber eye looks down at the lecturer's bald head. Sound: leaves
+8. **p1** “Present, *sir*.” (court, morning 10:16, insert, snaps to the pen): A pen writes a neat P next to the name Prince. Sound: pen, one dry tick
+9. **n5** “She could have stopped there. She did *not*.” (roof, morning 10:16, close, slow push in): Prince has stopped breathing. A smile starts, and he puts his hand on it, because laughing is not allowed. Sound: wind drops
+10. **p2** “Present, sir. Present, sir. Yes, *sir*.” (court, morning 10:17, close, three quick cuts on the same face): The parrot turns left, right and up. Each time she becomes a different student: neck long, eyes sleepy, chest out. Sound: three clear voices
+11. **n6** “Full attendance. Sir had to sit *down*.” (court, morning 10:17, medium, gentle): The lecturer lowers himself onto a plastic chair. He takes off his glasses and wipes them. It is a big day for him. Sound: chair creaks, one sniff
+12. **n7** “Then she borrowed the head of department's *voice*.” (corridor, morning 10:18, medium, slides along the pillars): Veer leans on a pillar and spins the roof key on his finger. Friend one and friend two laugh at something on a phone. Sound: key ring, laughter
+13. **p3** “Veer. My office. Bring your *father*.” (corridor, morning 10:18, wide, low, speaker in the foreground): The voice booms down the corridor. Veer's back goes straight. The key falls and he runs. The parrot sits behind the old loudspeaker. Sound: echo, a key on stone, running shoes
+14. **n8** “Our class rep came up and opened the *door*.” (roof, morning 10:21, medium, door opens into the light): The iron door swings open. Meera stands there with the key, a phone, two pens in her hair, out of breath and very interested. Sound: bolt, hinge
+15. **m1** “I'm Meera. Your bird gave my proxy. I was *sitting* there.” (roof, morning 10:21, close, holds): Meera counts the points on her fingers and leaves one finger pointing at herself. Sound: wind, her bangles
+16. **p4** “Question. Why say present for someone who is *absent*?” (roof, morning 10:21, medium, the two of them in one frame): The parrot lands on the water tank and tilts her head at Meera. Meera is not surprised that it talks. She is only thinking of an answer. Sound: claws on plastic
+17. **m2** “That's not cheating, yaar. That's *friendship*.” (roof, morning 10:22, close, tiny push in): Meera shrugs. For her this is as clear as water. Sun behind her hair. Sound: one warm chord
+18. **n9** “Nobody had ever said present for *me* before.” (roof, morning 10:22, close, holds in profile): Prince looks at the town so that they do not see his eyes. The ID card on its shoelace turns in the wind. Sound: wind, a far train horn
+19. **n10** “But Meera had filmed it. By lunch, forty thousand *views*.” (canteen, noon 13:02, insert, pushes into the phone): A phone on a steel table with rings of tea. The video plays: tree, parrot, 'Present, sir'. The number of views runs like a taxi meter. Sound: small phone sound, ticks
+20. **n11** “Then a new number joined our class group. No name. No *photo*.” (canteen, noon 13:04, insert, holds): The class group on the screen. A grey empty circle. 'Joined using this group's link.' Sound: one message ping
+21. **n11** “Then a new number joined our class group. No name. No *photo*.” (canteen, noon 13:04, wide, slow pull back): Every phone in the canteen lights up in the same second. All heads go down. Only the fan moves. Sound: twenty pings as one
+22. **s1** “Do not move the *bird*.” (canteen, noon 13:04, insert, holds, then black): The message appears one letter at a time. In the dark glass we see the reflection of the parrot on Prince's shoulder. The green light goes out. Sound: the green light goes out with a breath

@@ -70,7 +70,9 @@ def set_clock(script, folder):
         now += secs + line.get("gap", GAP)
     start = {line["id"]: line["at"] for line in lines}
     fx = [{**e, "at": round(start[e["line"]] + e.get("plus", 0), 3)} if "line" in e else e for e in script.get("fx", [])]
-    return {**script, "fx": fx, "lines": lines, "captions": captions, "duration": round((now + script.get("tail", TAIL)) * script["fps"]) / script["fps"]}
+    duration = round((now + script.get("tail", TAIL)) * script["fps"]) / script["fps"]
+    card = {"endAt": round(duration - script["card"], 3)} if "card" in script else {}  # an episode ends on a still picture that names the next one
+    return {**script, **card, "fx": fx, "lines": lines, "captions": captions, "duration": duration}
 
 
 def main(path, folder):

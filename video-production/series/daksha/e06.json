@@ -1,0 +1,369 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 6,
+ "title": "Elbows",
+ "cover": "THEN IT HELD MY *HAND*",
+ "logline": "On the night of the falling stars the parrot gets her own shape back for a few hours, and tells him what her crime was.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "There was a parrot on my shoulder. Then there was a *hand*.",
+   "gap": 0.3,
+   "feel": "light, then the breath stops"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Her people had locked her inside a bird. That night the stars fell, and the lock *broke*.",
+   "gap": 0.4,
+   "feel": "simple, like a bedtime story"
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Question. What are *these*?",
+   "gap": 0.3,
+   "feel": "new voice, same clerk"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "Those are *elbows*.",
+   "gap": 0.2,
+   "feel": "stunned, answers automatically"
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "What are they *for*?",
+   "gap": 0.25,
+   "feel": "tests one, unimpressed"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "Getting a seat on the *bus*.",
+   "gap": 0.5,
+   "feel": "it is all he has"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "She had galaxies under her skin. She also kept stepping off rocks, forgetting she could not *fly*.",
+   "gap": 0.3,
+   "feel": "wonder first, then fond"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The third time, I *caught* her.",
+   "gap": 0.6,
+   "feel": "slow, everything goes quiet"
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Your heart is making a lot of *noise*.",
+   "gap": 0.3,
+   "feel": "scientific, very close"
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "*Ignore* it.",
+   "gap": 0.4,
+   "feel": "barely a voice"
+  },
+  {
+   "id": "d4",
+   "who": "daksha",
+   "text": "If you kiss me, my people will see it from *space*.",
+   "gap": 0.7,
+   "feel": "a warning, not a joke"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "So I put my forehead against hers. That was *allowed*.",
+   "gap": 0.7,
+   "feel": "soft, lets it rest"
+  },
+  {
+   "id": "d5",
+   "who": "daksha",
+   "text": "At home I guarded the archive. We file everything, even *tomorrow*. One record was forbidden. A voice, telling a story.",
+   "gap": 0.3,
+   "feel": "remembers, in no hurry"
+  },
+  {
+   "id": "d6",
+   "who": "daksha",
+   "text": "I played it nine hundred times. When it stopped, it *hurt*.",
+   "gap": 0.4,
+   "feel": "admits it to herself"
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "How does the story *end*?",
+   "gap": 0.4,
+   "feel": "curious, still smiling"
+  },
+  {
+   "id": "d7",
+   "who": "daksha",
+   "text": "It always stops in the *middle*.",
+   "gap": 0.7,
+   "feel": "looks away, too quick"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "I was jealous of a *recording*.",
+   "gap": 0.4,
+   "feel": "laughs at himself a little"
+  },
+  {
+   "id": "a5",
+   "who": "prince",
+   "text": "Whose voice was *it*?",
+   "gap": 1.2,
+   "feel": "pretends not to care"
+  },
+  {
+   "id": "d8",
+   "who": "daksha",
+   "text": "It was *yours*.",
+   "gap": 0.8,
+   "feel": "the simplest thing she knows"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "lake",
+   "time": "night 23:50",
+   "size": "close",
+   "camera": "very slow push",
+   "see": "The parrot on Prince's shoulder, blue ribbon on her left leg. Both look up. White lines cross the dark of her eye.",
+   "sound": "frogs, soft water"
+  },
+  {
+   "line": "n1",
+   "place": "lake",
+   "time": "night 23:50",
+   "size": "insert",
+   "camera": "same shoulder, same frame",
+   "see": "On the same shoulder lies a woman's hand. Small points of light move under the skin. The blue ribbon is around the left wrist.",
+   "sound": "one deep breath, frogs stop"
+  },
+  {
+   "line": "n2",
+   "place": "sky",
+   "time": "night 23:49",
+   "size": "wide",
+   "camera": "looks straight up",
+   "see": "Hundreds of falling stars. In the middle of them a ring of light turns like a lock, and opens.",
+   "sound": "a low bell, far thunder"
+  },
+  {
+   "line": "n2",
+   "place": "lake",
+   "time": "night 23:50",
+   "size": "medium",
+   "camera": "half circle around her",
+   "see": "Green feathers lift from her like leaves in wind and settle again as a long green dress. She is tall, a grown woman with calm amber eyes. Prince has to look up.",
+   "sound": "leaves, cloth"
+  },
+  {
+   "line": "d1",
+   "place": "lake",
+   "time": "night 23:51",
+   "size": "medium",
+   "camera": "holds",
+   "see": "She does not look at the stars or at him. She looks at the middle of her own arms with deep suspicion.",
+   "sound": "frogs return"
+  },
+  {
+   "line": "a1",
+   "place": "lake",
+   "time": "night 23:51",
+   "size": "over-shoulder",
+   "camera": "past Prince to her",
+   "see": "Prince looks at them too. He has never thought about elbows before.",
+   "sound": "one frog"
+  },
+  {
+   "line": "d2",
+   "place": "lake",
+   "time": "night 23:51",
+   "size": "insert",
+   "camera": "holds",
+   "see": "One arm folds and opens. Folds. Opens. She waits for something useful to happen.",
+   "sound": "cloth"
+  },
+  {
+   "line": "a2",
+   "place": "lake",
+   "time": "night 23:51",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince gives his answer like someone in an oral exam. He hears it himself and closes his eyes.",
+   "sound": "one frog"
+  },
+  {
+   "line": "n3",
+   "place": "lake",
+   "time": "night 23:55",
+   "size": "close",
+   "camera": "moves along her cheek and neck",
+   "see": "Under her skin whole galaxies turn, slowly, as if she were a window. She does not know that it is beautiful.",
+   "sound": "one high glass note"
+  },
+  {
+   "line": "n3",
+   "place": "lake",
+   "time": "night 23:56",
+   "size": "wide",
+   "camera": "still, comic distance",
+   "see": "She steps off a rock no higher than a chair, arms wide like wings, and drops into knee-deep water. Her face stays calm. She climbs up to try again.",
+   "sound": "splash, then patience, splash"
+  },
+  {
+   "line": "n4",
+   "place": "lake",
+   "time": "night 23:58",
+   "size": "medium",
+   "camera": "moves in with the fall",
+   "see": "The third time he is standing there. She lands in his arms. Neither of them planned this. Stars keep falling in the water around them.",
+   "sound": "all sound drops out"
+  },
+  {
+   "line": "d3",
+   "place": "lake",
+   "time": "night 23:58",
+   "size": "close",
+   "camera": "holds",
+   "see": "Her head is near his chest, tilted exactly like the parrot's. She listens as one listens to a machine with a fault.",
+   "sound": "his heart, loud and fast"
+  },
+  {
+   "line": "a3",
+   "place": "lake",
+   "time": "night 23:58",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince looks past her at a tree with great interest. His ears are red.",
+   "sound": "his heart, even louder"
+  },
+  {
+   "line": "d4",
+   "place": "lake",
+   "time": "night 23:59",
+   "size": "close",
+   "camera": "profile, both faces",
+   "see": "They are a hand apart. She looks at his mouth, then at the sky, and the sky wins.",
+   "sound": "heart, wind in reeds"
+  },
+  {
+   "line": "d4",
+   "place": "lake",
+   "time": "night 23:59",
+   "size": "close",
+   "camera": "on him",
+   "see": "Prince swallows. He nods like a man who has been told about a gas leak.",
+   "sound": "heart slows"
+  },
+  {
+   "line": "n5",
+   "place": "lake",
+   "time": "midnight 00:00",
+   "size": "medium",
+   "camera": "slow pull back",
+   "see": "Two foreheads touch. Her light lies on his face. Around them the lake holds every star upside down.",
+   "sound": "one warm chord, water"
+  },
+  {
+   "line": "d5",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "wide",
+   "camera": "glides between shelves",
+   "see": "Another world. White shelves without end, white light without a lamp. She walks there in a grey keeper's coat. One shelf is dark.",
+   "sound": "cold hum, single steps"
+  },
+  {
+   "line": "d5",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "insert",
+   "camera": "push in",
+   "see": "On the dark shelf, under dust, lies one small green crystal. Her finger stops above it.",
+   "sound": "hum becomes thinner"
+  },
+  {
+   "line": "d6",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "close",
+   "camera": "very still",
+   "see": "She sits on the floor between the shelves with the crystal at her ear and her eyes closed. It goes dark. She presses it again at once.",
+   "sound": "a muffled voice we cannot understand"
+  },
+  {
+   "line": "a4",
+   "place": "lake",
+   "time": "midnight 00:04",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince, near her, a real question.",
+   "sound": "frogs, water"
+  },
+  {
+   "line": "d7",
+   "place": "lake",
+   "time": "midnight 00:04",
+   "size": "close",
+   "camera": "holds a beat too long",
+   "see": "She looks at the water and not at him. For a moment there is something very sad in her face. She puts it away.",
+   "sound": "a single low note"
+  },
+  {
+   "line": "n6",
+   "place": "lake",
+   "time": "midnight 00:05",
+   "size": "medium",
+   "camera": "holds",
+   "see": "He picks up a flat stone and throws it at the lake, harder than needed.",
+   "sound": "four skips on water"
+  },
+  {
+   "line": "a5",
+   "place": "lake",
+   "time": "midnight 00:06",
+   "size": "close",
+   "camera": "both in frame, slow push",
+   "see": "He says it to the lake. She turns to him. She lays her palm lightly on his chest, where a voice begins.",
+   "sound": "everything fades but water"
+  },
+  {
+   "line": "d8",
+   "place": "lake",
+   "time": "midnight 00:06",
+   "size": "close",
+   "camera": "holds, then black",
+   "see": "Her eyes are full. She is not guessing. The green light goes out.",
+   "sound": "the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "'It always stops in the middle' (12)",
+  "the green crystal (12)",
+  "'they will see it from space' (11)",
+  "she looks away because she knows the end (12)"
+ ],
+ "hangs_on": "A line that changes what we saw: the forbidden voice in another world is his. How?",
+ "caption": "She came from the stars and her first question was about elbows.\n\nWhat would you show her first in your town?\n\nEpisode 6 of 12. The next episode is a day early on campusloop.space\n\n#daksha #campusloop #lovestory #storytime #collegelife"
+}

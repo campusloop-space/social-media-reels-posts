@@ -1,0 +1,30 @@
+# One Tear
+
+A night fever, no doctor, and a parrot who has only a family group full of forwarded advice, until she does something parrots cannot do.
+
+Planted: each tear costs a memory (8, 9 and 11); the steel watch under the pillow (5); the lost memory is the evening of 'Mithu' (5 and 8); the slip from 'you' to 'she' (12); the outline of a woman made of stars (6)
+Hangs on: Impossible detail: somebody with hands was in the room. Who?
+
+1. **n1** “My doctor that night was a *parrot*.” (room, night 01:20, close, from the pillow, looking up): Upside down, very near, the face of the parrot. She holds a thermometer in her beak and looks worried about the number. Sound: fan, rain outside
+2. **n2** “I had a very high fever. My uncle was on night duty. The clinic opens on *Monday*.” (room, night 01:20, medium, slow slide along the bed): Prince lies under two blankets with wet hair. His shoes by the door are still full of rain. One small lamp. Sound: rain, his teeth click
+3. **n2** “I had a very high fever. My uncle was on night duty. The clinic opens on *Monday*.” (room, night 01:21, insert, holds): His phone on the pillow. A grey map card: 'Town clinic. Opens Monday 10 am.' Sound: phone buzz
+4. **p1** “Your family group says, put an *onion* in your socks.” (room, night 01:24, close, blue phone light on feathers): The parrot scrolls with one claw. Green hearts and folded hands go by in her eye. Sound: scroll ticks
+5. **a1** “That is not *medicine*.” (room, night 01:24, medium, over the blanket): Only his nose and one finger are outside the blanket. The finger says no. Sound: rain
+6. **p2** “It was forwarded many *times*.” (room, night 01:25, close, holds, then a jump in time): She points with her beak at the small double arrow on the message. The case is closed. Sound: a drawer opens, something rolls
+7. **p3** “You are still sick. Now you also *smell*.” (room, night 02:30, insert, at the end of the bed): Two feet stick out of the blanket. Each sock has a big round lump. The clock on the wall has jumped by an hour. The parrot steps back from the smell. Sound: clock tick
+8. **n3** “I wanted to laugh. But my eyes closed, and I could not *open* them.” (room, night 02:31, close, focus slowly goes): The laugh starts in his face and does not arrive. His eyes close. The lamp becomes a soft ball behind him. Sound: fan slows, sound goes under water
+9. **n3** “I wanted to laugh. But my eyes closed, and I could not *open* them.” (room, night 02:32, wide, what he sees: the ceiling, turning): The fan is three fans. For one blink there is the outline of a tall woman, made of nothing but small stars. Sound: one far note, like a glass
+10. **p4** “Prince. This is not *funny*. Prince?” (room, night 02:33, close, shaky, down at his face): She taps his cheek with her beak. Once. Again. She steps onto his chest and listens. She looks at the door. Nobody comes. Sound: a slow heartbeat, rain
+11. **n4** “Something warm fell on my forehead. She was *crying*. And the tear was shining.” (room, night 02:35, insert, macro on her eye): Water gathers in the amber eye. She has no idea what is happening to her. The drop fills with green and gold light. Sound: one held breath
+12. **n4** “Something warm fell on my forehead. She was *crying*. And the tear was shining.” (room, night 02:35, close, falls with the drop): It lands between his eyebrows. Light runs from it under his skin in thin lines, like roots, and is gone. Sound: a deep soft bell
+13. **n5** “The fever just *left*.” (room, night 02:36, wide, still): One wave of light crosses the dark room and leaves through the window. The rain hangs in the air for a moment, then falls again. Sound: the rain starts again
+14. **n6** “You were so angry. I mean, *she* was so angry.” (room, night 02:37, close, holds): The parrot has blown herself up to twice her size. Every feather stands. She is furious. Sound: feathers shake
+15. **p5** “You were right here, and you were *absent*. I did not like it.” (room, night 02:37, medium, follows her up and down): She marches along his chest like a teacher in front of a bad class, and stops. Sound: small angry steps
+16. **p5** “You were right here, and you were *absent*. I did not like it.” (room, night 02:37, close, slow push in): The feathers go down. She is a small bird again. She looks at him to be sure that he is in there. Sound: rain, softer
+17. **a2** “Your tears can *heal*?” (room, night 02:38, close, holds): Prince touches his forehead and looks at his finger. It still shines a little. Sound: rain
+18. **p6** “Each tear takes one *memory* from me.” (room, night 02:38, close, holds): She looks at the wet place on her own claw as if it belonged to somebody else. Sound: one low note
+19. **a3** “What did you *forget*?” (room, night 02:38, over-shoulder, from behind him): He has pushed himself up on one elbow. She is a dark shape against the window. Sound: rain on the window bars
+20. **p7** “I do not know. That is how *forgetting* works.” (room, night 02:39, medium, she turns, the camera waits): She looks around the room, at the books, at the plate, at the door, like someone who came in to get something and lost the reason. Sound: rain ends, drops from the roof
+21. **n7** “In the morning, there was a wet cloth on my forehead. Folded *neatly*.” (room, morning 06:30, insert, slow, from above): Sunlight. A white cloth lies on his forehead, folded into a perfect square. His hand lifts it. Under the pillow, half hidden, a steel watch strap. Sound: morning birds, a pressure cooker far away
+22. **n7** “In the morning, there was a wet cloth on my forehead. Folded *neatly*.” (room, morning 06:30, wide, holds): The sheet is new. There is a glass of water and a banana. The parrot sleeps on the top shelf, on the other side of the room. Sound: a broom in the street
+23. **n8** “*Parrots* do not have hands.” (room, morning 06:31, insert, pushes in, then black): Her claw, curled in sleep around the shelf. Small, sharp, not made for folding. The green light goes out. Sound: the green light goes out with a breath

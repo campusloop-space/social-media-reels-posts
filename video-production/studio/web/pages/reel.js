@@ -1,7 +1,7 @@
 import { confirm, dayKey, h, number, player, send, STATUS, time, toast, when } from '../dom.js';
 
 const dialog = document.querySelector('#reel');
-const TIMES = ['13:05', '18:05', '21:05'];
+const TIMES = ['09:35', '13:05', '18:05', '21:05'];
 const FACTS = [['views', 'Views'], ['reach', 'Accounts reached'], ['likes', 'Likes'], ['comments', 'Comments'], ['saved', 'Saves'], ['shares', 'Shares']];
 
 export async function hold(studio, reel) {

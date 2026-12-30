@@ -1,0 +1,333 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 12,
+ "title": "It Always Stops in the Middle",
+ "cover": "*WHO* AM I TELLING?",
+ "logline": "A year later his class still answers for a girl nobody remembers, and Prince finds out who has been listening to this story.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Every morning, my class lies for a girl nobody *remembers*.",
+   "gap": 0.4,
+   "feel": "soft, proud of them"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "There is one extra name in the register. Sir calls it. *Daksha*.",
+   "say": "There is one extra name in the register. Sir calls it. Duksha.",
+   "gap": 0.5,
+   "feel": "says the name with care"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Present, *sir*.",
+   "gap": 0.4,
+   "feel": "automatic, does not look up"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "Who *is* she?",
+   "gap": 0.2,
+   "feel": "has asked a hundred times"
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "No idea, yaar. But silence feels *rude*.",
+   "say": "No idea, yaahr. But silence feels rude.",
+   "gap": 0.5,
+   "feel": "shrugs, then a small frown"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "My uncle still covers two *plates*. He blames his age.",
+   "gap": 0.5,
+   "feel": "smiles, it costs him something"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One year. Only I remember you. All I have is this small green *stone*.",
+   "gap": 0.4,
+   "feel": "now he talks to her"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Tonight I cried on it. It lit up. It was *listening*.",
+   "gap": 0.6,
+   "feel": "wonder, bends closer to it"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "A voice, telling a story. That is how you knew my *name*.",
+   "gap": 0.5,
+   "feel": "it falls into place"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "If I say nothing, you never hear it. You never come. You *live*.",
+   "gap": 0.6,
+   "feel": "takes it seriously, wants it"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "You told me it always stops in the middle. You *lied*. You knew the end.",
+   "gap": 0.6,
+   "feel": "finds out while he speaks"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "And you *came*.",
+   "gap": 1.2,
+   "feel": "barely a voice, then nothing"
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "So listen. This is how it *begins*.",
+   "gap": 0.6,
+   "feel": "steadies himself, smiles at her"
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The parrot told me my own *name*. I had not said it.",
+   "gap": 1.1,
+   "feel": "same as episode one, far away"
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "Question. Why is she still *breathing*?",
+   "gap": 1.2,
+   "feel": "her first question, whispers, shaken"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "class",
+   "time": "morning 09:58",
+   "size": "wide",
+   "camera": "slow push from the back",
+   "see": "A normal, loud class. Paper planes, a sleeping boy, Veer sharing his notes. By the window there is one empty chair. Nobody puts a bag on it.",
+   "sound": "chatter, a fan"
+  },
+  {
+   "line": "n2",
+   "place": "class",
+   "time": "morning 10:00",
+   "size": "insert",
+   "camera": "finger moves down the list",
+   "see": "The register. The last name, in Meera's round handwriting. A year of P without one gap.",
+   "sound": "pen on paper"
+  },
+  {
+   "line": "n2",
+   "place": "class",
+   "time": "morning 10:00",
+   "size": "medium",
+   "camera": "holds",
+   "see": "The lecturer calls the name. He looks up at the empty chair, over his glasses, and waits like a man who has all day.",
+   "sound": "the class goes quiet by itself"
+  },
+  {
+   "line": "m1",
+   "place": "class",
+   "time": "morning 10:00",
+   "size": "close",
+   "camera": "holds",
+   "see": "Meera answers without lifting her head from her notebook. Two other people had already opened their mouths. One of them is Veer.",
+   "sound": "pen goes on"
+  },
+  {
+   "line": "a1",
+   "place": "corridor",
+   "time": "morning 11:00",
+   "size": "medium",
+   "camera": "walks backwards in front of them",
+   "see": "Prince and Meera walk. His ID card hangs on a shoelace. He asks it lightly, as one asks about the weather.",
+   "sound": "corridor noise"
+  },
+  {
+   "line": "m2",
+   "place": "corridor",
+   "time": "morning 11:00",
+   "size": "close",
+   "camera": "holds after the line",
+   "see": "Meera shrugs. Three steps later she stops, because something is on the tip of her tongue. It goes away.",
+   "sound": "one warm note that breaks off"
+  },
+  {
+   "line": "n3",
+   "place": "room",
+   "time": "evening 20:30",
+   "size": "insert",
+   "camera": "slow push",
+   "see": "Uncle puts down one covered plate and then a second one. He looks at the second. He straightens its cover and goes.",
+   "sound": "steel on steel, slippers"
+  },
+  {
+   "line": "n4",
+   "place": "memorial",
+   "time": "night 22:30",
+   "size": "wide",
+   "camera": "slow push through the trees",
+   "see": "The clearing from the first night. Fireflies. In the middle stands one plain stone, and on it a single word is cut: PRESENT.",
+   "sound": "jungle insects, soft"
+  },
+  {
+   "line": "n4",
+   "place": "memorial",
+   "time": "night 22:31",
+   "size": "insert",
+   "camera": "rests on his palm",
+   "see": "A small green stone on his open hand. It looks like nothing.",
+   "sound": "wind"
+  },
+  {
+   "line": "n5",
+   "place": "memorial",
+   "time": "night 22:33",
+   "size": "close",
+   "camera": "falls with the drop",
+   "see": "A gold tear drops from his chin onto the stone. The gold goes in. Green light comes on.",
+   "sound": "a breath, but inwards"
+  },
+  {
+   "line": "n5",
+   "place": "memorial",
+   "time": "night 22:33",
+   "size": "close",
+   "camera": "slow push",
+   "see": "The light lies on his face from below. He says one word to it by accident, and it flickers in time with his voice.",
+   "sound": "a soft tick, like a recorder"
+  },
+  {
+   "line": "n6",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "insert",
+   "camera": "same frame as in episode 6",
+   "see": "The green crystal on the dark shelf, under dust. It is the same stone.",
+   "sound": "cold hum"
+  },
+  {
+   "line": "n6",
+   "place": "clearing",
+   "time": "night 22:35",
+   "size": "close",
+   "camera": "a memory from episode 1",
+   "see": "The parrot looks at him like someone at a station who has found the right face at last. Then she looks away.",
+   "sound": "insects from the first night"
+  },
+  {
+   "line": "n7",
+   "place": "memorial",
+   "time": "night 22:36",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince closes his fist around the stone. The light goes. We see that he can do it. It would be easy.",
+   "sound": "insects stop"
+  },
+  {
+   "line": "n7",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "wide",
+   "camera": "still",
+   "see": "The life she would have. She walks between white shelves, safe, straight and grey. The dark shelf is empty. She does not stop.",
+   "sound": "single steps, for ever"
+  },
+  {
+   "line": "n8",
+   "place": "lake",
+   "time": "midnight 00:04",
+   "size": "close",
+   "camera": "a memory from episode 6, slower",
+   "see": "She says it to the water. This time the camera stays on her eyes, and we see what we missed. She knows.",
+   "sound": "water, one low note"
+  },
+  {
+   "line": "n8",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "close",
+   "camera": "slow push",
+   "see": "Daksha on the floor between the shelves, the crystal at her ear, tears on her chin. She has heard the last word. She presses it again.",
+   "sound": "his voice, too far away to understand"
+  },
+  {
+   "line": "n9",
+   "place": "clearing",
+   "time": "night 22:30",
+   "size": "insert",
+   "camera": "a memory from episode 1",
+   "see": "Under the log, before he comes. The parrot sits with her broken wing and waits. Steps come nearer. She straightens her feathers.",
+   "sound": "shoes in leaves, then one full second of silence"
+  },
+  {
+   "line": "n10",
+   "place": "memorial",
+   "time": "night 22:40",
+   "size": "medium",
+   "camera": "slow half circle",
+   "see": "Prince sits with his back against the stone and opens his hand. The green light comes on again. He begins to speak to it like to a friend. A laugh escapes him, out loud, and no insect stops.",
+   "sound": "insects, his voice"
+  },
+  {
+   "line": "n11",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "insert",
+   "camera": "follows a hand",
+   "see": "The crystal on the dark shelf lights up. A pale hand picks it up. His voice comes out of it, small and warm.",
+   "sound": "cold hum, his voice as if from an old radio"
+  },
+  {
+   "line": "n11",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "medium",
+   "camera": "slow circle around her",
+   "see": "Zyn, silver eyes, on the floor between the shelves with the stone at her ear. A gold line runs down her cheek.",
+   "sound": "his voice goes on under everything"
+  },
+  {
+   "line": "z1",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "wide",
+   "camera": "turns with her and stops",
+   "see": "She lifts her head, because there is a second breath in the room. Deep on the last shelf stands a bird made of clear crystal, a blue ribbon on its left leg. Its chest rises.",
+   "sound": "one breath, and another"
+  },
+  {
+   "line": "z1",
+   "place": "veloria_archive",
+   "time": "no time",
+   "size": "close",
+   "camera": "holds on the bird, then black",
+   "see": "In the crystal a small green light comes on. This time it does not go out.",
+   "sound": "the breath from the end of every episode, but inwards"
+  }
+ ],
+ "planted": [
+  "Daksha lives as a crystal bird in the archive (season 2)",
+  "Zyn asks questions now (season 2)",
+  "the loop: this story is the forbidden record"
+ ],
+ "hangs_on": "Season question: she is alive in the archive of Veloria. Who will bring her back?",
+ "caption": "My class says \"present\" for someone nobody has ever seen.\n\nWould you say it too, for someone only one person can see?\n\nEpisode 12 of 12. Season 2 will be a day early on campusloop.space\n\n#daksha #campusloop #seasonfinale #plottwist #storytime"
+}

@@ -1,0 +1,91 @@
+{
+ "name": "seventyfive-love",
+ "file": "seventyfive-love.mp3",
+ "seconds": 75.0,
+ "loop": false,
+ "key": "A minor",
+ "bpm": 64,
+ "melody": "A E D C B C A G#",
+ "use": "the love line of seventyfive; the end hangs, for a cliffhanger",
+ "sections": [
+  {
+   "name": "opening",
+   "start": 0.0,
+   "end": 6.734,
+   "what": "harp and two felt piano chords"
+  },
+  {
+   "name": "piano-tune",
+   "start": 6.734,
+   "end": 21.711,
+   "what": "the tune alone on felt piano"
+  },
+  {
+   "name": "viola-answer",
+   "start": 21.711,
+   "end": 36.556,
+   "what": "solo viola over harp and quiet strings"
+  },
+  {
+   "name": "open-heart",
+   "start": 36.556,
+   "end": 51.527,
+   "what": "all strings, the peak"
+  },
+  {
+   "name": "falling",
+   "start": 51.527,
+   "end": 61.634,
+   "what": "piano and viola, less and less"
+  },
+  {
+   "name": "question",
+   "start": 61.634,
+   "end": 75.0,
+   "what": "the tune once more, then an open E7 with a flat ninth"
+  }
+ ],
+ "hits": [
+  {
+   "at": 37.5,
+   "what": "strings open"
+  },
+  {
+   "at": 70.9,
+   "what": "the chord that does not close"
+  }
+ ],
+ "stops": [],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 37
+  },
+  {
+   "from": 52.5,
+   "to": 75
+  }
+ ],
+ "bars": [
+  0.0,
+  3.871,
+  7.732,
+  11.403,
+  15.255,
+  18.933,
+  22.836,
+  26.544,
+  30.224,
+  33.876,
+  37.5,
+  40.947,
+  44.433,
+  47.959,
+  51.527,
+  55.242,
+  58.762,
+  62.642,
+  66.87,
+  70.899
+ ]
+}

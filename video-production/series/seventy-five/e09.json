@@ -1,0 +1,405 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 9,
+ "title": "The Empty Seat",
+ "cover": "One *seat.* Eighty minutes.",
+ "logline": "Kabir goes home with Meher to deliver the scholarship money. On the bus back, neither of them will take the last seat.",
+ "percent": {
+  "meher": [
+   71.9,
+   73.0
+  ],
+  "kabir": [
+   70.3,
+   71.5
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 71.9,
+   "kabir": 70.3,
+   "attended": [
+    133,
+    130
+   ],
+   "held": 185,
+   "why": "end of episode 8"
+  },
+  {
+   "line": "n2",
+   "meher": 73.7,
+   "kabir": 72.2,
+   "attended": [
+    146,
+    143
+   ],
+   "held": 198,
+   "why": "thirteen classes since then"
+  },
+  {
+   "line": "n7",
+   "meher": 73.0,
+   "kabir": 71.5,
+   "attended": [
+    146,
+    143
+   ],
+   "held": 200,
+   "why": "two-hour lab missed"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "One empty seat. Two people standing. Eighty *minutes.*",
+   "say": "One empty seat. Two people standing. Eighty minutes.",
+   "en": "One empty seat. Two people standing. Eighty *minutes.*",
+   "gap": 0.25,
+   "feel": "A maths problem with no solution."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "Tum *baitho.*",
+   "say": "तुम बैठो.",
+   "en": "You *sit.*",
+   "gap": 0.1,
+   "feel": "Forty-first time."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Nahi. *Tum.*",
+   "say": "नहीं. तुम.",
+   "en": "No. *You.*",
+   "gap": 0.35,
+   "feel": "Forty-second time."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre *forty.*",
+   "say": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre forty.",
+   "en": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre *forty.*",
+   "gap": 0.25,
+   "feel": "Facts in the order of their weight."
+  },
+  {
+   "id": "v1",
+   "who": "v",
+   "text": "Dead nahi hai. *Rest* kar raha hai.",
+   "say": "Dead नहीं है. Rest कर रहा है.",
+   "en": "It is not dead. It is *resting.*",
+   "gap": 0.4,
+   "feel": "A relative at a sickbed."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "That morning, they had gone to her town. To give her mother the *scholarship.*",
+   "say": "That morning, they had gone to her town. To give her mother the scholarship.",
+   "en": "That morning, they had gone to her town. To give her mother the *scholarship.*",
+   "gap": 0.3,
+   "feel": "Softer, sunlight in it."
+  },
+  {
+   "id": "a1",
+   "who": "maa",
+   "text": "Khaana *khaya?*",
+   "say": "खाना खाया?",
+   "en": "Have you *eaten?*",
+   "gap": 0.35,
+   "feel": "She looks at the face, not at the envelope."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "She never asks about the CGPA. She packed a *tiffin.*",
+   "say": "She never asks about the C.G.P.A. She packed a tiffin.",
+   "en": "She never asks about the CGPA. She packed a *tiffin.*",
+   "gap": 0.4,
+   "feel": "Quietly impressed."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Scholarship pichhle saal *band* ho gayi.",
+   "say": "Scholarship पिछले साल बंद हो गई.",
+   "en": "The scholarship stopped *last* year.",
+   "gap": 0.35,
+   "feel": "To the window. She has never said this sentence aloud."
+  },
+  {
+   "id": "k2",
+   "who": "k",
+   "text": "Toh woh *envelope?*",
+   "say": "तो वो envelope?",
+   "en": "Then that *envelope?*",
+   "gap": 0.3,
+   "feel": "He knows. He wants her to be allowed to say it."
+  },
+  {
+   "id": "m3",
+   "who": "m",
+   "text": "Cafe. Maa ne poori gali mein *mithai* baanti thi.",
+   "say": "Cafe. माँ ने पूरी गली में मिठाई बाँटी थी.",
+   "en": "The cafe. Maa had given *sweets* to the whole street.",
+   "gap": 0.5,
+   "feel": "She laughs a little at the word for sweets, and then it is not funny."
+  },
+  {
+   "id": "k3",
+   "who": "k",
+   "text": "Unko pata *chala* toh?",
+   "say": "उनको पता चला तो?",
+   "en": "What if she finds *out?*",
+   "gap": 0.2,
+   "feel": "Careful."
+  },
+  {
+   "id": "m4",
+   "who": "m",
+   "text": "Nahi *chalega.*",
+   "say": "नहीं चलेगा.",
+   "en": "She *won't.*",
+   "gap": 0.6,
+   "feel": "Quick and sure. This is the lie she believes."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "He said nothing clever. He took her tiffin, and gave it the *seat.*",
+   "say": "He said nothing clever. He took her tiffin, and gave it the seat.",
+   "en": "He said nothing clever. He took her tiffin, and gave it the *seat.*",
+   "gap": 1.5,
+   "feel": "Lower. Then let the bus be the only sound."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Eighty minutes of manners. Then one uncle. Four *seconds.*",
+   "say": "Eighty minutes of manners. Then one uncle. Four seconds.",
+   "en": "Eighty minutes of manners. Then one uncle. Four *seconds.*",
+   "gap": 0.4,
+   "feel": "The whole tragedy of good behaviour."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Lab missed. Both absent. They could not stop *laughing.*",
+   "say": "Lab missed. Both absent. They could not stop laughing.",
+   "en": "Lab missed. Both absent. They could not stop *laughing.*",
+   "gap": 0.5,
+   "feel": "Gives up on them, gladly."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "At the hostel gate, she opened the tiffin. Under the *rotis...*",
+   "say": "At the hostel gate, she opened the tiffin. Under the rotis...",
+   "en": "At the hostel gate, she opened the tiffin. Under the *rotis...*",
+   "gap": 0.6,
+   "feel": "Slow down with every word."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Twelve envelopes. One for every *month.*",
+   "say": "Twelve envelopes. One for every month.",
+   "en": "Twelve envelopes. One for every *month.*",
+   "gap": 0.6,
+   "feel": "Counting them, because counting is all it can do."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "None of them *opened.*",
+   "say": "None of them opened.",
+   "en": "None of them *opened.*",
+   "gap": 1.0,
+   "feel": "Almost no voice."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "bus",
+   "size": "wide",
+   "camera": "down the aisle, slow push in",
+   "see": "A full bus. In the middle one empty window seat in a beam of sun, like a throne. Meher and Kabir stand on both sides of it, holding the same pole, looking in different directions.",
+   "sound": "bus engine, a loose window"
+  },
+  {
+   "line": "k1",
+   "place": "bus",
+   "size": "medium",
+   "camera": "still",
+   "see": "Kabir offers the seat with an open hand, like a hotel doorman.",
+   "sound": "bus hits a bump"
+  },
+  {
+   "line": "m1",
+   "place": "bus",
+   "size": "medium",
+   "camera": "same frame",
+   "see": "Meher returns the gesture, one centimetre lower, more polite. A schoolgirl in the next row turns a page of her homework and sighs.",
+   "sound": "sigh"
+  },
+  {
+   "line": "n2",
+   "place": "road",
+   "size": "wide",
+   "camera": "earlier, still",
+   "see": "Milestone 40. A small scooter with ROCKET painted on it gives up a last ring of smoke. Counter rolls to 73.7 and 72.2.",
+   "sound": "puff"
+  },
+  {
+   "line": "v1",
+   "place": "road",
+   "size": "medium",
+   "camera": "low",
+   "see": "Vicky in his blazer sits next to it on the ground, one hand on the seat, and shades its headlight from the sun with his CV folder.",
+   "sound": "engine ticking as it cools"
+  },
+  {
+   "line": "n3",
+   "place": "bus stop",
+   "size": "wide",
+   "camera": "earlier, morning light, still",
+   "see": "A small-town bus stop beside a tailor's shop. Meher holds out a white envelope with both hands. Her mother, a measuring tape around her neck, takes it without looking at it.",
+   "sound": "sewing machine, birds"
+  },
+  {
+   "line": "a1",
+   "place": "bus stop",
+   "size": "close",
+   "camera": "locked",
+   "see": "The mother turns Meher's chin to the light, left, right. Kabir gets the same inspection. He was not ready for that.",
+   "sound": "bangles"
+  },
+  {
+   "line": "n4",
+   "place": "bus stop",
+   "size": "insert",
+   "camera": "locked",
+   "see": "A four-storey steel tiffin clicks shut, one clip, two clips. Her hand stays on the lid one second too long.",
+   "sound": "click, click"
+  },
+  {
+   "line": "m2",
+   "place": "bus",
+   "size": "close",
+   "camera": "back on the bus, her face and its reflection",
+   "see": "Meher speaks to the window. The window looks back at her.",
+   "sound": "road under the floor"
+  },
+  {
+   "line": "k2",
+   "place": "bus",
+   "size": "close",
+   "camera": "locked",
+   "see": "Kabir keeps his eyes on the empty seat, so that she does not have to be looked at.",
+   "sound": "road"
+  },
+  {
+   "line": "m3",
+   "place": "bus",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "She rubs at the owl stamp on her wrist with her thumb. It has never come off completely.",
+   "sound": "thumb on skin, engine far"
+  },
+  {
+   "line": "k3",
+   "place": "bus",
+   "size": "medium",
+   "camera": "two-shot from the seat, looking up at them",
+   "see": "The empty seat in front, both of them above it. The tiffin hangs from her hand and swings between them.",
+   "sound": "steel ticks against the pole"
+  },
+  {
+   "line": "n5",
+   "place": "bus",
+   "size": "medium",
+   "camera": "still",
+   "see": "Kabir takes the tiffin from her, puts it on the seat by the window, and fastens it with his wired earphones like a seat belt.",
+   "sound": "clip, clip"
+  },
+  {
+   "line": "n5",
+   "place": "bus",
+   "size": "wide",
+   "camera": "from the back, hold",
+   "see": "The tiffin travels and looks at the fields. The two stand guard on either side. They both hold the same pole now, and one of their little fingers is on top of the other.",
+   "sound": "evening, engine, nothing else"
+  },
+  {
+   "line": "n6",
+   "place": "bus",
+   "size": "wide",
+   "camera": "locked, one take",
+   "see": "The door hisses. An uncle with a sack walks in, picks up the tiffin, sits down, puts it on his lap, and is asleep.",
+   "sound": "hiss, sack, snore"
+  },
+  {
+   "line": "n7",
+   "place": "bus",
+   "size": "medium",
+   "camera": "two-shot, hand-held",
+   "see": "They look at the uncle. At each other. She slides down the pole laughing, he has to hold on to a strap with both hands.",
+   "sound": "both laughing over the engine"
+  },
+  {
+   "line": "n7",
+   "place": "bus",
+   "size": "insert",
+   "camera": "locked",
+   "see": "Clock over the driver: 6:00. The counter falls to 73.0 and 71.5. Neither of them is in the picture to see it.",
+   "sound": "falling tick, their laugh outside the frame"
+  },
+  {
+   "line": "n8",
+   "place": "gate",
+   "size": "medium",
+   "camera": "night, one lamp, still",
+   "see": "On the guard's bench. She opens the tiffin, storey by storey: pickle, sabzi, rotis in a cloth. The guard pretends to read. Kabir already has a roti in his mouth.",
+   "sound": "steel on steel"
+  },
+  {
+   "line": "n9",
+   "place": "gate",
+   "size": "insert",
+   "camera": "top down",
+   "see": "She lifts the last roti. Below it a row of white envelopes, edge to edge, each with a month in her own handwriting: NOVEMBER, OCTOBER, SEPTEMBER.",
+   "sound": "cloth"
+  },
+  {
+   "line": "n10",
+   "place": "gate",
+   "size": "insert",
+   "camera": "macro, along the flaps",
+   "see": "Every flap is still glued down. On the top one, in pencil, a mother's handwriting: KHAANA KHAYA?",
+   "sound": "crickets"
+  },
+  {
+   "line": "n10",
+   "place": "gate",
+   "size": "close",
+   "camera": "very slow push in, hold",
+   "see": "Meher. Behind her Kabir stops chewing. The guard closes his register without asking for a reason.",
+   "sound": "a book closes softly"
+  }
+ ],
+ "planted": [
+  "the mother knows and has never said a word (season 2)",
+  "‘khaana khaya?’ is how this family says I love you, and Kabir hears it (12)",
+  "her hand on the lid",
+  "the seat that you keep free for somebody (12)",
+  "the bus ticket as a bookmark in the register"
+ ],
+ "hangs_on": "A reversal: her mother has known all along.",
+ "caption": "One empty seat. Both too polite to take it. Eighty minutes.\n\nDoes your mother ask about your marks, or if you have eaten?\n\nSeventy-Five, a CampusLoop Original. Episode 9 of 12.\nEpisode 10 is a day early on campusloop.space.\n\n#SeventyFive #maa #collegelife #hostellife #webseries"
+}

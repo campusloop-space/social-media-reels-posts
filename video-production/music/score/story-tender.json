@@ -1,0 +1,116 @@
+{
+ "name": "story-tender",
+ "file": "story-tender.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "F major",
+ "bpm": [
+  96,
+  60
+ ],
+ "melody": "C F A G F# G D C",
+ "use": "sarcastic stories with a soft heart",
+ "sections": [
+  {
+   "name": "walk-intro",
+   "start": 0.0,
+   "end": 4.913,
+   "what": "pizzicato strut, two celesta drops"
+  },
+  {
+   "name": "walk-melody",
+   "start": 4.913,
+   "end": 24.563,
+   "what": "clarinet melody over the strut"
+  },
+  {
+   "name": "walk-middle",
+   "start": 24.563,
+   "end": 34.398,
+   "what": "celesta takes the melody, clarinet slinks under it"
+  },
+  {
+   "name": "question",
+   "start": 34.398,
+   "end": 40.0,
+   "what": "the band stops, one wrong note hangs: room for a punchline"
+  },
+  {
+   "name": "heart-piano",
+   "start": 40.0,
+   "end": 49.951,
+   "what": "felt piano, first strings"
+  },
+  {
+   "name": "swell",
+   "start": 49.951,
+   "end": 67.168,
+   "what": "full strings with the melody, the peak is at 52.0 s"
+  },
+  {
+   "name": "quiet-end",
+   "start": 67.168,
+   "end": 80.0,
+   "what": "piano, three celesta notes, last chord"
+  }
+ ],
+ "hits": [
+  {
+   "at": 52.0,
+   "what": "swell, top of the melody"
+  },
+  {
+   "at": 75.55,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 38.87,
+   "to": 40.0,
+   "what": "only a held clarinet, dying away"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 40
+  },
+  {
+   "from": 40,
+   "to": 50.5
+  },
+  {
+   "from": 62,
+   "to": 80
+  }
+ ],
+ "bars": [
+  0.0,
+  2.456,
+  4.913,
+  7.369,
+  9.825,
+  12.281,
+  14.738,
+  17.194,
+  19.65,
+  22.106,
+  24.563,
+  27.019,
+  29.475,
+  31.932,
+  34.398,
+  36.942,
+  40.0,
+  44.085,
+  47.959,
+  52.0,
+  55.682,
+  59.406,
+  63.17,
+  67.168,
+  71.261,
+  75.546
+ ]
+}

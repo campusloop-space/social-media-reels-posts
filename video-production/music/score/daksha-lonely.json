@@ -1,0 +1,88 @@
+{
+ "name": "daksha-lonely",
+ "file": "daksha-lonely.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "D, no third (D minor under it)",
+ "bpm": 72,
+ "meter": "3/4",
+ "melody": "D G A D C A G E",
+ "use": "Daksha alone, night, forest",
+ "sections": [
+  {
+   "name": "night",
+   "start": 0.0,
+   "end": 25.0,
+   "what": "drone, breathy flute that searches, single piano notes"
+  },
+  {
+   "name": "her-melody",
+   "start": 25.0,
+   "end": 44.714,
+   "what": "the Daksha melody for the first time, felt piano"
+  },
+  {
+   "name": "flute-learns-it",
+   "start": 44.714,
+   "end": 65.0,
+   "what": "the flute plays it with slides, soft strings"
+  },
+  {
+   "name": "alone-again",
+   "start": 65.0,
+   "end": 80.0,
+   "what": "four piano notes, last breath of the flute"
+  }
+ ],
+ "hits": [
+  {
+   "at": 25.0,
+   "what": "the melody begins"
+  },
+  {
+   "at": 47.23,
+   "what": "flute on top"
+  }
+ ],
+ "stops": [],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 80
+  }
+ ],
+ "bars": [
+  0.0,
+  2.532,
+  5.171,
+  7.645,
+  10.015,
+  12.475,
+  15.084,
+  17.669,
+  20.056,
+  22.437,
+  25.0,
+  27.558,
+  29.924,
+  32.286,
+  34.95,
+  37.491,
+  39.84,
+  42.186,
+  44.714,
+  47.23,
+  49.604,
+  51.989,
+  54.664,
+  57.233,
+  59.657,
+  62.093,
+  65.0,
+  67.312,
+  69.693,
+  72.148,
+  74.68,
+  77.296
+ ]
+}

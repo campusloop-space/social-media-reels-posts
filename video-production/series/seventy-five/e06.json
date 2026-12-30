@@ -1,0 +1,414 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 6,
+ "title": "Out of Order",
+ "cover": "Stuck with the *examiner*",
+ "logline": "A power cut stops the lift with Kabir, Meher and sir inside. It is nine o'clock, so for sir the class has begun.",
+ "percent": {
+  "meher": [
+   65.5,
+   68.5
+  ],
+  "kabir": [
+   63.5,
+   66.7
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 65.5,
+   "kabir": 63.5,
+   "attended": [
+    97,
+    94
+   ],
+   "held": 148,
+   "why": "end of episode 5"
+  },
+  {
+   "line": "n2",
+   "meher": 68.3,
+   "kabir": 66.5,
+   "attended": [
+    110,
+    107
+   ],
+   "held": 161,
+   "why": "thirteen classes since then"
+  },
+  {
+   "line": "n4",
+   "meher": 68.5,
+   "kabir": 66.7,
+   "attended": [
+    111,
+    108
+   ],
+   "held": 162,
+   "why": "class held in the lift"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two students are stuck in a lift. With the *examiner.*",
+   "say": "Two students are stuck in a lift. With the examiner.",
+   "en": "Two students are stuck in a lift. With the *examiner.*",
+   "gap": 0.35,
+   "feel": "A small horror story. The last word is the monster."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Power cut. Class upstairs in two minutes. Sir has never been *late.*",
+   "say": "Power cut. Class upstairs in two minutes. Sir has never been late.",
+   "en": "Power cut. Class upstairs in two minutes. Sir has never been *late.*",
+   "gap": 0.3,
+   "feel": "Quiet, everybody is standing very close together."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The emergency button calls... *Tanvi.*",
+   "say": "The emergency button calls... Tanvi.",
+   "en": "The emergency button calls... *Tanvi.*",
+   "gap": 0.2,
+   "feel": "Of course it does."
+  },
+  {
+   "id": "t1",
+   "who": "t",
+   "text": "Lift? Ticket raise kar diya. Anything *else?*",
+   "say": "Lift? Ticket raise कर दिया. Anything else?",
+   "en": "The lift? I've raised a ticket. Anything *else?*",
+   "gap": 0.35,
+   "feel": "Through a bad little speaker. She has said this forty times today."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "Nau baj gaye. Class *shuru.*",
+   "say": "नौ बज गए. Class शुरू.",
+   "en": "It is nine. Class *begins.*",
+   "gap": 0.3,
+   "feel": "Happy to be on time."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "Sir... *yahan?*",
+   "say": "Sir... यहाँ?",
+   "en": "Sir... *here?*",
+   "gap": 0.25,
+   "feel": "Hoping that it is a joke."
+  },
+  {
+   "id": "p2",
+   "who": "p",
+   "text": "Jahan main hoon, *class* wahan hai.",
+   "say": "जहाँ मैं हूँ, class वहाँ है.",
+   "en": "Where I am, there is *class.*",
+   "gap": 0.4,
+   "feel": "A law of nature."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Upstairs, fifty-eight students were on time. For once. All *absent.*",
+   "say": "Upstairs, fifty-eight students were on time. For once. All absent.",
+   "en": "Upstairs, fifty-eight students were on time. For once. All *absent.*",
+   "gap": 0.4,
+   "feel": "Enjoys this more than it should."
+  },
+  {
+   "id": "p3",
+   "who": "p",
+   "text": "Viva bhi kar *lete* hain.",
+   "say": "Viva भी कर लेते हैं.",
+   "en": "Let us do the *viva* too.",
+   "gap": 0.25,
+   "feel": "A treat for everybody."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Three questions. Three *silences.*",
+   "say": "Three questions. Three silences.",
+   "en": "Three questions. Three *silences.*",
+   "gap": 0.3,
+   "feel": "Score of a football match."
+  },
+  {
+   "id": "p4",
+   "who": "p",
+   "text": "Aasaan wala. Apne *baare* mein batao.",
+   "say": "आसान वाला. अपने बारे में बताओ.",
+   "en": "An easy one. Tell me about *yourself.*",
+   "gap": 0.25,
+   "feel": "Kind. He is sure that he is helping."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The one subject he has studied for twenty *years.*",
+   "say": "The one subject he has studied for twenty years.",
+   "en": "The one subject he has studied for twenty *years.*",
+   "gap": 0.35,
+   "feel": "Relief. Finally some marks."
+  },
+  {
+   "id": "p5",
+   "who": "p",
+   "text": "*Naam* se shuru karo.",
+   "say": "नाम से शुरू करो.",
+   "en": "Start with your *name.*",
+   "gap": 1.8,
+   "feel": "Lightly. Then the whole lift goes silent."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She put one earphone in his ear. The other stayed in *hers.*",
+   "say": "She put one earphone in his ear. The other stayed in hers.",
+   "en": "She put one earphone in his ear. The other stayed in *hers.*",
+   "gap": 0.5,
+   "feel": "Close, soft, only the facts."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Sir, *aapka* naam kya hai?",
+   "say": "Sir, आपका नाम क्या है?",
+   "en": "Sir, what is *your* name?",
+   "gap": 0.6,
+   "feel": "Polite and fearless. She steps in front of a train."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Thirty years. Nobody had ever *asked.*",
+   "say": "Thirty years. Nobody had ever asked.",
+   "en": "Thirty years. Nobody had ever *asked.*",
+   "gap": 0.7,
+   "feel": "It has never asked either. A little ashamed."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then the lights came on. They were holding *hands.*",
+   "say": "Then the lights came on. They were holding hands.",
+   "en": "Then the lights came on. They were holding *hands.*",
+   "gap": 0.35,
+   "feel": "Caught."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Since when? Even I don't *know.*",
+   "say": "Since when? Even I don't know.",
+   "en": "Since when? Even I don't *know.*",
+   "gap": 0.35,
+   "feel": "A record keeper without a record."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Sir wrote something next to Kabir's name. In *pencil.*",
+   "say": "Sir wrote something next to Kabeer's name. In pencil.",
+   "en": "Sir wrote something next to Kabir's name. In *pencil.*",
+   "gap": 0.35,
+   "feel": "Slow down on 'pencil', as if it had never seen him do that. It is lying."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "I can read it. I'm not *telling.*",
+   "say": "I can read it. I'm not telling.",
+   "en": "I can read it. I'm not *telling.*",
+   "gap": 0.7,
+   "feel": "Smile through it. Close the book."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "lift",
+   "size": "wide",
+   "camera": "from the ceiling corner, like a security camera",
+   "see": "A steel box. Kabir and Meher pressed into the two back corners. Between them, exactly in the middle, sir with the register under his arm. The light dies, a red lamp comes on.",
+   "sound": "cable groan, clunk"
+  },
+  {
+   "line": "n2",
+   "place": "lift",
+   "size": "close",
+   "camera": "locked",
+   "see": "Sir's watch in the red light: 8:58. His foot begins to count the seconds. Counter rolls to 68.3 and 66.5.",
+   "sound": "shoe tap, shoe tap"
+  },
+  {
+   "line": "n3",
+   "place": "lift",
+   "size": "insert",
+   "camera": "macro",
+   "see": "Kabir's finger on a dusty red button. Under it a hand-written sticker: CALL CR.",
+   "sound": "button click, ring tone"
+  },
+  {
+   "line": "t1",
+   "place": "corridor",
+   "size": "medium",
+   "camera": "still",
+   "see": "Tanvi under a dead tube light with a phone at each ear and a third one under her chin. She writes the ticket number on her own arm. There are already eleven.",
+   "sound": "three calls at once"
+  },
+  {
+   "line": "p1",
+   "place": "lift",
+   "size": "close",
+   "camera": "locked, light from below",
+   "see": "9:00. Click, the pen. Click, his phone torch. It lights his face from below like a ghost who gives homework.",
+   "sound": "two clicks"
+  },
+  {
+   "line": "k1",
+   "place": "lift",
+   "size": "medium",
+   "camera": "two-shot",
+   "see": "Kabir and Meher look at each other across sir. For the first time they share one face.",
+   "sound": "cable hum"
+  },
+  {
+   "line": "p2",
+   "place": "lift",
+   "size": "medium",
+   "camera": "still",
+   "see": "Sir pulls up one knee, stands on one leg like a flamingo, and opens the register on it. He does not wobble.",
+   "sound": "page"
+  },
+  {
+   "line": "n4",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "slow push in",
+   "see": "All fifty-eight, hands folded, hair combed, waiting. An empty desk in front. It is the best class in the history of the college.",
+   "sound": "one proud cough"
+  },
+  {
+   "line": "n4",
+   "place": "lift",
+   "size": "insert",
+   "camera": "top down in torch light",
+   "see": "A, A, A, A. The first A is Tanvi's, who is upstairs trying to save them. Then two P. Counter: 68.5 and 66.7.",
+   "sound": "sewing-machine scratch"
+  },
+  {
+   "line": "p3",
+   "place": "lift",
+   "size": "medium",
+   "camera": "the torch swings and hits Kabir",
+   "see": "The torch becomes a spotlight. Kabir puts up a hand like a caught burglar.",
+   "sound": "torch swings"
+  },
+  {
+   "line": "n5",
+   "place": "lift",
+   "size": "close",
+   "camera": "three hard cuts, same frame",
+   "see": "Kabir thinks. Kabir smiles. Kabir reads the ceiling.",
+   "sound": "tick. tick. tick."
+  },
+  {
+   "line": "p4",
+   "place": "lift",
+   "size": "over-shoulder",
+   "camera": "over sir's shoulder",
+   "see": "Sir leans forward by one centimetre, which for him is a hug.",
+   "sound": "cloth"
+  },
+  {
+   "line": "n6",
+   "place": "lift",
+   "size": "close",
+   "camera": "small push in",
+   "see": "Kabir's shoulders come down. Finally. He takes a breath to begin.",
+   "sound": "breath in"
+  },
+  {
+   "line": "p5",
+   "place": "lift",
+   "size": "close",
+   "camera": "locked, hold it through the silence",
+   "see": "The breath stays inside. The torch shows his throat trying. His knuckles rest on the steel wall and do not knock. Sir's pen waits.",
+   "sound": "cable hum, a heart, then not even that"
+  },
+  {
+   "line": "n7",
+   "place": "lift",
+   "size": "close",
+   "camera": "from the side, in red light",
+   "see": "A hand in a mustard sleeve comes out of the dark and puts one earphone in his ear. A tiny song. He breathes out.",
+   "sound": "the song, small and near"
+  },
+  {
+   "line": "m1",
+   "place": "lift",
+   "size": "medium",
+   "camera": "still, the wire between them in the light",
+   "see": "She takes half a step, so that the torch hits her and no longer him. The earphone wire pulls tight between their heads.",
+   "sound": "shoe on steel"
+  },
+  {
+   "line": "n8",
+   "place": "lift",
+   "size": "close",
+   "camera": "slow push in on sir",
+   "see": "The torch sinks. Sir opens his mouth, exactly as Kabir did, and nothing comes. He looks like somebody who has been handed a letter.",
+   "sound": "song, very far"
+  },
+  {
+   "line": "n9",
+   "place": "corridor",
+   "size": "wide",
+   "camera": "from outside, doors slide open",
+   "see": "White light. Fifty-eight heads and Tanvi stacked in the door. Fifty-nine pairs of eyes travel down at the same time.",
+   "sound": "ding. somebody drops a bottle"
+  },
+  {
+   "line": "n10",
+   "place": "lift",
+   "size": "insert",
+   "camera": "locked",
+   "see": "Two hands, fingers locked, his and hers. They find out at the same time as everybody else, and take half a second too long to let go.",
+   "sound": "nothing"
+  },
+  {
+   "line": "n11",
+   "place": "lift",
+   "size": "close",
+   "camera": "still",
+   "see": "Sir takes the pencil stub from behind his ear. It is the first time we see him use it. He writes one small thing in the margin and hides it with his hand like a schoolboy.",
+   "sound": "soft pencil"
+  },
+  {
+   "line": "n12",
+   "place": "lift",
+   "size": "insert",
+   "camera": "the cover closes towards the lens",
+   "see": "The register shuts in our face: red cloth, staple, oil, coffee ring. Black.",
+   "sound": "book shuts, softly"
+  }
+ ],
+ "planted": [
+  "the pencil note: it is a P, and there are two years of them (12)",
+  "‘Where I am, there is class’ (10)",
+  "the shared earphone (9)",
+  "nobody knows sir's name (season 2)",
+  "Kabir cannot start with his name (7, 8)"
+ ],
+ "hangs_on": "A secret: what did sir write in pencil?",
+ "caption": "The lift is stuck. Sir is inside. It is 9:00, so attendance has started.\n\nWho is the last teacher you want to be stuck with?\n\nSeventy-Five, a CampusLoop Original. Episode 6 of 12.\nEpisode 7 is a day early on campusloop.space.\n\n#SeventyFive #viva #collegelife #engineering #webseries"
+}

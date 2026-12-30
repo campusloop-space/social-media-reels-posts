@@ -18,7 +18,7 @@ LATE = timedelta(minutes=45)  # after its slot, before a reel counts as missed: 
 LOOK_AHEAD = 4  # days
 OLD_NUMBERS = timedelta(hours=9)
 POSTED = re.compile(r'^\S+ \S+ posted \d+ (\S+) (https://\S+)')
-CALM = ('nothing to post', 'the last post is less than 2 hours old', 'switched off in the studio')  # answers that need no attention
+CALM = ('nothing to post', 'the last post is less than 2 hours old', 'posts went out in the last 24 hours', 'switched off in the studio')  # answers that need no attention
 
 
 class Cron:
@@ -104,7 +104,7 @@ def _tracks(reel):
 
 def _reel(plan, p):
     before, entry, small = plan.original[p['reel']], plan.on_instagram(p), previews.ready(p['reel'])
-    part = re.match(rf'{post.SERIES}(\d)(\d\d)-', p['reel'])
+    part = re.match(r'(?:rm|dk|sf)-(\d)(\d\d)-', p['reel'])
     status = plan.status(p)
     return {
         'reel': p['reel'], 'title': p['title'], 'mood': p['mood'], 'status': status, 'at': p['at'], 'plannedAt': before['at'],

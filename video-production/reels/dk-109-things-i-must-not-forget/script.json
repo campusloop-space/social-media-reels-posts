@@ -1,0 +1,213 @@
+{
+ "slug": "things-i-must-not-forget",
+ "fps": 24,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "SHE WROTE/ME *DOWN*",
+ "name": "Things I Must Not Forget",
+ "series": "DAKSHA",
+ "episode": "S1 E9",
+ "next": "TO BE CONTINUED/Episode 10 is next",
+ "voices": {
+  "n": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.3
+  },
+  "prince": {
+   "ref": "am_michael.wav",
+   "act": 0.55,
+   "semitones": 0.6
+  },
+  "parrot": {
+   "ref": "af_heart.wav",
+   "act": 0.35,
+   "semitones": 1.8
+  },
+  "daksha": {
+   "ref": "af_heart.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zyn": {
+   "ref": "af_heart.wav",
+   "act": 0.25,
+   "semitones": -0.8
+  },
+  "meera": {
+   "ref": "af_bella.wav",
+   "act": 0.6,
+   "semitones": 0.4
+  },
+  "uncle": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1
+  },
+  "veer": {
+   "ref": "am_fenrir.wav",
+   "act": 0.6,
+   "semitones": 0
+  },
+  "scout": {
+   "ref": "am_onyx.wav",
+   "act": 0.3,
+   "semitones": -2,
+   "giant": true
+  },
+  "chronos": {
+   "ref": "am_onyx.wav",
+   "act": 0.35,
+   "semitones": -3,
+   "giant": true
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The girl I love had to read my name from a *leaf.*",
+   "gap": 0.4,
+   "act": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "I had run all night to reach her before the *hunters* did.",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Each time she cried, she lost a memory. So she had written me *down.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "This is Prince. Do not *bite.*",
+   "gap": 0.4,
+   "act": 0.45
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "He says, I am fine. He is not *fine.*",
+   "gap": 0.5,
+   "act": 0.35
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "Come with me. We can *hide.*",
+   "gap": 0.25,
+   "act": 0.55
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "Question. They find me when you laugh. How long can you live without *laughing?*",
+   "gap": 0.3,
+   "act": 0.35
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "My whole *life.*",
+   "gap": 0.4,
+   "act": 0.55
+  },
+  {
+   "id": "d4",
+   "who": "daksha",
+   "text": "That is what I am *afraid* of.",
+   "gap": 0.6,
+   "act": 0.35
+  },
+  {
+   "id": "d5",
+   "who": "daksha",
+   "text": "Also, love grows in *absence.* I measured it.",
+   "gap": 0.2,
+   "act": 0.6
+  },
+  {
+   "id": "a3",
+   "who": "prince",
+   "text": "On how many *people?*",
+   "gap": 0.2,
+   "act": 0.55
+  },
+  {
+   "id": "d6",
+   "who": "daksha",
+   "text": "*One.*",
+   "gap": 0.6,
+   "act": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then the roots turned *silver.*",
+   "gap": 0.3,
+   "act": 0.45
+  },
+  {
+   "id": "s1",
+   "who": "scout",
+   "text": "Keeper. Come home, and the town is *safe.*",
+   "gap": 0.4,
+   "act": 0.3
+  },
+  {
+   "id": "a4",
+   "who": "prince",
+   "text": "Stay. Please. Will you even *miss* me?",
+   "gap": 0.7,
+   "act": 0.55
+  },
+  {
+   "id": "d7",
+   "who": "daksha",
+   "text": "*No.*",
+   "gap": 1.1,
+   "act": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She walked into the light. For one minute I hated *you.* Her. I hated her.",
+   "gap": 0.5,
+   "act": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "On the floor lay one more *leaf.* Her handwriting.",
+   "gap": 1.0,
+   "act": 0.35
+  },
+  {
+   "id": "d8",
+   "who": "daksha",
+   "text": "If he asks me to stay, I *lie.*",
+   "gap": 0.8,
+   "act": 0.45
+  }
+ ]
+}

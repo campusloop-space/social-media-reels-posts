@@ -1,0 +1,389 @@
+{
+ "series": "seventy-five",
+ "season": 1,
+ "episode": 11,
+ "title": "Five Stars",
+ "cover": "Five stars. No *geyser.*",
+ "logline": "Inspectors want to see the geyser from the website six minutes before Meher's last class. Then the red line is drawn, and she is free to go.",
+ "percent": {
+  "meher": [
+   74.1,
+   75.0
+  ],
+  "kabir": [
+   73.6,
+   74.6
+  ]
+ },
+ "counter": [
+  {
+   "line": "n1",
+   "meher": 74.1,
+   "kabir": 73.6,
+   "attended": [
+    160,
+    159
+   ],
+   "held": 216,
+   "why": "end of episode 10"
+  },
+  {
+   "line": "n3",
+   "meher": 74.9,
+   "kabir": 74.4,
+   "attended": [
+    167,
+    166
+   ],
+   "held": 223,
+   "why": "seven of the eight classes done"
+  },
+  {
+   "line": "p1",
+   "meher": 75.0,
+   "kabir": 74.6,
+   "attended": [
+    168,
+    167
+   ],
+   "held": 224,
+   "why": "the eighth class"
+  }
+ ],
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "This geyser has five stars and its own page on the *website.*",
+   "say": "This geyser has five stars and its own page on the website.",
+   "en": "This geyser has five stars and its own page on the *website.*",
+   "gap": 0.25,
+   "feel": "An estate agent."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It does not have a *geyser.*",
+   "say": "It does not have a geyser.",
+   "en": "It does not have a *geyser.*",
+   "gap": 0.4,
+   "feel": "The same estate agent, after a cough."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Today, inspectors want to see it. Meher is one class short of seventy-five. It starts in six *minutes.*",
+   "say": "Today, inspectors want to see it. Meh-her is one class short of seventy-five. It starts in six minutes.",
+   "en": "Today, inspectors want to see it. Meher is one class short of seventy-five. It starts in six *minutes.*",
+   "gap": 0.25,
+   "feel": "Two trains on one track."
+  },
+  {
+   "id": "t1",
+   "who": "t",
+   "text": "Kabir, awaaz. Meher, garam paani. Vicky... tu *Rohan* hai.",
+   "say": "कबीर, आवाज़. मेहर, गरम पानी. Vicky... तू रोहन है.",
+   "en": "Kabir, sound. Meher, hot water. Vicky... you are *Rohan.*",
+   "gap": 0.3,
+   "feel": "A general. No time, no doubt."
+  },
+  {
+   "id": "k1",
+   "who": "k",
+   "text": "Ghrrrrr... *ting!*",
+   "say": "Ghrrrrr... ting!",
+   "en": "Ghrrrrr... *ting!*",
+   "gap": 0.35,
+   "feel": "A geyser that is old but willing. The 'ting' is a masterpiece."
+  },
+  {
+   "id": "x1",
+   "who": "x",
+   "voice": "inspector",
+   "text": "Aur yeh hai *Rohan?*",
+   "say": "और यह है रोहन?",
+   "en": "And this is *Rohan?*",
+   "gap": 0.15,
+   "feel": "An inspector, moved. He has read about him."
+  },
+  {
+   "id": "v1",
+   "who": "v",
+   "text": "Hundred percent *attendance,* sir.",
+   "say": "Hundred percent attendance, sir.",
+   "en": "Hundred percent *attendance,* sir.",
+   "gap": 0.35,
+   "feel": "The interview voice he has practised for two years."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The geyser got a certificate. Rohan, who does not exist, got a *scholarship.*",
+   "say": "The geyser got a certificate. Rohan, who does not exist, got a scholarship.",
+   "en": "The geyser got a certificate. Rohan, who does not exist, got a *scholarship.*",
+   "gap": 0.45,
+   "feel": "No comment. The pause is the comment."
+  },
+  {
+   "id": "m1",
+   "who": "m",
+   "text": "Present, sir. *Dono.*",
+   "say": "Present, sir. दोनों.",
+   "en": "Present, sir. *Both.*",
+   "gap": 0.3,
+   "feel": "Out of breath, wet sleeves. For the last time, and she knows it at the last word."
+  },
+  {
+   "id": "p1",
+   "who": "p",
+   "text": "Meher. Seventy-five point *zero.*",
+   "say": "मेहर. Seventy-five point zero.",
+   "en": "Meher. Seventy-five point *zero.*",
+   "gap": 0.6,
+   "feel": "Formal. It is a ceremony."
+  },
+  {
+   "id": "p2",
+   "who": "p",
+   "text": "Line band. Aap *free* hain.",
+   "say": "Line बंद. आप free हैं.",
+   "en": "Line closed. You are *free.*",
+   "gap": 0.6,
+   "feel": "He says 'aap' to her for the first time."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She could sit anywhere now. She could stay in *bed.*",
+   "say": "She could sit anywhere now. She could stay in bed.",
+   "en": "She could sit anywhere now. She could stay in *bed.*",
+   "gap": 1.6,
+   "feel": "Careful. Do not hope too loudly."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "She sat down again. In the same *place.*",
+   "say": "She sat down again. In the same place.",
+   "en": "She sat down again. In the same *place.*",
+   "gap": 0.5,
+   "feel": "Plain. Happy, and hides it."
+  },
+  {
+   "id": "p3",
+   "who": "p",
+   "text": "Kabir. Seventy-four point six. Kal aakhri lab. *Dono.*",
+   "say": "कबीर. Seventy-four point six. कल आख़री lab. दोनों.",
+   "en": "Kabir. Seventy-four point six. Last lab tomorrow. *Both.*",
+   "gap": 0.35,
+   "feel": "The rule has not changed. He takes care not to look at her."
+  },
+  {
+   "id": "m2",
+   "who": "m",
+   "text": "Main *aaungi.*",
+   "say": "मैं आऊँगी.",
+   "en": "I'll *come.*",
+   "gap": 0.6,
+   "feel": "Before he can ask. As if there was nothing to decide."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then her phone said a word it had never said before. *Eligible.*",
+   "say": "Then her phone said a word it had never said before. Eligible.",
+   "en": "Then her phone said a word it had never said before. *Eligible.*",
+   "gap": 0.5,
+   "feel": "Wonder. Good news, for once."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Her scholarship is back. One interview. Tomorrow, in the *city.*",
+   "say": "Her scholarship is back. One interview. Tomorrow, in the city.",
+   "en": "Her scholarship is back. One interview. Tomorrow, in the *city.*",
+   "gap": 0.5,
+   "feel": "Brighter, and then the word 'tomorrow' catches."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Her interview. His lab. Both at *nine.*",
+   "say": "Her interview. His lab. Both at nine.",
+   "en": "Her interview. His lab. Both at *nine.*",
+   "gap": 0.9,
+   "feel": "Three facts. Put them down very gently."
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "hostel corridor",
+   "size": "insert",
+   "camera": "locked, a phone fills the frame",
+   "see": "The college website: a shining geyser in front of a sunset. Five stars. LOVED BY 1,200 STUDENTS.",
+   "sound": "advert music from a phone"
+  },
+  {
+   "line": "n2",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "the phone comes down, the same place in real life",
+   "see": "On the wall between two screws hangs a geyser made of cardboard. Vicky is still painting the pilot light. He adds a sixth star.",
+   "sound": "music stops, wet brush"
+  },
+  {
+   "line": "n3",
+   "place": "hostel corridor",
+   "size": "wide",
+   "camera": "still, stairs at the back",
+   "see": "Three inspectors with clipboards come up the stairs. Above them the clock: 7:54. Counter rolls to 74.9 and 74.4.",
+   "sound": "three pairs of good shoes"
+  },
+  {
+   "line": "t1",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "whip pans from face to face with her finger",
+   "see": "Tanvi, a phone clamped between shoulder and ear, gives three orders in four seconds and pulls a sash over Vicky's blazer: ROHAN, STUDENT OF THE YEAR.",
+   "sound": "finger snaps"
+  },
+  {
+   "line": "k1",
+   "place": "hostel corridor",
+   "size": "close",
+   "camera": "behind the cardboard, tight",
+   "see": "Kabir squats behind the geyser with his cheeks full of air, eyes closed like a singer. He hums, bubbles, and rings a teaspoon on his own tooth.",
+   "sound": "a perfect old geyser"
+  },
+  {
+   "line": "k1",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "cut-away view, both sides of the wall",
+   "see": "In front, an inspector holds his hand under the tap: warm. Behind, Meher stands on a stool and pours a kettle through a funnel, her watch between her teeth.",
+   "sound": "water, a satisfied: aah"
+  },
+  {
+   "line": "x1",
+   "place": "hostel corridor",
+   "size": "medium",
+   "camera": "still",
+   "see": "The oldest inspector takes both of Rohan's hands in his. He has tears in his eyes.",
+   "sound": "clipboard under an arm"
+  },
+  {
+   "line": "v1",
+   "place": "hostel corridor",
+   "size": "close",
+   "camera": "small push in",
+   "see": "Vicky, chin up. It is the best interview of his life, and it is somebody else's.",
+   "sound": "a brave sniff"
+  },
+  {
+   "line": "n4",
+   "place": "hostel corridor",
+   "size": "insert",
+   "camera": "slides from one paper to the other",
+   "see": "A certificate is stuck on the cardboard: EXCELLENT. Next to it a big cheque: SCHOLARSHIP, ROHAN. Meher's face behind the paper reads it to the end.",
+   "sound": "applause; the pilot light falls off"
+  },
+  {
+   "line": "m1",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "from the last row to the door",
+   "see": "7:59:50 again. They fall through the door as on the first day. This time her slippers are on the right feet, because he has put them there.",
+   "sound": "running steps stop dead"
+  },
+  {
+   "line": "p1",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "still",
+   "see": "Sir stands up for it. He straightens his vest. Counter: 75.0 and 74.6.",
+   "sound": "chair"
+  },
+  {
+   "line": "p2",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "top down, slow",
+   "see": "The steel ruler, the red pen, one straight line under the name MEHER. The ink is still wet.",
+   "sound": "one long stroke"
+  },
+  {
+   "line": "n5",
+   "place": "classroom",
+   "size": "wide",
+   "camera": "still, morning sun over empty seats",
+   "see": "Meher stands in the aisle with her bag. There are seats at the window, seats at the door, a whole world outside it. Nobody would stop her.",
+   "sound": "the fan"
+  },
+  {
+   "line": "n5",
+   "place": "classroom",
+   "size": "close",
+   "camera": "locked on Kabir, hold",
+   "see": "Kabir pulls in his knees so that she can get out. He looks at the bench. He is very busy with a scratch in the wood.",
+   "sound": "a bag strap is lifted"
+  },
+  {
+   "line": "n6",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "from the front, two-shot",
+   "see": "A bag lands next to his. She sits down again, moves him over with her elbow, and lays her head on her arm. The scratch in the wood gets a very big smile.",
+   "sound": "bench creaks, twice"
+  },
+  {
+   "line": "p3",
+   "place": "classroom",
+   "size": "medium",
+   "camera": "straight on",
+   "see": "Sir turns the page and speaks to it.",
+   "sound": "page"
+  },
+  {
+   "line": "m2",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked on her knuckles",
+   "see": "Without lifting her head Meher knocks on the bench. Tok, tok.",
+   "sound": "two knocks"
+  },
+  {
+   "line": "n7",
+   "place": "classroom",
+   "size": "insert",
+   "camera": "locked",
+   "see": "Her phone lights up on the bench. SCHOLARSHIP PORTAL: ELIGIBLE. Underneath, a small animated tick is happy for her.",
+   "sound": "a kind little ding"
+  },
+  {
+   "line": "n8",
+   "place": "classroom",
+   "size": "close",
+   "camera": "slow push in",
+   "see": "For the first time in the season Meher is completely awake. Pure joy. Then her eyes move one line further down.",
+   "sound": "her breath in, and it stays there"
+  },
+  {
+   "line": "n9",
+   "place": "classroom",
+   "size": "over-shoulder",
+   "camera": "over both shoulders, from the phone to the blackboard",
+   "see": "The phone: INTERVIEW, CITY OFFICE, TOMORROW 9:00, IN PERSON. She turns it face down. On the blackboard: LAST LAB, TOMORROW 9:00. Kabir has read both. He says nothing, and she thinks that he has not seen it.",
+   "sound": "a phone laid down on wood"
+  }
+ ],
+ "planted": [
+  "he has read the message, she does not know that (12)",
+  "‘I'll come’",
+  "a line under her name: she is safe, he is not",
+  "Rohan has a scholarship (season 2)",
+  "the eighth class"
+ ],
+ "hangs_on": "A choice: her scholarship or his exam, same day, same hour.",
+ "caption": "Our hostel geyser has five stars. On the website.\n\nWhat exists only in your college brochure?\n\nSeventy-Five, a CampusLoop Original. Episode 11 of 12.\nThe last episode is a day early on campusloop.space.\n\n#SeventyFive #hostellife #collegelife #scholarship #webseries"
+}

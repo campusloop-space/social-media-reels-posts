@@ -1,0 +1,365 @@
+{
+ "series": "daksha",
+ "season": 1,
+ "episode": 11,
+ "title": "Seen From Space",
+ "cover": "THE KISS *SPACE* SAW",
+ "logline": "She comes back with a single memory left, and one kiss can save the town if she is ready to be used up by it.",
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Our first kiss was seen from *space*.",
+   "gap": 0.5,
+   "feel": "calm, proud, already grieving"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "That night, a golden face filled the sky. At *sunrise* he would empty our town.",
+   "gap": 0.3,
+   "feel": "plain, the clock is running"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "I ran to the jungle. My uncle came behind me, with two covered *plates*.",
+   "gap": 0.2,
+   "feel": "cannot believe it, loves him"
+  },
+  {
+   "id": "u1",
+   "who": "uncle",
+   "text": "The sky can wait. *Eat*.",
+   "gap": 0.4,
+   "feel": "stubborn, frightened, practical"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Then Daksha came. Her cold *copy* was holding her hand.",
+   "say": "Then Duksha came. Her cold copy was holding her hand.",
+   "gap": 0.3,
+   "feel": "stops, holds his breath"
+  },
+  {
+   "id": "z1",
+   "who": "zyn",
+   "text": "I stole her. One memory of you is *left*.",
+   "gap": 0.5,
+   "feel": "cold voice, not so steady"
+  },
+  {
+   "id": "d1",
+   "who": "daksha",
+   "text": "Question. Do I *know* you?",
+   "gap": 0.7,
+   "feel": "polite, a stranger at a counter"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "I had no answer. Then she looked *down*.",
+   "gap": 0.4,
+   "feel": "empty, then a thread of hope"
+  },
+  {
+   "id": "d2",
+   "who": "daksha",
+   "text": "Your shoelace is *open*.",
+   "gap": 0.9,
+   "feel": "does not know why it matters"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Of everything, she had kept *that*.",
+   "gap": 0.5,
+   "feel": "laughs and cries in one"
+  },
+  {
+   "id": "d3",
+   "who": "daksha",
+   "text": "If I kiss you, my whole world will *feel* it. They will stop.",
+   "gap": 0.3,
+   "feel": "works it out, sees the price"
+  },
+  {
+   "id": "a1",
+   "who": "prince",
+   "text": "And *you*?",
+   "gap": 0.3,
+   "feel": "he already knows"
+  },
+  {
+   "id": "d4",
+   "who": "daksha",
+   "text": "If I am absent, will anyone *notice*?",
+   "gap": 0.5,
+   "feel": "reads his old question, means it"
+  },
+  {
+   "id": "a2",
+   "who": "prince",
+   "text": "*I* would notice.",
+   "gap": 0.6,
+   "feel": "gives her own promise back"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "So she *kissed* me.",
+   "gap": 1.2,
+   "feel": "almost nothing, then silence"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The sky closed. My arms were around *light*. My tears were gold.",
+   "gap": 0.4,
+   "feel": "looks at his empty arms"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Meera found me. I said, Daksha is *gone*.",
+   "say": "Meera found me. I said, Duksha is gone.",
+   "gap": 1.0,
+   "feel": "hoarse, one word at a time"
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Who is *Daksha*?",
+   "say": "Who is Duksha?",
+   "gap": 0.8,
+   "feel": "kind, worried, really does not know"
+  }
+ ],
+ "shots": [
+  {
+   "line": "n1",
+   "place": "sky",
+   "time": "sunrise 06:04",
+   "size": "wide",
+   "camera": "from very high, slow",
+   "see": "Earth, still dark. On the night side, in one small place, a green and gold light opens like a flower.",
+   "sound": "deep quiet, one warm note"
+  },
+  {
+   "line": "n2",
+   "place": "sky",
+   "time": "night 05:20",
+   "size": "wide",
+   "camera": "tilts down to the roofs",
+   "see": "The golden face hangs over the small town and is bigger than the hills. Street lamps go out, one row after another.",
+   "sound": "a hum in the teeth, dogs"
+  },
+  {
+   "line": "n2",
+   "place": "roof",
+   "time": "night 05:22",
+   "size": "close",
+   "camera": "holds",
+   "see": "Prince on the roof, gold light on his face. In his fist the grey feather, silent. But in the jungle, far away, one green spark comes on.",
+   "sound": "the hum, and one warm note under it"
+  },
+  {
+   "line": "n3",
+   "place": "path",
+   "time": "night 05:35",
+   "size": "medium",
+   "camera": "races in front of him",
+   "see": "Prince runs. The gold sky runs with him above the trees.",
+   "sound": "breath, branches"
+  },
+  {
+   "line": "n3",
+   "place": "path",
+   "time": "night 05:36",
+   "size": "wide",
+   "camera": "still, comic distance",
+   "see": "Far behind him comes a man in a guard uniform, torch in his teeth, a covered steel plate in each hand. He does not spill anything.",
+   "sound": "steel on steel, slippers"
+  },
+  {
+   "line": "u1",
+   "place": "clearing",
+   "time": "night 05:44",
+   "size": "medium",
+   "camera": "holds, wide enough for the sky",
+   "see": "Uncle holds out one plate. Behind him the sky is breaking into pieces. He does not turn round. If he turns round, it is real.",
+   "sound": "thunder, the lid rattles"
+  },
+  {
+   "line": "n4",
+   "place": "clearing",
+   "time": "night 05:46",
+   "size": "wide",
+   "camera": "slow push between the trunks",
+   "see": "Two women with one face come out of the dark. One has silver eyes. One has amber eyes and looks around like a visitor.",
+   "sound": "leaves, two pairs of steps"
+  },
+  {
+   "line": "z1",
+   "place": "clearing",
+   "time": "night 05:47",
+   "size": "close",
+   "camera": "holds",
+   "see": "Zyn lets go of the hand. She has to do it with her other hand, finger by finger.",
+   "sound": "metal hum, uneven"
+  },
+  {
+   "line": "d1",
+   "place": "clearing",
+   "time": "night 05:47",
+   "size": "over-shoulder",
+   "camera": "past Prince to her",
+   "see": "Daksha gives him a friendly look, the look for people whom one meets at a bus stop.",
+   "sound": "insects, very low"
+  },
+  {
+   "line": "n5",
+   "place": "clearing",
+   "time": "night 05:48",
+   "size": "close",
+   "camera": "holds on him",
+   "see": "Prince opens his mouth. There is nothing in it. The plate in his hand sinks.",
+   "sound": "a spoon slides off the plate"
+  },
+  {
+   "line": "n5",
+   "place": "clearing",
+   "time": "night 05:48",
+   "size": "close",
+   "camera": "follows her eyes down",
+   "see": "Her eyes move over his face, his shirt, his knees, and stop. Her head tilts, all the way to the side.",
+   "sound": "the hum stops"
+  },
+  {
+   "line": "d2",
+   "place": "clearing",
+   "time": "night 05:48",
+   "size": "insert",
+   "camera": "same frame as in episode 1",
+   "see": "The muddy canvas shoe. The lace lies in the wet leaves like a small snake.",
+   "sound": "one drop of water"
+  },
+  {
+   "line": "n6",
+   "place": "clearing",
+   "time": "night 05:49",
+   "size": "medium",
+   "camera": "slow half circle",
+   "see": "He goes down on the ground, laughing, with his hands over his face. She kneels and ties the lace, badly, with great care. She does not know him, and she does not want to be anywhere else.",
+   "sound": "his laugh breaks in the middle"
+  },
+  {
+   "line": "d3",
+   "place": "clearing",
+   "time": "dawn 05:56",
+   "size": "medium",
+   "camera": "tilts from them to the sky",
+   "see": "She looks up at the golden face and then at the thin line of morning behind the hill. She works it out as one works out change.",
+   "sound": "the hum comes back, higher"
+  },
+  {
+   "line": "d3",
+   "place": "sky",
+   "time": "dawn 05:57",
+   "size": "wide",
+   "camera": "slow push up",
+   "see": "The golden face turns, very slowly, towards the small clearing. The first line of the sun touches its chin.",
+   "sound": "the hum, higher still"
+  },
+  {
+   "line": "a1",
+   "place": "clearing",
+   "time": "dawn 05:57",
+   "size": "close",
+   "camera": "holds",
+   "see": "He shakes his head before he asks.",
+   "sound": "wind starts"
+  },
+  {
+   "line": "d4",
+   "place": "clearing",
+   "time": "dawn 05:58",
+   "size": "close",
+   "camera": "slow push",
+   "see": "From her sleeve, under the blue ribbon, she takes one folded leaf. On it stands a line from his notebook. She reads it out and only now understands it. She smiles for the first time in the whole story.",
+   "sound": "everything else fades"
+  },
+  {
+   "line": "a2",
+   "place": "clearing",
+   "time": "dawn 05:59",
+   "size": "close",
+   "camera": "profile, both faces",
+   "see": "His forehead comes to rest against hers, as at the lake.",
+   "sound": "two hearts, slowly in step"
+  },
+  {
+   "line": "n7",
+   "place": "clearing",
+   "time": "sunrise 06:00",
+   "size": "medium",
+   "camera": "light grows until the picture is white",
+   "see": "Two dark shapes lean towards each other. Before they meet, green and gold light comes up between them and covers everything.",
+   "sound": "all sound is pulled in, then one full second of silence"
+  },
+  {
+   "line": "n8",
+   "place": "veloria_city",
+   "time": "no time",
+   "size": "wide",
+   "camera": "slow, over the rows",
+   "see": "A crystal city. Thousands of people in grey stand still. A green light goes over them. One after another they put a hand on their chest and look down at it.",
+   "sound": "thousands of first breaths"
+  },
+  {
+   "line": "n8",
+   "place": "clearing",
+   "time": "sunrise 06:05",
+   "size": "wide",
+   "camera": "slow pull back",
+   "see": "Clean morning sky. Prince kneels alone. His arms still make the shape of a person. Gold drops run down his face.",
+   "sound": "first bird"
+  },
+  {
+   "line": "n8",
+   "place": "clearing",
+   "time": "sunrise 06:05",
+   "size": "insert",
+   "camera": "sinks with one drop",
+   "see": "A golden tear falls into the moss. Next to it, half hidden, lies a small green stone. He has not seen it yet.",
+   "sound": "a tiny glass note"
+  },
+  {
+   "line": "n9",
+   "place": "clearing",
+   "time": "morning 07:30",
+   "size": "medium",
+   "camera": "from behind him",
+   "see": "Meera comes through the trees with his college bag, out of breath, laughing with relief. Uncle stands at the edge with two plates and looks at the second one.",
+   "sound": "birds, a bag on leaves"
+  },
+  {
+   "line": "m1",
+   "place": "clearing",
+   "time": "morning 07:31",
+   "size": "close",
+   "camera": "holds, then black",
+   "see": "Her face is open and kind. She waits for the answer. She really wants to help. The green light goes out.",
+   "sound": "the green light goes out with a breath"
+  }
+ ],
+ "planted": [
+  "the small green stone in the moss (12)",
+  "Zyn carries her lost memories, so nothing is really deleted (12, season 2)",
+  "the second plate (12)",
+  "Veloria has felt something for the first time (season 2)"
+ ],
+ "hangs_on": "Loss of a new kind: the world has forgotten her. Is he the only one left who knows?",
+ "caption": "It was our first kiss. The whole sky was watching.\n\nWhat is the smallest thing you would remember about your favourite person?\n\nEpisode 11 of 12. The last episode is a day early on campusloop.space\n\n#daksha #campusloop #lovestory #storytime #firstlove"
+}

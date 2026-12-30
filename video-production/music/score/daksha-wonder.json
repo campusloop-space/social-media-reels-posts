@@ -1,0 +1,134 @@
+{
+ "name": "daksha-wonder",
+ "file": "daksha-wonder.mp3",
+ "seconds": 80.0,
+ "loop": false,
+ "key": "D major with a flat seventh",
+ "bpm": 108,
+ "meter": "3/4",
+ "melody": "D G A D C A G E, the third (F#) arrives",
+ "use": "Daksha sees something wonderful",
+ "sections": [
+  {
+   "name": "light",
+   "start": 0.0,
+   "end": 13.614,
+   "what": "harp, vibraphone, glockenspiel, flute with the first notes"
+  },
+  {
+   "name": "horns-far",
+   "start": 13.614,
+   "end": 26.913,
+   "what": "horns with the melody, warm strings"
+  },
+  {
+   "name": "climb",
+   "start": 26.913,
+   "end": 44.446,
+   "what": "every four bars higher, tremolo, timpani roll"
+  },
+  {
+   "name": "silence",
+   "start": 44.446,
+   "end": 45.0,
+   "what": "one beat of nothing"
+  },
+  {
+   "name": "wonder",
+   "start": 45.0,
+   "end": 71.7,
+   "what": "the full orchestra with the whole melody"
+  },
+  {
+   "name": "afterglow",
+   "start": 71.7,
+   "end": 80.0,
+   "what": "harp, flute, high strings, a long D major"
+  }
+ ],
+ "hits": [
+  {
+   "at": 45.0,
+   "what": "the big moment"
+  },
+  {
+   "at": 51.69,
+   "what": "second phrase"
+  },
+  {
+   "at": 58.35,
+   "what": "third phrase"
+  },
+  {
+   "at": 64.97,
+   "what": "last phrase"
+  }
+ ],
+ "stops": [
+  {
+   "from": 44.45,
+   "to": 45.0,
+   "what": "silence before the big moment"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 41
+  },
+  {
+   "from": 72,
+   "to": 80
+  }
+ ],
+ "bars": [
+  0.0,
+  1.756,
+  3.44,
+  5.118,
+  6.855,
+  8.587,
+  10.247,
+  11.901,
+  13.614,
+  15.322,
+  16.962,
+  18.598,
+  20.294,
+  21.986,
+  23.611,
+  25.232,
+  26.913,
+  28.558,
+  30.199,
+  31.837,
+  33.471,
+  35.105,
+  36.743,
+  38.386,
+  40.033,
+  41.684,
+  43.34,
+  45.0,
+  46.677,
+  48.352,
+  50.024,
+  51.694,
+  53.361,
+  55.026,
+  56.689,
+  58.35,
+  60.008,
+  61.664,
+  63.317,
+  64.968,
+  66.617,
+  68.28,
+  69.974,
+  71.7,
+  73.207,
+  74.809,
+  76.488,
+  78.217
+ ]
+}
