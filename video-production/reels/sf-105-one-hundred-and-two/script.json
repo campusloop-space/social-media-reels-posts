@@ -125,7 +125,10 @@
    "text": "His highest score this whole semester? One hundred and *two.*",
    "gap": 0.3,
    "say": "His highest score this whole semester? One hundred and two.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 2.767,
+   "max": 2.787
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "It is a *fever.*",
    "gap": 0.4,
    "say": "It is a fever.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 3.217,
+   "secs": 0.905,
+   "max": 0.925
   },
   {
    "id": "n3",
@@ -141,7 +147,10 @@
    "text": "Lab in twenty minutes. Two hours. One absent, both *absent.*",
    "gap": 0.25,
    "say": "Lab in twenty minutes. Two hours. One absent, both absent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 4.521,
+   "secs": 4.075,
+   "max": 4.095
   },
   {
    "id": "n4",
@@ -149,7 +158,10 @@
    "text": "The college doctor has one tablet. For fever, fractures and *feelings.*",
    "gap": 0.35,
    "say": "The college doctor has one tablet. For fever, fractures and feelings.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 8.846,
+   "secs": 4.859,
+   "max": 4.879
   },
   {
    "id": "v1",
@@ -157,7 +169,10 @@
    "gap": 0.3,
    "mood": "happy",
    "who": "v",
-   "say": "गरम पानी पी. *Geyser* चला देता हूँ."
+   "say": "गरम पानी पी. *Geyser* चला देता हूँ.",
+   "at": 14.055,
+   "secs": 2.661,
+   "max": 2.681
   },
   {
    "id": "n5",
@@ -165,7 +180,10 @@
    "text": "The geyser works beautifully. On the *website.*",
    "gap": 0.35,
    "say": "The geyser works beautifully. On the website.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 17.016,
+   "secs": 2.606,
+   "max": 2.626
   },
   {
    "id": "n6",
@@ -173,7 +191,10 @@
    "text": "So Meher borrowed the warden's *chair.*",
    "gap": 0.6,
    "say": "So Meh-her borrowed the warden's chair.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 19.971,
+   "secs": 2.867,
+   "max": 2.887
   },
   {
    "id": "v2",
@@ -181,7 +202,10 @@
    "gap": 0.3,
    "mood": "panic",
    "who": "v",
-   "say": "रात भर काम करेगा तो *यही* होगा."
+   "say": "रात भर काम करेगा तो *यही* होगा.",
+   "at": 23.439,
+   "secs": 2.052,
+   "max": 2.072
   },
   {
    "id": "m1",
@@ -189,7 +213,10 @@
    "gap": 0.5,
    "mood": "plain",
    "who": "m",
-   "say": "कौनसा *काम*?"
+   "say": "कौनसा *काम*?",
+   "at": 25.791,
+   "secs": 1.276,
+   "max": 1.296
   },
   {
    "id": "n7",
@@ -197,7 +224,10 @@
    "text": "For five nights, her cafe had sent her home at two. She thought they had become *kind.*",
    "gap": 0.3,
    "say": "For five nights, her cafe had sent her home at two. She thought they had become kind.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 27.567,
+   "secs": 4.867,
+   "max": 4.887
   },
   {
    "id": "n8",
@@ -205,7 +235,10 @@
    "text": "Cafes do not become *kind.*",
    "gap": 0.35,
    "say": "Cafes do not become kind.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 32.734,
+   "secs": 1.67,
+   "max": 1.69
   },
   {
    "id": "n9",
@@ -213,7 +246,10 @@
    "text": "Kabir was doing the other half. So she could *sleep.*",
    "gap": 1.5,
    "say": "Kabeer was doing the other half. So she could sleep.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 34.754,
+   "secs": 3.54,
+   "max": 3.56
   },
   {
    "id": "m2",
@@ -221,7 +257,10 @@
    "gap": 0.5,
    "mood": "whispering",
    "who": "m",
-   "say": "विकी. चेयर *घुमाओ*."
+   "say": "विकी. चेयर *घुमाओ*.",
+   "at": 39.794,
+   "secs": 1.897,
+   "max": 1.917
   },
   {
    "id": "n10",
@@ -229,7 +268,10 @@
    "text": "Zero point nine percent. The topper threw it away like an old *ticket.*",
    "gap": 0.5,
    "say": "Zero point nine percent. The topper threw it away like an old ticket.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 42.192,
+   "secs": 4.195,
+   "max": 4.215
   },
   {
    "id": "n11",
@@ -237,7 +279,10 @@
    "text": "That evening, the fever let all his voices *out.*",
    "gap": 0.25,
    "say": "That evening, the fever let all his voices out.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 46.887,
+   "secs": 3.03,
+   "max": 3.05
   },
   {
    "id": "k1",
@@ -246,7 +291,10 @@
    "mood": "tired",
    "who": "t",
    "as": "k",
-   "say": "एनीथिंग *एल्स*?"
+   "say": "एनीथिंग *एल्स*?",
+   "at": 50.166,
+   "secs": 1.163,
+   "max": 1.183
   },
   {
    "id": "k2",
@@ -255,7 +303,10 @@
    "mood": "tired",
    "who": "g",
    "as": "k",
-   "say": "*रीज़न*?"
+   "say": "*रीज़न*?",
+   "at": 51.58,
+   "secs": 2.649,
+   "max": 2.669
   },
   {
    "id": "n12",
@@ -263,7 +314,10 @@
    "text": "And then one that I had never *heard.*",
    "gap": 0.5,
    "say": "And then one that I had never heard.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 54.479,
+   "secs": 2.429,
+   "max": 2.449
   },
   {
    "id": "k3",
@@ -271,7 +325,10 @@
    "gap": 0.8,
    "mood": "tender",
    "who": "k",
-   "say": "...मेहर. *रुक* जाओ."
+   "say": "...मेहर. *रुक* जाओ.",
+   "at": 57.407,
+   "secs": 1.301,
+   "max": 1.321
   },
   {
    "id": "m3",
@@ -279,7 +336,10 @@
    "gap": 0.6,
    "mood": "whispering",
    "who": "m",
-   "say": "यह किसकी *आवाज़* थी?"
+   "say": "यह किसकी *आवाज़* थी?",
+   "at": 59.509,
+   "secs": 1.212,
+   "max": 1.232
   },
   {
    "id": "v3",
@@ -287,7 +347,234 @@
    "gap": 0.8,
    "mood": "tender",
    "who": "v",
-   "say": "...उसकी *अपनी*."
+   "say": "...उसकी *अपनी*.",
+   "at": 61.321,
+   "secs": 0.704,
+   "max": 0.724
   }
- ]
+ ],
+ "endAt": 64.333,
+ "captions": [
+  {
+   "text": "His highest score",
+   "at": 0.15,
+   "until": 0.959
+  },
+  {
+   "text": "this whole semester?",
+   "at": 0.959,
+   "until": 1.895
+  },
+  {
+   "text": "One hundred and *two.*",
+   "at": 1.895,
+   "until": 3.137
+  },
+  {
+   "text": "It is a *fever.*",
+   "at": 3.217,
+   "until": 4.341
+  },
+  {
+   "text": "Lab in twenty minutes.",
+   "at": 4.521,
+   "until": 6.026
+  },
+  {
+   "text": "Two hours.",
+   "at": 6.026,
+   "until": 6.778
+  },
+  {
+   "text": "One absent,",
+   "at": 6.778,
+   "until": 7.593
+  },
+  {
+   "text": "both *absent.*",
+   "at": 7.593,
+   "until": 8.816
+  },
+  {
+   "text": "The college doctor",
+   "at": 8.846,
+   "until": 10.125
+  },
+  {
+   "text": "has one tablet.",
+   "at": 10.125,
+   "until": 11.212
+  },
+  {
+   "text": "For fever,",
+   "at": 11.212,
+   "until": 11.979
+  },
+  {
+   "text": "fractures and *feelings.*",
+   "at": 11.979,
+   "until": 13.925
+  },
+  {
+   "text": "Garam paani pi.",
+   "at": 14.055,
+   "until": 15.083
+  },
+  {
+   "text": "*Geyser* chala deta hoon.",
+   "at": 15.083,
+   "until": 16.936
+  },
+  {
+   "text": "The geyser works beautifully.",
+   "at": 17.016,
+   "until": 18.631
+  },
+  {
+   "text": "On the *website.*",
+   "at": 18.631,
+   "until": 19.841
+  },
+  {
+   "text": "So Meher borrowed",
+   "at": 19.971,
+   "until": 21.269
+  },
+  {
+   "text": "the warden's *chair.*",
+   "at": 21.269,
+   "until": 23.059
+  },
+  {
+   "text": "Raat bhar kaam karega",
+   "at": 23.439,
+   "until": 24.59
+  },
+  {
+   "text": "toh *yahi* hoga.",
+   "at": 24.59,
+   "until": 25.711
+  },
+  {
+   "text": "Kaunsa *kaam?*",
+   "at": 25.791,
+   "until": 27.287
+  },
+  {
+   "text": "For five nights,",
+   "at": 27.567,
+   "until": 28.509
+  },
+  {
+   "text": "her cafe had sent",
+   "at": 28.509,
+   "until": 29.503
+  },
+  {
+   "text": "her home at two.",
+   "at": 29.503,
+   "until": 30.445
+  },
+  {
+   "text": "She thought they",
+   "at": 30.445,
+   "until": 31.387
+  },
+  {
+   "text": "had become *kind.*",
+   "at": 31.387,
+   "until": 32.654
+  },
+  {
+   "text": "Cafes do not become *kind.*",
+   "at": 32.734,
+   "until": 34.624
+  },
+  {
+   "text": "Kabir was doing",
+   "at": 34.754,
+   "until": 35.81
+  },
+  {
+   "text": "the other half.",
+   "at": 35.81,
+   "until": 36.866
+  },
+  {
+   "text": "So she could *sleep.*",
+   "at": 36.866,
+   "until": 38.514
+  },
+  {
+   "text": "Vicky. Chair *ghumao.*",
+   "at": 39.794,
+   "until": 41.912
+  },
+  {
+   "text": "Zero point nine percent.",
+   "at": 42.192,
+   "until": 43.646
+  },
+  {
+   "text": "The topper threw it away",
+   "at": 43.646,
+   "until": 45.1
+  },
+  {
+   "text": "like an old *ticket.*",
+   "at": 45.1,
+   "until": 46.607
+  },
+  {
+   "text": "That evening,",
+   "at": 46.887,
+   "until": 47.744
+  },
+  {
+   "text": "the fever let all",
+   "at": 47.744,
+   "until": 48.83
+  },
+  {
+   "text": "his voices *out.*",
+   "at": 48.83,
+   "until": 50.136
+  },
+  {
+   "text": "Anything *else?*",
+   "at": 50.166,
+   "until": 51.55
+  },
+  {
+   "text": "*Reason?*",
+   "at": 51.58,
+   "until": 54.449
+  },
+  {
+   "text": "And then one that",
+   "at": 54.479,
+   "until": 55.604
+  },
+  {
+   "text": "I had never *heard.*",
+   "at": 55.604,
+   "until": 57.127
+  },
+  {
+   "text": "Meher. *Ruk* jao.",
+   "at": 57.407,
+   "until": 58.929
+  },
+  {
+   "text": "Yeh kiski *awaaz* thi?",
+   "at": 59.509,
+   "until": 60.941
+  },
+  {
+   "text": "Uski *apni.*",
+   "at": 61.321,
+   "until": 62.245
+  }
+ ],
+ "duration": 66.23333333333333
 }

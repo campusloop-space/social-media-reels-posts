@@ -125,7 +125,10 @@
    "text": "One empty seat. Two people standing. Eighty *minutes.*",
    "gap": 0.25,
    "say": "One empty seat. Two people standing. Eighty minutes.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 4.302,
+   "max": 4.322
   },
   {
    "id": "k1",
@@ -133,7 +136,10 @@
    "gap": 0.1,
    "mood": "plain",
    "who": "k",
-   "say": "तुम *बैठो*."
+   "say": "तुम *बैठो*.",
+   "at": 4.702,
+   "secs": 1.57,
+   "max": 1.59
   },
   {
    "id": "m1",
@@ -141,7 +147,10 @@
    "gap": 0.35,
    "mood": "plain",
    "who": "m",
-   "say": "नहीं. *तुम*."
+   "say": "नहीं. *तुम*.",
+   "at": 6.373,
+   "secs": 0.989,
+   "max": 1.009
   },
   {
    "id": "n2",
@@ -149,7 +158,10 @@
    "text": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre *forty.*",
    "gap": 0.25,
    "say": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre forty.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 7.712,
+   "secs": 4.654,
+   "max": 4.674
   },
   {
    "id": "v1",
@@ -157,7 +169,10 @@
    "gap": 0.4,
    "mood": "sad",
    "who": "v",
-   "say": "डेड नहीं है. *रेस्ट* कर रहा है."
+   "say": "डेड नहीं है. *रेस्ट* कर रहा है.",
+   "at": 12.616,
+   "secs": 2.411,
+   "max": 2.431
   },
   {
    "id": "n3",
@@ -165,7 +180,10 @@
    "text": "That morning, they had gone to her town. To give her mother the *scholarship.*",
    "gap": 0.3,
    "say": "That morning, they had gone to her town. To give her mother the scholarship.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 15.427,
+   "secs": 4.54,
+   "max": 4.56
   },
   {
    "id": "a1",
@@ -173,7 +191,10 @@
    "gap": 0.35,
    "mood": "tender",
    "who": "maa",
-   "say": "खाना *खाया*?"
+   "say": "खाना *खाया*?",
+   "at": 20.268,
+   "secs": 1.322,
+   "max": 1.342
   },
   {
    "id": "n4",
@@ -181,7 +202,10 @@
    "text": "She never asks about the CGPA. She packed a *tiffin.*",
    "gap": 0.4,
    "say": "She never asks about the C.G.P.A. She packed a tiffin.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 21.94,
+   "secs": 3.734,
+   "max": 3.754
   },
   {
    "id": "m2",
@@ -189,7 +213,10 @@
    "gap": 0.35,
    "mood": "sad",
    "who": "m",
-   "say": "Scholarship पिछले साल *बंद* हो गई."
+   "say": "Scholarship पिछले साल *बंद* हो गई.",
+   "at": 26.074,
+   "secs": 2.321,
+   "max": 2.341
   },
   {
    "id": "k2",
@@ -197,7 +224,10 @@
    "gap": 0.3,
    "mood": "tender",
    "who": "k",
-   "say": "तो वो *envelope*?"
+   "say": "तो वो *envelope*?",
+   "at": 28.745,
+   "secs": 0.95,
+   "max": 0.97
   },
   {
    "id": "m3",
@@ -205,7 +235,10 @@
    "gap": 0.5,
    "mood": "sad",
    "who": "m",
-   "say": "Cafe. माँ ने पूरी गली में *मिठाई* बाँटी थी."
+   "say": "Cafe. माँ ने पूरी गली में *मिठाई* बाँटी थी.",
+   "at": 29.994,
+   "secs": 3.314,
+   "max": 3.334
   },
   {
    "id": "k3",
@@ -213,7 +246,10 @@
    "gap": 0.2,
    "mood": "tender",
    "who": "k",
-   "say": "उनको पता *चला* तो?"
+   "say": "उनको पता *चला* तो?",
+   "at": 33.808,
+   "secs": 1.164,
+   "max": 1.184
   },
   {
    "id": "m4",
@@ -221,7 +257,10 @@
    "gap": 0.6,
    "mood": "plain",
    "who": "m",
-   "say": "नहीं *चलेगा*."
+   "say": "नहीं *चलेगा*.",
+   "at": 35.173,
+   "secs": 1.867,
+   "max": 1.887
   },
   {
    "id": "n5",
@@ -229,7 +268,10 @@
    "text": "He said nothing clever. He took her tiffin, and gave it the *seat.*",
    "gap": 1.5,
    "say": "He said nothing clever. He took her tiffin, and gave it the seat.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 37.64,
+   "secs": 3.649,
+   "max": 3.669
   },
   {
    "id": "n6",
@@ -237,7 +279,10 @@
    "text": "Eighty minutes of manners. Then one uncle. Four *seconds.*",
    "gap": 0.4,
    "say": "Eighty minutes of manners. Then one uncle. Four seconds.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 42.789,
+   "secs": 3.442,
+   "max": 3.462
   },
   {
    "id": "n7",
@@ -245,7 +290,10 @@
    "text": "Lab missed. Both absent. They could not stop *laughing.*",
    "gap": 0.5,
    "say": "Lab missed. Both absent. They could not stop laughing.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 46.63,
+   "secs": 3.779,
+   "max": 3.799
   },
   {
    "id": "n8",
@@ -253,7 +301,10 @@
    "text": "At the hostel gate, she opened the tiffin. Under the *rotis...*",
    "gap": 0.6,
    "say": "At the hostel gate, she opened the tiffin. Under the rotis...",
-   "act": 0.3
+   "act": 0.3,
+   "at": 50.909,
+   "secs": 3.258,
+   "max": 3.278
   },
   {
    "id": "n9",
@@ -261,7 +312,10 @@
    "text": "Twelve envelopes. One for every *month.*",
    "gap": 0.6,
    "say": "Twelve envelopes. One for every month.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.768,
+   "secs": 2.821,
+   "max": 2.841
   },
   {
    "id": "n10",
@@ -269,7 +323,219 @@
    "text": "None of them *opened.*",
    "gap": 1.0,
    "say": "None of them opened.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 58.188,
+   "secs": 1.473,
+   "max": 1.493
   }
- ]
+ ],
+ "endAt": 62.167,
+ "captions": [
+  {
+   "text": "One empty seat.",
+   "at": 0.15,
+   "until": 1.411
+  },
+  {
+   "text": "Two people standing.",
+   "at": 1.411,
+   "until": 3.043
+  },
+  {
+   "text": "Eighty *minutes.*",
+   "at": 3.043,
+   "until": 4.672
+  },
+  {
+   "text": "Tum *baitho.*",
+   "at": 4.702,
+   "until": 6.373
+  },
+  {
+   "text": "Nahi. *Tum.*",
+   "at": 6.373,
+   "until": 7.582
+  },
+  {
+   "text": "Lab at four.",
+   "at": 7.712,
+   "until": 8.47
+  },
+  {
+   "text": "One absent,",
+   "at": 8.47,
+   "until": 9.173
+  },
+  {
+   "text": "both absent.",
+   "at": 9.173,
+   "until": 9.931
+  },
+  {
+   "text": "Vicky's scooter died",
+   "at": 9.931,
+   "until": 11.121
+  },
+  {
+   "text": "at kilometre *forty.*",
+   "at": 11.121,
+   "until": 12.586
+  },
+  {
+   "text": "Dead nahi hai.",
+   "at": 12.616,
+   "until": 13.631
+  },
+  {
+   "text": "*Rest* kar raha hai.",
+   "at": 13.631,
+   "until": 15.247
+  },
+  {
+   "text": "That morning,",
+   "at": 15.427,
+   "until": 16.248
+  },
+  {
+   "text": "they had gone to her town.",
+   "at": 16.248,
+   "until": 17.78
+  },
+  {
+   "text": "To give her",
+   "at": 17.78,
+   "until": 18.491
+  },
+  {
+   "text": "mother the *scholarship.*",
+   "at": 18.491,
+   "until": 20.188
+  },
+  {
+   "text": "Khaana *khaya?*",
+   "at": 20.268,
+   "until": 21.81
+  },
+  {
+   "text": "She never asks about the CGPA.",
+   "at": 21.94,
+   "until": 24.073
+  },
+  {
+   "text": "She packed a *tiffin.*",
+   "at": 24.073,
+   "until": 25.894
+  },
+  {
+   "text": "Scholarship pichhle saal",
+   "at": 26.074,
+   "until": 27.477
+  },
+  {
+   "text": "*band* ho gayi.",
+   "at": 27.477,
+   "until": 28.615
+  },
+  {
+   "text": "Toh woh *envelope?*",
+   "at": 28.745,
+   "until": 29.914
+  },
+  {
+   "text": "Cafe. Maa ne poori gali",
+   "at": 29.994,
+   "until": 31.587
+  },
+  {
+   "text": "mein *mithai* baanti thi.",
+   "at": 31.587,
+   "until": 33.528
+  },
+  {
+   "text": "Unko pata *chala* toh?",
+   "at": 33.808,
+   "until": 35.173
+  },
+  {
+   "text": "Nahi *chalega.*",
+   "at": 35.173,
+   "until": 37.26
+  },
+  {
+   "text": "He said nothing clever.",
+   "at": 37.64,
+   "until": 38.925
+  },
+  {
+   "text": "He took her tiffin,",
+   "at": 38.925,
+   "until": 40.004
+  },
+  {
+   "text": "and gave it the *seat.*",
+   "at": 40.004,
+   "until": 41.509
+  },
+  {
+   "text": "Eighty minutes of manners.",
+   "at": 42.789,
+   "until": 44.343
+  },
+  {
+   "text": "Then one uncle.",
+   "at": 44.343,
+   "until": 45.287
+  },
+  {
+   "text": "Four *seconds.*",
+   "at": 45.287,
+   "until": 46.45
+  },
+  {
+   "text": "Lab missed.",
+   "at": 46.63,
+   "until": 47.449
+  },
+  {
+   "text": "Both absent.",
+   "at": 47.449,
+   "until": 48.331
+  },
+  {
+   "text": "They could not stop *laughing.*",
+   "at": 48.331,
+   "until": 50.629
+  },
+  {
+   "text": "At the hostel gate,",
+   "at": 50.909,
+   "until": 51.931
+  },
+  {
+   "text": "she opened the tiffin.",
+   "at": 51.931,
+   "until": 53.098
+  },
+  {
+   "text": "Under the *rotis...*",
+   "at": 53.098,
+   "until": 54.388
+  },
+  {
+   "text": "Twelve envelopes.",
+   "at": 54.768,
+   "until": 56.014
+  },
+  {
+   "text": "One for every *month.*",
+   "at": 56.014,
+   "until": 57.808
+  },
+  {
+   "text": "None of them *opened.*",
+   "at": 58.188,
+   "until": 59.882
+  }
+ ],
+ "duration": 64.06666666666666
 }

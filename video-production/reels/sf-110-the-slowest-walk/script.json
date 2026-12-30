@@ -125,7 +125,10 @@
    "text": "The slowest walk to class in the history of this *college.*",
    "gap": 0.25,
    "say": "The slowest walk to class in the history of this college.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 0.15,
+   "secs": 3.18,
+   "max": 3.2
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "Seventy-four point nine percent. No exam. No *respect.*",
    "gap": 0.3,
    "say": "Seventy-four point nine percent. No exam. No respect.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 3.58,
+   "secs": 4.024,
+   "max": 4.044
   },
   {
    "id": "m1",
@@ -141,7 +147,10 @@
    "gap": 0.35,
    "mood": "deadpan",
    "who": "m",
-   "say": "एग्ज़ाम फ़ॉर्म भरा. एक मिनट में: नॉट *एलिजिबल*."
+   "say": "एग्ज़ाम फ़ॉर्म भरा. एक मिनट में: नॉट *एलिजिबल*.",
+   "at": 7.904,
+   "secs": 3.31,
+   "max": 3.33
   },
   {
    "id": "n3",
@@ -149,7 +158,10 @@
    "text": "One more class, and she can sit the exam. And she won't need *him* anymore.",
    "gap": 0.35,
    "say": "One more class, and she can sit the exam. And she won't need him anymore.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 11.564,
+   "secs": 4.873,
+   "max": 4.893
   },
   {
    "id": "n4",
@@ -157,7 +169,10 @@
    "text": "So Meher tied her laces. She was wearing *slippers.*",
    "gap": 0.35,
    "say": "So Meh-her tied her laces. She was wearing slippers.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 16.787,
+   "secs": 3.776,
+   "max": 3.796
   },
   {
    "id": "k1",
@@ -165,7 +180,10 @@
    "gap": 0.15,
    "mood": "plain",
    "who": "k",
-   "say": "*पानी* पी लूँ?"
+   "say": "*पानी* पी लूँ?",
+   "at": 20.912,
+   "secs": 0.636,
+   "max": 0.656
   },
   {
    "id": "m2",
@@ -174,7 +192,10 @@
    "mood": "teasing",
    "act": 0.3,
    "who": "m",
-   "say": "तीसरी bottle है. *आराम* से."
+   "say": "तीसरी bottle है. *आराम* से.",
+   "at": 21.698,
+   "secs": 1.869,
+   "max": 1.889
   },
   {
    "id": "n5",
@@ -182,7 +203,10 @@
    "text": "They helped the guard cross the road. He had not *asked.*",
    "gap": 0.35,
    "say": "They helped the guard cross the road. He had not asked.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 23.917,
+   "secs": 3.616,
+   "max": 3.636
   },
   {
    "id": "k2",
@@ -190,7 +214,10 @@
    "gap": 0.5,
    "mood": "plain",
    "who": "k",
-   "say": "भैया, print. *कुछ* भी."
+   "say": "भैया, print. *कुछ* भी.",
+   "at": 27.883,
+   "secs": 1.774,
+   "max": 1.794
   },
   {
    "id": "n6",
@@ -198,7 +225,10 @@
    "text": "And at nine sharp, the class came to *them.*",
    "gap": 0.3,
    "say": "And at nine sharp, the class came to them.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 30.157,
+   "secs": 2.741,
+   "max": 2.761
   },
   {
    "id": "p1",
@@ -206,7 +236,10 @@
    "gap": 0.4,
    "mood": "deadpan",
    "who": "p",
-   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है."
+   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है.",
+   "at": 33.199,
+   "secs": 1.828,
+   "max": 1.848
   },
   {
    "id": "n7",
@@ -214,7 +247,10 @@
    "text": "Seventy-five point zero. He took out the red pen. One line, and she is *done.*",
    "gap": 1.5,
    "say": "Seventy-five point zero. He took out the red pen. One line, and she is done.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 35.427,
+   "secs": 4.899,
+   "max": 4.919
   },
   {
    "id": "k3",
@@ -222,7 +258,10 @@
    "gap": 0.5,
    "mood": "panic",
    "who": "k",
-   "say": "Sir. दो attendance *ग़लत* हैं."
+   "say": "Sir. दो attendance *ग़लत* हैं.",
+   "at": 41.826,
+   "secs": 1.829,
+   "max": 1.849
   },
   {
    "id": "k4",
@@ -230,7 +269,10 @@
    "gap": 0.5,
    "mood": "sad",
    "who": "k",
-   "say": "August. वो सो रही थी. *मैंने* बोला था."
+   "say": "August. वो सो रही थी. *मैंने* बोला था.",
+   "at": 44.155,
+   "secs": 3.32,
+   "max": 3.34
   },
   {
    "id": "n8",
@@ -238,7 +280,10 @@
    "text": "Minus two. Seventy-four point one. *Eight* more classes.",
    "gap": 0.35,
    "say": "Minus two. Seventy-four point one. Eight more classes.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 47.975,
+   "secs": 3.817,
+   "max": 3.837
   },
   {
    "id": "n9",
@@ -246,7 +291,10 @@
    "text": "The most honest thing he ever said. And the most *selfish.*",
    "gap": 0.5,
    "say": "The most honest thing he ever said. And the most selfish.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 52.142,
+   "secs": 3.586,
+   "max": 3.606
   },
   {
    "id": "m3",
@@ -254,7 +302,224 @@
    "gap": 1.0,
    "mood": "whispering",
    "who": "m",
-   "say": "तुम August से मेरा *नाम* बोल रहे हो?"
+   "say": "तुम August से मेरा *नाम* बोल रहे हो?",
+   "at": 56.228,
+   "secs": 2.364,
+   "max": 2.384
   }
- ]
+ ],
+ "endAt": 61.1,
+ "captions": [
+  {
+   "text": "The slowest walk to class in",
+   "at": 0.15,
+   "until": 1.689
+  },
+  {
+   "text": "the history of this *college.*",
+   "at": 1.689,
+   "until": 3.55
+  },
+  {
+   "text": "Seventy-four point",
+   "at": 3.58,
+   "until": 4.921
+  },
+  {
+   "text": "nine percent.",
+   "at": 4.921,
+   "until": 5.927
+  },
+  {
+   "text": "No exam.",
+   "at": 5.927,
+   "until": 6.598
+  },
+  {
+   "text": "No *respect.*",
+   "at": 6.598,
+   "until": 7.824
+  },
+  {
+   "text": "Exam form bhara.",
+   "at": 7.904,
+   "until": 9.05
+  },
+  {
+   "text": "Ek minute mein:",
+   "at": 9.05,
+   "until": 10.132
+  },
+  {
+   "text": "not *eligible.*",
+   "at": 10.132,
+   "until": 11.434
+  },
+  {
+   "text": "One more class,",
+   "at": 11.564,
+   "until": 12.599
+  },
+  {
+   "text": "and she can sit the exam.",
+   "at": 12.599,
+   "until": 14.244
+  },
+  {
+   "text": "And she won't",
+   "at": 14.244,
+   "until": 15.158
+  },
+  {
+   "text": "need *him* anymore.",
+   "at": 15.158,
+   "until": 16.657
+  },
+  {
+   "text": "So Meher tied her laces.",
+   "at": 16.787,
+   "until": 18.571
+  },
+  {
+   "text": "She was wearing *slippers.*",
+   "at": 18.571,
+   "until": 20.782
+  },
+  {
+   "text": "*Paani* pi loon?",
+   "at": 20.912,
+   "until": 21.698
+  },
+  {
+   "text": "Teesri bottle hai.",
+   "at": 21.698,
+   "until": 22.831
+  },
+  {
+   "text": "*Aaram* se.",
+   "at": 22.831,
+   "until": 23.787
+  },
+  {
+   "text": "They helped the guard",
+   "at": 23.917,
+   "until": 25.281
+  },
+  {
+   "text": "cross the road.",
+   "at": 25.281,
+   "until": 26.288
+  },
+  {
+   "text": "He had not *asked.*",
+   "at": 26.288,
+   "until": 27.753
+  },
+  {
+   "text": "Bhaiya, print.",
+   "at": 27.883,
+   "until": 28.862
+  },
+  {
+   "text": "*Kuch* bhi.",
+   "at": 28.862,
+   "until": 29.877
+  },
+  {
+   "text": "And at nine sharp,",
+   "at": 30.157,
+   "until": 31.324
+  },
+  {
+   "text": "the class came to *them.*",
+   "at": 31.324,
+   "until": 33.119
+  },
+  {
+   "text": "Jahan main hoon,",
+   "at": 33.199,
+   "until": 34.064
+  },
+  {
+   "text": "*class* wahan hai.",
+   "at": 34.064,
+   "until": 35.247
+  },
+  {
+   "text": "Seventy-five point zero.",
+   "at": 35.427,
+   "until": 36.961
+  },
+  {
+   "text": "He took out the red pen.",
+   "at": 36.961,
+   "until": 38.496
+  },
+  {
+   "text": "One line,",
+   "at": 38.496,
+   "until": 39.145
+  },
+  {
+   "text": "and she is *done.*",
+   "at": 39.145,
+   "until": 40.546
+  },
+  {
+   "text": "Sir. Do attendance *galat* hain.",
+   "at": 41.826,
+   "until": 43.875
+  },
+  {
+   "text": "August. Woh so rahi thi.",
+   "at": 44.155,
+   "until": 46.073
+  },
+  {
+   "text": "*Maine* bola tha.",
+   "at": 46.073,
+   "until": 47.695
+  },
+  {
+   "text": "Minus two.",
+   "at": 47.975,
+   "until": 48.738
+  },
+  {
+   "text": "Seventy-four point one.",
+   "at": 48.738,
+   "until": 50.329
+  },
+  {
+   "text": "*Eight* more classes.",
+   "at": 50.329,
+   "until": 52.012
+  },
+  {
+   "text": "The most honest thing",
+   "at": 52.142,
+   "until": 53.451
+  },
+  {
+   "text": "he ever said.",
+   "at": 53.451,
+   "until": 54.305
+  },
+  {
+   "text": "And the most *selfish.*",
+   "at": 54.305,
+   "until": 55.948
+  },
+  {
+   "text": "Tum August se mera",
+   "at": 56.228,
+   "until": 57.381
+  },
+  {
+   "text": "*naam* bol rahe ho?",
+   "at": 57.381,
+   "until": 58.812
+  }
+ ],
+ "duration": 63.0
 }

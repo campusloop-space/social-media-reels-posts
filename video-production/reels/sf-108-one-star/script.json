@@ -125,7 +125,10 @@
    "text": "This is dal. Please read the notice *through* it.",
    "gap": 0.4,
    "say": "This is dal. Please read the notice through it.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 3.535,
+   "max": 3.555
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "It says: the cook is on *strike.*",
    "gap": 0.3,
    "say": "It says: the cook is on strike.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 4.085,
+   "secs": 2.093,
+   "max": 2.113
   },
   {
    "id": "x1",
@@ -142,7 +148,10 @@
    "mood": "sad",
    "who": "cook",
    "as": "x",
-   "say": "दाल इतनी साफ़, *आर-टी-आई* की ज़रूरत नहीं. एक स्टार."
+   "say": "दाल इतनी साफ़, *आर-टी-आई* की ज़रूरत नहीं. एक स्टार.",
+   "at": 6.478,
+   "secs": 5.885,
+   "max": 5.905
   },
   {
    "id": "x2",
@@ -151,7 +160,10 @@
    "mood": "stern",
    "who": "cook",
    "as": "x",
-   "say": "*रोहन* sorry बोलेगा. तब खाना बनेगा."
+   "say": "*रोहन* sorry बोलेगा. तब खाना बनेगा.",
+   "at": 12.663,
+   "secs": 3.409,
+   "max": 3.429
   },
   {
    "id": "n3",
@@ -159,7 +171,10 @@
    "text": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not *exist.*",
    "gap": 0.3,
    "say": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not exist.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 16.323,
+   "secs": 4.9,
+   "max": 4.92
   },
   {
    "id": "v1",
@@ -167,7 +182,10 @@
    "gap": 0.7,
    "mood": "plain",
    "who": "v",
-   "say": "मैं रोहन हूँ. यहाँ *vacancy* है?"
+   "say": "मैं रोहन हूँ. यहाँ *vacancy* है?",
+   "at": 21.523,
+   "secs": 3.032,
+   "max": 3.052
   },
   {
    "id": "n4",
@@ -175,7 +193,10 @@
    "text": "Next, they sent the boy with thirty *voices.*",
    "gap": 0.25,
    "say": "Next, they sent the boy with thirty voices.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 25.256,
+   "secs": 2.768,
+   "max": 2.788
   },
   {
    "id": "k1",
@@ -184,7 +205,10 @@
    "mood": "embarrassed",
    "who": "rohan",
    "as": "k",
-   "say": "भैया, रोहन. दाल... *अच्छी* थी."
+   "say": "भैया, रोहन. दाल... *अच्छी* थी.",
+   "at": 28.274,
+   "secs": 2.966,
+   "max": 2.986
   },
   {
    "id": "n5",
@@ -192,7 +216,10 @@
    "text": "And just like that, the gas came back *on.*",
    "gap": 0.25,
    "say": "And just like that, the gas came back on.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 31.64,
+   "secs": 2.768,
+   "max": 2.788
   },
   {
    "id": "n6",
@@ -200,7 +227,10 @@
    "text": "Forty minutes. Nine kilos of potatoes. And one *question.*",
    "gap": 0.35,
    "say": "Forty minutes. Nine kilos of potatoes. And one question.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 34.658,
+   "secs": 4.402,
+   "max": 4.422
   },
   {
    "id": "m1",
@@ -208,7 +238,10 @@
    "gap": 0.7,
    "mood": "tender",
    "who": "m",
-   "say": "रोहन बोल दिया. *कबीर* क्यों नहीं?"
+   "say": "रोहन बोल दिया. *कबीर* क्यों नहीं?",
+   "at": 39.41,
+   "secs": 2.393,
+   "max": 2.413
   },
   {
    "id": "k2",
@@ -216,7 +249,10 @@
    "gap": 0.5,
    "mood": "plain",
    "who": "k",
-   "say": "कोई word अटके, तो मैं *बदल* देता हूँ."
+   "say": "कोई word अटके, तो मैं *बदल* देता हूँ.",
+   "at": 42.503,
+   "secs": 2.114,
+   "max": 2.134
   },
   {
    "id": "k3",
@@ -224,7 +260,10 @@
    "gap": 1.7,
    "mood": "tender",
    "who": "k",
-   "say": "नाम... बदल नहीं *सकता*."
+   "say": "नाम... बदल नहीं *सकता*.",
+   "at": 45.117,
+   "secs": 1.625,
+   "max": 1.645
   },
   {
    "id": "n7",
@@ -232,7 +271,10 @@
    "text": "She did not say sorry. She is a topper. She found a *method.*",
    "gap": 0.4,
    "say": "She did not say sorry. She is a topper. She found a method.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 48.443,
+   "secs": 4.354,
+   "max": 4.374
   },
   {
    "id": "p1",
@@ -240,7 +282,10 @@
    "gap": 1.3,
    "mood": "deadpan",
    "who": "p",
-   "say": "*कबीर*?"
+   "say": "*कबीर*?",
+   "at": 53.197,
+   "secs": 0.362,
+   "max": 0.382
   },
   {
    "id": "n8",
@@ -248,7 +293,10 @@
    "text": "Two knocks. Sir looked at the bench. And he wrote, *present.*",
    "gap": 0.5,
    "say": "Two knocks. Sir looked at the bench. And he wrote, present.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.859,
+   "secs": 3.93,
+   "max": 3.95
   },
   {
    "id": "m2",
@@ -257,7 +305,10 @@
    "mood": "happy",
    "act": 0.3,
    "who": "m",
-   "say": "दो हफ़्ते. फिर *सेवेंटी-फ़ाइव*."
+   "say": "दो हफ़्ते. फिर *सेवेंटी-फ़ाइव*.",
+   "at": 59.289,
+   "secs": 2.117,
+   "max": 2.137
   },
   {
    "id": "k4",
@@ -265,7 +316,224 @@
    "gap": 1.2,
    "mood": "embarrassed",
    "who": "k",
-   "say": "और सेवेंटी-फ़ाइव के *बाद*?"
+   "say": "और सेवेंटी-फ़ाइव के *बाद*?",
+   "at": 61.906,
+   "secs": 2.962,
+   "max": 2.982
   }
- ]
+ ],
+ "endAt": 67.567,
+ "captions": [
+  {
+   "text": "This is dal.",
+   "at": 0.15,
+   "until": 1.084
+  },
+  {
+   "text": "Please read the",
+   "at": 1.084,
+   "until": 2.218
+  },
+  {
+   "text": "notice *through* it.",
+   "at": 2.218,
+   "until": 3.905
+  },
+  {
+   "text": "It says:",
+   "at": 4.085,
+   "until": 4.667
+  },
+  {
+   "text": "the cook is on *strike.*",
+   "at": 4.667,
+   "until": 6.398
+  },
+  {
+   "text": "“Dal itni saaf,",
+   "at": 6.478,
+   "until": 8.366
+  },
+  {
+   "text": "*RTI* ki zaroorat nahi.”",
+   "at": 8.366,
+   "until": 11.253
+  },
+  {
+   "text": "Ek star.",
+   "at": 11.253,
+   "until": 12.583
+  },
+  {
+   "text": "*Rohan* sorry bolega.",
+   "at": 12.663,
+   "until": 14.487
+  },
+  {
+   "text": "Tab khaana banega.",
+   "at": 14.487,
+   "until": 16.293
+  },
+  {
+   "text": "Sixty hungry students.",
+   "at": 16.323,
+   "until": 17.476
+  },
+  {
+   "text": "No lunch,",
+   "at": 17.476,
+   "until": 18.004
+  },
+  {
+   "text": "no class.",
+   "at": 18.004,
+   "until": 18.533
+  },
+  {
+   "text": "No class,",
+   "at": 18.533,
+   "until": 19.061
+  },
+  {
+   "text": "no percentage.",
+   "at": 19.061,
+   "until": 19.83
+  },
+  {
+   "text": "And Rohan does not *exist.*",
+   "at": 19.83,
+   "until": 21.443
+  },
+  {
+   "text": "Main Rohan hoon.",
+   "at": 21.523,
+   "until": 22.888
+  },
+  {
+   "text": "Yahan *vacancy* hai?",
+   "at": 22.888,
+   "until": 24.776
+  },
+  {
+   "text": "Next, they sent the boy",
+   "at": 25.256,
+   "until": 26.697
+  },
+  {
+   "text": "with thirty *voices.*",
+   "at": 26.697,
+   "until": 28.244
+  },
+  {
+   "text": "Bhaiya, Rohan. Dal...",
+   "at": 28.274,
+   "until": 30.069
+  },
+  {
+   "text": "*achchi* thi.",
+   "at": 30.069,
+   "until": 31.46
+  },
+  {
+   "text": "And just like that,",
+   "at": 31.64,
+   "until": 32.904
+  },
+  {
+   "text": "the gas came back *on.*",
+   "at": 32.904,
+   "until": 34.628
+  },
+  {
+   "text": "Forty minutes.",
+   "at": 34.658,
+   "until": 35.794
+  },
+  {
+   "text": "Nine kilos of potatoes.",
+   "at": 35.794,
+   "until": 37.569
+  },
+  {
+   "text": "And one *question.*",
+   "at": 37.569,
+   "until": 39.28
+  },
+  {
+   "text": "Rohan bol diya.",
+   "at": 39.41,
+   "until": 40.509
+  },
+  {
+   "text": "*Kabir* kyun nahi?",
+   "at": 40.509,
+   "until": 42.023
+  },
+  {
+   "text": "Koi word atke,",
+   "at": 42.503,
+   "until": 43.255
+  },
+  {
+   "text": "toh main *badal* deta hoon.",
+   "at": 43.255,
+   "until": 44.837
+  },
+  {
+   "text": "Naam... badal nahi *sakta.*",
+   "at": 45.117,
+   "until": 46.963
+  },
+  {
+   "text": "She did not say sorry.",
+   "at": 48.443,
+   "until": 50.05
+  },
+  {
+   "text": "She is a topper.",
+   "at": 50.05,
+   "until": 51.256
+  },
+  {
+   "text": "She found a *method.*",
+   "at": 51.256,
+   "until": 53.017
+  },
+  {
+   "text": "*Kabir?*",
+   "at": 53.197,
+   "until": 53.779
+  },
+  {
+   "text": "Two knocks.",
+   "at": 54.859,
+   "until": 55.645
+  },
+  {
+   "text": "Sir looked at the bench.",
+   "at": 55.645,
+   "until": 57.217
+  },
+  {
+   "text": "And he wrote, *present.*",
+   "at": 57.217,
+   "until": 59.009
+  },
+  {
+   "text": "Do hafte.",
+   "at": 59.289,
+   "until": 59.995
+  },
+  {
+   "text": "Phir *seventy-five.*",
+   "at": 59.995,
+   "until": 61.626
+  },
+  {
+   "text": "Aur seventy-five ke *baad?*",
+   "at": 61.906,
+   "until": 65.088
+  }
+ ],
+ "duration": 69.46666666666667
 }

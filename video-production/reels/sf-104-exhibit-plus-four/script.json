@@ -125,7 +125,10 @@
    "text": "In this hostel, Uno is a *crime.*",
    "gap": 0.2,
    "say": "In this hostel, Uno is a crime.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 2.169,
+   "max": 2.189
   },
   {
    "id": "g1",
@@ -133,7 +136,10 @@
    "gap": 0.2,
    "mood": "deadpan",
    "who": "g",
-   "say": "सबूत: एक plus four. *Fine:* पाँच सौ."
+   "say": "सबूत: एक plus four. *Fine:* पाँच सौ.",
+   "at": 2.519,
+   "secs": 4.179,
+   "max": 4.199
   },
   {
    "id": "g2",
@@ -141,7 +147,10 @@
    "gap": 0.15,
    "mood": "stern",
    "who": "g",
-   "say": "कौन कौन *खेला*?"
+   "say": "कौन कौन *खेला*?",
+   "at": 6.897,
+   "secs": 1.138,
+   "max": 1.158
   },
   {
    "id": "v1",
@@ -149,7 +158,10 @@
    "gap": 0.5,
    "mood": "excited",
    "who": "v",
-   "say": "मैं. कबीर. और... *रोहन*."
+   "say": "मैं. कबीर. और... *रोहन*.",
+   "at": 8.185,
+   "secs": 2.294,
+   "max": 2.314
   },
   {
    "id": "n1b",
@@ -157,7 +169,10 @@
    "text": "The geyser has been missing for two years. This, they *investigate.*",
    "gap": 0.3,
    "say": "The geyser has been missing for two years. This, they investigate.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 10.978,
+   "secs": 4.728,
+   "max": 4.748
   },
   {
    "id": "n2",
@@ -165,7 +180,10 @@
    "text": "One a.m. Thrown out. Class at eight. If one oversleeps, both are *absent.*",
    "gap": 0.25,
    "say": "One A.M. Thrown out. Class at eight. If one oversleeps, both are absent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 16.007,
+   "secs": 4.694,
+   "max": 4.714
   },
   {
    "id": "n3",
@@ -173,7 +191,10 @@
    "text": "So Kabir followed an *owl.*",
    "gap": 0.4,
    "say": "So Kabeer followed an owl.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 20.951,
+   "secs": 1.808,
+   "max": 1.828
   },
   {
    "id": "n4",
@@ -181,7 +202,10 @@
    "text": "And there she was. The topper. Nine point four CGPA. In an *apron.*",
    "gap": 0.3,
    "say": "And there she was. The topper. Nine point four C.G.P.A. In an apron.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 23.159,
+   "secs": 4.836,
+   "max": 4.856
   },
   {
    "id": "m1",
@@ -189,7 +213,10 @@
    "gap": 0.6,
    "mood": "tired",
    "who": "m",
-   "say": "ऑर्डर के लिए *नाम*?"
+   "say": "ऑर्डर के लिए *नाम*?",
+   "at": 28.295,
+   "secs": 1.248,
+   "max": 1.268
   },
   {
    "id": "k1",
@@ -197,7 +224,10 @@
    "gap": 0.35,
    "mood": "embarrassed",
    "who": "k",
-   "say": "*बैटमैन*."
+   "say": "*बैटमैन*.",
+   "at": 30.143,
+   "secs": 2.555,
+   "max": 2.575
   },
   {
    "id": "a1",
@@ -205,7 +235,10 @@
    "gap": 0.15,
    "mood": "tender",
    "who": "maa",
-   "say": "बेटा, खाना *खाया*?"
+   "say": "बेटा, खाना *खाया*?",
+   "at": 33.048,
+   "secs": 1.429,
+   "max": 1.449
   },
   {
    "id": "m2",
@@ -214,7 +247,10 @@
    "mood": "happy",
    "act": 0.3,
    "who": "m",
-   "say": "हाँ, माँ. *लाइब्रेरी* में हूँ."
+   "say": "हाँ, माँ. *लाइब्रेरी* में हूँ.",
+   "at": 34.627,
+   "secs": 1.96,
+   "max": 1.98
   },
   {
    "id": "m3",
@@ -222,7 +258,10 @@
    "gap": 0.25,
    "mood": "stern",
    "who": "m",
-   "say": "पूछोगे नहीं, मैं यहाँ *क्यों*?"
+   "say": "पूछोगे नहीं, मैं यहाँ *क्यों*?",
+   "at": 36.987,
+   "secs": 1.787,
+   "max": 1.807
   },
   {
    "id": "k2",
@@ -230,7 +269,10 @@
    "gap": 0.4,
    "mood": "tender",
    "who": "k",
-   "say": "तुम पूछोगी, बैटमैन *क्यों*?"
+   "say": "तुम पूछोगी, बैटमैन *क्यों*?",
+   "at": 39.024,
+   "secs": 2.356,
+   "max": 2.376
   },
   {
    "id": "m4",
@@ -239,7 +281,10 @@
    "mood": "teasing",
    "act": 0.3,
    "who": "m",
-   "say": "*नहीं*."
+   "say": "*नहीं*.",
+   "at": 41.78,
+   "secs": 0.958,
+   "max": 0.978
   },
   {
    "id": "n5",
@@ -247,7 +292,10 @@
    "text": "Two secrets, one paper cup. He took the mop. She slept for nine whole *minutes.*",
    "gap": 1.6,
    "say": "Two secrets, one paper cup. He took the mop. She slept for nine whole minutes.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 43.238,
+   "secs": 4.882,
+   "max": 4.902
   },
   {
    "id": "n6",
@@ -255,7 +303,10 @@
    "text": "At four forty-nine, the door *opened.*",
    "gap": 0.3,
    "say": "At four forty-nine, the door opened.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 49.72,
+   "secs": 2.1,
+   "max": 2.12
   },
   {
    "id": "p1",
@@ -263,7 +314,10 @@
    "gap": 0.3,
    "mood": "deadpan",
    "who": "p",
-   "say": "एक चाय. *ढाई* चम्मच चीनी."
+   "say": "एक चाय. *ढाई* चम्मच चीनी.",
+   "at": 52.12,
+   "secs": 2.122,
+   "max": 2.142
   },
   {
    "id": "n7",
@@ -271,7 +325,10 @@
    "text": "Hostel rule nine: work at night, lose your *room.*",
    "gap": 0.35,
    "say": "Hostel rule nine: work at night, lose your room.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.541,
+   "secs": 3.091,
+   "max": 3.111
   },
   {
    "id": "p2",
@@ -279,7 +336,10 @@
    "gap": 1.2,
    "mood": "deadpan",
    "who": "p",
-   "say": "कबीर. यहाँ *काम* करते हो?"
+   "say": "कबीर. यहाँ *काम* करते हो?",
+   "at": 57.982,
+   "secs": 1.575,
+   "max": 1.595
   },
   {
    "id": "k3",
@@ -287,7 +347,234 @@
    "gap": 0.8,
    "mood": "plain",
    "who": "k",
-   "say": "हाँ, sir. *मैं* करता हूँ."
+   "say": "हाँ, sir. *मैं* करता हूँ.",
+   "at": 60.757,
+   "secs": 1.585,
+   "max": 1.605
   }
- ]
+ ],
+ "endAt": 64.633,
+ "captions": [
+  {
+   "text": "In this hostel,",
+   "at": 0.15,
+   "until": 1.174
+  },
+  {
+   "text": "Uno is a *crime.*",
+   "at": 1.174,
+   "until": 2.519
+  },
+  {
+   "text": "Saboot: ek plus four. *Fine:*",
+   "at": 2.519,
+   "until": 5.463
+  },
+  {
+   "text": "paanch sau.",
+   "at": 5.463,
+   "until": 6.897
+  },
+  {
+   "text": "Kaun kaun *khela?*",
+   "at": 6.897,
+   "until": 8.185
+  },
+  {
+   "text": "Main. Kabir. Aur... *Rohan.*",
+   "at": 8.185,
+   "until": 10.698
+  },
+  {
+   "text": "The geyser has been",
+   "at": 10.978,
+   "until": 12.357
+  },
+  {
+   "text": "missing for two years. This,",
+   "at": 12.357,
+   "until": 14.328
+  },
+  {
+   "text": "they *investigate.*",
+   "at": 14.328,
+   "until": 15.927
+  },
+  {
+   "text": "One a. m.",
+   "at": 16.007,
+   "until": 16.644
+  },
+  {
+   "text": "Thrown out.",
+   "at": 16.644,
+   "until": 17.398
+  },
+  {
+   "text": "Class at eight.",
+   "at": 17.398,
+   "until": 18.383
+  },
+  {
+   "text": "If one oversleeps,",
+   "at": 18.383,
+   "until": 19.542
+  },
+  {
+   "text": "both are *absent.*",
+   "at": 19.542,
+   "until": 20.921
+  },
+  {
+   "text": "So Kabir followed an *owl.*",
+   "at": 20.951,
+   "until": 22.979
+  },
+  {
+   "text": "And there she was.",
+   "at": 23.159,
+   "until": 24.503
+  },
+  {
+   "text": "The topper.",
+   "at": 24.503,
+   "until": 25.376
+  },
+  {
+   "text": "Nine point four CGPA.",
+   "at": 25.376,
+   "until": 26.92
+  },
+  {
+   "text": "In an *apron.*",
+   "at": 26.92,
+   "until": 28.215
+  },
+  {
+   "text": "Order ke liye *naam?*",
+   "at": 28.295,
+   "until": 29.763
+  },
+  {
+   "text": "*Batman.*",
+   "at": 30.143,
+   "until": 32.918
+  },
+  {
+   "text": "Beta, khaana *khaya?*",
+   "at": 33.048,
+   "until": 34.627
+  },
+  {
+   "text": "Haan, Maa.",
+   "at": 34.627,
+   "until": 35.319
+  },
+  {
+   "text": "*Library* mein hoon.",
+   "at": 35.319,
+   "until": 36.807
+  },
+  {
+   "text": "Poochoge nahi,",
+   "at": 36.987,
+   "until": 37.782
+  },
+  {
+   "text": "main yahan *kyun?*",
+   "at": 37.782,
+   "until": 38.994
+  },
+  {
+   "text": "Tum poochogi,",
+   "at": 39.024,
+   "until": 40.164
+  },
+  {
+   "text": "Batman *kyun?*",
+   "at": 40.164,
+   "until": 41.6
+  },
+  {
+   "text": "*Nahi.*",
+   "at": 41.78,
+   "until": 42.958
+  },
+  {
+   "text": "Two secrets,",
+   "at": 43.238,
+   "until": 44.033
+  },
+  {
+   "text": "one paper cup.",
+   "at": 44.033,
+   "until": 44.941
+  },
+  {
+   "text": "He took the mop.",
+   "at": 44.941,
+   "until": 45.963
+  },
+  {
+   "text": "She slept for",
+   "at": 45.963,
+   "until": 46.814
+  },
+  {
+   "text": "nine whole *minutes.*",
+   "at": 46.814,
+   "until": 48.34
+  },
+  {
+   "text": "At four forty-nine,",
+   "at": 49.72,
+   "until": 50.795
+  },
+  {
+   "text": "the door *opened.*",
+   "at": 50.795,
+   "until": 52.04
+  },
+  {
+   "text": "Ek chai.",
+   "at": 52.12,
+   "until": 52.709
+  },
+  {
+   "text": "*Dhaai* chammach cheeni.",
+   "at": 52.709,
+   "until": 54.461
+  },
+  {
+   "text": "Hostel rule nine:",
+   "at": 54.541,
+   "until": 55.629
+  },
+  {
+   "text": "work at night,",
+   "at": 55.629,
+   "until": 56.544
+  },
+  {
+   "text": "lose your *room.*",
+   "at": 56.544,
+   "until": 57.852
+  },
+  {
+   "text": "Kabir. Yahan *kaam* karte ho?",
+   "at": 57.982,
+   "until": 59.777
+  },
+  {
+   "text": "Haan, sir.",
+   "at": 60.757,
+   "until": 61.351
+  },
+  {
+   "text": "*Main* karta hoon.",
+   "at": 61.351,
+   "until": 62.562
+  }
+ ],
+ "duration": 66.53333333333333
 }

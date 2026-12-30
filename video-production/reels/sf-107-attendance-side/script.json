@@ -125,7 +125,10 @@
    "text": "Two hundred dancing uncles. One road. Nine *minutes.*",
    "gap": 0.25,
    "say": "Two hundred dancing uncles. One road. Nine minutes.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 3.184,
+   "max": 3.204
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "Meher and Kabir share one attendance. Class at six. At six-oh-one, both are *absent.*",
    "gap": 0.25,
    "say": "Meh-her and Kabeer share one attendance. Class at six. At six-oh-one, both are absent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 3.584,
+   "secs": 4.893,
+   "max": 4.913
   },
   {
    "id": "m1",
@@ -141,7 +147,10 @@
    "gap": 0.2,
    "mood": "plain",
    "who": "m",
-   "say": "*साइड* से निकलते हैं."
+   "say": "*साइड* से निकलते हैं.",
+   "at": 8.726,
+   "secs": 1.1,
+   "max": 1.12
   },
   {
    "id": "n3",
@@ -149,7 +158,10 @@
    "text": "There is no side. There is a *horse.*",
    "gap": 0.35,
    "say": "There is no side. There is a horse.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 10.027,
+   "secs": 2.517,
+   "max": 2.537
   },
   {
    "id": "x1",
@@ -158,7 +170,10 @@
    "mood": "happy",
    "who": "uncle",
    "as": "x",
-   "say": "लड़की वाले या *लड़के* वाले?"
+   "say": "लड़की वाले या *लड़के* वाले?",
+   "at": 12.893,
+   "secs": 1.463,
+   "max": 1.483
   },
   {
    "id": "m2",
@@ -166,7 +181,10 @@
    "gap": 0.4,
    "mood": "deadpan",
    "who": "m",
-   "say": "*अटेंडेंस* वाले."
+   "say": "*अटेंडेंस* वाले.",
+   "at": 14.606,
+   "secs": 0.846,
+   "max": 0.866
   },
   {
    "id": "n4",
@@ -174,7 +192,10 @@
    "text": "They were given turbans. In this crowd, that is a *contract.*",
    "gap": 0.25,
    "say": "They were given turbans. In this crowd, that is a contract.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 15.852,
+   "secs": 4.034,
+   "max": 4.054
   },
   {
    "id": "n5",
@@ -182,7 +203,10 @@
    "text": "Meher laughed. A month in that bag, and I had never *heard* it.",
    "gap": 0.45,
    "say": "Meh-her laughed. A month in that bag, and I had never heard it.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 20.136,
+   "secs": 3.72,
+   "max": 3.74
   },
   {
    "id": "x2",
@@ -191,7 +215,10 @@
    "mood": "happy",
    "who": "aunty",
    "as": "x",
-   "say": "जोड़ी *अच्छी* है."
+   "say": "जोड़ी *अच्छी* है.",
+   "at": 24.306,
+   "secs": 1.049,
+   "max": 1.069
   },
   {
    "id": "n6",
@@ -199,7 +226,10 @@
    "text": "Nobody corrected her. It was very *loud.*",
    "gap": 0.35,
    "say": "Nobody corrected her. It was very loud.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 25.754,
+   "secs": 2.559,
+   "max": 2.579
   },
   {
    "id": "k1",
@@ -208,7 +238,10 @@
    "mood": "excited",
    "who": "uncle",
    "as": "k",
-   "say": "खाना *लग* गया है!"
+   "say": "खाना *लग* गया है!",
+   "at": 28.663,
+   "secs": 0.893,
+   "max": 0.913
   },
   {
    "id": "n7",
@@ -216,7 +249,10 @@
    "text": "Two hundred uncles. Gone before the echo came *back.*",
    "gap": 0.4,
    "say": "Two hundred uncles. Gone before the echo came back.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 29.857,
+   "secs": 3.362,
+   "max": 3.382
   },
   {
    "id": "x3",
@@ -225,7 +261,10 @@
    "mood": "excited",
    "who": "bandmaster",
    "as": "x",
-   "say": "क्या आवाज़ है! बेटा, *नाम* बोलो!"
+   "say": "क्या आवाज़ है! बेटा, *नाम* बोलो!",
+   "at": 33.618,
+   "secs": 2.712,
+   "max": 2.732
   },
   {
    "id": "n8",
@@ -233,7 +272,10 @@
    "text": "Four minutes left. The gate was open. And he could not *move.*",
    "gap": 1.6,
    "say": "Four minutes left. The gate was open. And he could not move.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 36.68,
+   "secs": 4.412,
+   "max": 4.432
   },
   {
    "id": "m3",
@@ -241,7 +283,10 @@
    "gap": 0.6,
    "mood": "tender",
    "who": "m",
-   "say": "*कबीर*. इसका नाम कबीर है."
+   "say": "*कबीर*. इसका नाम कबीर है.",
+   "at": 42.692,
+   "secs": 2.335,
+   "max": 2.355
   },
   {
    "id": "n9",
@@ -249,7 +294,10 @@
    "text": "She said it on six loudspeakers. The whole street knows him *now.*",
    "gap": 0.6,
    "say": "She said it on six loudspeakers. The whole street knows him now.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 45.627,
+   "secs": 4.358,
+   "max": 4.378
   },
   {
    "id": "n10",
@@ -257,7 +305,10 @@
    "text": "Six-oh-one. *Absent.* Neither of them looked at me.",
    "gap": 0.35,
    "say": "Six-oh-one. Absent. Neither of them looked at me.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 50.585,
+   "secs": 2.996,
+   "max": 3.016
   },
   {
    "id": "g1",
@@ -265,7 +316,10 @@
    "gap": 0.5,
    "mood": "deadpan",
    "who": "g",
-   "say": "बधाई हो. *रीज़न*?"
+   "say": "बधाई हो. *रीज़न*?",
+   "at": 53.931,
+   "secs": 1.651,
+   "max": 1.671
   },
   {
    "id": "m4",
@@ -273,7 +327,214 @@
    "gap": 0.8,
    "mood": "tender",
    "who": "m",
-   "say": "तुमने खुद क्यों नहीं *बोला*?"
+   "say": "तुमने खुद क्यों नहीं *बोला*?",
+   "at": 56.081,
+   "secs": 1.433,
+   "max": 1.453
   }
- ]
+ ],
+ "endAt": 59.8,
+ "captions": [
+  {
+   "text": "Two hundred dancing uncles.",
+   "at": 0.15,
+   "until": 1.77
+  },
+  {
+   "text": "One road.",
+   "at": 1.77,
+   "until": 2.384
+  },
+  {
+   "text": "Nine *minutes.*",
+   "at": 2.384,
+   "until": 3.554
+  },
+  {
+   "text": "Meher and Kabir",
+   "at": 3.584,
+   "until": 4.498
+  },
+  {
+   "text": "share one attendance.",
+   "at": 4.498,
+   "until": 5.734
+  },
+  {
+   "text": "Class at six.",
+   "at": 5.734,
+   "until": 6.541
+  },
+  {
+   "text": "At six-oh-one,",
+   "at": 6.541,
+   "until": 7.401
+  },
+  {
+   "text": "both are *absent.*",
+   "at": 7.401,
+   "until": 8.696
+  },
+  {
+   "text": "*Side* se nikalte hain.",
+   "at": 8.726,
+   "until": 10.027
+  },
+  {
+   "text": "There is no side.",
+   "at": 10.027,
+   "until": 11.222
+  },
+  {
+   "text": "There is a *horse.*",
+   "at": 11.222,
+   "until": 12.763
+  },
+  {
+   "text": "Ladki wale ya *ladke* wale?",
+   "at": 12.893,
+   "until": 14.576
+  },
+  {
+   "text": "*Attendance* wale.",
+   "at": 14.606,
+   "until": 15.672
+  },
+  {
+   "text": "They were given turbans.",
+   "at": 15.852,
+   "until": 17.465
+  },
+  {
+   "text": "In this crowd,",
+   "at": 17.465,
+   "until": 18.458
+  },
+  {
+   "text": "that is a *contract.*",
+   "at": 18.458,
+   "until": 20.106
+  },
+  {
+   "text": "Meher laughed.",
+   "at": 20.136,
+   "until": 21.024
+  },
+  {
+   "text": "A month in that bag,",
+   "at": 21.024,
+   "until": 22.245
+  },
+  {
+   "text": "and I had never *heard* it.",
+   "at": 22.245,
+   "until": 24.076
+  },
+  {
+   "text": "Jodi *achchi* hai.",
+   "at": 24.306,
+   "until": 25.574
+  },
+  {
+   "text": "Nobody corrected her.",
+   "at": 25.754,
+   "until": 27.092
+  },
+  {
+   "text": "It was very *loud.*",
+   "at": 27.092,
+   "until": 28.533
+  },
+  {
+   "text": "Khaana *lag* gaya hai!",
+   "at": 28.663,
+   "until": 29.777
+  },
+  {
+   "text": "Two hundred uncles.",
+   "at": 29.857,
+   "until": 31.095
+  },
+  {
+   "text": "Gone before the",
+   "at": 31.095,
+   "until": 32.098
+  },
+  {
+   "text": "echo came *back.*",
+   "at": 32.098,
+   "until": 33.438
+  },
+  {
+   "text": "Kya awaaz hai! Beta,",
+   "at": 33.618,
+   "until": 35.275
+  },
+  {
+   "text": "*naam* bolo!",
+   "at": 35.275,
+   "until": 36.55
+  },
+  {
+   "text": "Four minutes left.",
+   "at": 36.68,
+   "until": 38.017
+  },
+  {
+   "text": "The gate was open.",
+   "at": 38.017,
+   "until": 39.354
+  },
+  {
+   "text": "And he could not *move.*",
+   "at": 39.354,
+   "until": 41.312
+  },
+  {
+   "text": "*Kabir.* Iska naam Kabir hai.",
+   "at": 42.692,
+   "until": 45.247
+  },
+  {
+   "text": "She said it",
+   "at": 45.627,
+   "until": 46.425
+  },
+  {
+   "text": "on six loudspeakers.",
+   "at": 46.425,
+   "until": 47.775
+  },
+  {
+   "text": "The whole street",
+   "at": 47.775,
+   "until": 48.88
+  },
+  {
+   "text": "knows him *now.*",
+   "at": 48.88,
+   "until": 50.205
+  },
+  {
+   "text": "Six-oh-one. *Absent.*",
+   "at": 50.585,
+   "until": 51.861
+  },
+  {
+   "text": "Neither of them looked at me.",
+   "at": 51.861,
+   "until": 53.801
+  },
+  {
+   "text": "Badhai ho. *Reason?*",
+   "at": 53.931,
+   "until": 55.801
+  },
+  {
+   "text": "Tumne khud kyun nahi *bola?*",
+   "at": 56.081,
+   "until": 57.734
+  }
+ ],
+ "duration": 61.7
 }

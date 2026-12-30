@@ -125,7 +125,10 @@
    "text": "Two students are stuck in a lift. With the *examiner.*",
    "gap": 0.35,
    "say": "Two students are stuck in a lift. With the examiner.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 3.553,
+   "max": 3.573
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "Power cut. Class upstairs in two minutes. Sir has never been *late.*",
    "gap": 0.3,
    "say": "Power cut. Class upstairs in two minutes. Sir has never been late.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 4.053,
+   "secs": 4.834,
+   "max": 4.854
   },
   {
    "id": "n3",
@@ -141,7 +147,10 @@
    "text": "The emergency button calls... *Tanvi.*",
    "gap": 0.2,
    "say": "The emergency button calls... Tanvi.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 9.187,
+   "secs": 2.619,
+   "max": 2.639
   },
   {
    "id": "t1",
@@ -149,7 +158,10 @@
    "gap": 0.35,
    "mood": "tired",
    "who": "t",
-   "say": "लिफ़्ट? टिकट रेज़ कर दिया. एनीथिंग *एल्स*?"
+   "say": "लिफ़्ट? टिकट रेज़ कर दिया. एनीथिंग *एल्स*?",
+   "at": 12.005,
+   "secs": 4.381,
+   "max": 4.401
   },
   {
    "id": "p1",
@@ -157,7 +169,10 @@
    "gap": 0.3,
    "mood": "happy",
    "who": "p",
-   "say": "नौ बज गए. क्लास *शुरू*."
+   "say": "नौ बज गए. क्लास *शुरू*.",
+   "at": 16.736,
+   "secs": 1.718,
+   "max": 1.738
   },
   {
    "id": "k1",
@@ -165,7 +180,10 @@
    "gap": 0.25,
    "mood": "embarrassed",
    "who": "k",
-   "say": "Sir... *यहाँ*?"
+   "say": "Sir... *यहाँ*?",
+   "at": 18.754,
+   "secs": 1.413,
+   "max": 1.433
   },
   {
    "id": "p2",
@@ -173,7 +191,10 @@
    "gap": 0.4,
    "mood": "deadpan",
    "who": "p",
-   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है."
+   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है.",
+   "at": 20.416,
+   "secs": 1.695,
+   "max": 1.715
   },
   {
    "id": "n4",
@@ -181,7 +202,10 @@
    "text": "Upstairs, fifty-eight students were on time. For once. All *absent.*",
    "gap": 0.4,
    "say": "Upstairs, fifty-eight students were on time. For once. All absent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 22.512,
+   "secs": 4.847,
+   "max": 4.867
   },
   {
    "id": "p3",
@@ -189,7 +213,10 @@
    "gap": 0.25,
    "mood": "happy",
    "who": "p",
-   "say": "Viva भी कर *लेते* हैं."
+   "say": "Viva भी कर *लेते* हैं.",
+   "at": 27.759,
+   "secs": 1.186,
+   "max": 1.206
   },
   {
    "id": "n5",
@@ -197,7 +224,10 @@
    "text": "Three questions. Three *silences.*",
    "gap": 0.3,
    "say": "Three questions. Three silences.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 29.195,
+   "secs": 2.398,
+   "max": 2.418
   },
   {
    "id": "p4",
@@ -205,7 +235,10 @@
    "gap": 0.25,
    "mood": "tender",
    "who": "p",
-   "say": "आसान वाला. अपने *बारे* में बताओ."
+   "say": "आसान वाला. अपने *बारे* में बताओ.",
+   "at": 31.893,
+   "secs": 2.303,
+   "max": 2.323
   },
   {
    "id": "n6",
@@ -213,7 +246,10 @@
    "text": "The one subject he has studied for twenty *years.*",
    "gap": 0.35,
    "say": "The one subject he has studied for twenty years.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 34.445,
+   "secs": 2.929,
+   "max": 2.949
   },
   {
    "id": "p5",
@@ -221,7 +257,10 @@
    "gap": 1.8,
    "mood": "plain",
    "who": "p",
-   "say": "*नाम* से शुरू करो."
+   "say": "*नाम* से शुरू करो.",
+   "at": 37.724,
+   "secs": 0.887,
+   "max": 0.907
   },
   {
    "id": "n7",
@@ -229,7 +268,10 @@
    "text": "She put one earphone in his ear. The other stayed in *hers.*",
    "gap": 0.5,
    "say": "She put one earphone in his ear. The other stayed in hers.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 40.411,
+   "secs": 3.573,
+   "max": 3.593
   },
   {
    "id": "m1",
@@ -237,7 +279,10 @@
    "gap": 0.6,
    "mood": "plain",
    "who": "m",
-   "say": "Sir, *आपका* नाम क्या है?"
+   "say": "Sir, *आपका* नाम क्या है?",
+   "at": 44.485,
+   "secs": 1.623,
+   "max": 1.643
   },
   {
    "id": "n8",
@@ -245,7 +290,10 @@
    "text": "Thirty years. Nobody had ever *asked.*",
    "gap": 0.7,
    "say": "Thirty years. Nobody had ever asked.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 46.707,
+   "secs": 2.726,
+   "max": 2.746
   },
   {
    "id": "n9",
@@ -253,7 +301,10 @@
    "text": "Then the lights came on. They were holding *hands.*",
    "gap": 0.35,
    "say": "Then the lights came on. They were holding hands.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 50.133,
+   "secs": 3.062,
+   "max": 3.082
   },
   {
    "id": "n10",
@@ -261,7 +312,10 @@
    "text": "Since when? Even I don't *know.*",
    "gap": 0.35,
    "say": "Since when? Even I don't know.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 53.546,
+   "secs": 1.933,
+   "max": 1.953
   },
   {
    "id": "n11",
@@ -269,7 +323,10 @@
    "text": "Sir wrote something next to Kabir's name. In *pencil.*",
    "gap": 0.35,
    "say": "Sir wrote something next to Kabeer's name. In pencil.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 55.829,
+   "secs": 3.866,
+   "max": 3.886
   },
   {
    "id": "n12",
@@ -277,7 +334,214 @@
    "text": "I can read it. I'm not *telling.*",
    "gap": 0.7,
    "say": "I can read it. I'm not telling.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 60.045,
+   "secs": 1.831,
+   "max": 1.851
   }
- ]
+ ],
+ "endAt": 64.067,
+ "captions": [
+  {
+   "text": "Two students are stuck",
+   "at": 0.15,
+   "until": 1.62
+  },
+  {
+   "text": "in a lift.",
+   "at": 1.62,
+   "until": 2.355
+  },
+  {
+   "text": "With the *examiner.*",
+   "at": 2.355,
+   "until": 3.923
+  },
+  {
+   "text": "Power cut.",
+   "at": 4.053,
+   "until": 4.859
+  },
+  {
+   "text": "Class upstairs in two minutes.",
+   "at": 4.859,
+   "until": 7.007
+  },
+  {
+   "text": "Sir has never been *late.*",
+   "at": 7.007,
+   "until": 9.107
+  },
+  {
+   "text": "The emergency button calls... *Tanvi.*",
+   "at": 9.187,
+   "until": 12.005
+  },
+  {
+   "text": "Lift? Ticket raise kar diya.",
+   "at": 12.005,
+   "until": 14.743
+  },
+  {
+   "text": "Anything *else?*",
+   "at": 14.743,
+   "until": 16.606
+  },
+  {
+   "text": "Nau baj gaye.",
+   "at": 16.736,
+   "until": 17.567
+  },
+  {
+   "text": "Class *shuru.*",
+   "at": 17.567,
+   "until": 18.674
+  },
+  {
+   "text": "Sir... *yahan?*",
+   "at": 18.754,
+   "until": 20.386
+  },
+  {
+   "text": "Jahan main hoon,",
+   "at": 20.416,
+   "until": 21.22
+  },
+  {
+   "text": "*class* wahan hai.",
+   "at": 21.22,
+   "until": 22.332
+  },
+  {
+   "text": "Upstairs, fifty-eight students were",
+   "at": 22.512,
+   "until": 25.003
+  },
+  {
+   "text": "on time. For once.",
+   "at": 25.003,
+   "until": 26.349
+  },
+  {
+   "text": "All *absent.*",
+   "at": 26.349,
+   "until": 27.579
+  },
+  {
+   "text": "Viva bhi kar *lete* hain.",
+   "at": 27.759,
+   "until": 29.165
+  },
+  {
+   "text": "Three questions.",
+   "at": 29.195,
+   "until": 30.361
+  },
+  {
+   "text": "Three *silences.*",
+   "at": 30.361,
+   "until": 31.813
+  },
+  {
+   "text": "Aasaan wala.",
+   "at": 31.893,
+   "until": 32.699
+  },
+  {
+   "text": "Apne *baare* mein batao.",
+   "at": 32.699,
+   "until": 34.415
+  },
+  {
+   "text": "The one subject he has",
+   "at": 34.445,
+   "until": 35.772
+  },
+  {
+   "text": "studied for twenty *years.*",
+   "at": 35.772,
+   "until": 37.594
+  },
+  {
+   "text": "*Naam* se shuru karo.",
+   "at": 37.724,
+   "until": 38.831
+  },
+  {
+   "text": "She put one earphone",
+   "at": 40.411,
+   "until": 41.64
+  },
+  {
+   "text": "in his ear.",
+   "at": 41.64,
+   "until": 42.366
+  },
+  {
+   "text": "The other stayed in *hers.*",
+   "at": 42.366,
+   "until": 44.205
+  },
+  {
+   "text": "Sir, *aapka* naam kya hai?",
+   "at": 44.485,
+   "until": 46.327
+  },
+  {
+   "text": "Thirty years.",
+   "at": 46.707,
+   "until": 47.705
+  },
+  {
+   "text": "Nobody had ever *asked.*",
+   "at": 47.705,
+   "until": 49.653
+  },
+  {
+   "text": "Then the lights came on.",
+   "at": 50.133,
+   "until": 51.608
+  },
+  {
+   "text": "They were holding *hands.*",
+   "at": 51.608,
+   "until": 53.416
+  },
+  {
+   "text": "Since when?",
+   "at": 53.546,
+   "until": 54.264
+  },
+  {
+   "text": "Even I don't *know.*",
+   "at": 54.264,
+   "until": 55.699
+  },
+  {
+   "text": "Sir wrote something next",
+   "at": 55.829,
+   "until": 57.562
+  },
+  {
+   "text": "to Kabir's name.",
+   "at": 57.562,
+   "until": 58.762
+  },
+  {
+   "text": "In *pencil.*",
+   "at": 58.762,
+   "until": 59.915
+  },
+  {
+   "text": "I can read it.",
+   "at": 60.045,
+   "until": 60.859
+  },
+  {
+   "text": "I'm not *telling.*",
+   "at": 60.859,
+   "until": 62.096
+  }
+ ],
+ "duration": 65.96666666666667
 }

@@ -125,7 +125,10 @@
    "text": "The college brochure promised a swimming *pool.*",
    "gap": 0.2,
    "say": "The college brochure promised a swimming pool.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 2.75,
+   "max": 2.77
   },
   {
    "id": "n2",
@@ -133,7 +136,10 @@
    "text": "Today, it *arrived.*",
    "gap": 0.5,
    "say": "Today, it arrived.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 3.1,
+   "secs": 1.369,
+   "max": 1.389
   },
   {
    "id": "g1",
@@ -141,7 +147,10 @@
    "gap": 0.25,
    "mood": "deadpan",
    "who": "g",
-   "say": "रोड बंद है. क्लास *चालू* है."
+   "say": "रोड बंद है. क्लास *चालू* है.",
+   "at": 4.97,
+   "secs": 2.332,
+   "max": 2.352
   },
   {
    "id": "n3",
@@ -149,7 +158,10 @@
    "text": "Twelve minutes to class. If one is late, both are absent. And I am made of *paper.*",
    "gap": 0.3,
    "say": "Twelve minutes to class. If one is late, both are absent. And I am made of paper.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 7.551,
+   "secs": 4.898,
+   "max": 4.918
   },
   {
    "id": "v1",
@@ -157,7 +169,10 @@
    "gap": 0.7,
    "mood": "happy",
    "who": "v",
-   "say": "ट्रस्ट मी. बेंच *तैरती* है."
+   "say": "ट्रस्ट मी. बेंच *तैरती* है.",
+   "at": 12.749,
+   "secs": 1.697,
+   "max": 1.717
   },
   {
    "id": "n4",
@@ -165,7 +180,10 @@
    "text": "The bench did not float. The *blazer* did.",
    "gap": 0.3,
    "say": "The bench did not float. The blazer did.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 15.146,
+   "secs": 2.814,
+   "max": 2.834
   },
   {
    "id": "k1",
@@ -173,7 +191,10 @@
    "gap": 0.2,
    "mood": "embarrassed",
    "who": "k",
-   "say": "मैं तुम्हें उठा *लूँ*?"
+   "say": "मैं तुम्हें उठा *लूँ*?",
+   "at": 18.261,
+   "secs": 1.792,
+   "max": 1.812
   },
   {
    "id": "m1",
@@ -181,7 +202,10 @@
    "gap": 0.2,
    "mood": "plain",
    "who": "m",
-   "say": "*Register* को उठाओ."
+   "say": "*Register* को उठाओ.",
+   "at": 20.253,
+   "secs": 1.785,
+   "max": 1.805
   },
   {
    "id": "n5",
@@ -189,7 +213,10 @@
    "text": "Finally. Somebody with *priorities.*",
    "gap": 0.35,
    "say": "Finally. Somebody with priorities.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 22.237,
+   "secs": 2.503,
+   "max": 2.523
   },
   {
    "id": "n6",
@@ -197,7 +224,10 @@
    "text": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big *enough.*",
    "gap": 0.3,
    "say": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big enough.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 25.091,
+   "secs": 4.89,
+   "max": 4.91
   },
   {
    "id": "m2",
@@ -205,7 +235,10 @@
    "gap": 0.25,
    "mood": "tender",
    "who": "m",
-   "say": "तुम भीग तो नहीं *रहे*?"
+   "say": "तुम भीग तो नहीं *रहे*?",
+   "at": 30.28,
+   "secs": 1.278,
+   "max": 1.298
   },
   {
    "id": "k2",
@@ -213,7 +246,10 @@
    "gap": 0.4,
    "mood": "embarrassed",
    "who": "k",
-   "say": "*बिल्कुल* नहीं."
+   "say": "*बिल्कुल* नहीं.",
+   "at": 31.808,
+   "secs": 1.025,
+   "max": 1.045
   },
   {
    "id": "n7",
@@ -221,7 +257,10 @@
    "text": "Nine fifty-nine. Sir was completely *dry.*",
    "gap": 0.2,
    "say": "Nine fifty-nine. Sir was completely dry.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 33.233,
+   "secs": 2.703,
+   "max": 2.723
   },
   {
    "id": "p1",
@@ -229,7 +268,10 @@
    "gap": 0.3,
    "mood": "deadpan",
    "who": "p",
-   "say": "मैं कल रात से *यहीं* हूँ."
+   "say": "मैं कल रात से *यहीं* हूँ.",
+   "at": 36.135,
+   "secs": 1.573,
+   "max": 1.593
   },
   {
    "id": "m3",
@@ -238,7 +280,10 @@
    "mood": "happy",
    "act": 0.3,
    "who": "m",
-   "say": "प्रेज़ेंट, सर. *दोनों*."
+   "say": "प्रेज़ेंट, सर. *दोनों*.",
+   "at": 38.009,
+   "secs": 1.962,
+   "max": 1.982
   },
   {
    "id": "n8",
@@ -246,7 +291,10 @@
    "text": "I am paper. I notice *water.*",
    "gap": 0.35,
    "say": "I am paper. I notice water.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 40.371,
+   "secs": 2.179,
+   "max": 2.199
   },
   {
    "id": "n9",
@@ -254,7 +302,10 @@
    "text": "Her side was dry. His side was a *river.*",
    "gap": 0.35,
    "say": "Her side was dry. His side was a river.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 42.899,
+   "secs": 2.621,
+   "max": 2.641
   },
   {
    "id": "n10",
@@ -262,7 +313,10 @@
    "text": "He had held it over her the whole *way.*",
    "gap": 1.6,
    "say": "He had held it over her the whole way.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 45.87,
+   "secs": 2.463,
+   "max": 2.483
   },
   {
    "id": "n11",
@@ -270,7 +324,10 @@
    "text": "I have two columns, present and absent. That goes in *neither.*",
    "gap": 0.4,
    "say": "I have two columns, present and absent. That goes in neither.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 49.933,
+   "secs": 4.572,
+   "max": 4.592
   },
   {
    "id": "n12",
@@ -278,7 +335,10 @@
    "text": "Then he saw the handle. An *owl.*",
    "gap": 0.5,
    "say": "Then he saw the handle. An owl.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.905,
+   "secs": 2.326,
+   "max": 2.346
   },
   {
    "id": "n13",
@@ -286,7 +346,204 @@
    "text": "And an *address.*",
    "gap": 0.7,
    "say": "And an address.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 57.732,
+   "secs": 1.182,
+   "max": 1.202
   }
- ]
+ ],
+ "endAt": 61.1,
+ "captions": [
+  {
+   "text": "The college brochure promised",
+   "at": 0.15,
+   "until": 1.822
+  },
+  {
+   "text": "a swimming *pool.*",
+   "at": 1.822,
+   "until": 3.1
+  },
+  {
+   "text": "Today, it *arrived.*",
+   "at": 3.1,
+   "until": 4.69
+  },
+  {
+   "text": "Road band hai.",
+   "at": 4.97,
+   "until": 6.006
+  },
+  {
+   "text": "Class *chalu* hai.",
+   "at": 6.006,
+   "until": 7.521
+  },
+  {
+   "text": "Twelve minutes to class.",
+   "at": 7.551,
+   "until": 8.998
+  },
+  {
+   "text": "If one is late,",
+   "at": 8.998,
+   "until": 9.945
+  },
+  {
+   "text": "both are absent.",
+   "at": 9.945,
+   "until": 10.946
+  },
+  {
+   "text": "And I am made of *paper.*",
+   "at": 10.946,
+   "until": 12.669
+  },
+  {
+   "text": "Trust me.",
+   "at": 12.749,
+   "until": 13.333
+  },
+  {
+   "text": "Bench *tairti* hai.",
+   "at": 13.333,
+   "until": 14.666
+  },
+  {
+   "text": "The bench did not float.",
+   "at": 15.146,
+   "until": 16.772
+  },
+  {
+   "text": "The *blazer* did.",
+   "at": 16.772,
+   "until": 18.181
+  },
+  {
+   "text": "Main tumhe utha *loon?*",
+   "at": 18.261,
+   "until": 20.253
+  },
+  {
+   "text": "*Register* ko uthao.",
+   "at": 20.253,
+   "until": 22.237
+  },
+  {
+   "text": "Finally. Somebody with *priorities.*",
+   "at": 22.237,
+   "until": 24.961
+  },
+  {
+   "text": "One umbrella. Hers.",
+   "at": 25.091,
+   "until": 26.207
+  },
+  {
+   "text": "Four hundred metres.",
+   "at": 26.207,
+   "until": 27.376
+  },
+  {
+   "text": "Two people pretending that",
+   "at": 27.376,
+   "until": 28.864
+  },
+  {
+   "text": "it is big *enough.*",
+   "at": 28.864,
+   "until": 30.2
+  },
+  {
+   "text": "Tum bheeg toh nahi *rahe?*",
+   "at": 30.28,
+   "until": 31.778
+  },
+  {
+   "text": "*Bilkul* nahi.",
+   "at": 31.808,
+   "until": 33.053
+  },
+  {
+   "text": "Nine fifty-nine.",
+   "at": 33.233,
+   "until": 34.314
+  },
+  {
+   "text": "Sir was completely *dry.*",
+   "at": 34.314,
+   "until": 36.135
+  },
+  {
+   "text": "Main kal raat se *yahin* hoon.",
+   "at": 36.135,
+   "until": 37.929
+  },
+  {
+   "text": "Present, sir. *Dono.*",
+   "at": 38.009,
+   "until": 40.191
+  },
+  {
+   "text": "I am paper.",
+   "at": 40.371,
+   "until": 41.256
+  },
+  {
+   "text": "I notice *water.*",
+   "at": 41.256,
+   "until": 42.769
+  },
+  {
+   "text": "Her side was dry.",
+   "at": 42.899,
+   "until": 44.031
+  },
+  {
+   "text": "His side was a *river.*",
+   "at": 44.031,
+   "until": 45.74
+  },
+  {
+   "text": "He had held it over",
+   "at": 45.87,
+   "until": 47.073
+  },
+  {
+   "text": "her the whole *way.*",
+   "at": 47.073,
+   "until": 48.553
+  },
+  {
+   "text": "I have two columns,",
+   "at": 49.933,
+   "until": 51.366
+  },
+  {
+   "text": "present and absent.",
+   "at": 51.366,
+   "until": 52.799
+  },
+  {
+   "text": "That goes in *neither.*",
+   "at": 52.799,
+   "until": 54.725
+  },
+  {
+   "text": "Then he saw the handle.",
+   "at": 54.905,
+   "until": 56.521
+  },
+  {
+   "text": "An *owl.*",
+   "at": 56.521,
+   "until": 57.452
+  },
+  {
+   "text": "And an *address.*",
+   "at": 57.732,
+   "until": 59.134
+  }
+ ],
+ "duration": 63.0
 }
