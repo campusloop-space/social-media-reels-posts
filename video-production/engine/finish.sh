@@ -36,7 +36,7 @@ check() {
 }
 send() {
   local new; new=$(mktemp -d "${TMPDIR:-/tmp}/reel-XXXXXX"); cp "$video" "$new/$reel.mp4"; cp "$dir/cover.jpg" "$new/$reel.jpg"
-  for try in 1 2 3; do timeout 600 gh release upload "$RELEASE" "$new/$reel.mp4" "$new/$reel.jpg" -R $REPO --clobber && { echo "$reel: uploaded"; return 0; }; done; return 1
+  for try in 1 2 3 4 5 6; do timeout 600 gh release upload "$RELEASE" "$new/$reel.mp4" "$new/$reel.jpg" -R $REPO --clobber && { echo "$reel: uploaded"; return 0; }; done; return 1
 }
 web() {
   [[ $reel =~ ^(dk|sf)-[0-9]{3} ]] || return 0
@@ -44,6 +44,6 @@ web() {
   ffmpeg -v error -y -threads 4 -i "$video" -vf scale=720:1280 -c:v libx264 -preset slow -crf 24 -maxrate 1800k -bufsize 3600k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$small"
   ffmpeg -v error -y -i "$dir/cover.jpg" -vf scale=540:960 -q:v 5 "$dir/cover-540.jpg"
   gh release view originals-web -R $REPO > /dev/null 2>&1 || gh release create originals-web -R $REPO -t "Originals for the website" -n "Small videos of the series for campusloop.space/originals." --latest=false || true
-  for try in 1 2 3; do timeout 600 gh release upload originals-web "$small" -R $REPO --clobber && { echo "$reel: $(du -h "$small" | cut -f1) for the website"; return 0; }; done; return 1
+  for try in 1 2 3 4 5 6; do timeout 600 gh release upload originals-web "$small" -R $REPO --clobber && { echo "$reel: $(du -h "$small" | cut -f1) for the website"; return 0; }; done; return 1
 }
 for step in $steps; do case $step in get|sound|check|send|web) $step;; *) echo "unknown step $step" >&2; exit 2;; esac; done

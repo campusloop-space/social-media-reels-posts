@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T05:09:44+05:30",
+ "updated": "2026-12-31T05:20:11+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -20,8 +20,8 @@
      "text": "A lonely first-year goes into the jungle at night for his notebook and finds a hurt parrot who already knows his name.",
      "at": "2027-01-01T21:05:00+05:30",
      "seconds": 55,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-101-the-parrot-who-knew-my-name/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-101.mp4",
      "instagram": null
     },
     {
@@ -199,7 +199,7 @@
      "hook": "The pool finally arrived",
      "text": "The campus road is a river, class is open, and there is one umbrella for two people and a register made of paper.",
      "at": "2027-01-04T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 63,
      "cover": null,
      "video": null,
      "instagram": null
@@ -211,7 +211,7 @@
      "hook": "Arrested for playing Uno",
      "text": "Thrown out of the hostel over a card game, Kabir follows the owl to a night cafe and finds the topper behind the counter. Then sir comes in for tea.",
      "at": "2027-01-05T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 67,
      "cover": null,
      "video": null,
      "instagram": null
@@ -223,7 +223,7 @@
      "hook": "His highest score: 102",
      "text": "Kabir has a fever and a two-hour lab. Meher pushes him to class on the warden's chair until she finds out why he is ill.",
      "at": "2027-01-06T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 66,
      "cover": null,
      "video": null,
      "instagram": null
@@ -235,7 +235,7 @@
      "hook": "Stuck with the examiner",
      "text": "A power cut stops the lift with Kabir, Meher and sir inside. It is nine o'clock, so for sir the class has begun.",
      "at": "2027-01-07T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 66,
      "cover": null,
      "video": null,
      "instagram": null
@@ -247,7 +247,7 @@
      "hook": "200 uncles. One road.",
      "text": "A wedding procession blocks the road to an evening class. Kabir clears it with one sentence, and then somebody asks him his name on a microphone.",
      "at": "2027-01-08T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 62,
      "cover": null,
      "video": null,
      "instagram": null
@@ -259,7 +259,7 @@
      "hook": "You can read through it",
      "text": "The hostel cook goes on strike over a bad review written by a student who does not exist. Kabir has to be that student, and then he has to answer Meher.",
      "at": "2027-01-09T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 69,
      "cover": null,
      "video": null,
      "instagram": null
@@ -271,7 +271,7 @@
      "hook": "One seat. Eighty minutes.",
      "text": "Kabir goes home with Meher to deliver the scholarship money. On the bus back, neither of them will take the last seat.",
      "at": "2027-01-10T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 64,
      "cover": null,
      "video": null,
      "instagram": null
@@ -283,7 +283,7 @@
      "hook": "Late for class. On purpose.",
      "text": "One more class and Meher is free and the deal is over. Both of them walk to it as slowly as two people can, and then Kabir tells the truth.",
      "at": "2027-01-11T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 63,
      "cover": null,
      "video": null,
      "instagram": null
@@ -295,7 +295,7 @@
      "hook": "Five stars. No geyser.",
      "text": "Inspectors want to see the geyser from the website six minutes before Meher's last class. Then the red line is drawn, and she is free to go.",
      "at": "2027-01-12T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 64,
      "cover": null,
      "video": null,
      "instagram": null
@@ -307,7 +307,7 @@
      "hook": "She did not come",
      "text": "The last lab. He needs it, she is not there, and everybody waits for the best proxy in the college to do her voice.",
      "at": "2027-01-13T18:05:00+05:30",
-     "seconds": null,
+     "seconds": 65,
      "cover": null,
      "video": null,
      "instagram": null
