@@ -125,7 +125,10 @@
    "text": "This boy is *five* people.",
    "gap": 0.1,
    "say": "This boy is five people.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 1.738,
+   "max": 1.758
   },
   {
    "id": "k1",
@@ -134,7 +137,10 @@
    "mood": "plain",
    "who": "boy-cold",
    "as": "k",
-   "say": "*प्रेज़ेंट*, सर!"
+   "say": "*प्रेज़ेंट*, सर!",
+   "at": 1.988,
+   "secs": 1.056,
+   "max": 1.076
   },
   {
    "id": "k2",
@@ -143,7 +149,10 @@
    "mood": "tired",
    "who": "boy-deep",
    "as": "k",
-   "say": "प्रेज़ेंट, *सर*."
+   "say": "प्रेज़ेंट, *सर*.",
+   "at": 3.094,
+   "secs": 1.056,
+   "max": 1.076
   },
   {
    "id": "k3",
@@ -152,7 +161,10 @@
    "mood": "tired",
    "who": "girl-sleepy",
    "as": "k",
-   "say": "प्रेज़ेंट... *सर*."
+   "say": "प्रेज़ेंट... *सर*.",
+   "at": 4.2,
+   "secs": 1.18,
+   "max": 1.2
   },
   {
    "id": "p1",
@@ -160,7 +172,10 @@
    "gap": 0.5,
    "mood": "deadpan",
    "who": "p",
-   "say": "*कबीर*?"
+   "say": "*कबीर*?",
+   "at": 5.53,
+   "secs": 0.622,
+   "max": 0.642
   },
   {
    "id": "n2",
@@ -168,7 +183,10 @@
    "text": "But never *himself.* Forty-nine percent.",
    "gap": 0.3,
    "say": "But never himself. Forty-nine percent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 6.652,
+   "secs": 2.606,
+   "max": 2.626
   },
   {
    "id": "n3",
@@ -176,7 +194,10 @@
    "text": "This is Meher. Topper. Fifty-two. *Asleep.*",
    "gap": 0.3,
    "say": "This is Meh-her. Topper. Fifty-two. Asleep.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 9.558,
+   "secs": 2.792,
+   "max": 2.812
   },
   {
    "id": "n4",
@@ -184,7 +205,10 @@
    "text": "Below seventy-five, you cannot sit the *exam.*",
    "gap": 0.2,
    "say": "Below seventy-five, you cannot sit the exam.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 12.65,
+   "secs": 2.978,
+   "max": 2.998
   },
   {
    "id": "n4b",
@@ -192,7 +216,10 @@
    "text": "Sir counts to one decimal. He has never rounded *up.*",
    "gap": 0.2,
    "say": "Sir counts to one decimal. He has never rounded up.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 15.828,
+   "secs": 3.412,
+   "max": 3.432
   },
   {
    "id": "p2",
@@ -200,7 +227,10 @@
    "gap": 0.15,
    "mood": "deadpan",
    "who": "p",
-   "say": "आज से तुम दोनों एक रोल *नंबर*."
+   "say": "आज से तुम दोनों एक रोल *नंबर*.",
+   "at": 19.44,
+   "secs": 2.172,
+   "max": 2.192
   },
   {
    "id": "p3",
@@ -208,7 +238,10 @@
    "gap": 0.35,
    "mood": "stern",
    "who": "p",
-   "say": "एक absent, तो दोनों *absent*."
+   "say": "एक absent, तो दोनों *absent*.",
+   "at": 21.762,
+   "secs": 1.924,
+   "max": 1.944
   },
   {
    "id": "n5",
@@ -216,7 +249,10 @@
    "text": "I am the attendance register. I have seen weddings with less *commitment.*",
    "gap": 0.35,
    "say": "I am the attendance register. I have seen weddings with less commitment.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 24.036,
+   "secs": 4.714,
+   "max": 4.734
   },
   {
    "id": "n6",
@@ -224,7 +260,10 @@
    "text": "Next morning. Class in six minutes. She did not *wake* up.",
    "gap": 0.2,
    "say": "Next morning. Class in six minutes. She did not wake up.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 29.1,
+   "secs": 3.722,
+   "max": 3.742
   },
   {
    "id": "g1",
@@ -232,7 +271,10 @@
    "gap": 0.15,
    "mood": "deadpan",
    "who": "g",
-   "say": "लड़के अंदर नहीं जाते. *Reason*?"
+   "say": "लड़के अंदर नहीं जाते. *Reason*?",
+   "at": 33.022,
+   "secs": 2.172,
+   "max": 2.192
   },
   {
    "id": "k4",
@@ -240,7 +282,10 @@
    "gap": 0.2,
    "mood": "plain",
    "who": "k",
-   "say": "*अटेंडेंस*."
+   "say": "*अटेंडेंस*.",
+   "at": 35.344,
+   "secs": 0.932,
+   "max": 0.952
   },
   {
    "id": "n7",
@@ -248,7 +293,10 @@
    "text": "He wrote it down. In quotation *marks.*",
    "gap": 0.3,
    "say": "He wrote it down. In quotation marks.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 36.476,
+   "secs": 2.544,
+   "max": 2.564
   },
   {
    "id": "n8",
@@ -256,7 +304,10 @@
    "text": "Eleven calls. Two pebbles. One wrong window. One very awake *warden.*",
    "gap": 0.2,
    "say": "Eleven calls. Two pebbles. One wrong window. One very awake warden.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 39.32,
+   "secs": 4.404,
+   "max": 4.424
   },
   {
    "id": "k5",
@@ -265,15 +316,22 @@
    "mood": "stern",
    "who": "p",
    "as": "k",
-   "say": "रोल नंबर फ़िफ़्टी-टू! खड़ी हो *जाओ*!"
+   "say": "रोल नंबर फ़िफ़्टी-टू! खड़ी हो *जाओ*!",
+   "at": 43.924,
+   "secs": 2.482,
+   "max": 2.502
   },
   {
    "id": "m1",
    "text": "Present, *sir!*",
    "gap": 0.35,
    "mood": "excited",
+   "act": 0.3,
    "who": "m",
-   "say": "प्रेज़ेंट, *सर*!"
+   "say": "प्रेज़ेंट, *सर*!",
+   "at": 46.556,
+   "secs": 1.056,
+   "max": 1.076
   },
   {
    "id": "p4",
@@ -281,7 +339,10 @@
    "gap": 0.2,
    "mood": "deadpan",
    "who": "p",
-   "say": "फ़ोर्टी-नाइन? *फ़िफ़्टी-टू*?"
+   "say": "फ़ोर्टी-नाइन? *फ़िफ़्टी-टू*?",
+   "at": 47.962,
+   "secs": 1.614,
+   "max": 1.634
   },
   {
    "id": "m2",
@@ -289,7 +350,10 @@
    "gap": 0.9,
    "mood": "tired",
    "who": "m",
-   "say": "प्रेज़ेंट, सर. *दोनों*."
+   "say": "प्रेज़ेंट, सर. *दोनों*.",
+   "at": 49.776,
+   "secs": 1.428,
+   "max": 1.448
   },
   {
    "id": "n9",
@@ -297,7 +361,10 @@
    "text": "In two years, nobody had ever said it for *him.*",
    "gap": 1.5,
    "say": "In two years, nobody had ever said it for him.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 52.104,
+   "secs": 3.102,
+   "max": 3.122
   },
   {
    "id": "n10",
@@ -305,7 +372,10 @@
    "text": "She was asleep again. On her wrist, a *stamp.*",
    "gap": 0.3,
    "say": "She was asleep again. On her wrist, a stamp.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 56.706,
+   "secs": 2.978,
+   "max": 2.998
   },
   {
    "id": "n11",
@@ -313,7 +383,239 @@
    "text": "An owl. And a time. Four fifty *a.m.*",
    "gap": 0.6,
    "say": "An owl. And a time. Four fifty A.M.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 59.984,
+   "secs": 2.42,
+   "max": 2.44
   }
- ]
+ ],
+ "endAt": 64.5,
+ "captions": [
+  {
+   "text": "This boy is *five* people.",
+   "at": 0.15,
+   "until": 1.988
+  },
+  {
+   "text": "*Present,* sir!",
+   "at": 1.988,
+   "until": 3.094
+  },
+  {
+   "text": "Present, *sir.*",
+   "at": 3.094,
+   "until": 4.2
+  },
+  {
+   "text": "Present... *sir.*",
+   "at": 4.2,
+   "until": 5.53
+  },
+  {
+   "text": "*Kabir?*",
+   "at": 5.53,
+   "until": 6.372
+  },
+  {
+   "text": "But never *himself.*",
+   "at": 6.652,
+   "until": 7.985
+  },
+  {
+   "text": "Forty-nine percent.",
+   "at": 7.985,
+   "until": 9.478
+  },
+  {
+   "text": "This is Meher. Topper. Fifty-two.",
+   "at": 9.558,
+   "until": 11.682
+  },
+  {
+   "text": "*Asleep.*",
+   "at": 11.682,
+   "until": 12.57
+  },
+  {
+   "text": "Below seventy-five,",
+   "at": 12.65,
+   "until": 13.926
+  },
+  {
+   "text": "you cannot sit the *exam.*",
+   "at": 13.926,
+   "until": 15.828
+  },
+  {
+   "text": "Sir counts to one decimal.",
+   "at": 15.828,
+   "until": 17.534
+  },
+  {
+   "text": "He has never rounded *up.*",
+   "at": 17.534,
+   "until": 19.44
+  },
+  {
+   "text": "Aaj se tum dono",
+   "at": 19.44,
+   "until": 20.466
+  },
+  {
+   "text": "ek roll *number.*",
+   "at": 20.466,
+   "until": 21.762
+  },
+  {
+   "text": "Ek absent,",
+   "at": 21.762,
+   "until": 22.483
+  },
+  {
+   "text": "toh dono *absent.*",
+   "at": 22.483,
+   "until": 23.906
+  },
+  {
+   "text": "I am the attendance register.",
+   "at": 24.036,
+   "until": 25.91
+  },
+  {
+   "text": "I have seen weddings",
+   "at": 25.91,
+   "until": 27.239
+  },
+  {
+   "text": "with less *commitment.*",
+   "at": 27.239,
+   "until": 28.97
+  },
+  {
+   "text": "Next morning.",
+   "at": 29.1,
+   "until": 30.0
+  },
+  {
+   "text": "Class in six minutes.",
+   "at": 30.0,
+   "until": 31.381
+  },
+  {
+   "text": "She did not *wake* up.",
+   "at": 31.381,
+   "until": 33.022
+  },
+  {
+   "text": "Ladke andar nahi jaate. *Reason?*",
+   "at": 33.022,
+   "until": 35.344
+  },
+  {
+   "text": "*Attendance.*",
+   "at": 35.344,
+   "until": 36.476
+  },
+  {
+   "text": "He wrote it down.",
+   "at": 36.476,
+   "until": 37.627
+  },
+  {
+   "text": "In quotation *marks.*",
+   "at": 37.627,
+   "until": 39.24
+  },
+  {
+   "text": "Eleven calls.",
+   "at": 39.32,
+   "until": 40.213
+  },
+  {
+   "text": "Two pebbles.",
+   "at": 40.213,
+   "until": 41.046
+  },
+  {
+   "text": "One wrong window.",
+   "at": 41.046,
+   "until": 42.177
+  },
+  {
+   "text": "One very awake *warden.*",
+   "at": 42.177,
+   "until": 43.924
+  },
+  {
+   "text": "Roll number fifty-two!",
+   "at": 43.924,
+   "until": 45.377
+  },
+  {
+   "text": "Khadi ho *jao!*",
+   "at": 45.377,
+   "until": 46.556
+  },
+  {
+   "text": "Present, *sir!*",
+   "at": 46.556,
+   "until": 47.832
+  },
+  {
+   "text": "Forty-nine? *Fifty-two?*",
+   "at": 47.962,
+   "until": 49.776
+  },
+  {
+   "text": "Present, sir. *Dono.*",
+   "at": 49.776,
+   "until": 51.424
+  },
+  {
+   "text": "In two years,",
+   "at": 52.104,
+   "until": 52.999
+  },
+  {
+   "text": "nobody had ever said",
+   "at": 52.999,
+   "until": 54.311
+  },
+  {
+   "text": "it for *him.*",
+   "at": 54.311,
+   "until": 55.426
+  },
+  {
+   "text": "She was asleep again.",
+   "at": 56.706,
+   "until": 58.076
+  },
+  {
+   "text": "On her wrist,",
+   "at": 58.076,
+   "until": 58.969
+  },
+  {
+   "text": "a *stamp.*",
+   "at": 58.969,
+   "until": 59.904
+  },
+  {
+   "text": "An owl.",
+   "at": 59.984,
+   "until": 60.503
+  },
+  {
+   "text": "And a time.",
+   "at": 60.503,
+   "until": 61.252
+  },
+  {
+   "text": "Four fifty *a. m.*",
+   "at": 61.252,
+   "until": 62.624
+  }
+ ],
+ "duration": 66.4
 }

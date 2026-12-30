@@ -212,6 +212,7 @@
    "text": "Haan, Maa. *Library* mein hoon.",
    "gap": 0.4,
    "mood": "happy",
+   "act": 0.3,
    "who": "m",
    "say": "हाँ, माँ. *लाइब्रेरी* में हूँ."
   },
@@ -236,6 +237,7 @@
    "text": "*Nahi.*",
    "gap": 0.5,
    "mood": "teasing",
+   "act": 0.3,
    "who": "m",
    "say": "*नहीं*."
   },

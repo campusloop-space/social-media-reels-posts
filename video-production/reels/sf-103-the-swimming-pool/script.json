@@ -236,6 +236,7 @@
    "text": "Present, sir. *Dono.*",
    "gap": 0.4,
    "mood": "happy",
+   "act": 0.3,
    "who": "m",
    "say": "प्रेज़ेंट, सर. *दोनों*."
   },

@@ -255,6 +255,7 @@
    "text": "Do hafte. Phir *seventy-five.*",
    "gap": 0.5,
    "mood": "happy",
+   "act": 0.3,
    "who": "m",
    "say": "दो हफ़्ते. फिर *सेवेंटी-फ़ाइव*."
   },

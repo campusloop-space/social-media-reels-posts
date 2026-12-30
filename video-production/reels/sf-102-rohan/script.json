@@ -191,6 +191,7 @@
    "text": "*Yes,* sir!",
    "gap": 0.5,
    "mood": "happy",
+   "act": 0.3,
    "who": "girl-sleepy",
    "as": "x",
    "say": "*येस*, सर!"

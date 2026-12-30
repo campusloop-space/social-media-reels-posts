@@ -52,7 +52,7 @@ def main(script_path, folder, *only):
     model = WhisperModel(MODEL, device="cpu", compute_type="int8")
     report = {}
     for line in script["lines"]:
-        if only and line["id"] not in only:
+        if script["voices"][line["who"]].get("lang", "en") != "en" or (only and line["id"] not in only):
             continue
         takes = []
         for path in sorted(glob(os.path.join(folder, "takes", line["id"] + ".*.wav"))):

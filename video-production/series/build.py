@@ -36,6 +36,7 @@ SERIES = {
 }
 WILD = re.compile(r"shout|angry|loud|excited|panic|furious|scream|bright|laugh", re.I)
 STILL = re.compile(r"flat|quiet|calm|whisper|soft|low|plain|dry|cold|empty", re.I)
+GIRLS, HIGH = ("m", "t", "girl-sleepy", "class"), ("teasing", "excited", "happy")  # more than a hint of these makes their voices shrill
 
 
 def slug(title):
@@ -61,6 +62,8 @@ def spoken_hindi(line, voices):
     """Someone who imitates another speaks with that voice: "who" is the voice, "as" the person on the screen."""
     kept = {k: line[k] for k in ("id", "text", "gap", "mood", "phone") if k in line}
     who = line.get("voice", line["who"])
+    if who in GIRLS and kept.get("mood") in HIGH:
+        kept["act"] = 0.3
     return {**kept, "who": who, **({"as": line["who"]} if who != line["who"] else {}), "text": closed(line["text"]), "say": starred(line["text"], line["say"])}
 
 

@@ -86,9 +86,9 @@ def main(script_path, out, folder, *only):
     os.makedirs(os.path.join(out, "takes"), exist_ok=True)
     speaker = Speaker(folder)
     for line in script["lines"]:
-        if only and line["id"] not in only:
-            continue
         voice = script["voices"][line["who"]]
+        if voice.get("lang", "en") != "en" or (only and line["id"] not in only):  # speak_hi.py speaks the Hindi lines
+            continue
         text = line.get("say") or line["text"].replace("*", "").replace("…", "...")
         seed = line.get("seed", voice.get("seed", 1))
         takes = [trim(speaker.say(text, voice["ref"], line.get("act", voice.get("act", 0.5)), seed + take)) for take in range(1 if "seed" in line else TAKES)]

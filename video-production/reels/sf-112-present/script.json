@@ -156,6 +156,7 @@
    "text": "PRESENT, *SIR!*",
    "gap": 0.35,
    "mood": "excited",
+   "act": 0.3,
    "who": "class",
    "as": "x",
    "say": "प्रेज़ेंट, *सर*!"
@@ -197,6 +198,7 @@
    "text": "Kal lab cancelled! Interview de aao! Khaana kha *lena!*",
    "gap": 0.6,
    "mood": "happy",
+   "act": 0.3,
    "who": "t",
    "as": "k",
    "say": "कल लैब कैंसल्ड! इंटरव्यू दे आओ! खाना खा *लेना*!"
