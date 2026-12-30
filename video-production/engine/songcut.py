@@ -3,8 +3,10 @@
 usage: python songcut.py <script.json> <songs folder> <out.wav>
 
 "song": {"file": "aura-3.mp3", "parts": [[from, to], ...]} in script.json, in seconds of the song.
+A part may name another file, or a rest: [from, to, "daksha-dark.mp3"], [0, 1.5, "silence"].
 A told story may turn the music down with "level", 1 being as loud as in an aura reel.
 """
+import functools
 import json
 import subprocess
 import sys
@@ -14,24 +16,44 @@ import soundfile as sf
 
 RATE = 48000
 JOIN = int(0.006 * RATE)  # crossfade at a join
+CHANGE = int(0.12 * RATE)  # crossfade from one piece of music to another, or to silence
 LEVEL = 0.2               # loudness of the loud part
+
+
+@functools.lru_cache
+def load(songs, name):
+    """The whole file, or None for a rest."""
+    if name == "silence":
+        return None
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{songs}/{name}", "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).reshape(-1, 2)
+
+
+def cut(sound, first, last):
+    """The samples from first to last, with silence where the file has none."""
+    if sound is None:
+        return np.zeros((last - first, 2), np.float32)
+    kept = sound[max(first, 0): max(last, 0)]
+    return np.pad(kept, ((max(-first, 0), max(last - max(first, 0) - len(kept), 0)), (0, 0)))
+
+
+def joined(made, sound, start, end, fade_length):
+    first, last = int(start * RATE), int(end * RATE)
+    if not len(made):
+        return cut(sound, first, last)
+    fade = np.linspace(0, 1, fade_length, dtype=np.float32)[:, None]
+    after = cut(sound, first - fade_length, last)
+    return np.concatenate([made[:-fade_length], made[-fade_length:] * np.sqrt(1 - fade) + after[:fade_length] * np.sqrt(fade), after[fade_length:]])
 
 
 def main(script_path, songs, out):
     with open(script_path, encoding="utf-8") as file:
         script = json.load(file)
     song = script["song"]
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{songs}/{song['file']}", "-ar", str(RATE), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    sound = np.frombuffer(raw, np.float32).reshape(-1, 2)
-    made = np.zeros((0, 2), np.float32)
-    for start, end in song["parts"]:
-        first = int(start * RATE)
-        if not len(made):
-            made = sound[first: int(end * RATE)]
-            continue
-        fade = np.linspace(0, 1, JOIN)[:, None]
-        after = sound[first - JOIN: int(end * RATE)]
-        made = np.concatenate([made[:-JOIN], made[-JOIN:] * np.sqrt(1 - fade) + after[:JOIN] * np.sqrt(fade), after[JOIN:]])
+    made, before = np.zeros((0, 2), np.float32), None
+    for start, end, *other in song["parts"]:
+        name = other[0] if other else song["file"]
+        made, before = joined(made, load(songs, name), start, end, JOIN if name == before else CHANGE), name
     length = int(script["duration"] * RATE)
     if len(made) < length - RATE // 20:
         sys.exit(f"the parts are {len(made) / RATE:.2f}s long, the reel is {script['duration']}s")
