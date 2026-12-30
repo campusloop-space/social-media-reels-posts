@@ -81,21 +81,30 @@
    "who": "n",
    "text": "A *feather* called me every evening. It was complicated.",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 2.942,
+   "max": 2.962
   },
   {
    "id": "n2",
    "who": "n",
    "text": "The girl I love is not from this world. Her own people hunted her, so she had to *hide.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 3.492,
+   "secs": 4.723,
+   "max": 4.743
   },
   {
    "id": "n3",
    "who": "n",
    "text": "She left me one feather. It carried her voice, only at *sunset,* for four minutes.",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 8.515,
+   "secs": 4.523,
+   "max": 4.543
   },
   {
    "id": "d1",
@@ -103,98 +112,349 @@
    "text": "Did the dal have *lentils* today?",
    "gap": 0.2,
    "say": "Did the daal have lentils today?",
-   "act": 0.45
+   "act": 0.45,
+   "at": 13.438,
+   "secs": 2.185,
+   "max": 2.205
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "*One.*",
    "gap": 0.5,
-   "act": 0.55
+   "act": 0.55,
+   "at": 15.823,
+   "secs": 0.462,
+   "max": 0.482
   },
   {
    "id": "d2",
    "who": "daksha",
    "text": "*Congratulate* it.",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 16.785,
+   "secs": 1.043,
+   "max": 1.063
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "So you are dating a *feather.*",
    "gap": 0.2,
-   "act": 0.6
+   "act": 0.6,
+   "at": 18.327,
+   "secs": 1.415,
+   "max": 1.435
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "It is long *distance.*",
    "gap": 0.3,
-   "act": 0.55
+   "act": 0.55,
+   "at": 19.942,
+   "secs": 1.491,
+   "max": 1.511
   },
   {
    "id": "m2",
    "who": "meera",
    "text": "I put her name in our register. She has better *attendance* than you.",
    "gap": 0.5,
-   "act": 0.6
+   "act": 0.6,
+   "at": 21.733,
+   "secs": 2.997,
+   "max": 3.017
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Before her, sunset was a time. Now it was a *person.*",
    "gap": 0.6,
-   "act": 0.35
+   "act": 0.35,
+   "at": 25.23,
+   "secs": 3.406,
+   "max": 3.426
   },
   {
    "id": "n5",
    "who": "n",
    "text": "On the tenth day, ten minutes before sunset, somebody *knocked.*",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 29.236,
+   "secs": 3.603,
+   "max": 3.623
   },
   {
    "id": "z1",
    "who": "zyn",
    "text": "I came *back.*",
    "gap": 0.5,
-   "act": 0.25
+   "act": 0.25,
+   "at": 33.339,
+   "secs": 0.862,
+   "max": 0.882
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Her eyes. Her voice. My blue ribbon on her *wrist.* I forgot how to stand.",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 34.701,
+   "secs": 4.901,
+   "max": 4.921
   },
   {
    "id": "z2",
    "who": "zyn",
    "text": "You do not need the feather now. *Give* it to me.",
    "gap": 0.4,
-   "act": 0.25
+   "act": 0.25,
+   "at": 40.002,
+   "secs": 3.07,
+   "max": 3.09
   },
   {
    "id": "n7",
    "who": "n",
    "text": "I was so happy. I was already holding it *out.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 43.472,
+   "secs": 2.967,
+   "max": 2.987
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Then the sun went down. And the feather *called.*",
    "gap": 1.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 46.738,
+   "secs": 3.11,
+   "max": 3.13
   },
   {
    "id": "d3",
    "who": "daksha",
    "text": "Prince? Who is *breathing* next to you?",
    "gap": 0.8,
-   "act": 0.45
+   "act": 0.45,
+   "at": 51.049,
+   "secs": 2.615,
+   "max": 2.635
   }
- ]
+ ],
+ "endAt": 55.975,
+ "captions": [
+  {
+   "text": "A *feather* called",
+   "at": 0.15,
+   "until": 1.131
+  },
+  {
+   "text": "me every evening.",
+   "at": 1.131,
+   "until": 2.062
+  },
+  {
+   "text": "It was complicated.",
+   "at": 2.062,
+   "until": 3.312
+  },
+  {
+   "text": "The girl I love is",
+   "at": 3.492,
+   "until": 4.508
+  },
+  {
+   "text": "not from this world.",
+   "at": 4.508,
+   "until": 5.625
+  },
+  {
+   "text": "Her own people hunted her,",
+   "at": 5.625,
+   "until": 7.047
+  },
+  {
+   "text": "so she had to *hide.*",
+   "at": 7.047,
+   "until": 8.435
+  },
+  {
+   "text": "She left me one feather.",
+   "at": 8.515,
+   "until": 9.867
+  },
+  {
+   "text": "It carried her voice,",
+   "at": 9.867,
+   "until": 11.062
+  },
+  {
+   "text": "only at *sunset,*",
+   "at": 11.062,
+   "until": 12.05
+  },
+  {
+   "text": "for four minutes.",
+   "at": 12.05,
+   "until": 13.258
+  },
+  {
+   "text": "Did the dal",
+   "at": 13.438,
+   "until": 14.227
+  },
+  {
+   "text": "have *lentils* today?",
+   "at": 14.227,
+   "until": 15.823
+  },
+  {
+   "text": "*One.*",
+   "at": 15.823,
+   "until": 16.505
+  },
+  {
+   "text": "*Congratulate* it.",
+   "at": 16.785,
+   "until": 18.047
+  },
+  {
+   "text": "So you are dating a *feather.*",
+   "at": 18.327,
+   "until": 19.942
+  },
+  {
+   "text": "It is long *distance.*",
+   "at": 19.942,
+   "until": 21.653
+  },
+  {
+   "text": "I put her name",
+   "at": 21.733,
+   "until": 22.381
+  },
+  {
+   "text": "in our register.",
+   "at": 22.381,
+   "until": 23.11
+  },
+  {
+   "text": "She has better",
+   "at": 23.11,
+   "until": 23.758
+  },
+  {
+   "text": "*attendance* than you.",
+   "at": 23.758,
+   "until": 24.95
+  },
+  {
+   "text": "Before her,",
+   "at": 25.23,
+   "until": 26.007
+  },
+  {
+   "text": "sunset was a time.",
+   "at": 26.007,
+   "until": 27.202
+  },
+  {
+   "text": "Now it was a *person.*",
+   "at": 27.202,
+   "until": 28.856
+  },
+  {
+   "text": "On the tenth day,",
+   "at": 29.236,
+   "until": 30.243
+  },
+  {
+   "text": "ten minutes before sunset,",
+   "at": 30.243,
+   "until": 31.726
+  },
+  {
+   "text": "somebody *knocked.*",
+   "at": 31.726,
+   "until": 33.059
+  },
+  {
+   "text": "I came *back.*",
+   "at": 33.339,
+   "until": 34.421
+  },
+  {
+   "text": "Her eyes.",
+   "at": 34.701,
+   "until": 35.383
+  },
+  {
+   "text": "Her voice.",
+   "at": 35.383,
+   "until": 36.128
+  },
+  {
+   "text": "My blue ribbon on her *wrist.*",
+   "at": 36.128,
+   "until": 38.113
+  },
+  {
+   "text": "I forgot how to stand.",
+   "at": 38.113,
+   "until": 39.822
+  },
+  {
+   "text": "You do not need",
+   "at": 40.002,
+   "until": 40.986
+  },
+  {
+   "text": "the feather now.",
+   "at": 40.986,
+   "until": 42.029
+  },
+  {
+   "text": "*Give* it to me.",
+   "at": 42.029,
+   "until": 43.292
+  },
+  {
+   "text": "I was so happy.",
+   "at": 43.472,
+   "until": 44.48
+  },
+  {
+   "text": "I was already holding it *out.*",
+   "at": 44.48,
+   "until": 46.658
+  },
+  {
+   "text": "Then the sun went down.",
+   "at": 46.738,
+   "until": 48.234
+  },
+  {
+   "text": "And the feather *called.*",
+   "at": 48.234,
+   "until": 50.069
+  },
+  {
+   "text": "Prince?",
+   "at": 51.049,
+   "until": 51.609
+  },
+  {
+   "text": "Who is *breathing* next to you?",
+   "at": 51.609,
+   "until": 53.883
+  }
+ ],
+ "duration": 57.875
 }

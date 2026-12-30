@@ -81,126 +81,369 @@
    "who": "n",
    "text": "My doctor that night was a *parrot.*",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 1.656,
+   "max": 1.676
   },
   {
    "id": "n2",
    "who": "n",
    "text": "I had a very high fever. My uncle was on night duty. The clinic opens on *Monday.*",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 2.106,
+   "secs": 4.911,
+   "max": 4.931
   },
   {
    "id": "p1",
    "who": "parrot",
    "text": "Your family group says, put an *onion* in your socks.",
    "gap": 0.25,
-   "act": 0.35
+   "act": 0.35,
+   "at": 7.318,
+   "secs": 3.824,
+   "max": 3.844
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "That is not *medicine.*",
    "gap": 0.25,
-   "act": 0.55
+   "act": 0.55,
+   "at": 11.392,
+   "secs": 1.204,
+   "max": 1.224
   },
   {
    "id": "p2",
    "who": "parrot",
    "text": "It was forwarded many *times.*",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 12.846,
+   "secs": 1.604,
+   "max": 1.624
   },
   {
    "id": "p3",
    "who": "parrot",
    "text": "You are still sick. Now you also *smell.*",
    "gap": 0.5,
-   "act": 0.35
+   "act": 0.35,
+   "at": 15.25,
+   "secs": 2.986,
+   "max": 3.006
   },
   {
    "id": "n3",
    "who": "n",
    "text": "I wanted to laugh. But my eyes closed, and I could not *open* them.",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 18.736,
+   "secs": 4.245,
+   "max": 4.265
   },
   {
    "id": "p4",
    "who": "parrot",
    "text": "Prince. This is not *funny.* Prince?",
    "gap": 0.9,
-   "act": 0.35
+   "act": 0.35,
+   "at": 23.381,
+   "secs": 2.988,
+   "max": 3.008
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Something warm fell on my forehead. She was *crying.* And the tear was shining.",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 27.269,
+   "secs": 4.826,
+   "max": 4.846
   },
   {
    "id": "n5",
    "who": "n",
    "text": "The fever just *left.*",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 32.495,
+   "secs": 1.386,
+   "max": 1.406
   },
   {
    "id": "n6",
    "who": "n",
    "text": "You were so angry. I mean, *she* was so angry.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 34.48,
+   "secs": 2.363,
+   "max": 2.383
   },
   {
    "id": "p5",
    "who": "parrot",
    "text": "You were right here, and you were *absent.* I did not like it.",
    "gap": 0.5,
-   "act": 0.25
+   "act": 0.25,
+   "at": 37.143,
+   "secs": 3.602,
+   "max": 3.622
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "Your tears can *heal?*",
    "gap": 0.25,
-   "act": 0.55
+   "act": 0.55,
+   "at": 41.245,
+   "secs": 1.353,
+   "max": 1.373
   },
   {
    "id": "p6",
    "who": "parrot",
    "text": "Each tear takes one *memory* from me.",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 42.848,
+   "secs": 2.225,
+   "max": 2.245
   },
   {
    "id": "a3",
    "who": "prince",
    "text": "What did you *forget?*",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 45.473,
+   "secs": 0.876,
+   "max": 0.896
   },
   {
    "id": "p7",
    "who": "parrot",
    "text": "I do not know. That is how *forgetting* works.",
    "gap": 0.5,
-   "act": 0.25
+   "act": 0.25,
+   "at": 46.749,
+   "secs": 2.668,
+   "max": 2.688
   },
   {
    "id": "n7",
    "who": "n",
    "text": "In the morning, there was a wet cloth on my forehead. Folded *neatly.*",
    "gap": 1.1,
-   "act": 0.35
+   "act": 0.35,
+   "at": 49.917,
+   "secs": 4.157,
+   "max": 4.177
   },
   {
    "id": "n8",
    "who": "n",
    "text": "*Parrots* do not have hands.",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 55.173,
+   "secs": 1.62,
+   "max": 1.64
   }
- ]
+ ],
+ "endAt": 59.1,
+ "captions": [
+  {
+   "text": "My doctor that night",
+   "at": 0.15,
+   "until": 1.084
+  },
+  {
+   "text": "was a *parrot.*",
+   "at": 1.084,
+   "until": 2.026
+  },
+  {
+   "text": "I had a very high fever.",
+   "at": 2.106,
+   "until": 3.591
+  },
+  {
+   "text": "My uncle was on night duty.",
+   "at": 3.591,
+   "until": 5.247
+  },
+  {
+   "text": "The clinic opens on *Monday.*",
+   "at": 5.247,
+   "until": 7.238
+  },
+  {
+   "text": "Your family group says,",
+   "at": 7.318,
+   "until": 9.025
+  },
+  {
+   "text": "put an *onion* in your socks.",
+   "at": 9.025,
+   "until": 11.362
+  },
+  {
+   "text": "That is not *medicine.*",
+   "at": 11.392,
+   "until": 12.816
+  },
+  {
+   "text": "It was forwarded many *times.*",
+   "at": 12.846,
+   "until": 14.67
+  },
+  {
+   "text": "You are still sick.",
+   "at": 15.25,
+   "until": 16.675
+  },
+  {
+   "text": "Now you also *smell.*",
+   "at": 16.675,
+   "until": 18.456
+  },
+  {
+   "text": "I wanted to laugh.",
+   "at": 18.736,
+   "until": 19.932
+  },
+  {
+   "text": "But my eyes closed,",
+   "at": 19.932,
+   "until": 21.188
+  },
+  {
+   "text": "and I could not *open* them.",
+   "at": 21.188,
+   "until": 23.201
+  },
+  {
+   "text": "Prince. This is not *funny.* Prince?",
+   "at": 23.381,
+   "until": 26.589
+  },
+  {
+   "text": "Something warm fell",
+   "at": 27.269,
+   "until": 28.475
+  },
+  {
+   "text": "on my forehead.",
+   "at": 28.475,
+   "until": 29.452
+  },
+  {
+   "text": "She was *crying.*",
+   "at": 29.452,
+   "until": 30.544
+  },
+  {
+   "text": "And the tear was shining.",
+   "at": 30.544,
+   "until": 32.315
+  },
+  {
+   "text": "The fever just *left.*",
+   "at": 32.495,
+   "until": 34.1
+  },
+  {
+   "text": "You were so angry.",
+   "at": 34.48,
+   "until": 35.425
+  },
+  {
+   "text": "I mean,",
+   "at": 35.425,
+   "until": 35.851
+  },
+  {
+   "text": "*she* was so angry.",
+   "at": 35.851,
+   "until": 37.063
+  },
+  {
+   "text": "You were right here,",
+   "at": 37.143,
+   "until": 38.344
+  },
+  {
+   "text": "and you were *absent.*",
+   "at": 38.344,
+   "until": 39.653
+  },
+  {
+   "text": "I did not like it.",
+   "at": 39.653,
+   "until": 40.965
+  },
+  {
+   "text": "Your tears can *heal?*",
+   "at": 41.245,
+   "until": 42.818
+  },
+  {
+   "text": "Each tear takes one",
+   "at": 42.848,
+   "until": 44.016
+  },
+  {
+   "text": "*memory* from me.",
+   "at": 44.016,
+   "until": 45.293
+  },
+  {
+   "text": "What did you *forget?*",
+   "at": 45.473,
+   "until": 46.569
+  },
+  {
+   "text": "I do not know.",
+   "at": 46.749,
+   "until": 47.62
+  },
+  {
+   "text": "That is how *forgetting* works.",
+   "at": 47.62,
+   "until": 49.637
+  },
+  {
+   "text": "In the morning,",
+   "at": 49.917,
+   "until": 50.859
+  },
+  {
+   "text": "there was a wet",
+   "at": 50.859,
+   "until": 51.801
+  },
+  {
+   "text": "cloth on my forehead.",
+   "at": 51.801,
+   "until": 53.076
+  },
+  {
+   "text": "Folded *neatly.*",
+   "at": 53.076,
+   "until": 54.293
+  },
+  {
+   "text": "*Parrots* do not have hands.",
+   "at": 55.173,
+   "until": 57.013
+  }
+ ],
+ "duration": 61.0
 }

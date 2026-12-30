@@ -81,7 +81,10 @@
    "who": "n",
    "text": "Every morning, my class lies for a girl nobody *remembers.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 3.531,
+   "max": 3.551
   },
   {
    "id": "n2",
@@ -89,21 +92,30 @@
    "text": "There is one extra name in the register. Sir calls it. *Daksha.*",
    "gap": 0.5,
    "say": "There is one extra name in the register. Sir calls it. Duksha.",
-   "act": 0.45
+   "act": 0.45,
+   "at": 4.081,
+   "secs": 4.117,
+   "max": 4.137
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "Present, *sir.*",
    "gap": 0.4,
-   "act": 0.6
+   "act": 0.6,
+   "at": 8.698,
+   "secs": 0.748,
+   "max": 0.768
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "Who *is* she?",
    "gap": 0.2,
-   "act": 0.55
+   "act": 0.55,
+   "at": 9.846,
+   "secs": 0.629,
+   "max": 0.649
   },
   {
    "id": "m2",
@@ -111,77 +123,309 @@
    "text": "No idea, yaar. But silence feels *rude.*",
    "gap": 0.5,
    "say": "No idea, yaahr. But silence feels rude.",
-   "act": 0.6
+   "act": 0.6,
+   "at": 10.676,
+   "secs": 3.036,
+   "max": 3.056
   },
   {
    "id": "n3",
    "who": "n",
    "text": "My uncle still covers two *plates.* He blames his age.",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 14.212,
+   "secs": 3.533,
+   "max": 3.553
   },
   {
    "id": "n4",
    "who": "n",
    "text": "One year. Only I remember you. All I have is this small green *stone.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 18.245,
+   "secs": 4.912,
+   "max": 4.932
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Tonight I cried on it. It lit up. It was *listening.*",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 23.557,
+   "secs": 3.379,
+   "max": 3.399
   },
   {
    "id": "n6",
    "who": "n",
    "text": "A voice, telling a story. That is how you knew my *name.*",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 27.536,
+   "secs": 4.001,
+   "max": 4.021
   },
   {
    "id": "n7",
    "who": "n",
    "text": "If I say nothing, you never hear it. You never come. You *live.*",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 32.037,
+   "secs": 3.994,
+   "max": 4.014
   },
   {
    "id": "n8",
    "who": "n",
    "text": "You told me it always stops in the middle. You *lied.* You knew the end.",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 36.631,
+   "secs": 4.609,
+   "max": 4.629
   },
   {
    "id": "n9",
    "who": "n",
    "text": "And you *came.*",
    "gap": 1.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 41.84,
+   "secs": 1.192,
+   "max": 1.212
   },
   {
    "id": "n10",
    "who": "n",
    "text": "So listen. This is how it *begins.*",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 44.232,
+   "secs": 2.048,
+   "max": 2.068
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The parrot told me my own *name.* I had not said it.",
    "gap": 1.1,
-   "act": 0.45
+   "act": 0.45,
+   "at": 46.88,
+   "secs": 2.924,
+   "max": 2.944
   },
   {
    "id": "z1",
    "who": "zyn",
    "text": "Question. Why is she still *breathing?*",
    "gap": 1.2,
-   "act": 0.25
+   "act": 0.25,
+   "at": 50.904,
+   "secs": 2.455,
+   "max": 2.475
   }
- ]
+ ],
+ "endAt": 56.058,
+ "captions": [
+  {
+   "text": "Every morning,",
+   "at": 0.15,
+   "until": 1.047
+  },
+  {
+   "text": "my class lies for",
+   "at": 1.047,
+   "until": 2.111
+  },
+  {
+   "text": "a girl nobody *remembers.*",
+   "at": 2.111,
+   "until": 3.901
+  },
+  {
+   "text": "There is one extra",
+   "at": 4.081,
+   "until": 5.292
+  },
+  {
+   "text": "name in the register.",
+   "at": 5.292,
+   "until": 6.684
+  },
+  {
+   "text": "Sir calls it. *Daksha.*",
+   "at": 6.684,
+   "until": 8.418
+  },
+  {
+   "text": "Present, *sir.*",
+   "at": 8.698,
+   "until": 9.666
+  },
+  {
+   "text": "Who *is* she?",
+   "at": 9.846,
+   "until": 10.676
+  },
+  {
+   "text": "No idea, yaar.",
+   "at": 10.676,
+   "until": 11.805
+  },
+  {
+   "text": "But silence feels *rude.*",
+   "at": 11.805,
+   "until": 13.932
+  },
+  {
+   "text": "My uncle still",
+   "at": 14.212,
+   "until": 15.186
+  },
+  {
+   "text": "covers two *plates.*",
+   "at": 15.186,
+   "until": 16.527
+  },
+  {
+   "text": "He blames his age.",
+   "at": 16.527,
+   "until": 17.965
+  },
+  {
+   "text": "One year.",
+   "at": 18.245,
+   "until": 18.965
+  },
+  {
+   "text": "Only I remember you.",
+   "at": 18.965,
+   "until": 20.406
+  },
+  {
+   "text": "All I have is",
+   "at": 20.406,
+   "until": 21.388
+  },
+  {
+   "text": "this small green *stone.*",
+   "at": 21.388,
+   "until": 23.377
+  },
+  {
+   "text": "Tonight I cried on it.",
+   "at": 23.557,
+   "until": 24.979
+  },
+  {
+   "text": "It lit up.",
+   "at": 24.979,
+   "until": 25.691
+  },
+  {
+   "text": "It was *listening.*",
+   "at": 25.691,
+   "until": 27.156
+  },
+  {
+   "text": "A voice,",
+   "at": 27.536,
+   "until": 28.192
+  },
+  {
+   "text": "telling a story.",
+   "at": 28.192,
+   "until": 29.372
+  },
+  {
+   "text": "That is how you knew my *name.*",
+   "at": 29.372,
+   "until": 31.757
+  },
+  {
+   "text": "If I say nothing,",
+   "at": 32.037,
+   "until": 33.136
+  },
+  {
+   "text": "you never hear it.",
+   "at": 33.136,
+   "until": 34.294
+  },
+  {
+   "text": "You never come.",
+   "at": 34.294,
+   "until": 35.278
+  },
+  {
+   "text": "You *live.*",
+   "at": 35.278,
+   "until": 36.251
+  },
+  {
+   "text": "You told me it always",
+   "at": 36.631,
+   "until": 38.007
+  },
+  {
+   "text": "stops in the middle.",
+   "at": 38.007,
+   "until": 39.324
+  },
+  {
+   "text": "You *lied.*",
+   "at": 39.324,
+   "until": 40.102
+  },
+  {
+   "text": "You knew the end.",
+   "at": 40.102,
+   "until": 41.46
+  },
+  {
+   "text": "And you *came.*",
+   "at": 41.84,
+   "until": 43.252
+  },
+  {
+   "text": "So listen.",
+   "at": 44.232,
+   "until": 44.879
+  },
+  {
+   "text": "This is how it *begins.*",
+   "at": 44.879,
+   "until": 46.5
+  },
+  {
+   "text": "The parrot told me",
+   "at": 46.88,
+   "until": 47.924
+  },
+  {
+   "text": "my own *name.*",
+   "at": 47.924,
+   "until": 48.759
+  },
+  {
+   "text": "I had not said it.",
+   "at": 48.759,
+   "until": 50.024
+  },
+  {
+   "text": "Question.",
+   "at": 50.904,
+   "until": 51.547
+  },
+  {
+   "text": "Why is she still *breathing?*",
+   "at": 51.547,
+   "until": 53.579
+  }
+ ],
+ "duration": 57.958333333333336
 }

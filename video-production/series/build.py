@@ -12,8 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REELS = HERE.parent / "reels"
-EARLY = False  # True as soon as campusloop.space shows the next episode a day early: only then may a caption promise it
-
+NEXT = "Follow @campusloop.space for the next one."  # plan/schedule.py promises the early episode here once it is on the website
 
 
 def hindi(name, semitones=0):
@@ -86,9 +85,8 @@ def spoken(line, voices):
 
 
 def caption(text):
-    if EARLY:
-        return text
-    return re.sub(r"\. (?=[^.\n]*\bday early\b)[^\n]*", ". Follow @campusloop.space for the next one.", text)
+    """The sentence about the early episode becomes one that is true from the first day."""
+    return re.sub(r"(?m)(^|\. )[^.\n]*\bday early\b[^\n]*", rf"\1{NEXT}", text)
 
 
 def build(name, again):

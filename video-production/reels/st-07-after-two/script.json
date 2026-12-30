@@ -34,115 +34,380 @@
    "who": "n",
    "text": "In this college, after 2 a.m., your roommate can hear your *thoughts.*",
    "gap": 0.3,
-   "say": "In this college, after two A M, your roommate can hear your thoughts."
+   "say": "In this college, after two A M, your roommate can hear your thoughts.",
+   "at": 0.15,
+   "secs": 3.961,
+   "max": 3.981
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Kabir thought: from tomorrow, I will wake up at five and *run.*",
    "gap": 0.3,
-   "say": "Kabeer thought: from tomorrow, I will wake up at five and run."
+   "say": "Kabeer thought: from tomorrow, I will wake up at five and run.",
+   "at": 4.411,
+   "secs": 4.407,
+   "max": 4.427
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Aarav laughed for four *minutes.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 9.118,
+   "secs": 2.337,
+   "max": 2.357
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Kabir thought: who ate my last packet of *Maggi?*",
    "gap": 0.4,
-   "say": "Kabeer thought: who ate my last packet of Maggie?"
+   "say": "Kabeer thought: who ate my last packet of Maggie?",
+   "at": 11.854,
+   "secs": 3.232,
+   "max": 3.252
   },
   {
    "id": "n5",
    "who": "n",
    "text": "The other bed went very, very *quiet.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 15.487,
+   "secs": 2.433,
+   "max": 2.453
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Kabir thought about the girl on the *bus.*",
    "gap": 0.25,
-   "say": "Kabeer thought about the girl on the bus."
+   "say": "Kabeer thought about the girl on the bus.",
+   "at": 18.32,
+   "secs": 2.175,
+   "max": 2.195
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "She has a boyfriend. *Sleep.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 20.745,
+   "secs": 1.77,
+   "max": 1.79
   },
   {
    "id": "n7",
    "who": "n",
    "text": "But in three years, Kabir never heard one thought from *Aarav.*",
    "gap": 0.4,
-   "say": "But in three years, Kabeer never heard one thought from Aarav."
+   "say": "But in three years, Kabeer never heard one thought from Aarav.",
+   "at": 23.015,
+   "secs": 3.44,
+   "max": 3.46
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Every night, at 1:59, Aarav took his bottle and went for *water.*",
    "gap": 0.4,
-   "say": "Every night, at one fifty-nine, Aarav took his bottle and went for water."
+   "say": "Every night, at one fifty-nine, Aarav took his bottle and went for water.",
+   "at": 26.855,
+   "secs": 3.788,
+   "max": 3.808
   },
   {
    "id": "n9",
    "who": "n",
    "text": "So one night, Kabir *followed* him.",
    "gap": 0.4,
-   "say": "So one night, Kabeer followed him."
+   "say": "So one night, Kabeer followed him.",
+   "at": 31.043,
+   "secs": 2.067,
+   "max": 2.087
   },
   {
    "id": "n10",
    "who": "n",
    "text": "He was sitting on the stairs, in the dark. The bottle was already *full.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 33.51,
+   "secs": 4.396,
+   "max": 4.416
   },
   {
    "id": "a2",
    "who": "aarav",
    "text": "Fees by Friday. Papa sold the *scooter.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 39.006,
+   "secs": 2.883,
+   "max": 2.903
   },
   {
    "id": "a3",
    "who": "aarav",
    "text": "Don’t go in yet. He has a viva tomorrow. Let him *sleep.*",
    "gap": 1.0,
-   "say": "Don't go in yet. He has a vyva tomorrow. Let him sleep."
+   "say": "Don't go in yet. He has a vyva tomorrow. Let him sleep.",
+   "at": 42.34,
+   "secs": 2.932,
+   "max": 2.952
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Kabir sat down next to him, and thought as loudly as he *could.*",
    "gap": 0.35,
-   "say": "Kabeer sat down next to him, and thought as loudly as he could."
+   "say": "Kabeer sat down next to him, and thought as loudly as he could.",
+   "at": 46.272,
+   "secs": 3.431,
+   "max": 3.451
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "I ate *your* Maggi too.",
    "gap": 0.5,
-   "say": "I ate your Maggie too."
+   "say": "I ate your Maggie too.",
+   "at": 50.053,
+   "secs": 1.298,
+   "max": 1.318
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Aarav laughed for four *minutes.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 51.85,
+   "secs": 2.334,
+   "max": 2.354
   },
   {
    "id": "n13",
    "who": "n",
    "text": "Nobody goes for water *alone* now.",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 55.084,
+   "secs": 2.129,
+   "max": 2.149
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.088
+  },
+  {
+   "text": "after 2 a. m.,",
+   "at": 1.088,
+   "until": 1.922
+  },
+  {
+   "text": "your roommate can",
+   "at": 1.922,
+   "until": 2.912
+  },
+  {
+   "text": "hear your *thoughts.*",
+   "at": 2.912,
+   "until": 4.331
+  },
+  {
+   "text": "Kabir thought:",
+   "at": 4.411,
+   "until": 5.448
+  },
+  {
+   "text": "from tomorrow,",
+   "at": 5.448,
+   "until": 6.485
+  },
+  {
+   "text": "I will wake up",
+   "at": 6.485,
+   "until": 7.521
+  },
+  {
+   "text": "at five and *run.*",
+   "at": 7.521,
+   "until": 9.038
+  },
+  {
+   "text": "Aarav laughed for",
+   "at": 9.118,
+   "until": 10.351
+  },
+  {
+   "text": "four *minutes.*",
+   "at": 10.351,
+   "until": 11.674
+  },
+  {
+   "text": "Kabir thought:",
+   "at": 11.854,
+   "until": 12.83
+  },
+  {
+   "text": "who ate my last",
+   "at": 12.83,
+   "until": 13.867
+  },
+  {
+   "text": "packet of *Maggi?*",
+   "at": 13.867,
+   "until": 15.307
+  },
+  {
+   "text": "The other bed went very,",
+   "at": 15.487,
+   "until": 17.029
+  },
+  {
+   "text": "very *quiet.*",
+   "at": 17.029,
+   "until": 18.139
+  },
+  {
+   "text": "Kabir thought about the",
+   "at": 18.32,
+   "until": 19.528
+  },
+  {
+   "text": "girl on the *bus.*",
+   "at": 19.528,
+   "until": 20.715
+  },
+  {
+   "text": "She has a boyfriend. *Sleep.*",
+   "at": 20.745,
+   "until": 22.735
+  },
+  {
+   "text": "But in three years,",
+   "at": 23.015,
+   "until": 24.093
+  },
+  {
+   "text": "Kabir never heard one",
+   "at": 24.093,
+   "until": 25.274
+  },
+  {
+   "text": "thought from *Aarav.*",
+   "at": 25.274,
+   "until": 26.675
+  },
+  {
+   "text": "Every night, at 1: 59,",
+   "at": 26.855,
+   "until": 28.154
+  },
+  {
+   "text": "Aarav took his bottle",
+   "at": 28.154,
+   "until": 29.399
+  },
+  {
+   "text": "and went for *water.*",
+   "at": 29.399,
+   "until": 30.863
+  },
+  {
+   "text": "So one night,",
+   "at": 31.043,
+   "until": 31.859
+  },
+  {
+   "text": "Kabir *followed* him.",
+   "at": 31.859,
+   "until": 33.33
+  },
+  {
+   "text": "He was sitting on the stairs,",
+   "at": 33.51,
+   "until": 35.28
+  },
+  {
+   "text": "in the dark.",
+   "at": 35.28,
+   "until": 36.079
+  },
+  {
+   "text": "The bottle was already *full.*",
+   "at": 36.079,
+   "until": 38.126
+  },
+  {
+   "text": "Fees by Friday.",
+   "at": 39.006,
+   "until": 40.146
+  },
+  {
+   "text": "Papa sold the *scooter.*",
+   "at": 40.146,
+   "until": 42.11
+  },
+  {
+   "text": "Don’t go in yet.",
+   "at": 42.34,
+   "until": 43.205
+  },
+  {
+   "text": "He has a viva tomorrow.",
+   "at": 43.205,
+   "until": 44.406
+  },
+  {
+   "text": "Let him *sleep.*",
+   "at": 44.406,
+   "until": 45.492
+  },
+  {
+   "text": "Kabir sat down next to him,",
+   "at": 46.272,
+   "until": 47.735
+  },
+  {
+   "text": "and thought as loudly",
+   "at": 47.735,
+   "until": 48.895
+  },
+  {
+   "text": "as he *could.*",
+   "at": 48.895,
+   "until": 49.923
+  },
+  {
+   "text": "I ate *your* Maggi too.",
+   "at": 50.053,
+   "until": 51.57
+  },
+  {
+   "text": "Aarav laughed for",
+   "at": 51.85,
+   "until": 53.082
+  },
+  {
+   "text": "four *minutes.*",
+   "at": 53.082,
+   "until": 54.404
+  },
+  {
+   "text": "Nobody goes for",
+   "at": 55.084,
+   "until": 56.062
+  },
+  {
+   "text": "water *alone* now.",
+   "at": 56.062,
+   "until": 57.413
+  }
+ ],
+ "duration": 60.6
 }

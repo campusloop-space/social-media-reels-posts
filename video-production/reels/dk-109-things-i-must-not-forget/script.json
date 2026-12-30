@@ -81,133 +81,384 @@
    "who": "n",
    "text": "The girl I love had to read my name from a *leaf.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 3.699,
+   "max": 3.719
   },
   {
    "id": "n2",
    "who": "n",
    "text": "I had run all night to reach her before the *hunters* did.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 4.249,
+   "secs": 2.862,
+   "max": 2.882
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Each time she cried, she lost a memory. So she had written me *down.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 7.411,
+   "secs": 4.008,
+   "max": 4.028
   },
   {
    "id": "d1",
    "who": "daksha",
    "text": "This is Prince. Do not *bite.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 11.819,
+   "secs": 2.136,
+   "max": 2.156
   },
   {
    "id": "d2",
    "who": "daksha",
    "text": "He says, I am fine. He is not *fine.*",
    "gap": 0.5,
-   "act": 0.35
+   "act": 0.35,
+   "at": 14.355,
+   "secs": 2.917,
+   "max": 2.937
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "Come with me. We can *hide.*",
    "gap": 0.25,
-   "act": 0.55
+   "act": 0.55,
+   "at": 17.772,
+   "secs": 1.793,
+   "max": 1.813
   },
   {
    "id": "d3",
    "who": "daksha",
    "text": "Question. They find me when you laugh. How long can you live without *laughing?*",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 19.816,
+   "secs": 3.81,
+   "max": 3.83
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "My whole *life.*",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 23.925,
+   "secs": 1.078,
+   "max": 1.098
   },
   {
    "id": "d4",
    "who": "daksha",
    "text": "That is what I am *afraid* of.",
    "gap": 0.6,
-   "act": 0.35
+   "act": 0.35,
+   "at": 25.403,
+   "secs": 1.842,
+   "max": 1.862
   },
   {
    "id": "d5",
    "who": "daksha",
    "text": "Also, love grows in *absence.* I measured it.",
    "gap": 0.2,
-   "act": 0.6
+   "act": 0.6,
+   "at": 27.845,
+   "secs": 2.501,
+   "max": 2.521
   },
   {
    "id": "a3",
    "who": "prince",
    "text": "On how many *people?*",
    "gap": 0.2,
-   "act": 0.55
+   "act": 0.55,
+   "at": 30.546,
+   "secs": 1.331,
+   "max": 1.351
   },
   {
    "id": "d6",
    "who": "daksha",
    "text": "*One.*",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 32.077,
+   "secs": 0.424,
+   "max": 0.444
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Then the roots turned *silver.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 33.101,
+   "secs": 1.731,
+   "max": 1.751
   },
   {
    "id": "s1",
    "who": "scout",
    "text": "Keeper. Come home, and the town is *safe.*",
    "gap": 0.4,
-   "act": 0.3
+   "act": 0.3,
+   "at": 35.132,
+   "secs": 2.987,
+   "max": 3.007
   },
   {
    "id": "a4",
    "who": "prince",
    "text": "Stay. Please. Will you even *miss* me?",
    "gap": 0.7,
-   "act": 0.55
+   "act": 0.55,
+   "at": 38.519,
+   "secs": 2.608,
+   "max": 2.628
   },
   {
    "id": "d7",
    "who": "daksha",
    "text": "*No.*",
    "gap": 1.1,
-   "act": 0.35
+   "act": 0.35,
+   "at": 41.827,
+   "secs": 0.435,
+   "max": 0.455
   },
   {
    "id": "n5",
    "who": "n",
    "text": "She walked into the light. For one minute I hated *you.* Her. I hated her.",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 43.362,
+   "secs": 4.866,
+   "max": 4.886
   },
   {
    "id": "n6",
    "who": "n",
    "text": "On the floor lay one more *leaf.* Her handwriting.",
    "gap": 1.0,
-   "act": 0.35
+   "act": 0.35,
+   "at": 48.728,
+   "secs": 3.268,
+   "max": 3.288
   },
   {
    "id": "d8",
    "who": "daksha",
    "text": "If he asks me to stay, I *lie.*",
    "gap": 0.8,
-   "act": 0.45
+   "act": 0.45,
+   "at": 52.995,
+   "secs": 2.352,
+   "max": 2.372
   }
- ]
+ ],
+ "endAt": 57.642,
+ "captions": [
+  {
+   "text": "The girl I love had to",
+   "at": 0.15,
+   "until": 1.825
+  },
+  {
+   "text": "read my name from a *leaf.*",
+   "at": 1.825,
+   "until": 4.069
+  },
+  {
+   "text": "I had run all night to",
+   "at": 4.249,
+   "until": 5.375
+  },
+  {
+   "text": "reach her before the *hunters* did.",
+   "at": 5.375,
+   "until": 7.331
+  },
+  {
+   "text": "Each time she cried,",
+   "at": 7.411,
+   "until": 8.619
+  },
+  {
+   "text": "she lost a memory.",
+   "at": 8.619,
+   "until": 9.717
+  },
+  {
+   "text": "So she had written me *down.*",
+   "at": 9.717,
+   "until": 11.639
+  },
+  {
+   "text": "This is Prince.",
+   "at": 11.819,
+   "until": 12.919
+  },
+  {
+   "text": "Do not *bite.*",
+   "at": 12.919,
+   "until": 14.175
+  },
+  {
+   "text": "He says,",
+   "at": 14.355,
+   "until": 15.066
+  },
+  {
+   "text": "I am fine.",
+   "at": 15.066,
+   "until": 15.92
+  },
+  {
+   "text": "He is not *fine.*",
+   "at": 15.92,
+   "until": 17.492
+  },
+  {
+   "text": "Come with me.",
+   "at": 17.772,
+   "until": 18.64
+  },
+  {
+   "text": "We can *hide.*",
+   "at": 18.64,
+   "until": 19.786
+  },
+  {
+   "text": "Question.",
+   "at": 19.816,
+   "until": 20.309
+  },
+  {
+   "text": "They find me when you laugh.",
+   "at": 20.309,
+   "until": 21.653
+  },
+  {
+   "text": "How long can you",
+   "at": 21.653,
+   "until": 22.46
+  },
+  {
+   "text": "live without *laughing?*",
+   "at": 22.46,
+   "until": 23.845
+  },
+  {
+   "text": "My whole *life.*",
+   "at": 23.925,
+   "until": 25.223
+  },
+  {
+   "text": "That is what I am *afraid* of.",
+   "at": 25.403,
+   "until": 27.465
+  },
+  {
+   "text": "Also, love grows in *absence.*",
+   "at": 27.845,
+   "until": 29.512
+  },
+  {
+   "text": "I measured it.",
+   "at": 29.512,
+   "until": 30.546
+  },
+  {
+   "text": "On how many *people?*",
+   "at": 30.546,
+   "until": 32.077
+  },
+  {
+   "text": "*One.*",
+   "at": 32.077,
+   "until": 32.721
+  },
+  {
+   "text": "Then the roots turned *silver.*",
+   "at": 33.101,
+   "until": 35.052
+  },
+  {
+   "text": "Keeper. Come home,",
+   "at": 35.132,
+   "until": 36.459
+  },
+  {
+   "text": "and the town is *safe.*",
+   "at": 36.459,
+   "until": 38.339
+  },
+  {
+   "text": "Stay. Please.",
+   "at": 38.519,
+   "until": 39.473
+  },
+  {
+   "text": "Will you even *miss* me?",
+   "at": 39.473,
+   "until": 41.347
+  },
+  {
+   "text": "*No.*",
+   "at": 41.827,
+   "until": 42.482
+  },
+  {
+   "text": "She walked into the light.",
+   "at": 43.362,
+   "until": 45.109
+  },
+  {
+   "text": "For one minute I hated *you.* Her.",
+   "at": 45.109,
+   "until": 47.354
+  },
+  {
+   "text": "I hated her.",
+   "at": 47.354,
+   "until": 48.448
+  },
+  {
+   "text": "On the floor lay",
+   "at": 48.728,
+   "until": 49.817
+  },
+  {
+   "text": "one more *leaf.*",
+   "at": 49.817,
+   "until": 50.906
+  },
+  {
+   "text": "Her handwriting.",
+   "at": 50.906,
+   "until": 52.215
+  },
+  {
+   "text": "If he asks me to stay,",
+   "at": 52.995,
+   "until": 54.655
+  },
+  {
+   "text": "I *lie.*",
+   "at": 54.655,
+   "until": 55.567
+  }
+ ],
+ "duration": 59.541666666666664
 }

@@ -81,21 +81,30 @@
    "who": "n",
    "text": "My uncle was talking to my *parrot.* At two at night.",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 3.427,
+   "max": 3.447
   },
   {
    "id": "n2",
    "who": "n",
    "text": "That month he had said eleven words to me. Four were, switch off the *fan.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 3.877,
+   "secs": 4.649,
+   "max": 4.669
   },
   {
    "id": "n3",
    "who": "n",
    "text": "If he hated her, she was *gone.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 8.925,
+   "secs": 1.666,
+   "max": 1.686
   },
   {
    "id": "u1",
@@ -103,14 +112,20 @@
    "text": "Say *mithu.*",
    "gap": 0.5,
    "say": "Say mittoo.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 10.992,
+   "secs": 0.853,
+   "max": 0.873
   },
   {
    "id": "n4",
    "who": "n",
    "text": "She speaks nine thousand languages. She looked at him like the word was *new.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 12.345,
+   "secs": 4.888,
+   "max": 4.908
   },
   {
    "id": "u2",
@@ -118,56 +133,80 @@
    "text": "Okay. Then say, all the best, *beta.*",
    "gap": 0.4,
    "say": "Okay. Then say, all the best, bayta.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 17.533,
+   "secs": 2.49,
+   "max": 2.51
   },
   {
    "id": "n5",
    "who": "n",
    "text": "My exam was in the *morning.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 20.423,
+   "secs": 1.602,
+   "max": 1.622
   },
   {
    "id": "u3",
    "who": "uncle",
    "text": "Say, your fees are paid. Don't say it was *me.*",
    "gap": 1.0,
-   "act": 0.4
+   "act": 0.4,
+   "at": 22.424,
+   "secs": 3.203,
+   "max": 3.223
   },
   {
    "id": "u4",
    "who": "uncle",
    "text": "Say, your mother would be *proud.*",
    "gap": 0.8,
-   "act": 0.4
+   "act": 0.4,
+   "at": 26.627,
+   "secs": 2.349,
+   "max": 2.369
   },
   {
    "id": "n6",
    "who": "n",
    "text": "She was not allowed to speak to anyone. She *spoke.*",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 29.776,
+   "secs": 3.307,
+   "max": 3.327
   },
   {
    "id": "p1",
    "who": "parrot",
    "text": "Tell him *yourself.*",
    "gap": 1.0,
-   "act": 0.25
+   "act": 0.25,
+   "at": 33.583,
+   "secs": 1.121,
+   "max": 1.141
   },
   {
    "id": "u5",
    "who": "uncle",
    "text": "I need *sleep.*",
    "gap": 0.5,
-   "act": 0.3
+   "act": 0.3,
+   "at": 35.704,
+   "secs": 0.925,
+   "max": 0.945
   },
   {
    "id": "n7",
    "who": "n",
    "text": "He stood at my door. A full *minute.*",
    "gap": 0.7,
-   "act": 0.45
+   "act": 0.45,
+   "at": 37.129,
+   "secs": 2.249,
+   "max": 2.269
   },
   {
    "id": "u6",
@@ -175,42 +214,254 @@
    "text": "Eat. All the best, *beta.*",
    "gap": 0.5,
    "say": "Eat. All the best, bayta.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 40.078,
+   "secs": 2.132,
+   "max": 2.152
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Sixteen words now. A *record.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 42.71,
+   "secs": 2.27,
+   "max": 2.29
   },
   {
    "id": "n9",
    "who": "n",
    "text": "And I knew who had sat with me, the night I was *sick.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 45.38,
+   "secs": 2.751,
+   "max": 2.771
   },
   {
    "id": "u7",
    "who": "uncle",
    "text": "A man outside wants your bird. I said you have *exams.*",
    "gap": 0.2,
-   "act": 0.4
+   "act": 0.4,
+   "at": 48.531,
+   "secs": 3.875,
+   "max": 3.895
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "What *man?*",
    "gap": 1.1,
-   "act": 0.55
+   "act": 0.55,
+   "at": 52.606,
+   "secs": 0.634,
+   "max": 0.654
   },
   {
    "id": "u8",
    "who": "uncle",
    "text": "He has not *blinked* since Monday.",
    "gap": 0.8,
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.34,
+   "secs": 1.893,
+   "max": 1.913
   }
- ]
+ ],
+ "endAt": 58.517,
+ "captions": [
+  {
+   "text": "My uncle was talking",
+   "at": 0.15,
+   "until": 1.473
+  },
+  {
+   "text": "to my *parrot.*",
+   "at": 1.473,
+   "until": 2.495
+  },
+  {
+   "text": "At two at night.",
+   "at": 2.495,
+   "until": 3.797
+  },
+  {
+   "text": "That month he had said",
+   "at": 3.877,
+   "until": 5.271
+  },
+  {
+   "text": "eleven words to me.",
+   "at": 5.271,
+   "until": 6.492
+  },
+  {
+   "text": "Four were,",
+   "at": 6.492,
+   "until": 7.189
+  },
+  {
+   "text": "switch off the *fan.*",
+   "at": 7.189,
+   "until": 8.745
+  },
+  {
+   "text": "If he hated her,",
+   "at": 8.925,
+   "until": 9.782
+  },
+  {
+   "text": "she was *gone.*",
+   "at": 9.782,
+   "until": 10.812
+  },
+  {
+   "text": "Say *mithu.*",
+   "at": 10.992,
+   "until": 12.065
+  },
+  {
+   "text": "She speaks nine",
+   "at": 12.345,
+   "until": 13.346
+  },
+  {
+   "text": "thousand languages.",
+   "at": 13.346,
+   "until": 14.583
+  },
+  {
+   "text": "She looked at him like",
+   "at": 14.583,
+   "until": 15.996
+  },
+  {
+   "text": "the word was *new.*",
+   "at": 15.996,
+   "until": 17.453
+  },
+  {
+   "text": "Okay. Then say,",
+   "at": 17.533,
+   "until": 18.591
+  },
+  {
+   "text": "all the best, *beta.*",
+   "at": 18.591,
+   "until": 20.243
+  },
+  {
+   "text": "My exam was in the *morning.*",
+   "at": 20.423,
+   "until": 22.244
+  },
+  {
+   "text": "Say, your fees are paid.",
+   "at": 22.424,
+   "until": 24.09
+  },
+  {
+   "text": "Don't say it was *me.*",
+   "at": 24.09,
+   "until": 25.847
+  },
+  {
+   "text": "Say, your mother would be *proud.*",
+   "at": 26.627,
+   "until": 29.196
+  },
+  {
+   "text": "She was not allowed",
+   "at": 29.776,
+   "until": 31.016
+  },
+  {
+   "text": "to speak to anyone.",
+   "at": 31.016,
+   "until": 32.256
+  },
+  {
+   "text": "She *spoke.*",
+   "at": 32.256,
+   "until": 33.303
+  },
+  {
+   "text": "Tell him *yourself.*",
+   "at": 33.583,
+   "until": 34.924
+  },
+  {
+   "text": "I need *sleep.*",
+   "at": 35.704,
+   "until": 36.849
+  },
+  {
+   "text": "He stood at my door.",
+   "at": 37.129,
+   "until": 38.366
+  },
+  {
+   "text": "A full *minute.*",
+   "at": 38.366,
+   "until": 39.598
+  },
+  {
+   "text": "Eat. All the best, *beta.*",
+   "at": 40.078,
+   "until": 42.43
+  },
+  {
+   "text": "Sixteen words now.",
+   "at": 42.71,
+   "until": 44.086
+  },
+  {
+   "text": "A *record.*",
+   "at": 44.086,
+   "until": 45.2
+  },
+  {
+   "text": "And I knew who",
+   "at": 45.38,
+   "until": 46.126
+  },
+  {
+   "text": "had sat with me,",
+   "at": 46.126,
+   "until": 46.965
+  },
+  {
+   "text": "the night I was *sick.*",
+   "at": 46.965,
+   "until": 48.351
+  },
+  {
+   "text": "A man outside wants your bird.",
+   "at": 48.531,
+   "until": 50.669
+  },
+  {
+   "text": "I said you have *exams.*",
+   "at": 50.669,
+   "until": 52.606
+  },
+  {
+   "text": "What *man?*",
+   "at": 52.606,
+   "until": 53.46
+  },
+  {
+   "text": "He has not",
+   "at": 54.34,
+   "until": 54.954
+  },
+  {
+   "text": "*blinked* since Monday.",
+   "at": 54.954,
+   "until": 56.454
+  }
+ ],
+ "duration": 60.416666666666664
 }

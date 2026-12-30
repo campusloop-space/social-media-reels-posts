@@ -1,4 +1,4 @@
-"""Build plan/schedule.json (read by the daily poster) and plan/README.md from order.txt and the reels.
+"""Build plan/schedule.json (read by the daily poster), plan/originals.json (read by the website) and plan/README.md from order.txt and the reels.
 
 usage: python plan/schedule.py
 """
@@ -7,6 +7,10 @@ import re
 import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
+from urllib.error import HTTPError
+
+import changes
+import originals
 
 HERE = Path(__file__).resolve().parent
 REELS = HERE.parent / "reels"
@@ -32,21 +36,26 @@ OUT = {"cl-01-semester-wrapped": ("2026-12-30T00:57:00+05:30", "https://www.inst
        "au-02-deadline": ("2026-12-31T00:20:00+05:30", "https://www.instagram.com/reel/DhlXfMiy1xN/")}  # sent by hand, outside the two slots a day; None until the link is known
 
 
-def finished():
-    """The reels whose video and cover are in the release. A reel that is planned but not finished is marked, and the poster passes it by."""
-    request = urllib.request.Request(f"https://api.github.com/repos/{REPO}/releases/tags/{AURA}", headers={"user-agent": "reel-plan"})
+def files_of(release):
+    """The names of the files in a release. A release that was not made yet has none."""
+    request = urllib.request.Request(f"https://api.github.com/repos/{REPO}/releases/tags/{release}", headers={"user-agent": "reel-plan"})
     for tries_left in range(4, -1, -1):
         try:
             with urllib.request.urlopen(request, timeout=10) as reply:
-                files = {a["name"] for a in json.load(reply)["assets"]}
-            break
-        except OSError:  # GitHub does not always answer from here
+                return {a["name"] for a in json.load(reply)["assets"]}
+        except OSError as problem:  # GitHub does not always answer from here
+            if isinstance(problem, HTTPError) and problem.code == 404:
+                return set()
             if not tries_left:
                 raise
+
+
+def finished(files):
+    """The reels whose video and cover are in the release. A reel that is planned but not finished is marked, and the poster passes it by."""
     return {f[:-4] for f in files if f.endswith(".mp4") and f[:-4] + ".jpg" in files}
 
 
-def entry(n, at, name):
+def entry(n, at, name, on_web=()):
     """A plan row. A story keeps its texts in story.txt, every other reel in script.json and caption.txt."""
     if (REELS / name / "story.txt").exists():
         story, release = header(name), STORIES
@@ -57,7 +66,7 @@ def entry(n, at, name):
                  "caption": (REELS / name / "caption.txt").read_text(encoding="utf-8").strip()}
         release = AURA
     return {"n": n, "at": at, "reel": name, "title": story["title"], "mood": story["mood"], "video": f"{FILES}{release}/{name}.mp4",
-            "cover": f"{FILES}{release}/{name}.jpg", "caption": story["caption"]}
+            "cover": f"{FILES}{release}/{name}.jpg", "caption": originals.with_promise(story["caption"], name, on_web)}
 
 
 def header(name):
@@ -87,14 +96,14 @@ def slots(rows, start):
     return sorted([*fixed.items(), *zip(times, free)])
 
 
-def build():
+def build(files, on_web):
     rows = [r.strip() for r in (HERE / "order.txt").read_text().splitlines() if r.strip() and not r.startswith("#")]
     start, names = "T".join(rows[0].split()[1:]), [r.split()[0] for r in rows[1:]]
     if len(set(names) | set(OUT)) != len(names) + len(OUT):
         raise SystemExit("a reel is listed twice in order.txt, or it was already posted")
     posts = [opener()] + [{**entry(i + 1, at, name), **({"posted": link} if link else {})} for i, (name, (at, link)) in enumerate(OUT.items())]
-    ready = finished()
-    planned = [entry(len(posts) + i, at, name) for i, (at, name) in enumerate(slots(rows[1:], start))]
+    ready = finished(files)
+    planned = [entry(len(posts) + i, at, name, on_web) for i, (at, name) in enumerate(slots(rows[1:], start))]
     return posts + [p if p["reel"] in ready else {**p, "making": True} for p in planned]
 
 
@@ -108,7 +117,9 @@ def table(posts):
 
 
 if __name__ == "__main__":
-    made = build()
+    on_web = {f[:-4] for f in files_of(originals.WEB)}
+    made = build(files_of(AURA), on_web)
     (HERE / "schedule.json").write_text(json.dumps({"account": "campusloop.space", "posts": made}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (HERE / "README.md").write_text(table(made), encoding="utf-8")
+    originals.write(changes.apply(made, changes.load()), on_web)
     print(f"{len(made)} posts, {made[0]['at']} to {made[-1]['at']}")

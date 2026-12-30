@@ -81,56 +81,80 @@
    "who": "n",
    "text": "Two girls told me they were the *same* girl. One of them was a feather.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 0.15,
+   "secs": 4.261,
+   "max": 4.281
   },
   {
    "id": "n2",
    "who": "n",
    "text": "I had four minutes. Then the feather would go *silent.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 4.711,
+   "secs": 2.907,
+   "max": 2.927
   },
   {
    "id": "z1",
    "who": "zyn",
    "text": "It is a trap. *Break* it.",
    "gap": 0.2,
-   "act": 0.25
+   "act": 0.25,
+   "at": 7.917,
+   "secs": 1.683,
+   "max": 1.703
   },
   {
    "id": "d1",
    "who": "daksha",
    "text": "Do not break me. That is *rude.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 9.801,
+   "secs": 2.407,
+   "max": 2.427
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Then Meera came in with my *assignment.*",
    "gap": 0.2,
-   "act": 0.35
+   "act": 0.35,
+   "at": 12.608,
+   "secs": 2.101,
+   "max": 2.121
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "Twins? I watch serials. The evil one has more *eyeliner.*",
    "gap": 0.5,
-   "act": 0.6
+   "act": 0.6,
+   "at": 14.909,
+   "secs": 3.677,
+   "max": 3.697
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Nobody was wearing *eyeliner.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 19.087,
+   "secs": 1.74,
+   "max": 1.76
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "What did you say when my uncle *caught* us?",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 21.226,
+   "secs": 2.1,
+   "max": 2.12
   },
   {
    "id": "z2",
@@ -138,49 +162,70 @@
    "text": "*Mithu.*",
    "gap": 0.4,
    "say": "Mittoo.",
-   "act": 0.25
+   "act": 0.25,
+   "at": 23.727,
+   "secs": 0.717,
+   "max": 0.737
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Correct. *One* minute left.",
    "gap": 0.3,
-   "act": 0.6
+   "act": 0.6,
+   "at": 24.844,
+   "secs": 1.698,
+   "max": 1.718
   },
   {
    "id": "d2",
    "who": "daksha",
    "text": "I do not. I do not *know.*",
    "gap": 0.7,
-   "act": 0.35
+   "act": 0.35,
+   "at": 26.842,
+   "secs": 1.636,
+   "max": 1.656
   },
   {
    "id": "n6",
    "who": "n",
    "text": "So the feather was the *liar.* I took it in both hands.",
    "gap": 0.5,
-   "act": 0.35
+   "act": 0.35,
+   "at": 29.178,
+   "secs": 3.424,
+   "max": 3.444
   },
   {
    "id": "d3",
    "who": "daksha",
    "text": "Question. Did you *eat* today?",
    "gap": 1.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 33.102,
+   "secs": 2.077,
+   "max": 2.097
   },
   {
    "id": "n7",
    "who": "n",
    "text": "One of them had every answer. The other one had a *question.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 36.379,
+   "secs": 3.926,
+   "max": 3.946
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "You are not *her.*",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 40.705,
+   "secs": 0.903,
+   "max": 0.923
   },
   {
    "id": "z3",
@@ -188,21 +233,219 @@
    "text": "No. I am *Zyn.* When she cries for you, she forgets. We keep what she forgets. I am made of it.",
    "gap": 0.4,
    "say": "No. I am Zin. When she cries for you, she forgets. We keep what she forgets. I am made of it.",
-   "act": 0.25
+   "act": 0.25,
+   "at": 42.008,
+   "secs": 4.9,
+   "max": 4.92
   },
   {
    "id": "z4",
    "who": "zyn",
    "text": "I remember you better than she does. I feel *nothing.*",
    "gap": 1.0,
-   "act": 0.25
+   "act": 0.25,
+   "at": 47.308,
+   "secs": 2.935,
+   "max": 2.955
   },
   {
    "id": "m2",
    "who": "meera",
    "text": "Then why are you *crying?*",
    "gap": 0.8,
-   "act": 0.6
+   "act": 0.6,
+   "at": 51.243,
+   "secs": 1.234,
+   "max": 1.254
   }
- ]
+ ],
+ "endAt": 54.767,
+ "captions": [
+  {
+   "text": "Two girls told me they",
+   "at": 0.15,
+   "until": 1.514
+  },
+  {
+   "text": "were the *same* girl.",
+   "at": 1.514,
+   "until": 2.82
+  },
+  {
+   "text": "One of them was a feather.",
+   "at": 2.82,
+   "until": 4.631
+  },
+  {
+   "text": "I had four minutes.",
+   "at": 4.711,
+   "until": 5.745
+  },
+  {
+   "text": "Then the feather",
+   "at": 5.745,
+   "until": 6.632
+  },
+  {
+   "text": "would go *silent.*",
+   "at": 6.632,
+   "until": 7.837
+  },
+  {
+   "text": "It is a trap.",
+   "at": 7.917,
+   "until": 8.819
+  },
+  {
+   "text": "*Break* it.",
+   "at": 8.819,
+   "until": 9.801
+  },
+  {
+   "text": "Do not break me.",
+   "at": 9.801,
+   "until": 11.039
+  },
+  {
+   "text": "That is *rude.*",
+   "at": 11.039,
+   "until": 12.428
+  },
+  {
+   "text": "Then Meera came in",
+   "at": 12.608,
+   "until": 13.585
+  },
+  {
+   "text": "with my *assignment.*",
+   "at": 13.585,
+   "until": 14.909
+  },
+  {
+   "text": "Twins? I watch serials.",
+   "at": 14.909,
+   "until": 16.416
+  },
+  {
+   "text": "The evil one",
+   "at": 16.416,
+   "until": 17.26
+  },
+  {
+   "text": "has more *eyeliner.*",
+   "at": 17.26,
+   "until": 18.807
+  },
+  {
+   "text": "Nobody was wearing *eyeliner.*",
+   "at": 19.087,
+   "until": 21.046
+  },
+  {
+   "text": "What did you say when",
+   "at": 21.226,
+   "until": 22.277
+  },
+  {
+   "text": "my uncle *caught* us?",
+   "at": 22.277,
+   "until": 23.547
+  },
+  {
+   "text": "*Mithu.*",
+   "at": 23.727,
+   "until": 24.664
+  },
+  {
+   "text": "Correct. *One* minute left.",
+   "at": 24.844,
+   "until": 26.762
+  },
+  {
+   "text": "I do not.",
+   "at": 26.842,
+   "until": 27.462
+  },
+  {
+   "text": "I do not *know.*",
+   "at": 27.462,
+   "until": 28.698
+  },
+  {
+   "text": "So the feather was the *liar.*",
+   "at": 29.178,
+   "until": 31.067
+  },
+  {
+   "text": "I took it in both hands.",
+   "at": 31.067,
+   "until": 32.822
+  },
+  {
+   "text": "Question. Did you *eat* today?",
+   "at": 33.102,
+   "until": 35.399
+  },
+  {
+   "text": "One of them had every answer.",
+   "at": 36.379,
+   "until": 38.281
+  },
+  {
+   "text": "The other one had a *question.*",
+   "at": 38.281,
+   "until": 40.525
+  },
+  {
+   "text": "You are not *her.*",
+   "at": 40.705,
+   "until": 41.828
+  },
+  {
+   "text": "No. I am *Zyn.*",
+   "at": 42.008,
+   "until": 42.832
+  },
+  {
+   "text": "When she cries for you,",
+   "at": 42.832,
+   "until": 44.045
+  },
+  {
+   "text": "she forgets.",
+   "at": 44.045,
+   "until": 44.724
+  },
+  {
+   "text": "We keep what she forgets.",
+   "at": 44.724,
+   "until": 46.034
+  },
+  {
+   "text": "I am made of it.",
+   "at": 46.034,
+   "until": 47.128
+  },
+  {
+   "text": "I remember you better",
+   "at": 47.308,
+   "until": 48.472
+  },
+  {
+   "text": "than she does.",
+   "at": 48.472,
+   "until": 49.281
+  },
+  {
+   "text": "I feel *nothing.*",
+   "at": 49.281,
+   "until": 50.463
+  },
+  {
+   "text": "Then why are you *crying?*",
+   "at": 51.243,
+   "until": 52.697
+  }
+ ],
+ "duration": 56.666666666666664
 }

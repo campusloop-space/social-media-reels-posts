@@ -81,7 +81,10 @@
    "who": "n",
    "text": "On Monday, nobody in my college could *laugh.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 2.609,
+   "max": 2.629
   },
   {
    "id": "n2",
@@ -89,112 +92,359 @@
    "text": "The mess served dal. Nobody *complained.* That is how I knew.",
    "gap": 0.4,
    "say": "The mess served daal. Nobody complained. That is how I knew.",
-   "act": 0.45
+   "act": 0.45,
+   "at": 3.159,
+   "secs": 3.766,
+   "max": 3.786
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The sky had cracks. A world without feelings was taking *ours.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 7.325,
+   "secs": 4.416,
+   "max": 4.436
   },
   {
    "id": "n4",
    "who": "n",
    "text": "They had promised to *spare* us. But forty thousand people had smiled at one parrot.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 12.041,
+   "secs": 4.46,
+   "max": 4.48
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Sir took attendance. Everybody was present. Nobody was *there.*",
    "gap": 0.5,
-   "act": 0.35
+   "act": 0.35,
+   "at": 16.801,
+   "secs": 4.398,
+   "max": 4.418
   },
   {
    "id": "n6",
    "who": "n",
    "text": "I told Meera my best *joke.*",
    "gap": 0.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 21.699,
+   "secs": 1.933,
+   "max": 1.953
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "*Noted.*",
    "gap": 0.6,
-   "act": 0.5
+   "act": 0.5,
+   "at": 23.832,
+   "secs": 0.537,
+   "max": 0.557
   },
   {
    "id": "v1",
    "who": "veer",
    "text": "I looked at you and I could not even *hate* you. What is wrong with me?",
    "gap": 0.4,
-   "act": 0.6
+   "act": 0.6,
+   "at": 24.969,
+   "secs": 4.041,
+   "max": 4.061
   },
   {
    "id": "n7",
    "who": "n",
    "text": "And I was forgetting too. Even the girl I *love.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 29.41,
+   "secs": 2.854,
+   "max": 2.874
   },
   {
    "id": "n8",
    "who": "n",
    "text": "I ran to the court to scream. I stepped on my own *shoelace.*",
    "gap": 0.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 32.664,
+   "secs": 4.127,
+   "max": 4.147
   },
   {
    "id": "n9",
    "who": "n",
    "text": "I fell on my face, in front of the whole *college.*",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 36.991,
+   "secs": 3.541,
+   "max": 3.561
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Nobody laughed. Last month, that was my *dream.*",
    "gap": 0.4,
-   "act": 0.35
+   "act": 0.35,
+   "at": 41.331,
+   "secs": 3.426,
+   "max": 3.446
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "I am *inspecting* the ground.",
    "gap": 1.2,
-   "act": 0.55
+   "act": 0.55,
+   "at": 45.157,
+   "secs": 1.376,
+   "max": 1.396
   },
   {
    "id": "n11",
    "who": "n",
    "text": "And Meera made a *sound.* Very small. Like a hiccup.",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 47.733,
+   "secs": 3.793,
+   "max": 3.813
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Then Veer. Then *everyone.* And the sky began to close.",
    "gap": 0.4,
-   "act": 0.6
+   "act": 0.6,
+   "at": 51.927,
+   "secs": 4.27,
+   "max": 4.29
   },
   {
    "id": "n13",
    "who": "n",
    "text": "All the cracks. Except *one.*",
    "gap": 1.0,
-   "act": 0.6
+   "act": 0.6,
+   "at": 56.596,
+   "secs": 1.949,
+   "max": 1.969
   },
   {
    "id": "c1",
    "who": "chronos",
    "text": "Who taught them *that?*",
    "gap": 0.8,
-   "act": 0.5
+   "act": 0.5,
+   "at": 59.545,
+   "secs": 0.787,
+   "max": 0.807
   }
- ]
+ ],
+ "endAt": 62.642,
+ "captions": [
+  {
+   "text": "On Monday,",
+   "at": 0.15,
+   "until": 0.776
+  },
+  {
+   "text": "nobody in my",
+   "at": 0.776,
+   "until": 1.506
+  },
+  {
+   "text": "college could *laugh.*",
+   "at": 1.506,
+   "until": 2.979
+  },
+  {
+   "text": "The mess served dal.",
+   "at": 3.159,
+   "until": 4.433
+  },
+  {
+   "text": "Nobody *complained.*",
+   "at": 4.433,
+   "until": 5.708
+  },
+  {
+   "text": "That is how I knew.",
+   "at": 5.708,
+   "until": 7.145
+  },
+  {
+   "text": "The sky had cracks.",
+   "at": 7.325,
+   "until": 8.709
+  },
+  {
+   "text": "A world without feelings",
+   "at": 8.709,
+   "until": 10.422
+  },
+  {
+   "text": "was taking *ours.*",
+   "at": 10.422,
+   "until": 11.961
+  },
+  {
+   "text": "They had promised to *spare* us.",
+   "at": 12.041,
+   "until": 13.764
+  },
+  {
+   "text": "But forty thousand people had",
+   "at": 13.764,
+   "until": 15.335
+  },
+  {
+   "text": "smiled at one parrot.",
+   "at": 15.335,
+   "until": 16.721
+  },
+  {
+   "text": "Sir took attendance.",
+   "at": 16.801,
+   "until": 18.245
+  },
+  {
+   "text": "Everybody was present.",
+   "at": 18.245,
+   "until": 19.82
+  },
+  {
+   "text": "Nobody was *there.*",
+   "at": 19.82,
+   "until": 21.419
+  },
+  {
+   "text": "I told Meera my best *joke.*",
+   "at": 21.699,
+   "until": 23.832
+  },
+  {
+   "text": "*Noted.*",
+   "at": 23.832,
+   "until": 24.589
+  },
+  {
+   "text": "I looked at you and I",
+   "at": 24.969,
+   "until": 26.209
+  },
+  {
+   "text": "could not even *hate* you.",
+   "at": 26.209,
+   "until": 27.717
+  },
+  {
+   "text": "What is wrong with me?",
+   "at": 27.717,
+   "until": 29.23
+  },
+  {
+   "text": "And I was forgetting too.",
+   "at": 29.41,
+   "until": 30.892
+  },
+  {
+   "text": "Even the girl I *love.*",
+   "at": 30.892,
+   "until": 32.484
+  },
+  {
+   "text": "I ran to the court to scream.",
+   "at": 32.664,
+   "until": 34.663
+  },
+  {
+   "text": "I stepped on my own *shoelace.*",
+   "at": 34.663,
+   "until": 36.991
+  },
+  {
+   "text": "I fell on my face,",
+   "at": 36.991,
+   "until": 38.302
+  },
+  {
+   "text": "in front of the whole *college.*",
+   "at": 38.302,
+   "until": 40.751
+  },
+  {
+   "text": "Nobody laughed.",
+   "at": 41.331,
+   "until": 42.451
+  },
+  {
+   "text": "Last month,",
+   "at": 42.451,
+   "until": 43.308
+  },
+  {
+   "text": "that was my *dream.*",
+   "at": 43.308,
+   "until": 44.977
+  },
+  {
+   "text": "I am *inspecting* the ground.",
+   "at": 45.157,
+   "until": 46.753
+  },
+  {
+   "text": "And Meera made a *sound.*",
+   "at": 47.733,
+   "until": 49.562
+  },
+  {
+   "text": "Very small.",
+   "at": 49.562,
+   "until": 50.443
+  },
+  {
+   "text": "Like a hiccup.",
+   "at": 50.443,
+   "until": 51.747
+  },
+  {
+   "text": "Then Veer.",
+   "at": 51.927,
+   "until": 52.795
+  },
+  {
+   "text": "Then *everyone.*",
+   "at": 52.795,
+   "until": 54.098
+  },
+  {
+   "text": "And the sky began to close.",
+   "at": 54.098,
+   "until": 56.416
+  },
+  {
+   "text": "All the cracks.",
+   "at": 56.596,
+   "until": 57.632
+  },
+  {
+   "text": "Except *one.*",
+   "at": 57.632,
+   "until": 58.765
+  },
+  {
+   "text": "Who taught them *that?*",
+   "at": 59.545,
+   "until": 60.552
+  }
+ ],
+ "duration": 64.54166666666667
 }

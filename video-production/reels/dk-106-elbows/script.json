@@ -81,133 +81,404 @@
    "who": "n",
    "text": "There was a parrot on my shoulder. Then there was a *hand.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 0.15,
+   "secs": 3.633,
+   "max": 3.653
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Her people had locked her inside a bird. That night the stars fell, and the lock *broke.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 4.083,
+   "secs": 4.919,
+   "max": 4.939
   },
   {
    "id": "d1",
    "who": "daksha",
    "text": "Question. What are *these?*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 9.403,
+   "secs": 1.999,
+   "max": 2.019
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "Those are *elbows.*",
    "gap": 0.2,
-   "act": 0.55
+   "act": 0.55,
+   "at": 11.701,
+   "secs": 1.131,
+   "max": 1.151
   },
   {
    "id": "d2",
    "who": "daksha",
    "text": "What are they *for?*",
    "gap": 0.25,
-   "act": 0.45
+   "act": 0.45,
+   "at": 13.033,
+   "secs": 0.927,
+   "max": 0.947
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "Getting a seat on the *bus.*",
    "gap": 0.5,
-   "act": 0.55
+   "act": 0.55,
+   "at": 14.209,
+   "secs": 1.782,
+   "max": 1.802
   },
   {
    "id": "n3",
    "who": "n",
    "text": "She had galaxies under her skin. She also kept stepping off rocks, forgetting she could not *fly.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 16.492,
+   "secs": 4.877,
+   "max": 4.897
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The third time, I *caught* her.",
    "gap": 0.6,
-   "act": 0.35
+   "act": 0.35,
+   "at": 21.669,
+   "secs": 1.802,
+   "max": 1.822
   },
   {
    "id": "d3",
    "who": "daksha",
    "text": "Your heart is making a lot of *noise.*",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 24.07,
+   "secs": 1.833,
+   "max": 1.853
   },
   {
    "id": "a3",
    "who": "prince",
    "text": "*Ignore* it.",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 26.203,
+   "secs": 0.708,
+   "max": 0.728
   },
   {
    "id": "d4",
    "who": "daksha",
    "text": "If you kiss me, my people will see it from *space.*",
    "gap": 0.7,
-   "act": 0.45
+   "act": 0.45,
+   "at": 27.311,
+   "secs": 3.752,
+   "max": 3.772
   },
   {
    "id": "n5",
    "who": "n",
    "text": "So I put my forehead against hers. That was *allowed.*",
    "gap": 0.7,
-   "act": 0.35
+   "act": 0.35,
+   "at": 31.763,
+   "secs": 3.082,
+   "max": 3.102
   },
   {
    "id": "d5",
    "who": "daksha",
    "text": "At home I guarded the archive. We file everything, even *tomorrow.* One record was forbidden. A voice, telling a story.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 35.545,
+   "secs": 4.899,
+   "max": 4.919
   },
   {
    "id": "d6",
    "who": "daksha",
    "text": "I played it nine hundred times. When it stopped, it *hurt.*",
    "gap": 0.4,
-   "act": 0.45
+   "act": 0.45,
+   "at": 40.744,
+   "secs": 3.01,
+   "max": 3.03
   },
   {
    "id": "a4",
    "who": "prince",
    "text": "How does the story *end?*",
    "gap": 0.4,
-   "act": 0.55
+   "act": 0.55,
+   "at": 44.154,
+   "secs": 1.424,
+   "max": 1.444
   },
   {
    "id": "d7",
    "who": "daksha",
    "text": "It always stops in the *middle.*",
    "gap": 0.7,
-   "act": 0.45
+   "act": 0.45,
+   "at": 45.978,
+   "secs": 1.928,
+   "max": 1.948
   },
   {
    "id": "n6",
    "who": "n",
    "text": "I was jealous of a *recording.*",
    "gap": 0.4,
-   "act": 0.6
+   "act": 0.6,
+   "at": 48.606,
+   "secs": 1.705,
+   "max": 1.725
   },
   {
    "id": "a5",
    "who": "prince",
    "text": "Whose voice was *it?*",
    "gap": 1.2,
-   "act": 0.55
+   "act": 0.55,
+   "at": 50.711,
+   "secs": 1.016,
+   "max": 1.036
   },
   {
    "id": "d8",
    "who": "daksha",
    "text": "It was *yours.*",
    "gap": 0.8,
-   "act": 0.45
+   "act": 0.45,
+   "at": 52.928,
+   "secs": 1.023,
+   "max": 1.043
   }
- ]
+ ],
+ "endAt": 56.267,
+ "captions": [
+  {
+   "text": "There was a parrot",
+   "at": 0.15,
+   "until": 1.303
+  },
+  {
+   "text": "on my shoulder.",
+   "at": 1.303,
+   "until": 2.284
+  },
+  {
+   "text": "Then there was a *hand.*",
+   "at": 2.284,
+   "until": 4.003
+  },
+  {
+   "text": "Her people had locked",
+   "at": 4.083,
+   "until": 5.287
+  },
+  {
+   "text": "her inside a bird.",
+   "at": 5.287,
+   "until": 6.334
+  },
+  {
+   "text": "That night the stars fell,",
+   "at": 6.334,
+   "until": 7.799
+  },
+  {
+   "text": "and the lock *broke.*",
+   "at": 7.799,
+   "until": 9.223
+  },
+  {
+   "text": "Question. What are *these?*",
+   "at": 9.403,
+   "until": 11.621
+  },
+  {
+   "text": "Those are *elbows.*",
+   "at": 11.701,
+   "until": 13.033
+  },
+  {
+   "text": "What are they *for?*",
+   "at": 13.033,
+   "until": 14.179
+  },
+  {
+   "text": "Getting a seat on the *bus.*",
+   "at": 14.209,
+   "until": 16.212
+  },
+  {
+   "text": "She had galaxies",
+   "at": 16.492,
+   "until": 17.336
+  },
+  {
+   "text": "under her skin.",
+   "at": 17.336,
+   "until": 18.133
+  },
+  {
+   "text": "She also kept",
+   "at": 18.133,
+   "until": 18.836
+  },
+  {
+   "text": "stepping off rocks,",
+   "at": 18.836,
+   "until": 19.821
+  },
+  {
+   "text": "forgetting she could not *fly.*",
+   "at": 19.821,
+   "until": 21.589
+  },
+  {
+   "text": "The third time,",
+   "at": 21.669,
+   "until": 22.57
+  },
+  {
+   "text": "I *caught* her.",
+   "at": 22.57,
+   "until": 23.69
+  },
+  {
+   "text": "Your heart is making",
+   "at": 24.07,
+   "until": 25.054
+  },
+  {
+   "text": "a lot of *noise.*",
+   "at": 25.054,
+   "until": 26.123
+  },
+  {
+   "text": "*Ignore* it.",
+   "at": 26.203,
+   "until": 27.131
+  },
+  {
+   "text": "If you kiss me,",
+   "at": 27.311,
+   "until": 28.471
+  },
+  {
+   "text": "my people will see",
+   "at": 28.471,
+   "until": 29.835
+  },
+  {
+   "text": "it from *space.*",
+   "at": 29.835,
+   "until": 31.283
+  },
+  {
+   "text": "So I put my",
+   "at": 31.763,
+   "until": 32.454
+  },
+  {
+   "text": "forehead against hers.",
+   "at": 32.454,
+   "until": 33.729
+  },
+  {
+   "text": "That was *allowed.*",
+   "at": 33.729,
+   "until": 35.065
+  },
+  {
+   "text": "At home I guarded the archive.",
+   "at": 35.545,
+   "until": 36.789
+  },
+  {
+   "text": "We file everything,",
+   "at": 36.789,
+   "until": 37.605
+  },
+  {
+   "text": "even *tomorrow.*",
+   "at": 37.605,
+   "until": 38.305
+  },
+  {
+   "text": "One record was forbidden.",
+   "at": 38.305,
+   "until": 39.355
+  },
+  {
+   "text": "A voice,",
+   "at": 39.355,
+   "until": 39.744
+  },
+  {
+   "text": "telling a story.",
+   "at": 39.744,
+   "until": 40.664
+  },
+  {
+   "text": "I played it",
+   "at": 40.744,
+   "until": 41.355
+  },
+  {
+   "text": "nine hundred times.",
+   "at": 41.355,
+   "until": 42.343
+  },
+  {
+   "text": "When it stopped,",
+   "at": 42.343,
+   "until": 43.189
+  },
+  {
+   "text": "it *hurt.*",
+   "at": 43.189,
+   "until": 43.974
+  },
+  {
+   "text": "How does the story *end?*",
+   "at": 44.154,
+   "until": 45.798
+  },
+  {
+   "text": "It always stops in the *middle.*",
+   "at": 45.978,
+   "until": 48.126
+  },
+  {
+   "text": "I was jealous of a *recording.*",
+   "at": 48.606,
+   "until": 50.531
+  },
+  {
+   "text": "Whose voice was *it?*",
+   "at": 50.711,
+   "until": 51.947
+  },
+  {
+   "text": "It was *yours.*",
+   "at": 52.928,
+   "until": 54.17
+  }
+ ],
+ "duration": 58.166666666666664
 }
