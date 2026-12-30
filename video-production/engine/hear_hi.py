@@ -26,12 +26,12 @@ SLOW, FAST = 2.2, 8  # syllables a second; outside this a take is drawn out or s
 ODD_PACE = 0.3
 
 
-def judge(heard, wanted, seconds, slot):
-    """How good a take is: 1 is understood word for word, at a natural pace, and fits its slot."""
+def judge(heard, wanted, seconds, slot=None):
+    """How good a take is: 1 is understood word for word, at a natural pace, and fits its slot (if the clock has given it one)."""
     wrong_words, wrong_letters = min(hindi.errors(text, heard) for text in wanted)
     pace = hindi.syllables(wanted[0]) / seconds
     odd = max(0.0, math.log(SLOW / pace), math.log(pace / FAST))
-    return 1 - (wrong_words + wrong_letters) / 2 - LATE * max(0.0, math.log(seconds / slot)) - ODD_PACE * odd
+    return 1 - (wrong_words + wrong_letters) / 2 - LATE * max(0.0, math.log(seconds / (slot or seconds))) - ODD_PACE * odd
 
 
 def sound(path):
@@ -55,7 +55,7 @@ def main(script_path, folder, *only):
         for path in sorted(glob(os.path.join(folder, "takes", line["id"] + ".*.wav"))):
             parts, _ = model.transcribe(sound(path), language="hi", beam_size=5, condition_on_previous_text=False)
             heard = " ".join(part.text.strip() for part in parts)
-            takes.append((judge(heard, wanted, sf.info(path).duration, line["max"]), path, heard))
+            takes.append((judge(heard, wanted, sf.info(path).duration, line.get("max")), path, heard))
         if not takes:
             raise SystemExit(f"no takes of {line['id']}")
         score, path, heard = max(takes)

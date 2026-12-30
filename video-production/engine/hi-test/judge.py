@@ -76,7 +76,10 @@ def main(out):
             with open(os.path.join(folder, "texts.json"), encoding="utf-8") as file:
                 wanted.update({line: (text, "hi", name, "") for line, text in json.load(file).items()})
         for path in sorted(glob(os.path.join(folder, "*.wav"))):
-            line, take = re.match(r"(.+)\.(\d+)\.wav", os.path.basename(path)).groups()
+            numbered = re.match(r"(.+)\.(\d+)\.wav", os.path.basename(path))
+            if not numbered:
+                continue
+            line, take = numbered.groups()
             if line not in wanted and name != "refs" and "." not in line:
                 continue
             text, lang, who, mood = wanted.get(line) or wanted.get(line.split(".")[0]) or ("अच्छा सुनो, आज कॉलेज में एक बात हुई। पहले तो मुझे यकीन ही नहीं हुआ, लेकिन फिर सबने कहा कि सच है। अब तुम ही बताओ, मैं क्या करूँ?", "hi", line, "")
