@@ -35,6 +35,10 @@ class Stop(Exception):
     """A reason to post nothing."""
 
 
+class NoUpload(Stop):
+    """Instagram did not take the file. Nothing is public, so another reel may go out instead."""
+
+
 def tried():
     """When each reel was last sent to Instagram: {reel: time}."""
     return json.loads(TRIED.read_text()) if TRIED.exists() else {}
@@ -46,25 +50,33 @@ def remember(reel, now):
 
 def serial(post):
     """The story that this reel is a part of, or None."""
-    return next((name for name in (SERIES, 'doomsday') if name in post['reel']), None)
+    if post['reel'].startswith(SERIES):
+        return SERIES
+    return 'doomsday' if 'doomsday' in post['reel'] else None
 
 
 def first_line(caption):
     return (caption or '').strip().split('\n')[0].strip()
 
 
-def choose(posts, live_captions, now):
-    """The due reel if it is not live yet, otherwise the oldest missed one. The parts of a serial go out in order."""
+def choices(posts, live_captions, now, unclear=()):
+    """What may go out now, best first: the due reel, then the missed ones from the oldest. Each comes with True if it is due.
+
+    The parts of a serial go out in order, so its next part stands in for any later one. `unclear` are the reels that were
+    just sent without a clear answer: they wait, and so does the rest of their serial.
+    """
     live = {first_line(c) for c in live_captions}
     todo = [p for p in posts if not p.get('posted') and first_line(p['caption']) not in live]
     at = lambda p: datetime.fromisoformat(p['at'])
     due = [p for p in todo if now - LATE <= at(p) <= now + EARLY]
     missed = [p for p in todo if at(p) < now]
     due.sort(key=lambda p: serial(p) != SERIES)  # an episode is announced for its hour, so a late reel lets it go first
-    pick = due[0] if due else missed[0] if missed else None
-    if pick and serial(pick):
-        pick = next(p for p in todo if serial(p) == serial(pick))
-    return pick
+    found = {}
+    for p in due + missed:
+        first = next(q for q in todo if serial(q) == serial(p)) if serial(p) else p
+        if first['reel'] not in unclear:
+            found.setdefault(first['reel'], (first, p in due))
+    return list(found.values())
 
 
 class Composio:
@@ -156,7 +168,7 @@ def container(composio, post):
         except (Stop, OSError) as error:
             problem = error
             print('upload failed:', error, file=sys.stderr)
-    raise Stop(f"{post['reel']}: {problem}")
+    raise NoUpload(f"{post['reel']}: {problem}")
 
 
 def publish(composio, post):
@@ -176,6 +188,17 @@ def publish(composio, post):
         raise Stop(f"{post['reel']}: {error}") from error
 
 
+def post_one(composio, picks):
+    """Posts the first reel that Instagram takes. A due reel is tried again by the next run, so nothing takes its place."""
+    for number, (pick, due) in enumerate(picks, 1):
+        try:
+            return pick, publish(composio, pick)
+        except NoUpload as problem:
+            if due or number == len(picks):
+                raise
+            print('skipped:', problem, file=sys.stderr)
+
+
 def main():
     options = argparse.ArgumentParser()
     options.add_argument('--reel')
@@ -187,18 +210,18 @@ def main():
     composio = Composio(KEY_FILE.read_text().strip())
     composio.connect(plan['account'])
     media = composio.media()
-    recent = {reel for reel, at in tried().items() if composio.now - datetime.fromisoformat(at) < SETTLE}
-    posts = [p for p in plan['posts'] if options.reel in (None, p['reel']) and p['reel'] not in recent]
-    pick = choose(posts, [m.get('caption') for m in media], composio.now + (timedelta(days=999) if options.reel else timedelta()))
-    if not pick:
+    unclear = {reel for reel, at in tried().items() if composio.now - datetime.fromisoformat(at) < SETTLE}
+    posts = [p for p in plan['posts'] if options.reel in (None, p['reel'])]
+    picks = choices(posts, [m.get('caption') for m in media], composio.now + (timedelta(days=999) if options.reel else timedelta()), unclear)
+    if not picks:
         raise Stop('nothing to post')
     newest = max(datetime.strptime(m['timestamp'], '%Y-%m-%dT%H:%M:%S%z') for m in media)
     if composio.now - newest < MIN_GAP:
-        raise Stop(f"{pick['reel']} waits: the last post is less than 2 hours old")
+        raise Stop(f"{picks[0][0]['reel']} waits: the last post is less than 2 hours old")
     if options.dry_run:
-        print('would post', pick['n'], pick['reel'])
+        print('would post', picks[0][0]['n'], picks[0][0]['reel'])
         return
-    live = publish(composio, pick)
+    pick, live = post_one(composio, picks)
     print('posted', pick['n'], pick['reel'], live['permalink'], '(caption shows %23)' if '%23' in (live.get('caption') or '') else '')
 
 

@@ -47,7 +47,7 @@ def credited(story):
 
 
 def header(name):
-    """The `key: value` lines above `---`, with continued caption lines joined."""
+    """The `key: value` lines above `---`, with continued caption lines joined, and what an episode shares with its series."""
     fields, key = {}, None
     for row in (REELS / name / "story.txt").read_text(encoding="utf-8").split("\n---")[0].splitlines():
         found = re.match(r"^(\w+):\s*(.*)$", row)
@@ -56,6 +56,9 @@ def header(name):
             fields[key] = found[2]
         elif key:
             fields[key] += "\n" + row.strip()
+    if "series" in fields:
+        shared = (HERE.parent / "stories" / "series" / f"{fields['series']}.txt").read_text(encoding="utf-8")
+        return {**dict(re.findall(r"^(\w+):\s*(.*)$", shared, re.M)), **fields}
     return fields
 
 

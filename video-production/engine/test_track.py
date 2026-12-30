@@ -101,6 +101,12 @@ class Lay(unittest.TestCase):
             track.main(path, out)
         self.assertTrue(os.path.exists(out))
 
+    def test_a_story_without_a_track_leaves_the_music_to_the_composer(self):
+        path, out = self.story(track="")
+        with self.assertRaises(SystemExit) as stop:
+            track.main(path, out)
+        self.assertEqual(stop.exception.code, track.NO_TRACK)
+
     def test_a_private_track_that_is_absent_is_never_downloaded(self):
         path, out = self.story(track="mine")
         with mock.patch.object(track.urllib.request, "urlretrieve") as download, mock.patch("sys.stderr"), self.assertRaises(SystemExit) as stop:

@@ -6,6 +6,7 @@ usage: python track.py <script.json> <out.wav>
 second one at shot 9. Titles, sources and licences are in music/library.json. The files are downloaded from the music-01
 release into music/tracks when they are needed. A track marked "private" there has a licence that does not allow passing
 it on: it only exists in music/private on the machine of whoever has it, and the script exits with 3 where it is absent.
+Exits with 4 when the story names no track.
 A part that contains a "drop" shot starts the track so that its own strongest rise falls on that shot.
 """
 import json
@@ -20,7 +21,7 @@ import soundfile as sf
 MUSIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "music")
 RELEASE = "https://github.com/campusloop-space/social-media-reels-posts/releases/download/music-01/"
 SR = 48000
-MISSING = 3
+MISSING, NO_TRACK = 3, 4   # exit codes
 HOP = 0.02           # seconds per step of the loudness curve
 BEFORE, AFTER = 4.0, 8.0   # a drop is loud for AFTER seconds and follows BEFORE quieter seconds
 STRETCH = 0.14       # largest tempo change that still sounds natural
@@ -132,6 +133,8 @@ def lay(script, tracks):
 def main(script_path, out_path):
     with open(script_path, encoding="utf-8") as f:
         script = json.load(f)
+    if not script.get("track"):
+        sys.exit(NO_TRACK)
     tracks = library()
     names = [n for n, _, _ in parts(script["track"], script["shots"], script["duration"])]
     unknown = [n for n in names if n not in tracks]

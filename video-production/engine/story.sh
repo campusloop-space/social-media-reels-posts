@@ -20,15 +20,14 @@ fi
 
 "$python" "$engine/tts.py" "$dir/script.json" "$dir/build/voice" "$models"
 "$python" "$engine/timeline.py" "$dir" --voice "$dir/build/voice"
-# Recorded music if the story names a track that is available here (exit code 3: it is not), otherwise the composed score.
-status=3
-if grep -q '^track:' "$dir/story.txt"; then
-  status=0
-  "$python" "$engine/track.py" "$dir/script.json" "$dir/build/music.wav" || status=$?
-fi
+# Recorded music, or the composed score if the story names no track (exit code 4). A private track that is not on this machine
+# (3) also falls back to the score, but not in the cloud: that reel would go into the release without its music.
+status=0
+"$python" "$engine/track.py" "$dir/script.json" "$dir/build/music.wav" || status=$?
+if [ "$status" = 3 ] && [ -z "${CI:-}" ]; then status=4; fi
 case $status in
   0) ;;
-  3) "$python" "$engine/music.py" "$dir/script.json" "$dir/build/music.wav" ;;
+  4) "$python" "$engine/music.py" "$dir/script.json" "$dir/build/music.wav" ;;
   *) exit "$status" ;;
 esac
 "$python" "$engine/mix.py" "$dir/script.json" "$dir/build/music.wav" "$dir/build/voice" "$dir/build/mix.wav"

@@ -22,9 +22,13 @@ PLAN = [reel("aura", "2026-12-29T21:05:00+05:30", posted="link"), reel("wrapped"
         reel("lyrics", "2026-12-31T21:05:00+05:30"), reel("doomsday-2", "2027-01-01T13:05:00+05:30")]
 
 
+def best(plan, live, now, unclear=()):
+    found = post.choices(plan, [f"{name} line\nother text" for name in live], datetime.fromisoformat(now), unclear)
+    return found[0][0]["reel"] if found else None
+
+
 def picked(live, now):
-    found = post.choose(PLAN, [f"{name} line\nother text" for name in live], datetime.fromisoformat(now))
-    return found and found["reel"]
+    return best(PLAN, live, now)
 
 
 class Choose(unittest.TestCase):
@@ -48,8 +52,7 @@ class Episodes(unittest.TestCase):
     PLAN = [reel("cl-late", "2027-01-05T18:05:00+05:30"), reel("rm-104", "2027-01-04T21:05:00+05:30"), reel("rm-105", "2027-01-05T21:05:00+05:30")]
 
     def picked(self, live, now):
-        found = post.choose(self.PLAN, [f"{name} line" for name in live], datetime.fromisoformat(now))
-        return found and found["reel"]
+        return best(self.PLAN, live, now)
 
     def test_an_episode_goes_before_a_late_reel_at_its_hour(self):
         self.assertEqual(self.picked(["rm-104"], "2027-01-05T21:03:00+05:30"), "rm-105")
@@ -57,6 +60,14 @@ class Episodes(unittest.TestCase):
     def test_a_missed_episode_goes_out_before_the_next_one(self):
         self.assertEqual(self.picked(["cl-late"], "2027-01-05T21:05:00+05:30"), "rm-104")
         self.assertEqual(self.picked(["cl-late", "rm-104"], "2027-01-05T23:20:00+05:30"), "rm-105")
+
+    def test_a_reel_with_the_letters_rm_in_its_name_is_no_episode(self):
+        plan = [reel("cl-05-alarm-boss", "2027-01-01T13:05:00+05:30"), reel("rm-101", "2027-01-01T21:05:00+05:30")]
+        self.assertEqual(best(plan, [], "2027-01-01T21:07:00+05:30"), "rm-101")
+
+    def test_no_episode_overtakes_one_whose_publish_gave_no_clear_answer(self):
+        self.assertIsNone(best(self.PLAN, ["cl-late"], "2027-01-05T21:07:00+05:30", unclear={"rm-104"}))
+        self.assertEqual(best(self.PLAN, [], "2027-01-05T21:07:00+05:30", unclear={"rm-104"}), "cl-late")
 
 
 class Publish(unittest.TestCase):
@@ -84,6 +95,16 @@ class Publish(unittest.TestCase):
             post.publish(self.composio, PLAN[1])
         self.assertEqual(self.sent("INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH"), 1)
         self.assertIn("wrapped", post.tried())
+
+    def test_a_missed_reel_that_cannot_be_uploaded_makes_way_for_the_next(self):
+        with mock.patch.object(post, "publish", side_effect=[post.NoUpload("bad file"), {"permalink": "p"}]):
+            self.assertEqual(post.post_one(self.composio, [(PLAN[1], False), (PLAN[2], False)]), (PLAN[2], {"permalink": "p"}))
+
+    def test_nothing_takes_the_place_of_a_due_reel_or_of_one_that_may_be_public(self):
+        for problem, due in ((post.NoUpload("busy"), True), (post.Stop("no clear answer"), False)):
+            with self.subTest(str(problem)), mock.patch.object(post, "publish", side_effect=problem) as sent, self.assertRaises(post.Stop):
+                post.post_one(self.composio, [(PLAN[1], due), (PLAN[2], False)])
+            self.assertEqual(sent.call_count, 1)
 
     def test_tries_the_upload_with_both_links_and_then_stops(self):
         self.composio.run.side_effect = post.Stop("no")
