@@ -94,7 +94,8 @@
    "say": "गरम पानी पी. Geyser चला देता हूँ.",
    "en": "Drink hot water. I'll start the *geyser.*",
    "gap": 0.3,
-   "feel": "Doctor Vicky. Completely sure."
+   "feel": "Doctor Vicky. Completely sure.",
+   "mood": "happy"
   },
   {
    "id": "n5",
@@ -121,7 +122,8 @@
    "say": "रात भर काम करेगा तो यही होगा.",
    "en": "Work all night, and *this* happens.",
    "gap": 0.3,
-   "feel": "Running, talking before thinking."
+   "feel": "Running, talking before thinking.",
+   "mood": "panic"
   },
   {
    "id": "m1",
@@ -130,7 +132,8 @@
    "say": "कौनसा काम?",
    "en": "What *work?*",
    "gap": 0.5,
-   "feel": "She stops smiling in the middle of the first word."
+   "feel": "She stops smiling in the middle of the first word.",
+   "mood": "plain"
   },
   {
    "id": "n7",
@@ -163,10 +166,11 @@
    "id": "m2",
    "who": "m",
    "text": "Vicky. Chair *ghumao.*",
-   "say": "Vicky. Chair घुमाओ.",
+   "say": "विकी. चेयर घुमाओ.",
    "en": "Vicky. *Turn* the chair.",
    "gap": 0.5,
-   "feel": "Very soft. It is an order."
+   "feel": "Very soft. It is an order.",
+   "mood": "whispering"
   },
   {
    "id": "n10",
@@ -191,20 +195,22 @@
    "who": "k",
    "voice": "t",
    "text": "Anything *else?*",
-   "say": "Anything else?",
+   "say": "एनीथिंग एल्स?",
    "en": "Anything *else?*",
    "gap": 0.25,
-   "feel": "Asleep, mumbling. Exactly Tanvi."
+   "feel": "Asleep, mumbling. Exactly Tanvi.",
+   "mood": "tired"
   },
   {
    "id": "k2",
    "who": "k",
    "voice": "g",
    "text": "*Reason?*",
-   "say": "Reason?",
+   "say": "रीज़न?",
    "en": "*Reason?*",
    "gap": 0.25,
-   "feel": "Asleep, mumbling. Exactly the guard."
+   "feel": "Asleep, mumbling. Exactly the guard.",
+   "mood": "tired"
   },
   {
    "id": "n12",
@@ -222,7 +228,8 @@
    "say": "...मेहर. रुक जाओ.",
    "en": "...Meher. *Stay* here.",
    "gap": 0.8,
-   "feel": "His real voice. A breath gets stuck before her name, then it comes. Low, plain, no act. Never play the block for a laugh."
+   "feel": "His real voice. A breath gets stuck before her name, then it comes. Low, plain, no act. Never play the block for a laugh.",
+   "mood": "tender"
   },
   {
    "id": "m3",
@@ -231,7 +238,8 @@
    "say": "यह किसकी आवाज़ थी?",
    "en": "Whose *voice* was that?",
    "gap": 0.6,
-   "feel": "She whispers to Vicky and cannot look away from Kabir."
+   "feel": "She whispers to Vicky and cannot look away from Kabir.",
+   "mood": "whispering"
   },
   {
    "id": "v3",
@@ -240,7 +248,8 @@
    "say": "...उसकी अपनी.",
    "en": "...His *own.*",
    "gap": 0.8,
-   "feel": "The first line of his life without a joke in it."
+   "feel": "The first line of his life without a joke in it.",
+   "mood": "tender"
   }
  ],
  "shots": [

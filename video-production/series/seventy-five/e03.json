@@ -73,10 +73,11 @@
    "id": "g1",
    "who": "g",
    "text": "Road band hai. Class *chalu* hai.",
-   "say": "Road बंद है. Class चालू है.",
+   "say": "रोड बंद है. क्लास चालू है.",
    "en": "Road is closed. Class is *open.*",
    "gap": 0.25,
-   "feel": "Both facts are equally normal to him."
+   "feel": "Both facts are equally normal to him.",
+   "mood": "deadpan"
   },
   {
    "id": "n3",
@@ -91,10 +92,11 @@
    "id": "v1",
    "who": "v",
    "text": "Trust me. Bench *tairti* hai.",
-   "say": "Trust me. Bench तैरती है.",
+   "say": "ट्रस्ट मी. बेंच तैरती है.",
    "en": "Trust me. Benches *float.*",
    "gap": 0.7,
-   "feel": "Total confidence. He has never been right."
+   "feel": "Total confidence. He has never been right.",
+   "mood": "happy"
   },
   {
    "id": "n4",
@@ -112,7 +114,8 @@
    "say": "मैं तुम्हें उठा लूँ?",
    "en": "Should I carry *you?*",
    "gap": 0.2,
-   "feel": "Tries to sound as if he offers this to everybody."
+   "feel": "Tries to sound as if he offers this to everybody.",
+   "mood": "embarrassed"
   },
   {
    "id": "m1",
@@ -121,7 +124,8 @@
    "say": "Register को उठाओ.",
    "en": "Carry the *register.*",
    "gap": 0.2,
-   "feel": "No pause. She has already decided."
+   "feel": "No pause. She has already decided.",
+   "mood": "plain"
   },
   {
    "id": "n5",
@@ -148,7 +152,8 @@
    "say": "तुम भीग तो नहीं रहे?",
    "en": "You're not getting wet, *right?*",
    "gap": 0.25,
-   "feel": "Eyes on the road. She asks as if it was about the bag."
+   "feel": "Eyes on the road. She asks as if it was about the bag.",
+   "mood": "tender"
   },
   {
    "id": "k2",
@@ -157,7 +162,8 @@
    "say": "बिल्कुल नहीं.",
    "en": "Not at *all.*",
    "gap": 0.4,
-   "feel": "Too quick. Teeth almost chatter."
+   "feel": "Too quick. Teeth almost chatter.",
+   "mood": "embarrassed"
   },
   {
    "id": "n7",
@@ -175,16 +181,18 @@
    "say": "मैं कल रात से यहीं हूँ.",
    "en": "I have been here since last *night.*",
    "gap": 0.3,
-   "feel": "This is what any reasonable person would do."
+   "feel": "This is what any reasonable person would do.",
+   "mood": "deadpan"
   },
   {
    "id": "m3",
    "who": "m",
    "text": "Present, sir. *Dono.*",
-   "say": "Present, sir. दोनों.",
+   "say": "प्रेज़ेंट, सर. दोनों.",
    "en": "Present, sir. *Both.*",
    "gap": 0.4,
-   "feel": "Out of breath, pleased with herself."
+   "feel": "Out of breath, pleased with herself.",
+   "mood": "happy"
   },
   {
    "id": "n8",

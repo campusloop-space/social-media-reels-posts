@@ -36,7 +36,8 @@ def judge(path, heard, line):
     """How good a take is: 1 is understood word for word and fits its slot."""
     wanted = [line["text"], line.get("say") or line["text"]]
     seconds = sf.info(path).duration
-    late = max(0.0, math.log(seconds / line["max"]))
+    slot = line.get("max") or 0.2 + 0.075 * len(wanted[1])  # before the clock has run there is no slot yet
+    late = max(0.0, math.log(seconds / slot))
     return likeness(heard, wanted) - PACE * late
 
 

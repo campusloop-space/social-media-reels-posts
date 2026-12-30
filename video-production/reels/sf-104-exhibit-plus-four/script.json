@@ -1,0 +1,291 @@
+{
+ "slug": "exhibit-plus-four",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "Arrested for/playing *Uno*",
+ "name": "Exhibit Plus Four",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E4",
+ "next": "TO BE CONTINUED/Episode 5 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this hostel, Uno is a *crime.*",
+   "gap": 0.2,
+   "say": "In this hostel, Uno is a crime.",
+   "act": 0.4
+  },
+  {
+   "id": "g1",
+   "text": "Saboot: ek plus four. *Fine:* paanch sau.",
+   "gap": 0.2,
+   "mood": "deadpan",
+   "who": "g",
+   "say": "सबूत: एक plus four. *Fine:* पाँच सौ."
+  },
+  {
+   "id": "g2",
+   "text": "Kaun kaun *khela?*",
+   "gap": 0.15,
+   "mood": "stern",
+   "who": "g",
+   "say": "कौन कौन *खेला*?"
+  },
+  {
+   "id": "v1",
+   "text": "Main. Kabir. Aur... *Rohan.*",
+   "gap": 0.5,
+   "mood": "excited",
+   "who": "v",
+   "say": "मैं. कबीर. और... *रोहन*."
+  },
+  {
+   "id": "n1b",
+   "who": "n",
+   "text": "The geyser has been missing for two years. This, they *investigate.*",
+   "gap": 0.3,
+   "say": "The geyser has been missing for two years. This, they investigate.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "One a.m. Thrown out. Class at eight. If one oversleeps, both are *absent.*",
+   "gap": 0.25,
+   "say": "One A.M. Thrown out. Class at eight. If one oversleeps, both are absent.",
+   "act": 0.4
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So Kabir followed an *owl.*",
+   "gap": 0.4,
+   "say": "So Kabeer followed an owl.",
+   "act": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "And there she was. The topper. Nine point four CGPA. In an *apron.*",
+   "gap": 0.3,
+   "say": "And there she was. The topper. Nine point four C.G.P.A. In an apron.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "Order ke liye *naam?*",
+   "gap": 0.6,
+   "mood": "tired",
+   "who": "m",
+   "say": "ऑर्डर के लिए *नाम*?"
+  },
+  {
+   "id": "k1",
+   "text": "*Batman.*",
+   "gap": 0.35,
+   "mood": "embarrassed",
+   "who": "k",
+   "say": "*बैटमैन*."
+  },
+  {
+   "id": "a1",
+   "text": "Beta, khaana *khaya?*",
+   "gap": 0.15,
+   "mood": "tender",
+   "who": "maa",
+   "say": "बेटा, खाना *खाया*?"
+  },
+  {
+   "id": "m2",
+   "text": "Haan, Maa. *Library* mein hoon.",
+   "gap": 0.4,
+   "mood": "happy",
+   "who": "m",
+   "say": "हाँ, माँ. *लाइब्रेरी* में हूँ."
+  },
+  {
+   "id": "m3",
+   "text": "Poochoge nahi, main yahan *kyun?*",
+   "gap": 0.25,
+   "mood": "stern",
+   "who": "m",
+   "say": "पूछोगे नहीं, मैं यहाँ *क्यों*?"
+  },
+  {
+   "id": "k2",
+   "text": "Tum poochogi, Batman *kyun?*",
+   "gap": 0.4,
+   "mood": "tender",
+   "who": "k",
+   "say": "तुम पूछोगी, बैटमैन *क्यों*?"
+  },
+  {
+   "id": "m4",
+   "text": "*Nahi.*",
+   "gap": 0.5,
+   "mood": "teasing",
+   "who": "m",
+   "say": "*नहीं*."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Two secrets, one paper cup. He took the mop. She slept for nine whole *minutes.*",
+   "gap": 1.6,
+   "say": "Two secrets, one paper cup. He took the mop. She slept for nine whole minutes.",
+   "act": 0.3
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "At four forty-nine, the door *opened.*",
+   "gap": 0.3,
+   "say": "At four forty-nine, the door opened.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "Ek chai. *Dhaai* chammach cheeni.",
+   "gap": 0.3,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "एक चाय. *ढाई* चम्मच चीनी."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Hostel rule nine: work at night, lose your *room.*",
+   "gap": 0.35,
+   "say": "Hostel rule nine: work at night, lose your room.",
+   "act": 0.4
+  },
+  {
+   "id": "p2",
+   "text": "Kabir. Yahan *kaam* karte ho?",
+   "gap": 1.2,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "कबीर. यहाँ *काम* करते हो?"
+  },
+  {
+   "id": "k3",
+   "text": "Haan, sir. *Main* karta hoon.",
+   "gap": 0.8,
+   "mood": "plain",
+   "who": "k",
+   "say": "हाँ, sir. *मैं* करता हूँ."
+  }
+ ]
+}

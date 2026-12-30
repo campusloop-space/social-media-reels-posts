@@ -74,10 +74,11 @@
    "who": "x",
    "voice": "cook",
    "text": "“Dal itni saaf, *RTI* ki zaroorat nahi.” Ek star.",
-   "say": "दाल इतनी साफ़, R.T.I. की ज़रूरत नहीं. एक star.",
+   "say": "दाल इतनी साफ़, आर-टी-आई की ज़रूरत नहीं. एक स्टार.",
    "en": "“Dal so clear, you don't need an *RTI.*” One star.",
    "gap": 0.3,
-   "feel": "The cook, a big man, reading his own review. His voice cracks on 'star'."
+   "feel": "The cook, a big man, reading his own review. His voice cracks on 'star'.",
+   "mood": "sad"
   },
   {
    "id": "x2",
@@ -87,7 +88,8 @@
    "say": "रोहन sorry बोलेगा. तब खाना बनेगा.",
    "en": "First *Rohan* says sorry. Then I cook.",
    "gap": 0.25,
-   "feel": "A man of honour."
+   "feel": "A man of honour.",
+   "mood": "stern"
   },
   {
    "id": "n3",
@@ -105,7 +107,8 @@
    "say": "मैं रोहन हूँ. यहाँ vacancy है?",
    "en": "I am Rohan. Is there a *vacancy?*",
    "gap": 0.7,
-   "feel": "Sincere apology for one second, then the CV comes out."
+   "feel": "Sincere apology for one second, then the CV comes out.",
+   "mood": "plain"
   },
   {
    "id": "n4",
@@ -124,7 +127,8 @@
    "say": "भैया, रोहन. दाल... अच्छी थी.",
    "en": "Bhaiya, it's Rohan. The dal was... *good.*",
    "gap": 0.4,
-   "feel": "A new voice, small and guilty, through a closed hatch. The name comes out easily. That is the point."
+   "feel": "A new voice, small and guilty, through a closed hatch. The name comes out easily. That is the point.",
+   "mood": "embarrassed"
   },
   {
    "id": "n5",
@@ -151,7 +155,8 @@
    "say": "रोहन बोल दिया. कबीर क्यों नहीं?",
    "en": "You can say Rohan. Why not *Kabir?*",
    "gap": 0.7,
-   "feel": "To the potato. She makes it small so that he can refuse."
+   "feel": "To the potato. She makes it small so that he can refuse.",
+   "mood": "tender"
   },
   {
    "id": "k2",
@@ -160,7 +165,8 @@
    "say": "कोई word अटके, तो मैं बदल देता हूँ.",
    "en": "When a word gets stuck, I use *another* one.",
    "gap": 0.5,
-   "feel": "Own voice. Practical, as if he explained a tap."
+   "feel": "Own voice. Practical, as if he explained a tap.",
+   "mood": "plain"
   },
   {
    "id": "k3",
@@ -169,7 +175,8 @@
    "say": "नाम... बदल नहीं सकता.",
    "en": "My name... has no *other* word.",
    "gap": 1.7,
-   "feel": "Simple. He is not asking for anything. Leave the silence alone."
+   "feel": "Simple. He is not asking for anything. Leave the silence alone.",
+   "mood": "tender"
   },
   {
    "id": "n7",
@@ -187,7 +194,8 @@
    "say": "कबीर?",
    "en": "*Kabir?*",
    "gap": 1.3,
-   "feel": "As every morning for two years. Then he waits a little longer than usual."
+   "feel": "As every morning for two years. Then he waits a little longer than usual.",
+   "mood": "deadpan"
   },
   {
    "id": "n8",
@@ -202,19 +210,21 @@
    "id": "m2",
    "who": "m",
    "text": "Do hafte. Phir *seventy-five.*",
-   "say": "दो हफ़्ते. फिर seventy-five.",
+   "say": "दो हफ़्ते. फिर सेवेंटी-फ़ाइव.",
    "en": "Two weeks. Then *seventy-five.*",
    "gap": 0.5,
-   "feel": "Happy, counting on her fingers."
+   "feel": "Happy, counting on her fingers.",
+   "mood": "happy"
   },
   {
    "id": "k4",
    "who": "k",
    "text": "Aur seventy-five ke *baad?*",
-   "say": "और seventy-five के बाद?",
+   "say": "और सेवेंटी-फ़ाइव के बाद?",
    "en": "And after *seventy-five?*",
    "gap": 1.2,
-   "feel": "It slips out. He hears it at the same time as she does."
+   "feel": "It slips out. He hears it at the same time as she does.",
+   "mood": "embarrassed"
   }
  ],
  "shots": [

@@ -1,0 +1,275 @@
+{
+ "slug": "the-empty-seat",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "One *seat.*/Eighty minutes.",
+ "name": "The Empty Seat",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E9",
+ "next": "TO BE CONTINUED/Episode 10 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "One empty seat. Two people standing. Eighty *minutes.*",
+   "gap": 0.25,
+   "say": "One empty seat. Two people standing. Eighty minutes.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Tum *baitho.*",
+   "gap": 0.1,
+   "mood": "plain",
+   "who": "k",
+   "say": "तुम *बैठो*."
+  },
+  {
+   "id": "m1",
+   "text": "Nahi. *Tum.*",
+   "gap": 0.35,
+   "mood": "plain",
+   "who": "m",
+   "say": "नहीं. *तुम*."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre *forty.*",
+   "gap": 0.25,
+   "say": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre forty.",
+   "act": 0.4
+  },
+  {
+   "id": "v1",
+   "text": "Dead nahi hai. *Rest* kar raha hai.",
+   "gap": 0.4,
+   "mood": "sad",
+   "who": "v",
+   "say": "डेड नहीं है. *रेस्ट* कर रहा है."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "That morning, they had gone to her town. To give her mother the *scholarship.*",
+   "gap": 0.3,
+   "say": "That morning, they had gone to her town. To give her mother the scholarship.",
+   "act": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "Khaana *khaya?*",
+   "gap": 0.35,
+   "mood": "tender",
+   "who": "maa",
+   "say": "खाना *खाया*?"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "She never asks about the CGPA. She packed a *tiffin.*",
+   "gap": 0.4,
+   "say": "She never asks about the C.G.P.A. She packed a tiffin.",
+   "act": 0.3
+  },
+  {
+   "id": "m2",
+   "text": "Scholarship pichhle saal *band* ho gayi.",
+   "gap": 0.35,
+   "mood": "sad",
+   "who": "m",
+   "say": "Scholarship पिछले साल *बंद* हो गई."
+  },
+  {
+   "id": "k2",
+   "text": "Toh woh *envelope?*",
+   "gap": 0.3,
+   "mood": "tender",
+   "who": "k",
+   "say": "तो वो *envelope*?"
+  },
+  {
+   "id": "m3",
+   "text": "Cafe. Maa ne poori gali mein *mithai* baanti thi.",
+   "gap": 0.5,
+   "mood": "sad",
+   "who": "m",
+   "say": "Cafe. माँ ने पूरी गली में *मिठाई* बाँटी थी."
+  },
+  {
+   "id": "k3",
+   "text": "Unko pata *chala* toh?",
+   "gap": 0.2,
+   "mood": "tender",
+   "who": "k",
+   "say": "उनको पता *चला* तो?"
+  },
+  {
+   "id": "m4",
+   "text": "Nahi *chalega.*",
+   "gap": 0.6,
+   "mood": "plain",
+   "who": "m",
+   "say": "नहीं *चलेगा*."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "He said nothing clever. He took her tiffin, and gave it the *seat.*",
+   "gap": 1.5,
+   "say": "He said nothing clever. He took her tiffin, and gave it the seat.",
+   "act": 0.3
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Eighty minutes of manners. Then one uncle. Four *seconds.*",
+   "gap": 0.4,
+   "say": "Eighty minutes of manners. Then one uncle. Four seconds.",
+   "act": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Lab missed. Both absent. They could not stop *laughing.*",
+   "gap": 0.5,
+   "say": "Lab missed. Both absent. They could not stop laughing.",
+   "act": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "At the hostel gate, she opened the tiffin. Under the *rotis...*",
+   "gap": 0.6,
+   "say": "At the hostel gate, she opened the tiffin. Under the rotis...",
+   "act": 0.3
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Twelve envelopes. One for every *month.*",
+   "gap": 0.6,
+   "say": "Twelve envelopes. One for every month.",
+   "act": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "None of them *opened.*",
+   "gap": 1.0,
+   "say": "None of them opened.",
+   "act": 0.4
+  }
+ ]
+}

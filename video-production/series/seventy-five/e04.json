@@ -56,7 +56,8 @@
    "say": "सबूत: एक plus four. Fine: पाँच सौ.",
    "en": "Evidence: one plus four. *Fine:* five hundred.",
    "gap": 0.2,
-   "feel": "Reading a charge sheet. Very serious man."
+   "feel": "Reading a charge sheet. Very serious man.",
+   "mood": "deadpan"
   },
   {
    "id": "g2",
@@ -65,7 +66,8 @@
    "say": "कौन कौन खेला?",
    "en": "Who all *played?*",
    "gap": 0.15,
-   "feel": "Torch in the eyes."
+   "feel": "Torch in the eyes.",
+   "mood": "stern"
   },
   {
    "id": "v1",
@@ -74,7 +76,8 @@
    "say": "मैं. कबीर. और... रोहन.",
    "en": "Me. Kabir. And... *Rohan.*",
    "gap": 0.5,
-   "feel": "A man who has just had a brilliant idea."
+   "feel": "A man who has just had a brilliant idea.",
+   "mood": "excited"
   },
   {
    "id": "n1b",
@@ -116,19 +119,21 @@
    "id": "m1",
    "who": "m",
    "text": "Order ke liye *naam?*",
-   "say": "Order के लिए नाम?",
+   "say": "ऑर्डर के लिए नाम?",
    "en": "Name for the *order?*",
    "gap": 0.6,
-   "feel": "Night-shift voice, does not look up."
+   "feel": "Night-shift voice, does not look up.",
+   "mood": "tired"
   },
   {
    "id": "k1",
    "who": "k",
    "text": "*Batman.*",
-   "say": "Batman.",
+   "say": "बैटमैन.",
    "en": "*Batman.*",
    "gap": 0.35,
-   "feel": "The first thing on the wall behind her. Panic, dressed as a joke."
+   "feel": "The first thing on the wall behind her. Panic, dressed as a joke.",
+   "mood": "embarrassed"
   },
   {
    "id": "a1",
@@ -137,16 +142,18 @@
    "say": "बेटा, खाना खाया?",
    "en": "Beta, have you *eaten?*",
    "gap": 0.15,
-   "feel": "Small phone speaker. Warm, sleepy, the only question she ever asks."
+   "feel": "Small phone speaker. Warm, sleepy, the only question she ever asks.",
+   "mood": "tender"
   },
   {
    "id": "m2",
    "who": "m",
    "text": "Haan, Maa. *Library* mein hoon.",
-   "say": "हाँ, माँ. Library में हूँ.",
+   "say": "हाँ, माँ. लाइब्रेरी में हूँ.",
    "en": "Yes, Maa. I'm in the *library.*",
    "gap": 0.4,
-   "feel": "Suddenly bright, a daughter's voice. She turns a page near the phone."
+   "feel": "Suddenly bright, a daughter's voice. She turns a page near the phone.",
+   "mood": "happy"
   },
   {
    "id": "m3",
@@ -155,16 +162,18 @@
    "say": "पूछोगे नहीं, मैं यहाँ क्यों?",
    "en": "You won't ask why I'm *here?*",
    "gap": 0.25,
-   "feel": "Ready for a fight."
+   "feel": "Ready for a fight.",
+   "mood": "stern"
   },
   {
    "id": "k2",
    "who": "k",
    "text": "Tum poochogi, Batman *kyun?*",
-   "say": "तुम पूछोगी, Batman क्यों?",
+   "say": "तुम पूछोगी, बैटमैन क्यों?",
    "en": "Will you ask why *Batman?*",
    "gap": 0.4,
-   "feel": "Gentle. An offer."
+   "feel": "Gentle. An offer.",
+   "mood": "tender"
   },
   {
    "id": "m4",
@@ -173,7 +182,8 @@
    "say": "नहीं.",
    "en": "*No.*",
    "gap": 0.5,
-   "feel": "The beginning of a smile, only in the voice."
+   "feel": "The beginning of a smile, only in the voice.",
+   "mood": "teasing"
   },
   {
    "id": "n5",
@@ -200,7 +210,8 @@
    "say": "एक चाय. ढाई चम्मच चीनी.",
    "en": "One tea. *Two-and-a-half* sugars.",
    "gap": 0.3,
-   "feel": "To the clock, not to a person."
+   "feel": "To the clock, not to a person.",
+   "mood": "deadpan"
   },
   {
    "id": "n7",
@@ -218,7 +229,8 @@
    "say": "कबीर. यहाँ काम करते हो?",
    "en": "Kabir. Do you *work* here?",
    "gap": 1.2,
-   "feel": "Mild. That is what makes it frightening."
+   "feel": "Mild. That is what makes it frightening.",
+   "mood": "deadpan"
   },
   {
    "id": "k3",
@@ -227,7 +239,8 @@
    "say": "हाँ, sir. मैं करता हूँ.",
    "en": "Yes, sir. *I* do.",
    "gap": 0.8,
-   "feel": "He looks at sir, not down. Calm for once. The weight is on 'I'."
+   "feel": "He looks at sir, not down. Calm for once. The weight is on 'I'.",
+   "mood": "plain"
   }
  ],
  "shots": [

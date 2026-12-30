@@ -1,0 +1,277 @@
+{
+ "slug": "present",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "She did/not *come*",
+ "name": "Present",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E12",
+ "next": "TO BE CONTINUED/Season 2 is coming",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The last lab of the semester. Sixty chairs. One is *empty.*",
+   "gap": 0.4,
+   "say": "The last lab of the semester. Sixty chairs. One is empty.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "He is at seventy-four point six. This lab makes it seventy-five. But sir counts them only *together.*",
+   "gap": 0.35,
+   "say": "He is at seventy-four point six. This lab makes it seventy-five. But sir counts them only together.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "*Tanvi?*",
+   "gap": 0.2,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "*तन्वी*?"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Tanvi was outside, on her twenty-third *call.*",
+   "gap": 0.2,
+   "say": "Tanvi was outside, on her twenty-third call.",
+   "act": 0.4
+  },
+  {
+   "id": "x1",
+   "text": "PRESENT, *SIR!*",
+   "gap": 0.35,
+   "mood": "excited",
+   "who": "class",
+   "as": "x",
+   "say": "प्रेज़ेंट, *सर*!"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "She gave everybody's proxy. Today, everybody gave *hers.*",
+   "gap": 0.35,
+   "say": "She gave everybody's proxy. Today, everybody gave hers.",
+   "act": 0.4
+  },
+  {
+   "id": "g1",
+   "text": "Meher. Paanch das. Reason: class *cancelled.*",
+   "gap": 0.35,
+   "mood": "panic",
+   "who": "g",
+   "say": "मेहर. पाँच दस. रीज़न: क्लास *कैंसल्ड*."
+  },
+  {
+   "id": "t1",
+   "text": "Maine kab *cancel* ki?",
+   "gap": 0.4,
+   "mood": "panic",
+   "who": "t",
+   "say": "मैंने कब *cancel* की?"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Only one person can do Tanvi's voice. Last night, I was *there.*",
+   "gap": 0.3,
+   "say": "Only one person can do Tanvi's voice. Last night, I was there.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Kal lab cancelled! Interview de aao! Khaana kha *lena!*",
+   "gap": 0.6,
+   "mood": "happy",
+   "who": "t",
+   "as": "k",
+   "say": "कल लैब कैंसल्ड! इंटरव्यू दे आओ! खाना खा *लेना*!"
+  },
+  {
+   "id": "p2",
+   "text": "*Meher?*",
+   "gap": 0.5,
+   "mood": "tender",
+   "who": "p",
+   "say": "*मेहर*?"
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "He can do her voice, too. One word, and he *passes.*",
+   "gap": 1.2,
+   "say": "He can do her voice, too. One word, and he passes.",
+   "act": 0.4
+  },
+  {
+   "id": "k2",
+   "text": "*Absent,* sir.",
+   "gap": 0.6,
+   "mood": "sad",
+   "who": "k",
+   "say": "*एब्सेंट*, सर."
+  },
+  {
+   "id": "p3",
+   "text": "*Kabir?*",
+   "gap": 2.4,
+   "mood": "tender",
+   "who": "p",
+   "say": "*कबीर*?"
+  },
+  {
+   "id": "k3",
+   "text": "...Present, *sir.*",
+   "gap": 0.9,
+   "mood": "tender",
+   "who": "k",
+   "say": "...प्रेज़ेंट, *सर*."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "For two years, sir had known. He had written it in pencil. Today he picked up the *pen.*",
+   "gap": 0.5,
+   "say": "For two years, sir had known. He had written it in pencil. Today he picked up the pen.",
+   "act": 0.4
+  },
+  {
+   "id": "p4",
+   "text": "Dono *chahiye.* Ek baje tak rukunga.",
+   "gap": 0.5,
+   "mood": "tender",
+   "who": "p",
+   "say": "दोनों *चाहिए*. एक बजे तक रुकूँगा."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Three hours away, Meher remembered something. Tanvi never asks if you've *eaten.*",
+   "gap": 0.7,
+   "say": "Three hours away, Meh-her remembered something. Tanvi never asks if you've eaten.",
+   "act": 0.3
+  },
+  {
+   "id": "m1",
+   "text": "Bhaiya... bus *roko.*",
+   "gap": 0.8,
+   "mood": "panic",
+   "who": "m",
+   "say": "भैया... बस *रोको*."
+  }
+ ]
+}

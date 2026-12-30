@@ -65,7 +65,8 @@
    "say": "तन्वी?",
    "en": "*Tanvi?*",
    "gap": 0.2,
-   "feel": "The usual roll call."
+   "feel": "The usual roll call.",
+   "mood": "deadpan"
   },
   {
    "id": "n3",
@@ -81,10 +82,11 @@
    "who": "x",
    "voice": "class",
    "text": "PRESENT, *SIR!*",
-   "say": "PRESENT, SIR!",
+   "say": "प्रेज़ेंट, सर!",
    "en": "PRESENT, *SIR!*",
    "gap": 0.35,
-   "feel": "Fifty-seven people at the same time. Joyful, much too loud."
+   "feel": "Fifty-seven people at the same time. Joyful, much too loud.",
+   "mood": "excited"
   },
   {
    "id": "n4",
@@ -99,10 +101,11 @@
    "id": "g1",
    "who": "g",
    "text": "Meher. Paanch das. Reason: class *cancelled.*",
-   "say": "मेहर. पाँच दस. Reason: class cancelled.",
+   "say": "मेहर. पाँच दस. रीज़न: क्लास कैंसल्ड.",
    "en": "Meher. Five ten. Reason: class *cancelled.*",
    "gap": 0.35,
-   "feel": "Out of breath. He has never left his gate before."
+   "feel": "Out of breath. He has never left his gate before.",
+   "mood": "panic"
   },
   {
    "id": "t1",
@@ -111,7 +114,8 @@
    "say": "मैंने कब cancel की?",
    "en": "When did I *cancel* it?",
    "gap": 0.4,
-   "feel": "For once she is not customer care. Real alarm."
+   "feel": "For once she is not customer care. Real alarm.",
+   "mood": "panic"
   },
   {
    "id": "n5",
@@ -127,10 +131,11 @@
    "who": "k",
    "voice": "t",
    "text": "Kal lab cancelled! Interview de aao! Khaana kha *lena!*",
-   "say": "कल lab cancelled! Interview दे आओ! खाना खा लेना!",
+   "say": "कल लैब कैंसल्ड! इंटरव्यू दे आओ! खाना खा लेना!",
    "en": "Lab's cancelled tomorrow! Go to your interview! Eat *something!*",
    "gap": 0.6,
-   "feel": "Last night, called up to her window. Perfect Tanvi, brisk. Only the last three words are a little too soft for her."
+   "feel": "Last night, called up to her window. Perfect Tanvi, brisk. Only the last three words are a little too soft for her.",
+   "mood": "happy"
   },
   {
    "id": "p2",
@@ -139,7 +144,8 @@
    "say": "मेहर?",
    "en": "*Meher?*",
    "gap": 0.5,
-   "feel": "He asks it as slowly as he can."
+   "feel": "He asks it as slowly as he can.",
+   "mood": "tender"
   },
   {
    "id": "n6",
@@ -154,10 +160,11 @@
    "id": "k2",
    "who": "k",
    "text": "*Absent,* sir.",
-   "say": "Absent, sir.",
+   "say": "एब्सेंट, सर.",
    "en": "*Absent,* sir.",
    "gap": 0.6,
-   "feel": "Own voice. Steady. It costs him the semester."
+   "feel": "Own voice. Steady. It costs him the semester.",
+   "mood": "sad"
   },
   {
    "id": "p3",
@@ -166,16 +173,18 @@
    "say": "कबीर?",
    "en": "*Kabir?*",
    "gap": 2.4,
-   "feel": "Then he waits. He would wait all day."
+   "feel": "Then he waits. He would wait all day.",
+   "mood": "tender"
   },
   {
    "id": "k3",
    "who": "k",
    "text": "...Present, *sir.*",
-   "say": "...Present, sir.",
+   "say": "...प्रेज़ेंट, सर.",
    "en": "...Present, *sir.*",
    "gap": 0.9,
-   "feel": "His own voice, his own name, for the first time. One breath that sticks, then it is there. Small, clear, not triumphant."
+   "feel": "His own voice, his own name, for the first time. One breath that sticks, then it is there. Small, clear, not triumphant.",
+   "mood": "tender"
   },
   {
    "id": "n7",
@@ -193,7 +202,8 @@
    "say": "दोनों चाहिए. एक बजे तक रुकूँगा.",
    "en": "I need *both.* I'll wait till one.",
    "gap": 0.5,
-   "feel": "The kindest thing that he is able to say, in the voice of a rule."
+   "feel": "The kindest thing that he is able to say, in the voice of a rule.",
+   "mood": "tender"
   },
   {
    "id": "n8",
@@ -211,7 +221,8 @@
    "say": "भैया... बस रोको.",
    "en": "Bhaiya... *stop* the bus.",
    "gap": 0.8,
-   "feel": "The first word to herself, the rest to the whole bus."
+   "feel": "The first word to herself, the rest to the whole bus.",
+   "mood": "panic"
   }
  ],
  "shots": [

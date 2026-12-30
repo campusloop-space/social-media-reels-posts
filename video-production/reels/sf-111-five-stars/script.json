@@ -1,0 +1,268 @@
+{
+ "slug": "five-stars",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "Five stars./No *geyser.*",
+ "name": "Five Stars",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E11",
+ "next": "TO BE CONTINUED/Episode 12 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "This geyser has five stars and its own page on the *website.*",
+   "gap": 0.25,
+   "say": "This geyser has five stars and its own page on the website.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It does not have a *geyser.*",
+   "gap": 0.4,
+   "say": "It does not have a geyser.",
+   "act": 0.4
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Today, inspectors want to see it. Meher is one class short of seventy-five. It starts in six *minutes.*",
+   "gap": 0.25,
+   "say": "Today, inspectors want to see it. Meh-her is one class short of seventy-five. It starts in six minutes.",
+   "act": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "Kabir, awaaz. Meher, garam paani. Vicky... tu *Rohan* hai.",
+   "gap": 0.3,
+   "mood": "stern",
+   "who": "t",
+   "say": "कबीर, आवाज़. मेहर, गरम पानी. Vicky... तू *रोहन* है."
+  },
+  {
+   "id": "k1",
+   "text": "Ghrrrrr... *ting!*",
+   "gap": 0.35,
+   "mood": "excited",
+   "who": "k",
+   "say": "घर्रर्रर्र... *टिंग*!"
+  },
+  {
+   "id": "x1",
+   "text": "Aur yeh hai *Rohan?*",
+   "gap": 0.15,
+   "mood": "happy",
+   "who": "inspector",
+   "as": "x",
+   "say": "और यह है *रोहन*?"
+  },
+  {
+   "id": "v1",
+   "text": "Hundred percent *attendance,* sir.",
+   "gap": 0.35,
+   "mood": "plain",
+   "who": "v",
+   "say": "हंड्रेड परसेंट *अटेंडेंस*, सर."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The geyser got a certificate. Rohan, who does not exist, got a *scholarship.*",
+   "gap": 0.45,
+   "say": "The geyser got a certificate. Rohan, who does not exist, got a scholarship.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "Present, sir. *Dono.*",
+   "gap": 0.3,
+   "mood": "tired",
+   "who": "m",
+   "say": "प्रेज़ेंट, सर. *दोनों*."
+  },
+  {
+   "id": "p1",
+   "text": "Meher. Seventy-five point *zero.*",
+   "gap": 0.6,
+   "mood": "plain",
+   "who": "p",
+   "say": "मेहर. सेवेंटी-फ़ाइव पॉइंट *ज़ीरो*."
+  },
+  {
+   "id": "p2",
+   "text": "Line band. Aap *free* hain.",
+   "gap": 0.6,
+   "mood": "tender",
+   "who": "p",
+   "say": "लाइन बंद. आप *फ़्री* हैं."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She could sit anywhere now. She could stay in *bed.*",
+   "gap": 1.6,
+   "say": "She could sit anywhere now. She could stay in bed.",
+   "act": 0.55
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "She sat down again. In the same *place.*",
+   "gap": 0.5,
+   "say": "She sat down again. In the same place.",
+   "act": 0.3
+  },
+  {
+   "id": "p3",
+   "text": "Kabir. Seventy-four point six. Kal aakhri lab. *Dono.*",
+   "gap": 0.35,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "कबीर. सेवेंटी-फ़ोर पॉइंट सिक्स. कल आख़री लैब. *दोनों*."
+  },
+  {
+   "id": "m2",
+   "text": "Main *aaungi.*",
+   "gap": 0.6,
+   "mood": "tender",
+   "who": "m",
+   "say": "मैं *आऊँगी*."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then her phone said a word it had never said before. *Eligible.*",
+   "gap": 0.5,
+   "say": "Then her phone said a word it had never said before. Eligible.",
+   "act": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Her scholarship is back. One interview. Tomorrow, in the *city.*",
+   "gap": 0.5,
+   "say": "Her scholarship is back. One interview. Tomorrow, in the city.",
+   "act": 0.55
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Her interview. His lab. Both at *nine.*",
+   "gap": 0.9,
+   "say": "Her interview. His lab. Both at nine.",
+   "act": 0.4
+  }
+ ]
+}

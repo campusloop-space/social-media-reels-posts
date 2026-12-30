@@ -85,16 +85,18 @@
    "say": "कबीर, आवाज़. मेहर, गरम पानी. Vicky... तू रोहन है.",
    "en": "Kabir, sound. Meher, hot water. Vicky... you are *Rohan.*",
    "gap": 0.3,
-   "feel": "A general. No time, no doubt."
+   "feel": "A general. No time, no doubt.",
+   "mood": "stern"
   },
   {
    "id": "k1",
    "who": "k",
    "text": "Ghrrrrr... *ting!*",
-   "say": "Ghrrrrr... ting!",
+   "say": "घर्रर्रर्र... टिंग!",
    "en": "Ghrrrrr... *ting!*",
    "gap": 0.35,
-   "feel": "A geyser that is old but willing. The 'ting' is a masterpiece."
+   "feel": "A geyser that is old but willing. The 'ting' is a masterpiece.",
+   "mood": "excited"
   },
   {
    "id": "x1",
@@ -104,16 +106,18 @@
    "say": "और यह है रोहन?",
    "en": "And this is *Rohan?*",
    "gap": 0.15,
-   "feel": "An inspector, moved. He has read about him."
+   "feel": "An inspector, moved. He has read about him.",
+   "mood": "happy"
   },
   {
    "id": "v1",
    "who": "v",
    "text": "Hundred percent *attendance,* sir.",
-   "say": "Hundred percent attendance, sir.",
+   "say": "हंड्रेड परसेंट अटेंडेंस, सर.",
    "en": "Hundred percent *attendance,* sir.",
    "gap": 0.35,
-   "feel": "The interview voice he has practised for two years."
+   "feel": "The interview voice he has practised for two years.",
+   "mood": "plain"
   },
   {
    "id": "n4",
@@ -128,28 +132,31 @@
    "id": "m1",
    "who": "m",
    "text": "Present, sir. *Dono.*",
-   "say": "Present, sir. दोनों.",
+   "say": "प्रेज़ेंट, सर. दोनों.",
    "en": "Present, sir. *Both.*",
    "gap": 0.3,
-   "feel": "Out of breath, wet sleeves. For the last time, and she knows it at the last word."
+   "feel": "Out of breath, wet sleeves. For the last time, and she knows it at the last word.",
+   "mood": "tired"
   },
   {
    "id": "p1",
    "who": "p",
    "text": "Meher. Seventy-five point *zero.*",
-   "say": "मेहर. Seventy-five point zero.",
+   "say": "मेहर. सेवेंटी-फ़ाइव पॉइंट ज़ीरो.",
    "en": "Meher. Seventy-five point *zero.*",
    "gap": 0.6,
-   "feel": "Formal. It is a ceremony."
+   "feel": "Formal. It is a ceremony.",
+   "mood": "plain"
   },
   {
    "id": "p2",
    "who": "p",
    "text": "Line band. Aap *free* hain.",
-   "say": "Line बंद. आप free हैं.",
+   "say": "लाइन बंद. आप फ़्री हैं.",
    "en": "Line closed. You are *free.*",
    "gap": 0.6,
-   "feel": "He says 'aap' to her for the first time."
+   "feel": "He says 'aap' to her for the first time.",
+   "mood": "tender"
   },
   {
    "id": "n5",
@@ -173,10 +180,11 @@
    "id": "p3",
    "who": "p",
    "text": "Kabir. Seventy-four point six. Kal aakhri lab. *Dono.*",
-   "say": "कबीर. Seventy-four point six. कल आख़री lab. दोनों.",
+   "say": "कबीर. सेवेंटी-फ़ोर पॉइंट सिक्स. कल आख़री लैब. दोनों.",
    "en": "Kabir. Seventy-four point six. Last lab tomorrow. *Both.*",
    "gap": 0.35,
-   "feel": "The rule has not changed. He takes care not to look at her."
+   "feel": "The rule has not changed. He takes care not to look at her.",
+   "mood": "deadpan"
   },
   {
    "id": "m2",
@@ -185,7 +193,8 @@
    "say": "मैं आऊँगी.",
    "en": "I'll *come.*",
    "gap": 0.6,
-   "feel": "Before he can ask. As if there was nothing to decide."
+   "feel": "Before he can ask. As if there was nothing to decide.",
+   "mood": "tender"
   },
   {
    "id": "n7",

@@ -82,19 +82,21 @@
    "id": "t1",
    "who": "t",
    "text": "Lift? Ticket raise kar diya. Anything *else?*",
-   "say": "Lift? Ticket raise कर दिया. Anything else?",
+   "say": "लिफ़्ट? टिकट रेज़ कर दिया. एनीथिंग एल्स?",
    "en": "The lift? I've raised a ticket. Anything *else?*",
    "gap": 0.35,
-   "feel": "Through a bad little speaker. She has said this forty times today."
+   "feel": "Through a bad little speaker. She has said this forty times today.",
+   "mood": "tired"
   },
   {
    "id": "p1",
    "who": "p",
    "text": "Nau baj gaye. Class *shuru.*",
-   "say": "नौ बज गए. Class शुरू.",
+   "say": "नौ बज गए. क्लास शुरू.",
    "en": "It is nine. Class *begins.*",
    "gap": 0.3,
-   "feel": "Happy to be on time."
+   "feel": "Happy to be on time.",
+   "mood": "happy"
   },
   {
    "id": "k1",
@@ -103,16 +105,18 @@
    "say": "Sir... यहाँ?",
    "en": "Sir... *here?*",
    "gap": 0.25,
-   "feel": "Hoping that it is a joke."
+   "feel": "Hoping that it is a joke.",
+   "mood": "embarrassed"
   },
   {
    "id": "p2",
    "who": "p",
    "text": "Jahan main hoon, *class* wahan hai.",
-   "say": "जहाँ मैं हूँ, class वहाँ है.",
+   "say": "जहाँ मैं हूँ, क्लास वहाँ है.",
    "en": "Where I am, there is *class.*",
    "gap": 0.4,
-   "feel": "A law of nature."
+   "feel": "A law of nature.",
+   "mood": "deadpan"
   },
   {
    "id": "n4",
@@ -130,7 +134,8 @@
    "say": "Viva भी कर लेते हैं.",
    "en": "Let us do the *viva* too.",
    "gap": 0.25,
-   "feel": "A treat for everybody."
+   "feel": "A treat for everybody.",
+   "mood": "happy"
   },
   {
    "id": "n5",
@@ -148,7 +153,8 @@
    "say": "आसान वाला. अपने बारे में बताओ.",
    "en": "An easy one. Tell me about *yourself.*",
    "gap": 0.25,
-   "feel": "Kind. He is sure that he is helping."
+   "feel": "Kind. He is sure that he is helping.",
+   "mood": "tender"
   },
   {
    "id": "n6",
@@ -166,7 +172,8 @@
    "say": "नाम से शुरू करो.",
    "en": "Start with your *name.*",
    "gap": 1.8,
-   "feel": "Lightly. Then the whole lift goes silent."
+   "feel": "Lightly. Then the whole lift goes silent.",
+   "mood": "plain"
   },
   {
    "id": "n7",
@@ -184,7 +191,8 @@
    "say": "Sir, आपका नाम क्या है?",
    "en": "Sir, what is *your* name?",
    "gap": 0.6,
-   "feel": "Polite and fearless. She steps in front of a train."
+   "feel": "Polite and fearless. She steps in front of a train.",
+   "mood": "plain"
   },
   {
    "id": "n8",

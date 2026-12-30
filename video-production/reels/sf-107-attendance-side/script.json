@@ -1,0 +1,279 @@
+{
+ "slug": "attendance-side",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "200 uncles./One *road.*",
+ "name": "Attendance Side",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E7",
+ "next": "TO BE CONTINUED/Episode 8 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two hundred dancing uncles. One road. Nine *minutes.*",
+   "gap": 0.25,
+   "say": "Two hundred dancing uncles. One road. Nine minutes.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Meher and Kabir share one attendance. Class at six. At six-oh-one, both are *absent.*",
+   "gap": 0.25,
+   "say": "Meh-her and Kabeer share one attendance. Class at six. At six-oh-one, both are absent.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "*Side* se nikalte hain.",
+   "gap": 0.2,
+   "mood": "plain",
+   "who": "m",
+   "say": "*साइड* से निकलते हैं."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "There is no side. There is a *horse.*",
+   "gap": 0.35,
+   "say": "There is no side. There is a horse.",
+   "act": 0.4
+  },
+  {
+   "id": "x1",
+   "text": "Ladki wale ya *ladke* wale?",
+   "gap": 0.25,
+   "mood": "happy",
+   "who": "uncle",
+   "as": "x",
+   "say": "लड़की वाले या *लड़के* वाले?"
+  },
+  {
+   "id": "m2",
+   "text": "*Attendance* wale.",
+   "gap": 0.4,
+   "mood": "deadpan",
+   "who": "m",
+   "say": "*अटेंडेंस* वाले."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "They were given turbans. In this crowd, that is a *contract.*",
+   "gap": 0.25,
+   "say": "They were given turbans. In this crowd, that is a contract.",
+   "act": 0.4
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Meher laughed. A month in that bag, and I had never *heard* it.",
+   "gap": 0.45,
+   "say": "Meh-her laughed. A month in that bag, and I had never heard it.",
+   "act": 0.4
+  },
+  {
+   "id": "x2",
+   "text": "Jodi *achchi* hai.",
+   "gap": 0.4,
+   "mood": "happy",
+   "who": "aunty",
+   "as": "x",
+   "say": "जोड़ी *अच्छी* है."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Nobody corrected her. It was very *loud.*",
+   "gap": 0.35,
+   "say": "Nobody corrected her. It was very loud.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Khaana *lag* gaya hai!",
+   "gap": 0.3,
+   "mood": "excited",
+   "who": "uncle",
+   "as": "k",
+   "say": "खाना *लग* गया है!"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Two hundred uncles. Gone before the echo came *back.*",
+   "gap": 0.4,
+   "say": "Two hundred uncles. Gone before the echo came back.",
+   "act": 0.4
+  },
+  {
+   "id": "x3",
+   "text": "Kya awaaz hai! Beta, *naam* bolo!",
+   "gap": 0.35,
+   "mood": "excited",
+   "who": "bandmaster",
+   "as": "x",
+   "say": "क्या आवाज़ है! बेटा, *नाम* बोलो!"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Four minutes left. The gate was open. And he could not *move.*",
+   "gap": 1.6,
+   "say": "Four minutes left. The gate was open. And he could not move.",
+   "act": 0.4
+  },
+  {
+   "id": "m3",
+   "text": "*Kabir.* Iska naam Kabir hai.",
+   "gap": 0.6,
+   "mood": "tender",
+   "who": "m",
+   "say": "*कबीर*. इसका नाम कबीर है."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "She said it on six loudspeakers. The whole street knows him *now.*",
+   "gap": 0.6,
+   "say": "She said it on six loudspeakers. The whole street knows him now.",
+   "act": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Six-oh-one. *Absent.* Neither of them looked at me.",
+   "gap": 0.35,
+   "say": "Six-oh-one. Absent. Neither of them looked at me.",
+   "act": 0.4
+  },
+  {
+   "id": "g1",
+   "text": "Badhai ho. *Reason?*",
+   "gap": 0.5,
+   "mood": "deadpan",
+   "who": "g",
+   "say": "बधाई हो. *रीज़न*?"
+  },
+  {
+   "id": "m4",
+   "text": "Tumne khud kyun nahi *bola?*",
+   "gap": 0.8,
+   "mood": "tender",
+   "who": "m",
+   "say": "तुमने खुद क्यों नहीं *बोला*?"
+  }
+ ]
+}

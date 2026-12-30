@@ -67,17 +67,19 @@
    "say": "प्रिया?",
    "en": "*Priya?*",
    "gap": 0.15,
-   "feel": "Hopeful. Almost kind."
+   "feel": "Hopeful. Almost kind.",
+   "mood": "tender"
   },
   {
    "id": "x1",
    "who": "x",
    "voice": "boy-deep",
    "text": "Present, *sir.*",
-   "say": "Present, sir.",
+   "say": "प्रेज़ेंट, सर.",
    "en": "Present, *sir.*",
    "gap": 0.3,
-   "feel": "A big boy with a deep voice who has made a terrible decision."
+   "feel": "A big boy with a deep voice who has made a terrible decision.",
+   "mood": "deadpan"
   },
   {
    "id": "n2",
@@ -101,40 +103,44 @@
    "id": "p2",
    "who": "p",
    "text": "Roll number sixty-one. *Rohan?*",
-   "say": "Roll number sixty-one. रोहन?",
+   "say": "रोल नंबर सिक्स्टी-वन. रोहन?",
    "en": "Roll number sixty-one. *Rohan?*",
    "gap": 0.1,
-   "feel": "Softer than usual. Bait."
+   "feel": "Softer than usual. Bait.",
+   "mood": "tender"
   },
   {
    "id": "x2",
    "who": "x",
    "voice": "boy-eager",
    "text": "*Present,* sir!",
-   "say": "Present, sir!",
+   "say": "प्रेज़ेंट, सर!",
    "en": "*Present,* sir!",
    "gap": 0.0,
-   "feel": "Eager boy, front left."
+   "feel": "Eager boy, front left.",
+   "mood": "excited"
   },
   {
    "id": "x3",
    "who": "x",
    "voice": "boy-cold",
    "text": "Present, *sir.*",
-   "say": "Present, sir.",
+   "say": "प्रेज़ेंट, सर.",
    "en": "Present, *sir.*",
    "gap": 0.0,
-   "feel": "Bored boy, back right, on top of the first."
+   "feel": "Bored boy, back right, on top of the first.",
+   "mood": "tired"
   },
   {
    "id": "x4",
    "who": "x",
    "voice": "girl-sleepy",
    "text": "*Yes,* sir!",
-   "say": "Yes, sir!",
+   "say": "येस, सर!",
    "en": "*Yes,* sir!",
    "gap": 0.5,
-   "feel": "A girl, proud of being quick. Then she hears the other two."
+   "feel": "A girl, proud of being quick. Then she hears the other two.",
+   "mood": "happy"
   },
   {
    "id": "p3",
@@ -143,7 +149,8 @@
    "say": "रोहन है ही नहीं. मैंने सुबह बनाया.",
    "en": "There is no Rohan. I *invented* him this morning.",
    "gap": 0.4,
-   "feel": "He has waited thirty years to say this. Enjoy it, quietly."
+   "feel": "He has waited thirty years to say this. Enjoy it, quietly.",
+   "mood": "teasing"
   },
   {
    "id": "p4",
@@ -152,7 +159,8 @@
    "say": "आज सब absent. रोहन को छोड़ के.",
    "en": "Today, everybody is absent. Except *Rohan.*",
    "gap": 0.3,
-   "feel": "Closing the case."
+   "feel": "Closing the case.",
+   "mood": "deadpan"
   },
   {
    "id": "n4",
@@ -170,7 +178,8 @@
    "say": "Sir. हम दोनों चुप थे.",
    "en": "Sir. We two were *quiet.*",
    "gap": 0.3,
-   "feel": "She hates speaking up. She says it to the bench."
+   "feel": "She hates speaking up. She says it to the bench.",
+   "mood": "embarrassed"
   },
   {
    "id": "n5",
@@ -188,7 +197,8 @@
    "say": "इसलिए register अब तुम लाओगे.",
    "en": "So now *you* carry the register.",
    "gap": 0.15,
-   "feel": "A reward that sounds like a sentence."
+   "feel": "A reward that sounds like a sentence.",
+   "mood": "deadpan"
   },
   {
    "id": "n6",
@@ -203,10 +213,11 @@
    "id": "t1",
    "who": "t",
    "text": "Hi. CR. Unpaid customer care. Late mat *hona.*",
-   "say": "Hi. C.R. Unpaid customer care. Late मत होना.",
+   "say": "हाय. सी-आर. अनपेड कस्टमर केयर. लेट मत होना.",
    "en": "Hi. CR. Unpaid customer care. Don't be *late.*",
    "gap": 0.3,
-   "feel": "Fast, polite, dead inside. She is on two other calls."
+   "feel": "Fast, polite, dead inside. She is on two other calls.",
+   "mood": "tired"
   },
   {
    "id": "n7",

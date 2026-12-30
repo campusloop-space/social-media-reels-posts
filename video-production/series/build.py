@@ -14,6 +14,13 @@ HERE = Path(__file__).resolve().parent
 REELS = HERE.parent / "reels"
 EARLY = False  # True as soon as campusloop.space shows the next episode a day early: only then may a caption promise it
 
+
+
+def hindi(name, semitones=0):
+    """A voice for speak_hi.py, which speaks Hindi and Hinglish."""
+    return {"lang": "hi", "ref": f"hi_{name}.wav", "semitones": semitones}
+
+
 SERIES = {
     "daksha": {"tags": "#daksha #animatedseries #collegelife #storytime #lovestory", "mark": "dk", "badge": "DAKSHA", "fps": 24, "language": "text", "voices": {
         "n": {"ref": "am_michael.wav", "act": 0.45, "semitones": -0.3}, "prince": {"ref": "am_michael.wav", "act": 0.55, "semitones": 0.6},
@@ -21,7 +28,11 @@ SERIES = {
         "zyn": {"ref": "af_heart.wav", "act": 0.25, "semitones": -0.8}, "meera": {"ref": "af_bella.wav", "act": 0.6, "semitones": 0.4},
         "uncle": {"ref": "bm_george.wav", "act": 0.4, "semitones": -1}, "veer": {"ref": "am_fenrir.wav", "act": 0.6, "semitones": 0},
         "scout": {"ref": "am_onyx.wav", "act": 0.3, "semitones": -2, "giant": True}, "chronos": {"ref": "am_onyx.wav", "act": 0.35, "semitones": -3, "giant": True}}},
-    "seventy-five": {"tags": "#seventyfive #attendance #collegelife #btechlife #lovestory", "mark": "sf", "badge": "SEVENTY-FIVE", "fps": 30, "language": "say", "voices": {}},
+    "seventy-five": {"tags": "#seventyfive #attendance #collegelife #btechlife #lovestory", "mark": "sf", "badge": "SEVENTY-FIVE", "fps": 30, "language": "say", "voices": {
+        "n": {"ref": "narrator.wav", "act": 0.4, "semitones": -0.6}, "k": hindi("kabir"), "m": hindi("meher"), "p": hindi("professor"), "g": hindi("guard"),
+        "v": hindi("narrator", 1.2), "t": hindi("friend"), "maa": hindi("mother"), "boy-cold": hindi("kabir", 1.4), "boy-deep": hindi("guard", -1.8),
+        "boy-eager": hindi("kabir", 2.2), "girl-sleepy": hindi("friend", 1), "rohan": hindi("kabir", 1.8), "cook": hindi("guard", -1.2),
+        "uncle": hindi("professor", 1.2), "bandmaster": hindi("guard", 1.4), "aunty": hindi("warden"), "inspector": hindi("warden", -0.8), "class": hindi("friend")}},
 }
 WILD = re.compile(r"shout|angry|loud|excited|panic|furious|scream|bright|laugh", re.I)
 STILL = re.compile(r"flat|quiet|calm|whisper|soft|low|plain|dry|cold|empty", re.I)
@@ -40,7 +51,27 @@ def two_rows(cover):
     return " ".join(words[:best]) + "/" + " ".join(words[best:])
 
 
+def starred(text, say):
+    """Put the stars of the caption on the same words of the spoken form; both have the same number of words."""
+    words, marked = say.split(), [i for i, w in enumerate(text.split()) if "*" in w]
+    return " ".join(re.sub(r"^(.*?)([.,!?…]*)$", r"*\1*\2", w) if i in marked else w for i, w in enumerate(words))
+
+
+def spoken_hindi(line, voices):
+    """Someone who imitates another speaks with that voice: "who" is the voice, "as" the person on the screen."""
+    kept = {k: line[k] for k in ("id", "text", "gap", "mood", "phone") if k in line}
+    who = line.get("voice", line["who"])
+    return {**kept, "who": who, **({"as": line["who"]} if who != line["who"] else {}), "text": closed(line["text"]), "say": starred(line["text"], line["say"])}
+
+
+def closed(text):
+    """The stop goes inside the star, so that a caption never ends in a white dot behind a yellow word."""
+    return re.sub(r"\*([^*]+)\*([.,!?…]+)", r"*\1\2*", text)
+
+
 def spoken(line, voices):
+    if voices.get(line.get("voice", line["who"]), {}).get("lang") == "hi":
+        return spoken_hindi(line, voices)
     act = voices.get(line["who"], {}).get("act", 0.5)
     feel = line.get("feel", "")
     if WILD.search(feel):
@@ -48,9 +79,7 @@ def spoken(line, voices):
     elif STILL.search(feel):
         act = max(0.25, act - 0.1)
     kept = {k: line[k] for k in ("id", "who", "text", "gap", "say", "voice", "phone") if k in line}
-    # The stop goes inside the star, so that a caption never ends in a white dot behind a yellow word.
-    kept["text"] = re.sub(r"\*([^*]+)\*([.,!?…]+)", r"*\1\2*", kept["text"])
-    return {**kept, "act": round(act, 2)}
+    return {**kept, "text": closed(line["text"]), "act": round(act, 2)}
 
 
 def caption(text):

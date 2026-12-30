@@ -54,30 +54,33 @@
    "who": "k",
    "voice": "boy-cold",
    "text": "*Present,* sir!",
-   "say": "Present, sir!",
+   "say": "प्रेज़ेंट, सर!",
    "en": "*Present,* sir!",
    "gap": 0.05,
-   "feel": "Blocked nose. Kabir pretending to be a boy with a cold."
+   "feel": "Blocked nose. Kabir pretending to be a boy with a cold.",
+   "mood": "plain"
   },
   {
    "id": "k2",
    "who": "k",
    "voice": "boy-deep",
    "text": "Present, *sir.*",
-   "say": "Present, sir.",
+   "say": "प्रेज़ेंट, सर.",
    "en": "Present, *sir.*",
    "gap": 0.05,
-   "feel": "Very deep, bored. A second boy."
+   "feel": "Very deep, bored. A second boy.",
+   "mood": "tired"
   },
   {
    "id": "k3",
    "who": "k",
    "voice": "girl-sleepy",
    "text": "Present... *sir.*",
-   "say": "Present... sir.",
+   "say": "प्रेज़ेंट... सर.",
    "en": "Present... *sir.*",
    "gap": 0.15,
-   "feel": "A sleepy girl, half a second too late."
+   "feel": "A sleepy girl, half a second too late.",
+   "mood": "tired"
   },
   {
    "id": "p1",
@@ -86,7 +89,8 @@
    "say": "कबीर?",
    "en": "*Kabir?*",
    "gap": 0.5,
-   "feel": "Exactly as flat as the other names. He already knows."
+   "feel": "Exactly as flat as the other names. He already knows.",
+   "mood": "deadpan"
   },
   {
    "id": "n2",
@@ -128,10 +132,11 @@
    "id": "p2",
    "who": "p",
    "text": "Aaj se tum dono ek roll *number.*",
-   "say": "आज से तुम दोनों एक roll number.",
+   "say": "आज से तुम दोनों एक रोल नंबर.",
    "en": "From today, you two are one roll *number.*",
    "gap": 0.15,
-   "feel": "Not angry. A man solving a sum."
+   "feel": "Not angry. A man solving a sum.",
+   "mood": "deadpan"
   },
   {
    "id": "p3",
@@ -140,7 +145,8 @@
    "say": "एक absent, तो दोनों absent.",
    "en": "One absent, then both *absent.*",
    "gap": 0.35,
-   "feel": "Each word its own tap of the pen."
+   "feel": "Each word its own tap of the pen.",
+   "mood": "stern"
   },
   {
    "id": "n5",
@@ -167,16 +173,18 @@
    "say": "लड़के अंदर नहीं जाते. Reason?",
    "en": "Boys can't go in. *Reason?*",
    "gap": 0.15,
-   "feel": "He has asked this every day for twenty years and means it every time."
+   "feel": "He has asked this every day for twenty years and means it every time.",
+   "mood": "deadpan"
   },
   {
    "id": "k4",
    "who": "k",
    "text": "*Attendance.*",
-   "say": "Attendance.",
+   "say": "अटेंडेंस.",
    "en": "*Attendance.*",
    "gap": 0.2,
-   "feel": "Own voice. Honest, out of breath."
+   "feel": "Own voice. Honest, out of breath.",
+   "mood": "plain"
   },
   {
    "id": "n7",
@@ -201,37 +209,41 @@
    "who": "k",
    "voice": "p",
    "text": "Roll number fifty-two! Khadi ho *jao!*",
-   "say": "Roll number fifty-two! खड़ी हो जाओ!",
+   "say": "रोल नंबर फ़िफ़्टी-टू! खड़ी हो जाओ!",
    "en": "Roll number fifty-two! Stand *up,* please!",
    "gap": 0.15,
-   "feel": "Kabir doing sir, perfectly. It must sound like the real sir, a little farther away."
+   "feel": "Kabir doing sir, perfectly. It must sound like the real sir, a little farther away.",
+   "mood": "stern"
   },
   {
    "id": "m1",
    "who": "m",
    "text": "Present, *sir!*",
-   "say": "Present, sir!",
+   "say": "प्रेज़ेंट, सर!",
    "en": "Present, *sir!*",
    "gap": 0.35,
-   "feel": "Asleep. Pure reflex, very loud."
+   "feel": "Asleep. Pure reflex, very loud.",
+   "mood": "excited"
   },
   {
    "id": "p4",
    "who": "p",
    "text": "Forty-nine? *Fifty-two?*",
-   "say": "Forty-nine? Fifty-two?",
+   "say": "फ़ोर्टी-नाइन? फ़िफ़्टी-टू?",
    "en": "Forty-nine? *Fifty-two?*",
    "gap": 0.2,
-   "feel": "He looks at the clock, not at them."
+   "feel": "He looks at the clock, not at them.",
+   "mood": "deadpan"
   },
   {
    "id": "m2",
    "who": "m",
    "text": "Present, sir. *Dono.*",
-   "say": "Present, sir. दोनों.",
+   "say": "प्रेज़ेंट, सर. दोनों.",
    "en": "Present, sir. *Both.*",
    "gap": 0.9,
-   "feel": "Yawning. She does not know that she has just done something."
+   "feel": "Yawning. She does not know that she has just done something.",
+   "mood": "tired"
   },
   {
    "id": "n9",

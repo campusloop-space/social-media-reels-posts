@@ -1,0 +1,283 @@
+{
+ "slug": "out-of-order",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "Stuck with/the *examiner*",
+ "name": "Out of Order",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E6",
+ "next": "TO BE CONTINUED/Episode 7 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Two students are stuck in a lift. With the *examiner.*",
+   "gap": 0.35,
+   "say": "Two students are stuck in a lift. With the examiner.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Power cut. Class upstairs in two minutes. Sir has never been *late.*",
+   "gap": 0.3,
+   "say": "Power cut. Class upstairs in two minutes. Sir has never been late.",
+   "act": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The emergency button calls... *Tanvi.*",
+   "gap": 0.2,
+   "say": "The emergency button calls... Tanvi.",
+   "act": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "Lift? Ticket raise kar diya. Anything *else?*",
+   "gap": 0.35,
+   "mood": "tired",
+   "who": "t",
+   "say": "लिफ़्ट? टिकट रेज़ कर दिया. एनीथिंग *एल्स*?"
+  },
+  {
+   "id": "p1",
+   "text": "Nau baj gaye. Class *shuru.*",
+   "gap": 0.3,
+   "mood": "happy",
+   "who": "p",
+   "say": "नौ बज गए. क्लास *शुरू*."
+  },
+  {
+   "id": "k1",
+   "text": "Sir... *yahan?*",
+   "gap": 0.25,
+   "mood": "embarrassed",
+   "who": "k",
+   "say": "Sir... *यहाँ*?"
+  },
+  {
+   "id": "p2",
+   "text": "Jahan main hoon, *class* wahan hai.",
+   "gap": 0.4,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Upstairs, fifty-eight students were on time. For once. All *absent.*",
+   "gap": 0.4,
+   "say": "Upstairs, fifty-eight students were on time. For once. All absent.",
+   "act": 0.4
+  },
+  {
+   "id": "p3",
+   "text": "Viva bhi kar *lete* hain.",
+   "gap": 0.25,
+   "mood": "happy",
+   "who": "p",
+   "say": "Viva भी कर *लेते* हैं."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Three questions. Three *silences.*",
+   "gap": 0.3,
+   "say": "Three questions. Three silences.",
+   "act": 0.4
+  },
+  {
+   "id": "p4",
+   "text": "Aasaan wala. Apne *baare* mein batao.",
+   "gap": 0.25,
+   "mood": "tender",
+   "who": "p",
+   "say": "आसान वाला. अपने *बारे* में बताओ."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The one subject he has studied for twenty *years.*",
+   "gap": 0.35,
+   "say": "The one subject he has studied for twenty years.",
+   "act": 0.4
+  },
+  {
+   "id": "p5",
+   "text": "*Naam* se shuru karo.",
+   "gap": 1.8,
+   "mood": "plain",
+   "who": "p",
+   "say": "*नाम* से शुरू करो."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She put one earphone in his ear. The other stayed in *hers.*",
+   "gap": 0.5,
+   "say": "She put one earphone in his ear. The other stayed in hers.",
+   "act": 0.3
+  },
+  {
+   "id": "m1",
+   "text": "Sir, *aapka* naam kya hai?",
+   "gap": 0.6,
+   "mood": "plain",
+   "who": "m",
+   "say": "Sir, *आपका* नाम क्या है?"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Thirty years. Nobody had ever *asked.*",
+   "gap": 0.7,
+   "say": "Thirty years. Nobody had ever asked.",
+   "act": 0.4
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then the lights came on. They were holding *hands.*",
+   "gap": 0.35,
+   "say": "Then the lights came on. They were holding hands.",
+   "act": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Since when? Even I don't *know.*",
+   "gap": 0.35,
+   "say": "Since when? Even I don't know.",
+   "act": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Sir wrote something next to Kabir's name. In *pencil.*",
+   "gap": 0.35,
+   "say": "Sir wrote something next to Kabeer's name. In pencil.",
+   "act": 0.3
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "I can read it. I'm not *telling.*",
+   "gap": 0.7,
+   "say": "I can read it. I'm not telling.",
+   "act": 0.4
+  }
+ ]
+}

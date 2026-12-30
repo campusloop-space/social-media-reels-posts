@@ -73,10 +73,11 @@
    "id": "m1",
    "who": "m",
    "text": "*Side* se nikalte hain.",
-   "say": "Side से निकलते हैं.",
+   "say": "साइड से निकलते हैं.",
    "en": "We go around the *side.*",
    "gap": 0.2,
-   "feel": "A topper with a plan."
+   "feel": "A topper with a plan.",
+   "mood": "plain"
   },
   {
    "id": "n3",
@@ -95,16 +96,18 @@
    "say": "लड़की वाले या लड़के वाले?",
    "en": "Bride's side, or *groom's* side?",
    "gap": 0.25,
-   "feel": "A happy uncle with a whistle, blocking the road with both arms."
+   "feel": "A happy uncle with a whistle, blocking the road with both arms.",
+   "mood": "happy"
   },
   {
    "id": "m2",
    "who": "m",
    "text": "*Attendance* wale.",
-   "say": "Attendance वाले.",
+   "say": "अटेंडेंस वाले.",
    "en": "*Attendance* side.",
    "gap": 0.4,
-   "feel": "Completely serious. She shows the register like a police badge."
+   "feel": "Completely serious. She shows the register like a police badge.",
+   "mood": "deadpan"
   },
   {
    "id": "n4",
@@ -132,7 +135,8 @@
    "say": "जोड़ी अच्छी है.",
    "en": "What a *couple.*",
    "gap": 0.4,
-   "feel": "An aunty, straight to the point, in love with the idea."
+   "feel": "An aunty, straight to the point, in love with the idea.",
+   "mood": "happy"
   },
   {
    "id": "n6",
@@ -151,7 +155,8 @@
    "say": "खाना लग गया है!",
    "en": "Dinner is *served,* everybody!",
    "gap": 0.3,
-   "feel": "On the microphone. The rich, round voice of every wedding host in India. Not his own."
+   "feel": "On the microphone. The rich, round voice of every wedding host in India. Not his own.",
+   "mood": "excited"
   },
   {
    "id": "n7",
@@ -170,7 +175,8 @@
    "say": "क्या आवाज़ है! बेटा, नाम बोलो!",
    "en": "What a voice! Son, your *name,* please!",
    "gap": 0.35,
-   "feel": "The bandmaster, thrilled, pushing the mic back to him."
+   "feel": "The bandmaster, thrilled, pushing the mic back to him.",
+   "mood": "excited"
   },
   {
    "id": "n8",
@@ -188,7 +194,8 @@
    "say": "कबीर. इसका नाम कबीर है.",
    "en": "*Kabir.* His name is Kabir.",
    "gap": 0.6,
-   "feel": "Into the microphone, looking at him. Clear, warm, not one bit sorry for him."
+   "feel": "Into the microphone, looking at him. Clear, warm, not one bit sorry for him.",
+   "mood": "tender"
   },
   {
    "id": "n9",
@@ -212,10 +219,11 @@
    "id": "g1",
    "who": "g",
    "text": "Badhai ho. *Reason?*",
-   "say": "बधाई हो. Reason?",
+   "say": "बधाई हो. रीज़न?",
    "en": "Congratulations. *Reason?*",
    "gap": 0.5,
-   "feel": "He has seen the turbans. He still needs something for the column."
+   "feel": "He has seen the turbans. He still needs something for the column.",
+   "mood": "deadpan"
   },
   {
    "id": "m4",
@@ -224,7 +232,8 @@
    "say": "तुमने खुद क्यों नहीं बोला?",
    "en": "Why didn't you say it *yourself?*",
    "gap": 0.8,
-   "feel": "Quiet, no accusation. She really wants to know."
+   "feel": "Quiet, no accusation. She really wants to know.",
+   "mood": "tender"
   }
  ],
  "shots": [

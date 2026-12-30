@@ -99,7 +99,7 @@ def main(script_path, out, folder, *only):
         sf.write(os.path.join(out, line["id"] + ".wav"), best, RATE)
         for number, take in enumerate(takes):
             sf.write(os.path.join(out, "takes", f"{line['id']}.{number}.wav"), take, RATE)
-        print(line["id"], repr(text), "takes", [f"{len(take) / RATE:.2f}" for take in takes], f"kept {len(best) / RATE:.2f}s, slot {line['max']}s", flush=True)
+        print(line["id"], repr(text), "takes", [f"{len(take) / RATE:.2f}" for take in takes], f"kept {len(best) / RATE:.2f}s, slot {line.get('max', '-')}s", flush=True)
 
 
 if __name__ == "__main__":

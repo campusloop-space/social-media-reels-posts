@@ -1,0 +1,287 @@
+{
+ "slug": "rohan",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "Rohan does/not *exist*",
+ "name": "Rohan",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E2",
+ "next": "TO BE CONTINUED/Episode 3 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "Thirty-one students in class. Fifty-eight said *present.*",
+   "gap": 0.25,
+   "say": "Thirty-one students in class. Fifty-eight said present.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "*Priya?*",
+   "gap": 0.15,
+   "mood": "tender",
+   "who": "p",
+   "say": "*प्रिया*?"
+  },
+  {
+   "id": "x1",
+   "text": "Present, *sir.*",
+   "gap": 0.3,
+   "mood": "deadpan",
+   "who": "boy-deep",
+   "as": "x",
+   "say": "प्रेज़ेंट, *सर*."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Kabir used to do all the voices. He retired. The amateurs took *over.*",
+   "gap": 0.25,
+   "say": "Kabeer used to do all the voices. He retired. The amateurs took over.",
+   "act": 0.4
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "He and Meher are one roll number now. One absent, both *absent.*",
+   "gap": 0.25,
+   "say": "He and Meh-her are one roll number now. One absent, both absent.",
+   "act": 0.4
+  },
+  {
+   "id": "p2",
+   "text": "Roll number sixty-one. *Rohan?*",
+   "gap": 0.1,
+   "mood": "tender",
+   "who": "p",
+   "say": "रोल नंबर सिक्स्टी-वन. *रोहन*?"
+  },
+  {
+   "id": "x2",
+   "text": "*Present,* sir!",
+   "gap": 0.0,
+   "mood": "excited",
+   "who": "boy-eager",
+   "as": "x",
+   "say": "*प्रेज़ेंट*, सर!"
+  },
+  {
+   "id": "x3",
+   "text": "Present, *sir.*",
+   "gap": 0.0,
+   "mood": "tired",
+   "who": "boy-cold",
+   "as": "x",
+   "say": "प्रेज़ेंट, *सर*."
+  },
+  {
+   "id": "x4",
+   "text": "*Yes,* sir!",
+   "gap": 0.5,
+   "mood": "happy",
+   "who": "girl-sleepy",
+   "as": "x",
+   "say": "*येस*, सर!"
+  },
+  {
+   "id": "p3",
+   "text": "Rohan hai hi nahi. Maine subah *banaya.*",
+   "gap": 0.4,
+   "mood": "teasing",
+   "who": "p",
+   "say": "रोहन है ही नहीं. मैंने सुबह *बनाया*."
+  },
+  {
+   "id": "p4",
+   "text": "Aaj sab absent. *Rohan* ko chhod ke.",
+   "gap": 0.3,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "आज सब absent. *रोहन* को छोड़ के."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "He does not exist. And he is still above *seventy-five.*",
+   "gap": 0.35,
+   "say": "He does not exist. And he is still above seventy-five.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "Sir. Hum dono *chup* the.",
+   "gap": 0.3,
+   "mood": "embarrassed",
+   "who": "m",
+   "say": "Sir. हम दोनों *चुप* थे."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "We two. I heard it. He heard it *louder.*",
+   "gap": 0.5,
+   "say": "We two. I heard it. He heard it louder.",
+   "act": 0.3
+  },
+  {
+   "id": "p5",
+   "text": "Isliye register ab *tum* laoge.",
+   "gap": 0.15,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "इसलिए register अब *तुम* लाओगे."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "He gave them me. He kept the *pen.*",
+   "gap": 0.3,
+   "say": "He gave them me. He kept the pen.",
+   "act": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "Hi. CR. Unpaid customer care. Late mat *hona.*",
+   "gap": 0.3,
+   "mood": "tired",
+   "who": "t",
+   "say": "हाय. सी-आर. अनपेड कस्टमर केयर. लेट मत *होना*."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "I am the attendance register. I spent that night in his bag. On half a *samosa.*",
+   "gap": 0.3,
+   "say": "I am the attendance register. I spent that night in his bag. On half a samosa.",
+   "act": 0.3
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "At two a.m., he took me to the *mirror.*",
+   "gap": 2.0,
+   "say": "At two A.M., he took me to the mirror.",
+   "act": 0.4
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Thirty voices. None for his own *name.*",
+   "gap": 0.7,
+   "say": "Thirty voices. None for his own name.",
+   "act": 0.4
+  }
+ ]
+}

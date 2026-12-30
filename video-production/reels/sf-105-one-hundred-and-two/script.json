@@ -1,0 +1,293 @@
+{
+ "slug": "one-hundred-and-two",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "His highest/*score:* 102",
+ "name": "One Hundred and Two",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E5",
+ "next": "TO BE CONTINUED/Episode 6 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "His highest score this whole semester? One hundred and *two.*",
+   "gap": 0.3,
+   "say": "His highest score this whole semester? One hundred and two.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It is a *fever.*",
+   "gap": 0.4,
+   "say": "It is a fever.",
+   "act": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Lab in twenty minutes. Two hours. One absent, both *absent.*",
+   "gap": 0.25,
+   "say": "Lab in twenty minutes. Two hours. One absent, both absent.",
+   "act": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The college doctor has one tablet. For fever, fractures and *feelings.*",
+   "gap": 0.35,
+   "say": "The college doctor has one tablet. For fever, fractures and feelings.",
+   "act": 0.4
+  },
+  {
+   "id": "v1",
+   "text": "Garam paani pi. *Geyser* chala deta hoon.",
+   "gap": 0.3,
+   "mood": "happy",
+   "who": "v",
+   "say": "गरम पानी पी. *Geyser* चला देता हूँ."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The geyser works beautifully. On the *website.*",
+   "gap": 0.35,
+   "say": "The geyser works beautifully. On the website.",
+   "act": 0.3
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "So Meher borrowed the warden's *chair.*",
+   "gap": 0.6,
+   "say": "So Meh-her borrowed the warden's chair.",
+   "act": 0.4
+  },
+  {
+   "id": "v2",
+   "text": "Raat bhar kaam karega toh *yahi* hoga.",
+   "gap": 0.3,
+   "mood": "panic",
+   "who": "v",
+   "say": "रात भर काम करेगा तो *यही* होगा."
+  },
+  {
+   "id": "m1",
+   "text": "Kaunsa *kaam?*",
+   "gap": 0.5,
+   "mood": "plain",
+   "who": "m",
+   "say": "कौनसा *काम*?"
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "For five nights, her cafe had sent her home at two. She thought they had become *kind.*",
+   "gap": 0.3,
+   "say": "For five nights, her cafe had sent her home at two. She thought they had become kind.",
+   "act": 0.3
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Cafes do not become *kind.*",
+   "gap": 0.35,
+   "say": "Cafes do not become kind.",
+   "act": 0.3
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Kabir was doing the other half. So she could *sleep.*",
+   "gap": 1.5,
+   "say": "Kabeer was doing the other half. So she could sleep.",
+   "act": 0.3
+  },
+  {
+   "id": "m2",
+   "text": "Vicky. Chair *ghumao.*",
+   "gap": 0.5,
+   "mood": "whispering",
+   "who": "m",
+   "say": "विकी. चेयर *घुमाओ*."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Zero point nine percent. The topper threw it away like an old *ticket.*",
+   "gap": 0.5,
+   "say": "Zero point nine percent. The topper threw it away like an old ticket.",
+   "act": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "That evening, the fever let all his voices *out.*",
+   "gap": 0.25,
+   "say": "That evening, the fever let all his voices out.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Anything *else?*",
+   "gap": 0.25,
+   "mood": "tired",
+   "who": "t",
+   "as": "k",
+   "say": "एनीथिंग *एल्स*?"
+  },
+  {
+   "id": "k2",
+   "text": "*Reason?*",
+   "gap": 0.25,
+   "mood": "tired",
+   "who": "g",
+   "as": "k",
+   "say": "*रीज़न*?"
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "And then one that I had never *heard.*",
+   "gap": 0.5,
+   "say": "And then one that I had never heard.",
+   "act": 0.3
+  },
+  {
+   "id": "k3",
+   "text": "...Meher. *Ruk* jao.",
+   "gap": 0.8,
+   "mood": "tender",
+   "who": "k",
+   "say": "...मेहर. *रुक* जाओ."
+  },
+  {
+   "id": "m3",
+   "text": "Yeh kiski *awaaz* thi?",
+   "gap": 0.6,
+   "mood": "whispering",
+   "who": "m",
+   "say": "यह किसकी *आवाज़* थी?"
+  },
+  {
+   "id": "v3",
+   "text": "...Uski *apni.*",
+   "gap": 0.8,
+   "mood": "tender",
+   "who": "v",
+   "say": "...उसकी *अपनी*."
+  }
+ ]
+}

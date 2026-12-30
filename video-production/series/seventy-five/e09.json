@@ -67,7 +67,8 @@
    "say": "तुम बैठो.",
    "en": "You *sit.*",
    "gap": 0.1,
-   "feel": "Forty-first time."
+   "feel": "Forty-first time.",
+   "mood": "plain"
   },
   {
    "id": "m1",
@@ -76,7 +77,8 @@
    "say": "नहीं. तुम.",
    "en": "No. *You.*",
    "gap": 0.35,
-   "feel": "Forty-second time."
+   "feel": "Forty-second time.",
+   "mood": "plain"
   },
   {
    "id": "n2",
@@ -91,10 +93,11 @@
    "id": "v1",
    "who": "v",
    "text": "Dead nahi hai. *Rest* kar raha hai.",
-   "say": "Dead नहीं है. Rest कर रहा है.",
+   "say": "डेड नहीं है. रेस्ट कर रहा है.",
    "en": "It is not dead. It is *resting.*",
    "gap": 0.4,
-   "feel": "A relative at a sickbed."
+   "feel": "A relative at a sickbed.",
+   "mood": "sad"
   },
   {
    "id": "n3",
@@ -112,7 +115,8 @@
    "say": "खाना खाया?",
    "en": "Have you *eaten?*",
    "gap": 0.35,
-   "feel": "She looks at the face, not at the envelope."
+   "feel": "She looks at the face, not at the envelope.",
+   "mood": "tender"
   },
   {
    "id": "n4",
@@ -130,7 +134,8 @@
    "say": "Scholarship पिछले साल बंद हो गई.",
    "en": "The scholarship stopped *last* year.",
    "gap": 0.35,
-   "feel": "To the window. She has never said this sentence aloud."
+   "feel": "To the window. She has never said this sentence aloud.",
+   "mood": "sad"
   },
   {
    "id": "k2",
@@ -139,7 +144,8 @@
    "say": "तो वो envelope?",
    "en": "Then that *envelope?*",
    "gap": 0.3,
-   "feel": "He knows. He wants her to be allowed to say it."
+   "feel": "He knows. He wants her to be allowed to say it.",
+   "mood": "tender"
   },
   {
    "id": "m3",
@@ -148,7 +154,8 @@
    "say": "Cafe. माँ ने पूरी गली में मिठाई बाँटी थी.",
    "en": "The cafe. Maa had given *sweets* to the whole street.",
    "gap": 0.5,
-   "feel": "She laughs a little at the word for sweets, and then it is not funny."
+   "feel": "She laughs a little at the word for sweets, and then it is not funny.",
+   "mood": "sad"
   },
   {
    "id": "k3",
@@ -157,7 +164,8 @@
    "say": "उनको पता चला तो?",
    "en": "What if she finds *out?*",
    "gap": 0.2,
-   "feel": "Careful."
+   "feel": "Careful.",
+   "mood": "tender"
   },
   {
    "id": "m4",
@@ -166,7 +174,8 @@
    "say": "नहीं चलेगा.",
    "en": "She *won't.*",
    "gap": 0.6,
-   "feel": "Quick and sure. This is the lie she believes."
+   "feel": "Quick and sure. This is the lie she believes.",
+   "mood": "plain"
   },
   {
    "id": "n5",

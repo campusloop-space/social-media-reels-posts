@@ -1,0 +1,291 @@
+{
+ "slug": "the-swimming-pool",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "The pool finally/*arrived*",
+ "name": "The Swimming Pool",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E3",
+ "next": "TO BE CONTINUED/Episode 4 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The college brochure promised a swimming *pool.*",
+   "gap": 0.2,
+   "say": "The college brochure promised a swimming pool.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Today, it *arrived.*",
+   "gap": 0.5,
+   "say": "Today, it arrived.",
+   "act": 0.3
+  },
+  {
+   "id": "g1",
+   "text": "Road band hai. Class *chalu* hai.",
+   "gap": 0.25,
+   "mood": "deadpan",
+   "who": "g",
+   "say": "रोड बंद है. क्लास *चालू* है."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Twelve minutes to class. If one is late, both are absent. And I am made of *paper.*",
+   "gap": 0.3,
+   "say": "Twelve minutes to class. If one is late, both are absent. And I am made of paper.",
+   "act": 0.4
+  },
+  {
+   "id": "v1",
+   "text": "Trust me. Bench *tairti* hai.",
+   "gap": 0.7,
+   "mood": "happy",
+   "who": "v",
+   "say": "ट्रस्ट मी. बेंच *तैरती* है."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The bench did not float. The *blazer* did.",
+   "gap": 0.3,
+   "say": "The bench did not float. The blazer did.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Main tumhe utha *loon?*",
+   "gap": 0.2,
+   "mood": "embarrassed",
+   "who": "k",
+   "say": "मैं तुम्हें उठा *लूँ*?"
+  },
+  {
+   "id": "m1",
+   "text": "*Register* ko uthao.",
+   "gap": 0.2,
+   "mood": "plain",
+   "who": "m",
+   "say": "*Register* को उठाओ."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Finally. Somebody with *priorities.*",
+   "gap": 0.35,
+   "say": "Finally. Somebody with priorities.",
+   "act": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big *enough.*",
+   "gap": 0.3,
+   "say": "One umbrella. Hers. Four hundred metres. Two people pretending that it is big enough.",
+   "act": 0.3
+  },
+  {
+   "id": "m2",
+   "text": "Tum bheeg toh nahi *rahe?*",
+   "gap": 0.25,
+   "mood": "tender",
+   "who": "m",
+   "say": "तुम भीग तो नहीं *रहे*?"
+  },
+  {
+   "id": "k2",
+   "text": "*Bilkul* nahi.",
+   "gap": 0.4,
+   "mood": "embarrassed",
+   "who": "k",
+   "say": "*बिल्कुल* नहीं."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Nine fifty-nine. Sir was completely *dry.*",
+   "gap": 0.2,
+   "say": "Nine fifty-nine. Sir was completely dry.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "Main kal raat se *yahin* hoon.",
+   "gap": 0.3,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "मैं कल रात से *यहीं* हूँ."
+  },
+  {
+   "id": "m3",
+   "text": "Present, sir. *Dono.*",
+   "gap": 0.4,
+   "mood": "happy",
+   "who": "m",
+   "say": "प्रेज़ेंट, सर. *दोनों*."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "I am paper. I notice *water.*",
+   "gap": 0.35,
+   "say": "I am paper. I notice water.",
+   "act": 0.4
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Her side was dry. His side was a *river.*",
+   "gap": 0.35,
+   "say": "Her side was dry. His side was a river.",
+   "act": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He had held it over her the whole *way.*",
+   "gap": 1.6,
+   "say": "He had held it over her the whole way.",
+   "act": 0.3
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "I have two columns, present and absent. That goes in *neither.*",
+   "gap": 0.4,
+   "say": "I have two columns, present and absent. That goes in neither.",
+   "act": 0.4
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Then he saw the handle. An *owl.*",
+   "gap": 0.5,
+   "say": "Then he saw the handle. An owl.",
+   "act": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "And an *address.*",
+   "gap": 0.7,
+   "say": "And an address.",
+   "act": 0.4
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "slug": "the-slowest-walk",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "Late for class./On *purpose.*",
+ "name": "The Slowest Walk",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E10",
+ "next": "TO BE CONTINUED/Episode 11 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "The slowest walk to class in the history of this *college.*",
+   "gap": 0.25,
+   "say": "The slowest walk to class in the history of this college.",
+   "act": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Seventy-four point nine percent. No exam. No *respect.*",
+   "gap": 0.3,
+   "say": "Seventy-four point nine percent. No exam. No respect.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "Exam form bhara. Ek minute mein: not *eligible.*",
+   "gap": 0.35,
+   "mood": "deadpan",
+   "who": "m",
+   "say": "एग्ज़ाम फ़ॉर्म भरा. एक मिनट में: नॉट *एलिजिबल*."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One more class, and she can sit the exam. And she won't need *him* anymore.",
+   "gap": 0.35,
+   "say": "One more class, and she can sit the exam. And she won't need him anymore.",
+   "act": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "So Meher tied her laces. She was wearing *slippers.*",
+   "gap": 0.35,
+   "say": "So Meh-her tied her laces. She was wearing slippers.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "*Paani* pi loon?",
+   "gap": 0.15,
+   "mood": "plain",
+   "who": "k",
+   "say": "*पानी* पी लूँ?"
+  },
+  {
+   "id": "m2",
+   "text": "Teesri bottle hai. *Aaram* se.",
+   "gap": 0.35,
+   "mood": "teasing",
+   "who": "m",
+   "say": "तीसरी bottle है. *आराम* से."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "They helped the guard cross the road. He had not *asked.*",
+   "gap": 0.35,
+   "say": "They helped the guard cross the road. He had not asked.",
+   "act": 0.3
+  },
+  {
+   "id": "k2",
+   "text": "Bhaiya, print. *Kuch* bhi.",
+   "gap": 0.5,
+   "mood": "plain",
+   "who": "k",
+   "say": "भैया, print. *कुछ* भी."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And at nine sharp, the class came to *them.*",
+   "gap": 0.3,
+   "say": "And at nine sharp, the class came to them.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "Jahan main hoon, *class* wahan hai.",
+   "gap": 0.4,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "जहाँ मैं हूँ, *क्लास* वहाँ है."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Seventy-five point zero. He took out the red pen. One line, and she is *done.*",
+   "gap": 1.5,
+   "say": "Seventy-five point zero. He took out the red pen. One line, and she is done.",
+   "act": 0.3
+  },
+  {
+   "id": "k3",
+   "text": "Sir. Do attendance *galat* hain.",
+   "gap": 0.5,
+   "mood": "panic",
+   "who": "k",
+   "say": "Sir. दो attendance *ग़लत* हैं."
+  },
+  {
+   "id": "k4",
+   "text": "August. Woh so rahi thi. *Maine* bola tha.",
+   "gap": 0.5,
+   "mood": "sad",
+   "who": "k",
+   "say": "August. वो सो रही थी. *मैंने* बोला था."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Minus two. Seventy-four point one. *Eight* more classes.",
+   "gap": 0.35,
+   "say": "Minus two. Seventy-four point one. Eight more classes.",
+   "act": 0.4
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "The most honest thing he ever said. And the most *selfish.*",
+   "gap": 0.5,
+   "say": "The most honest thing he ever said. And the most selfish.",
+   "act": 0.4
+  },
+  {
+   "id": "m3",
+   "text": "Tum August se mera *naam* bol rahe ho?",
+   "gap": 1.0,
+   "mood": "whispering",
+   "who": "m",
+   "say": "तुम August से मेरा *नाम* बोल रहे हो?"
+  }
+ ]
+}

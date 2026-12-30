@@ -84,10 +84,11 @@
    "id": "m1",
    "who": "m",
    "text": "Exam form bhara. Ek minute mein: not *eligible.*",
-   "say": "Exam form भरा. एक minute में: not eligible.",
+   "say": "एग्ज़ाम फ़ॉर्म भरा. एक मिनट में: नॉट एलिजिबल.",
    "en": "I filled the exam form. One minute later: not *eligible.*",
    "gap": 0.35,
-   "feel": "Flat, showing him the phone. She is almost impressed by the speed."
+   "feel": "Flat, showing him the phone. She is almost impressed by the speed.",
+   "mood": "deadpan"
   },
   {
    "id": "n3",
@@ -114,7 +115,8 @@
    "say": "पानी पी लूँ?",
    "en": "Can I drink some *water?*",
    "gap": 0.15,
-   "feel": "Innocent."
+   "feel": "Innocent.",
+   "mood": "plain"
   },
   {
    "id": "m2",
@@ -123,7 +125,8 @@
    "say": "तीसरी bottle है. आराम से.",
    "en": "That's bottle three. Take your *time.*",
    "gap": 0.35,
-   "feel": "Kind. Much too kind."
+   "feel": "Kind. Much too kind.",
+   "mood": "teasing"
   },
   {
    "id": "n5",
@@ -141,7 +144,8 @@
    "say": "भैया, print. कुछ भी.",
    "en": "Bhaiya, one print. *Anything.*",
    "gap": 0.5,
-   "feel": "At the xerox shop, as if this was a normal order."
+   "feel": "At the xerox shop, as if this was a normal order.",
+   "mood": "plain"
   },
   {
    "id": "n6",
@@ -156,10 +160,11 @@
    "id": "p1",
    "who": "p",
    "text": "Jahan main hoon, *class* wahan hai.",
-   "say": "जहाँ मैं हूँ, class वहाँ है.",
+   "say": "जहाँ मैं हूँ, क्लास वहाँ है.",
    "en": "Where I am, there is *class.*",
    "gap": 0.4,
-   "feel": "The same sentence as in the lift, a little prouder."
+   "feel": "The same sentence as in the lift, a little prouder.",
+   "mood": "deadpan"
   },
   {
    "id": "n7",
@@ -177,7 +182,8 @@
    "say": "Sir. दो attendance ग़लत हैं.",
    "en": "Sir. Two of those are *wrong.*",
    "gap": 0.5,
-   "feel": "Own voice, too loud, before he can stop himself."
+   "feel": "Own voice, too loud, before he can stop himself.",
+   "mood": "panic"
   },
   {
    "id": "k4",
@@ -186,7 +192,8 @@
    "say": "August. वो सो रही थी. मैंने बोला था.",
    "en": "August. She was asleep. *I* said it.",
    "gap": 0.5,
-   "feel": "Quieter. Looking at the page and not at her."
+   "feel": "Quieter. Looking at the page and not at her.",
+   "mood": "sad"
   },
   {
    "id": "n8",
@@ -213,7 +220,8 @@
    "say": "तुम August से मेरा नाम बोल रहे हो?",
    "en": "You've been saying my *name* since August?",
    "gap": 1.0,
-   "feel": "She should be angry. The voice has not decided yet."
+   "feel": "She should be angry. The voice has not decided yet.",
+   "mood": "whispering"
   }
  ],
  "shots": [

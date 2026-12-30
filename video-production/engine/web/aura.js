@@ -131,7 +131,7 @@ export function stage({ scene, camera, logo, script }, { place = 'quad', set = n
   A.stone = (w) => { w.rock ||= (() => { const l = [], g = (m) => (m === w.faceMat ? m : rock); w.root.traverse((o) => { if (o.isMesh) l.push([o, o.material, Array.isArray(o.material) ? o.material.map(g) : g(o.material)]); }); return l; })(); w.rock.forEach(([o, , m]) => { o.material = m; }); stones.push(w); };
 
   // ---- acting ----
-  A.saying = (id, t) => script.lines.some((l) => l.who === id && t >= l.at && t < l.at + (l.secs || l.max * 0.8)) && Math.sin(t * 30) > -0.35;
+  A.saying = (id, t) => script.lines.some((l) => (l.as || l.who) === id && t >= l.at && t < l.at + (l.secs || l.max * 0.8)) && Math.sin(t * 30) > -0.35;
   const faceOf = (w, t, f) => { const o = { ...(typeof f === 'string' ? FACES[f] : f) }; if (!o) return COOL; if ((o.eyes ?? 1) > 0.4 && Math.abs(((t + (w.id || '').length * 0.7) % 2.9) - 1.4) < 0.055) o.eyes = 0.08; if (A.saying(w.id, t)) o.mouth = 'talk'; return o; };
   A.put = (w, t, { x = 0, y = 0, z = 0, yaw = 0, tilt = 0, pose = 'stand', face = COOL, seat = false } = {}) => { const r = w.root; r.visible = true; r.position.set(x, y, z); r.rotation.set(tilt, yaw, 0); w.pose(typeof pose === 'string' ? poseOf(pose, t, seat) : pose); if (w.mood) w.mood(typeof face === 'string' ? (A.saying('giant', t) ? 'speak' : face) : 'stern'); else w.face(faceOf(w, t, face)); (w.extra || []).forEach((f) => f(t)); if (w.tick) w.tick(t); return V(x, y, z); };
   // Walks on the beat. `hands`: pocket, pockets, cup, free, or arm angles.

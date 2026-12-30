@@ -1,0 +1,270 @@
+{
+ "slug": "one-star",
+ "fps": 30,
+ "coverAt": 1,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "fx": [],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.4,
+ "card": 1.9,
+ "badgeFor": 3,
+ "title": "You can *read*/through it",
+ "name": "One Star",
+ "series": "SEVENTY-FIVE",
+ "episode": "S1 E8",
+ "next": "TO BE CONTINUED/Episode 9 is next",
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.4,
+   "semitones": -0.6
+  },
+  "k": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 0
+  },
+  "m": {
+   "lang": "hi",
+   "ref": "hi_meher.wav",
+   "semitones": 0
+  },
+  "p": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 0
+  },
+  "g": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 0
+  },
+  "v": {
+   "lang": "hi",
+   "ref": "hi_narrator.wav",
+   "semitones": 1.2
+  },
+  "t": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  },
+  "maa": {
+   "lang": "hi",
+   "ref": "hi_mother.wav",
+   "semitones": 0
+  },
+  "boy-cold": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.4
+  },
+  "boy-deep": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.8
+  },
+  "boy-eager": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 2.2
+  },
+  "girl-sleepy": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 1
+  },
+  "rohan": {
+   "lang": "hi",
+   "ref": "hi_kabir.wav",
+   "semitones": 1.8
+  },
+  "cook": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": -1.2
+  },
+  "uncle": {
+   "lang": "hi",
+   "ref": "hi_professor.wav",
+   "semitones": 1.2
+  },
+  "bandmaster": {
+   "lang": "hi",
+   "ref": "hi_guard.wav",
+   "semitones": 1.4
+  },
+  "aunty": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": 0
+  },
+  "inspector": {
+   "lang": "hi",
+   "ref": "hi_warden.wav",
+   "semitones": -0.8
+  },
+  "class": {
+   "lang": "hi",
+   "ref": "hi_friend.wav",
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "This is dal. Please read the notice *through* it.",
+   "gap": 0.4,
+   "say": "This is dal. Please read the notice through it.",
+   "act": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "It says: the cook is on *strike.*",
+   "gap": 0.3,
+   "say": "It says: the cook is on strike.",
+   "act": 0.4
+  },
+  {
+   "id": "x1",
+   "text": "“Dal itni saaf, *RTI* ki zaroorat nahi.” Ek star.",
+   "gap": 0.3,
+   "mood": "sad",
+   "who": "cook",
+   "as": "x",
+   "say": "दाल इतनी साफ़, *आर-टी-आई* की ज़रूरत नहीं. एक स्टार."
+  },
+  {
+   "id": "x2",
+   "text": "*Rohan* sorry bolega. Tab khaana banega.",
+   "gap": 0.25,
+   "mood": "stern",
+   "who": "cook",
+   "as": "x",
+   "say": "*रोहन* sorry बोलेगा. तब खाना बनेगा."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not *exist.*",
+   "gap": 0.3,
+   "say": "Sixty hungry students. No lunch, no class. No class, no percentage. And Rohan does not exist.",
+   "act": 0.4
+  },
+  {
+   "id": "v1",
+   "text": "Main Rohan hoon. Yahan *vacancy* hai?",
+   "gap": 0.7,
+   "mood": "plain",
+   "who": "v",
+   "say": "मैं रोहन हूँ. यहाँ *vacancy* है?"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Next, they sent the boy with thirty *voices.*",
+   "gap": 0.25,
+   "say": "Next, they sent the boy with thirty voices.",
+   "act": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "Bhaiya, Rohan. Dal... *achchi* thi.",
+   "gap": 0.4,
+   "mood": "embarrassed",
+   "who": "rohan",
+   "as": "k",
+   "say": "भैया, रोहन. दाल... *अच्छी* थी."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And just like that, the gas came back *on.*",
+   "gap": 0.25,
+   "say": "And just like that, the gas came back on.",
+   "act": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Forty minutes. Nine kilos of potatoes. And one *question.*",
+   "gap": 0.35,
+   "say": "Forty minutes. Nine kilos of potatoes. And one question.",
+   "act": 0.4
+  },
+  {
+   "id": "m1",
+   "text": "Rohan bol diya. *Kabir* kyun nahi?",
+   "gap": 0.7,
+   "mood": "tender",
+   "who": "m",
+   "say": "रोहन बोल दिया. *कबीर* क्यों नहीं?"
+  },
+  {
+   "id": "k2",
+   "text": "Koi word atke, toh main *badal* deta hoon.",
+   "gap": 0.5,
+   "mood": "plain",
+   "who": "k",
+   "say": "कोई word अटके, तो मैं *बदल* देता हूँ."
+  },
+  {
+   "id": "k3",
+   "text": "Naam... badal nahi *sakta.*",
+   "gap": 1.7,
+   "mood": "tender",
+   "who": "k",
+   "say": "नाम... बदल नहीं *सकता*."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She did not say sorry. She is a topper. She found a *method.*",
+   "gap": 0.4,
+   "say": "She did not say sorry. She is a topper. She found a method.",
+   "act": 0.4
+  },
+  {
+   "id": "p1",
+   "text": "*Kabir?*",
+   "gap": 1.3,
+   "mood": "deadpan",
+   "who": "p",
+   "say": "*कबीर*?"
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Two knocks. Sir looked at the bench. And he wrote, *present.*",
+   "gap": 0.5,
+   "say": "Two knocks. Sir looked at the bench. And he wrote, present.",
+   "act": 0.4
+  },
+  {
+   "id": "m2",
+   "text": "Do hafte. Phir *seventy-five.*",
+   "gap": 0.5,
+   "mood": "happy",
+   "who": "m",
+   "say": "दो हफ़्ते. फिर *सेवेंटी-फ़ाइव*."
+  },
+  {
+   "id": "k4",
+   "text": "Aur seventy-five ke *baad?*",
+   "gap": 1.2,
+   "mood": "embarrassed",
+   "who": "k",
+   "say": "और सेवेंटी-फ़ाइव के *बाद*?"
+  }
+ ]
+}
