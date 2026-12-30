@@ -71,6 +71,20 @@ class Choosing(unittest.TestCase):
         self.assertLess(hear_hi.judge("कभी नहीं यार कभी नहीं", line, 3, 2), good)
         self.assertLess(hear_hi.judge("कभी नहीं यार कभी नहीं", line, 9, 20), good)
 
+    def test_finds_where_a_short_line_babbles_on(self):
+        words = [("नहीं", 0.5, 0.9), ("तू", 1.0, 1.0), ("से", 1.1, 1.2), ("नहीं", 1.5, None)]
+        self.assertEqual(hear_hi.babble(words, ["*नहीं*."], 1.6), (0.5, 0.9))
+        self.assertIsNone(hear_hi.babble([("कभी", 0.3, 0.3), ("नहीं", 0.7, None)], ["कभी नहीं"], 0.8))
+        self.assertIsNone(hear_hi.babble([("नहीं", 0.5, None)], ["नहीं"], 0.6))
+
+    def test_cuts_in_the_pause_and_fades_out(self):
+        rate = 1000
+        wave = np.concatenate([np.full(500, 0.3), np.zeros(200), np.full(400, 0.3)]).astype(np.float32)
+        kept = hear_hi.cut(wave, rate, 0.48, 0.72)
+        self.assertTrue(0.5 < len(kept) / rate < 0.5 + 0.2 + hear_hi.PAD)
+        self.assertEqual(kept.max(), np.float32(0.3))
+        self.assertFalse(kept[-int(hear_hi.PAD * rate):].any())
+
 
 if __name__ == "__main__":
     unittest.main()
