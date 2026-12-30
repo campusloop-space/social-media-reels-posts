@@ -39,6 +39,8 @@ case $candidate in
     get datasets/google/fleurs 70bb2e84b976b7e960aa89f1c648e09c59f894dd fleurs data/hi_in/dev.tsv data/hi_in/audio/dev.tar.gz
     tar -xzf fleurs/data/hi_in/audio/dev.tar.gz -C fleurs
     python "$here/gen_human.py" "$out" fleurs/data/hi_in/dev.tsv fleurs/dev ;;
+  human-studio)
+    python "$here/gen_human_studio.py" "$out" ;;
   chatterbox)
     venv torch==2.6.0 torchaudio==2.6.0 --index-url $cpu && pip install -q "chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox@cc812d31d4a9b05452a1b906b086f5417a4cbd4a"
     get ResembleAI/Chatterbox-Multilingual-hi 82ca71273cc2a9ab19efdf8315f865c1a5af0ee7 box grapheme_mtl_merged_expanded_v1.json s3gen_v3.pt t3_hi.safetensors
