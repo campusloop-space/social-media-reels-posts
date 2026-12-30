@@ -1,0 +1,34 @@
+{
+ "voices": {
+  "meher": {"lang": "hi", "ref": "hi_meher.wav", "seed": 1},
+  "kabir": {"lang": "hi", "ref": "hi_kabir.wav", "seed": 1},
+  "narrator": {"lang": "hi", "ref": "hi_narrator.wav", "seed": 1},
+  "professor": {"lang": "hi", "ref": "hi_professor.wav", "seed": 1},
+  "guard": {"lang": "hi", "ref": "hi_guard.wav", "seed": 1},
+  "warden": {"lang": "hi", "ref": "hi_warden.wav", "seed": 1},
+  "mother": {"lang": "hi", "ref": "hi_mother.wav", "seed": 1},
+  "friend": {"lang": "hi", "ref": "hi_friend.wav", "seed": 1}
+ },
+ "lines": [
+  {"id": "g1", "who": "meher", "text": "Main? Teri? Kabhi nahi.", "say": "मैं? तेरी? कभी नहीं।", "mood": "teasing", "max": 3},
+  {"id": "g2", "who": "meher", "text": "Arre nahi yaar, woh bas... project partner hai.", "say": "अरे नहीं यार, वो बस... प्रोजेक्ट पार्टनर है।", "mood": "embarrassed", "max": 4},
+  {"id": "g3", "who": "meher", "text": "Sun, peeche mat dekhna. Woh wahin khada hai.", "say": "सुन, पीछे मत देखना। वो वहीं खड़ा है।", "mood": "whispering", "max": 4},
+  {"id": "b1", "who": "kabir", "text": "Tu proxy laga degi meri?", "say": "तू प्रॉक्सी लगा देगी मेरी?", "mood": "teasing", "max": 3},
+  {"id": "b2", "who": "kabir", "text": "Bhai, subah aath baje ki class kaun rakhta hai?", "say": "भाई, सुबह आठ बजे की क्लास कौन रखता है?", "mood": "tired", "max": 4},
+  {"id": "b3", "who": "kabir", "text": "Assignment aaj submit karna tha? Kisi ne bataya kyun nahi?", "say": "असाइनमेंट आज सबमिट करना था? किसी ने बताया क्यों नहीं?", "mood": "panic", "max": 4.5},
+  {"id": "n1", "who": "narrator", "text": "Is college mein attendance hi sab kuch hai. Pyaar baad mein.", "say": "इस कॉलेज में अटेंडेंस ही सब कुछ है। प्यार बाद में।", "mood": "deadpan", "max": 5},
+  {"id": "n2", "who": "narrator", "text": "Pachhattar percent. Bas itna hi chahiye tha.", "say": "पचहत्तर परसेंट। बस इतना ही चाहिए था।", "mood": "deadpan", "max": 4},
+  {"id": "n3", "who": "narrator", "text": "Aur phir, library mein, usne pehli baar use dekha.", "say": "और फिर, लाइब्रेरी में, उसने पहली बार उसे देखा।", "mood": "tender", "max": 5},
+  {"id": "p1", "who": "professor", "text": "Attendance short hai tumhari. Exam mein baithne nahi dunga.", "say": "अटेंडेंस शॉर्ट है तुम्हारी। एग्ज़ाम में बैठने नहीं दूँगा।", "mood": "stern", "max": 4.5},
+  {"id": "p2", "who": "professor", "text": "Waah. Aaj toh aap time pe aa gaye.", "say": "वाह। आज तो आप टाइम पे आ गए।", "mood": "sarcastic", "max": 3.5},
+  {"id": "p3", "who": "professor", "text": "Main is college mein tees saal se padha raha hoon. Sab dekha hai maine.", "say": "मैं इस कॉलेज में तीस साल से पढ़ा रहा हूँ। सब देखा है मैंने।", "mood": "tired", "max": 5},
+  {"id": "c1", "who": "guard", "text": "Ruko! ID card dikhao pehle.", "say": "रुको! आईडी कार्ड दिखाओ पहले।", "mood": "stern", "max": 3.5},
+  {"id": "c2", "who": "guard", "text": "Raat ke gyarah baje kahan se aa rahe ho?", "say": "रात के *ग्यारह* बजे कहाँ से आ रहे हो?", "mood": "plain", "max": 4},
+  {"id": "w1", "who": "warden", "text": "Das baje ke baad gate band. Koi bahana nahi chalega.", "say": "दस बजे के बाद गेट बंद। कोई बहाना नहीं चलेगा।", "mood": "stern", "max": 5},
+  {"id": "w2", "who": "warden", "text": "Accha? Library mein thi? Raat ke barah baje?", "say": "अच्छा? लाइब्रेरी में थी? रात के बारह बजे?", "mood": "sarcastic", "max": 5},
+  {"id": "m1", "who": "mother", "text": "Beta, khana kha liya na? Awaaz thaki hui lag rahi hai.", "say": "बेटा, खाना खा लिया ना? आवाज़ थकी हुई लग रही है।", "mood": "tender", "max": 5},
+  {"id": "m2", "who": "mother", "text": "Yeh Kabir kaun hai? Bas aise hi pooch rahi hoon.", "say": "ये कबीर कौन है? बस ऐसे ही पूछ रही हूँ।", "mood": "teasing", "max": 4.5},
+  {"id": "f1", "who": "friend", "text": "Oh my god, usne tujhe dekha! Pakka dekha!", "say": "ओ माय गॉड, उसने तुझे देखा! पक्का देखा!", "mood": "excited", "max": 4},
+  {"id": "f2", "who": "friend", "text": "Chal na yaar, canteen mein samosa khate hain.", "say": "चल ना यार, कैंटीन में समोसा खाते हैं।", "mood": "happy", "max": 4}
+ ]
+}

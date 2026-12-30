@@ -1,0 +1,13 @@
+{
+ "voices": {"narrator": {"ref": "narrator.wav", "act": 0.5, "seed": 11}},
+ "lines": [
+  {"id": "e1", "who": "narrator", "max": 4, "text": "In this college, attendance is everything. Love comes later."},
+  {"id": "e2", "who": "narrator", "max": 3, "text": "Seventy five percent. That was all he needed."},
+  {"id": "e3", "who": "narrator", "max": 4, "text": "And then, in the library, he saw her for the first time."},
+  {"id": "e4", "who": "narrator", "max": 3, "text": "Me? For you? Never."},
+  {"id": "e5", "who": "narrator", "max": 3, "text": "Will you mark my attendance for me?"},
+  {"id": "e6", "who": "narrator", "max": 3, "text": "Who even keeps a class at eight in the morning?"},
+  {"id": "e7", "who": "narrator", "max": 4, "text": "The assignment was due today? Why did nobody tell me?"},
+  {"id": "e8", "who": "narrator", "max": 4, "text": "I have been teaching here for thirty years. I have seen it all."}
+ ]
+}
