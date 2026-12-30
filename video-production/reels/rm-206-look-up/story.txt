@@ -22,7 +22,7 @@ mess.tube | cu me 0 | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | - | I gave u
 . | insert thali | me@a1:hold:sad | thali=x@me | Extra *paneer.* Again. I used to think I had a nice *face.*
 . | cu me 4 in | me@0.4,-3.3,180:_:calm dev1@0.2,-5.5#kitchen | - | me: Thank you, *bhaiya.*
 . | ecu me 0 in | me@0.4,-3.3,180:_:shock dev1@0.2,-5.5#kitchen | fx=drop ; sfx=heart | And I *heard* myself. // [0.6]
-. | insert thali | dev1@mid:hold:calm#kitchen | thali=x@dev1 ; sfx=heart | On his wrist... a red *thread.* Maa tied the same one on *me.*
+. | at:-0.25,1.7,3.2>-0.08,1.45,0:38 in | dev1@mid:hold:calm#kitchen | thali=x@dev1*0.6 ; sfx=heart | On his wrist... a red *thread.* Maa tied the same one on *me.*
 home.day | cu mom 4 | mom@table:_:smile papa@behind | - | mom: One for each son. So you never lose each *other.*
 mess.tube | cu me 0 | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | - | Sixty days. Three times a day. I had looked at the *plate.*
 . | ecu me 0 in | me@0.4,-3.3,180:_:worry dev1@0.2,-5.5#kitchen | sfx=heart | I had never looked *up.*

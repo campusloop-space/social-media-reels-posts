@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       reels:
-        description: Folder names under video-production/reels, separated by spaces. A trailing * is allowed.
+        description: Folder names under video-production/reels, separated by spaces. A trailing * is allowed. At most 350 characters, because the list names the concurrency group.
         default: cl-*
       release:
         description: Release tag for the finished files. Leave empty to only keep them as artifacts. A remix also takes the finished video from it.

@@ -16,7 +16,7 @@ caption: ROOM 217, Season 1 finale. Watch Golu's face in the first ten seconds a
 quad.dusk | cu me 0 in | me@midR:_:flat her@midL pal@0.1,-1.4 | fx=cover | My missing brother sends money home... from *inside* this campus.
 . | cu pal 0 | pal@0.1,-1.4:_:worry me@midR her@midL | - | pal: Maybe we should... *let it go?*
 . | two her me | her@midL:_:angry me@midR:_:angry | - | her: Never. // me: Tomorrow is the *first.* He always posts on the *first.*
-quad.day | cu x2 4 | x2@stall:cross:flat me@stallB | - | x2: The envelope boy? Comes at *nine.* Never says a *word.*
+quad.day | cu x2 -50 | x2@stall:cross:flat me@stallB | - | x2: The envelope boy? Comes at *nine.* Never says a *word.*
 . | two her me whip | her@midL:hold:side me@midR:hold:cool | open=TREE/TREE/*TREE*@me ; umbrella=black@her | her: You look like a *thief.* // me: I look like a *tree.*
 . | cu her 0 | her@midL:_:flat me@midR | - | her: And where's *Golu?* // me: *Fever.* // her: How... *convenient.*
 . | insert clock | me@mid:hold | clock=9:00/AM@me ; sfx=bell | Nine *o'clock.* My heart was louder than the *bell.*

@@ -15,7 +15,7 @@ caption: ROOM 217, Season 2, Episode 5. Now go back and watch how those eleven b
 room.lamp | two pal me 8 in | pal@midL:hug:sad me@midR:hold:angry | phone=Unknown/<Did he get/<the letter?@me ; fx=cover | me: *Read* it. // pal: Bro... // me: ^Read it out *loud!*
 . | cu pal 0 in | pal@midL:hug:sad me@midR | - | pal: {0.94} Did he get... the *letter.*
 . | cu me 0 | me@midR:_:angry pal@midL | - | Every letter. Under my pillow. It was *him.*
-. | cu me 6 | me@midR:palm:angry pal@midL | - | me: You *fainted!* When the letter came in! // pal: No, no. That part was *real.*
+. | cu me 6 | me@midR:point:angry pal@midL | - | me: You *fainted!* When the letter came in! // pal: No, no. That part was *real.*
 . | cu pal 4 in | pal@midL:_:sad me@midR | - | pal: First year. No money for the *mess.* I told everyone I was on a *diet.*
 mess.night | cu dev1 0 in | dev1@0.2,-5.5:offer:calm#kitchen pal@0.3,-3.3,180:_:sad | - | pal: One man *noticed.* // pal: He gave me a plate. With extra *dal.* Every day. For *months.*
 room.lamp | cu pal 0 | pal@midL:_:sad me@midR | - | pal: He asked for only one thing. Keep the second bed *empty.*
