@@ -1,0 +1,29 @@
+{
+ "title": "Your/*weakness?*", "slug": "weakness", "duration": 30.0, "fps": 30, "coverAt": 7.6,
+ "beat": { "first": 5.3333, "interval": 0.333333, "drops": [5.3333, 21.3333], "silence": [17.33, 21.33] },
+ "song": { "id": "M-UHJK", "file": "aura-3.mp3", "parts": [[18.0755, 35.4088], [67.4088, 80.1]] },
+ "voices": { "hero": { "ref": "am_michael.wav", "act": 0.5, "semitones": -1.0 }, "giant": { "ref": "af_bella.wav", "act": 0.6, "semitones": -4.0, "giant": true, "gain": 1.2 }, "hr": { "ref": "af_bella.wav", "act": 0.5 }, "suit": { "ref": "am_fenrir.wav", "act": 0.3 } },
+ "lines": [
+  { "id": "l1", "who": "hero", "at": 0.05, "max": 1.2, "text": "Placement *season.*" },
+  { "id": "l2", "who": "suit", "at": 1.4, "max": 2.1, "text": "“I am a *passionate team player.*”", "say": "I am a passionate team player." },
+  { "id": "l3", "who": "hero", "at": 3.85, "max": 0.9, "text": "Not *me.*" },
+  { "id": "l4", "who": "giant", "at": 17.6, "max": 1.6, "text": "Your *WEAKNESS?*", "say": "Your weakness?" },
+  { "id": "l5", "who": "hero", "at": 19.5, "max": 1.0, "text": "*Samosas.*", "say": "Samosas." },
+  { "id": "l6", "who": "hr", "at": 24.65, "max": 1.3, "text": "When can you *join?*" },
+  { "id": "l7", "who": "hero", "at": 26.02, "max": 0.85, "text": "After *lunch.*" }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "Placement *season.*", "at": 0.05, "until": 1.3, "y": 0.73 },
+  { "text": "“I am a *passionate team player.*”", "at": 1.36, "until": 3.6, "y": 0.73 },
+  { "text": "Not *me.*", "at": 3.8, "until": 5.3, "y": 0.75, "size": 1.1 },
+  { "text": "Your *WEAKNESS?*", "at": 17.58, "until": 19.3, "y": 0.77, "size": 1.15 },
+  { "text": "*Samosas.*", "at": 19.48, "until": 21.3, "y": 0.75, "size": 1.2 },
+  { "text": "When can you *join?*", "at": 24.62, "until": 25.95, "y": 0.73 },
+  { "text": "After *lunch.*", "at": 26.0, "until": 27.3, "y": 0.73 }
+ ],
+ "fx": [
+  { "fx": "steps", "at": 0.1, "gain": 0.2 }, { "fx": "steps", "at": 1.6, "gain": 0.16 }, { "fx": "boom", "at": 5.33, "gain": 0.38 }, { "fx": "riser", "at": 5.6, "gain": 0.12, "secs": 2.2 }, { "fx": "boom", "at": 14.3, "gain": 0.3, "secs": 1.2 }, { "fx": "ding", "at": 20.45, "gain": 0.25 },
+  { "fx": "boom", "at": 21.35, "gain": 0.45, "secs": 1.4, "freq": 90 }, { "fx": "boom", "at": 21.67, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 22.0, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 22.35, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 22.92, "gain": 0.3 }, { "fx": "boom", "at": 27.35, "gain": 0.3 }, { "fx": "crowd", "at": 27.8, "gain": 0.2, "secs": 2.0 }
+ ]
+}

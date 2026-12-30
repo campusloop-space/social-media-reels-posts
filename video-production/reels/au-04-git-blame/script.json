@@ -1,0 +1,35 @@
+{
+ "title": "Who did the/*work?*", "slug": "git-blame", "duration": 29.7, "fps": 30, "coverAt": 22.2,
+ "beat": { "first": 4.174, "interval": 0.52174, "drops": [4.174, 20.87], "silence": [17.739, 20.87] },
+ "song": { "id": "M-FZ32", "file": "phonk-aura-apalonbeats.mp3", "parts": [[12.583, 30.322], [97.105, 109.07]] },
+ "voices": { "her": { "ref": "af_heart.wav", "act": 0.5 }, "giant": { "ref": "bm_george.wav", "act": 0.8, "semitones": -3.0, "giant": true, "gain": 1.2 }, "pal": { "ref": "am_puck.wav", "act": 0.6, "semitones": 0.5 }, "gamer": { "ref": "am_fenrir.wav", "act": 0.9 }, "senior": { "ref": "am_michael.wav", "act": 0.9 } },
+ "lines": [
+  { "id": "l1", "who": "her", "at": 0.05, "max": 0.98, "text": "Group project." },
+  { "id": "l2", "who": "her", "at": 1.08, "max": 0.95, "text": "Four *members.*" },
+  { "id": "l3", "who": "her", "at": 2.15, "max": 1.0, "text": "One *works.*" },
+  { "id": "l4", "who": "giant", "at": 17.85, "max": 1.15, "text": "Who did the *WORK?*" },
+  { "id": "l5", "who": "gamer", "at": 19.02, "max": 0.35, "text": "*ME!*", "say": "Me!" },
+  { "id": "l6", "who": "pal", "at": 19.3, "max": 0.35, "text": "*ME!*", "say": "Me!" },
+  { "id": "l7", "who": "senior", "at": 19.58, "max": 0.35, "text": "*ME!*", "say": "Me!" },
+  { "id": "l8", "who": "her", "at": 20.0, "max": 0.85, "text": "Git *blame.*" },
+  { "id": "l9", "who": "pal", "at": 25.35, "max": 1.4, "text": "Can you add *my name?*" },
+  { "id": "l10", "who": "her", "at": 27.0, "max": 1.5, "text": "In the *thank you* slide." }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "Group project.", "at": 0.05, "until": 1.03, "y": 0.72 },
+  { "text": "Four *members.*", "at": 1.06, "until": 2.08, "y": 0.72 },
+  { "text": "One *works.*", "at": 2.12, "until": 3.4, "y": 0.73, "size": 1.1 },
+  { "text": "Who did the *WORK?*", "at": 17.8, "until": 18.98, "y": 0.75, "size": 1.1 },
+  { "text": "*ME!*", "at": 19.02, "until": 19.29, "y": 0.72, "size": 1.3 },
+  { "text": "*ME!*", "at": 19.3, "until": 19.57, "y": 0.72, "size": 1.3 },
+  { "text": "*ME!*", "at": 19.58, "until": 19.9, "y": 0.72, "size": 1.3 },
+  { "text": "Git *blame.*", "at": 19.98, "until": 20.85, "y": 0.77, "size": 1.1 },
+  { "text": "Can you add *my name?*", "at": 25.32, "until": 26.85, "y": 0.72 },
+  { "text": "In the *thank you* slide.", "at": 26.95, "until": 29.4, "y": 0.72 }
+ ],
+ "fx": [
+  { "fx": "tick", "at": 1.04, "gain": 0.3 }, { "fx": "tick", "at": 1.3, "gain": 0.3 }, { "fx": "tick", "at": 1.57, "gain": 0.3 }, { "fx": "tick", "at": 1.83, "gain": 0.3 }, { "fx": "boom", "at": 2.5, "gain": 0.18, "secs": 0.4 }, { "fx": "boom", "at": 2.76, "gain": 0.18, "secs": 0.4 }, { "fx": "boom", "at": 3.02, "gain": 0.18, "secs": 0.4 }, { "fx": "boom", "at": 4.17, "gain": 0.35 },
+  { "fx": "pop", "at": 15.65, "gain": 0.4 }, { "fx": "tick", "at": 20.76, "gain": 0.6 }, { "fx": "boom", "at": 20.88, "gain": 0.45, "secs": 1.4, "freq": 90 }, { "fx": "pop", "at": 21.4, "gain": 0.3 }, { "fx": "pop", "at": 21.53, "gain": 0.3 }, { "fx": "pop", "at": 21.66, "gain": 0.3 }, { "fx": "ding", "at": 21.75, "gain": 0.3 }, { "fx": "boom", "at": 22.96, "gain": 0.25 }
+ ]
+}

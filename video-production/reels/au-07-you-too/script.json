@@ -1,0 +1,25 @@
+{
+ "title": "“You *too.*”", "slug": "you-too", "duration": 29.7, "fps": 30, "coverAt": 8.6,
+ "beat": { "first": 4.174, "interval": 0.52174, "drops": [4.174, 20.87], "silence": [17.739, 20.87] },
+ "song": { "id": "M-FZ32", "file": "phonk-aura-apalonbeats.mp3", "parts": [[12.583, 30.322], [97.105, 109.07]] },
+ "voices": { "hero": { "ref": "am_michael.wav", "act": 0.5, "semitones": -1.0 }, "her": { "ref": "af_heart.wav", "act": 0.6 }, "guard": { "ref": "bm_george.wav", "act": 0.6 } },
+ "lines": [
+  { "id": "l1", "who": "her", "at": 0.25, "max": 1.3, "text": "Happy *birthday!*" },
+  { "id": "l2", "who": "hero", "at": 1.8, "max": 0.8, "text": "You *too!*", "act": 0.8 },
+  { "id": "l3", "who": "her", "at": 18.1, "max": 1.1, "text": "He's *cute.*" },
+  { "id": "l4", "who": "guard", "at": 25.4, "max": 1.4, "text": "Happy *New Year!*" },
+  { "id": "l5", "who": "hero", "at": 27.15, "max": 0.8, "text": "You *too.*" }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "Happy *birthday!*", "at": 0.22, "until": 1.62, "y": 0.73, "size": 1.05 },
+  { "text": "You *too!*", "at": 1.76, "until": 2.68, "y": 0.74, "size": 1.15 },
+  { "text": "He's *cute.*", "at": 18.05, "until": 19.4, "y": 0.74, "size": 1.05 },
+  { "text": "Happy *New Year!*", "at": 25.38, "until": 26.95, "y": 0.73 },
+  { "text": "You *too.*", "at": 27.12, "until": 29.4, "y": 0.73, "size": 1.1 }
+ ],
+ "fx": [
+  { "fx": "heart", "at": 2.8, "gain": 0.5, "secs": 1.4 }, { "fx": "boom", "at": 4.17, "gain": 0.4 }, { "fx": "boom", "at": 4.49, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 4.8, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 5.11, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 5.43, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 5.74, "gain": 0.25, "secs": 0.5 },
+  { "fx": "boom", "at": 11.48, "gain": 0.25, "secs": 0.5 }, { "fx": "boom", "at": 13.05, "gain": 0.25, "secs": 0.5 }, { "fx": "bird", "at": 17.9, "gain": 0.15 }, { "fx": "boom", "at": 20.88, "gain": 0.45, "secs": 1.4, "freq": 90 }, { "fx": "boom", "at": 24.2, "gain": 0.25 }, { "fx": "ding", "at": 28.2, "gain": 0.35 }
+ ]
+}

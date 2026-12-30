@@ -1,6 +1,6 @@
 name: Render reel
 
-# Renders one reel's frames in parallel. Audio is mixed locally and never sent here.
+# Renders one reel's frames in parallel and joins them into one silent video. Audio is mixed locally and never sent here.
 on:
   workflow_dispatch:
     inputs:
@@ -10,12 +10,17 @@ on:
       size:
         description: Frame size
         default: 1080x1920
+      from_run:
+        description: Only join the frames of this earlier run
+        default: ''
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   frames:
+    if: inputs.from_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -45,3 +50,40 @@ jobs:
           path: video-production/reels/${{ inputs.reel }}/build/chunks/*.mp4
           if-no-files-found: error
           retention-days: 3
+
+  join:
+    needs: frames
+    if: always() && (needs.frames.result == 'success' || inputs.from_run != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      REEL: ${{ inputs.reel }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video-production/engine/package-lock.json
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunks-*
+          merge-multiple: true
+          path: video-production/reels/${{ inputs.reel }}/build/chunks
+          run-id: ${{ inputs.from_run || github.run_id }}
+          github-token: ${{ github.token }}
+      - working-directory: video-production/engine
+        run: |
+          npm ci
+          npx playwright install --with-deps --only-shell chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          node render.mjs "$REEL" --cover
+          node render.mjs "$REEL" --join --silent
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            video-production/reels/${{ inputs.reel }}/build/silent.mp4
+            video-production/reels/${{ inputs.reel }}/cover.jpg
+          if-no-files-found: error
+          retention-days: 7

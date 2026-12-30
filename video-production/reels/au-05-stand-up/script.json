@@ -1,0 +1,29 @@
+{
+ "title": "Prof asks./*Nobody moves.*", "slug": "stand-up", "duration": 30.0, "fps": 30, "coverAt": 9.0,
+ "beat": { "first": 5.3333, "interval": 0.333333, "drops": [5.3333, 21.3333], "silence": [17.33, 21.33] },
+ "song": { "id": "M-UHJK", "file": "aura-3.mp3", "parts": [[18.0755, 35.4088], [67.4088, 80.1]] },
+ "voices": { "kid": { "ref": "am_puck.wav", "act": 0.4, "semitones": 1.0 }, "prof": { "ref": "bm_george.wav", "act": 0.8, "semitones": -1.0, "gain": 1.15 } },
+ "lines": [
+  { "id": "l1", "who": "kid", "at": 0.05, "max": 1.6, "text": "When the prof asks a *question,*" },
+  { "id": "l2", "who": "kid", "at": 1.75, "max": 1.55, "text": "everybody becomes *invisible.*" },
+  { "id": "l3", "who": "kid", "at": 3.55, "max": 1.0, "text": "Except *me.*" },
+  { "id": "l4", "who": "prof", "at": 17.75, "max": 1.4, "text": "STAND *UP.*", "say": "Stand up!" },
+  { "id": "l5", "who": "kid", "at": 19.95, "max": 0.7, "text": "I *am.*" },
+  { "id": "l6", "who": "prof", "at": 24.7, "max": 1.25, "text": "So… the *answer?*", "say": "So, the answer?", "act": 0.4 },
+  { "id": "l7", "who": "kid", "at": 26.02, "max": 1.1, "text": "Option *C.*", "say": "Option see." }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "When the prof asks a *question,*", "at": 0.05, "until": 1.65, "y": 0.72 },
+  { "text": "everybody becomes *invisible.*", "at": 1.7, "until": 3.3, "y": 0.73 },
+  { "text": "Except *me.*", "at": 3.5, "until": 5.3, "y": 0.75 },
+  { "text": "STAND *UP.*", "at": 17.7, "until": 19.3, "y": 0.77, "size": 1.25 },
+  { "text": "I *am.*", "at": 19.92, "until": 21.3, "y": 0.75, "size": 1.15 },
+  { "text": "So… the *answer?*", "at": 24.68, "until": 25.95, "y": 0.74 },
+  { "text": "Option *C.*", "at": 26.0, "until": 27.3, "y": 0.74, "size": 1.1 }
+ ],
+ "fx": [
+  { "fx": "buzz", "at": 0.05, "gain": 0.12 }, { "fx": "boom", "at": 1.67, "gain": 0.2, "secs": 0.4 }, { "fx": "boom", "at": 2.0, "gain": 0.2, "secs": 0.4 }, { "fx": "boom", "at": 2.33, "gain": 0.2, "secs": 0.4 }, { "fx": "boom", "at": 2.67, "gain": 0.2, "secs": 0.4 }, { "fx": "pop", "at": 4.93, "gain": 0.5 }, { "fx": "glass", "at": 5.33, "gain": 0.35 }, { "fx": "boom", "at": 5.33, "gain": 0.35 },
+  { "fx": "boom", "at": 21.35, "gain": 0.45, "secs": 1.4, "freq": 90 }, { "fx": "ding", "at": 26.75, "gain": 0.3 }, { "fx": "boom", "at": 27.35, "gain": 0.35 }, { "fx": "crowd", "at": 27.6, "gain": 0.2, "secs": 2.2 }
+ ]
+}

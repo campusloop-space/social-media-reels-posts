@@ -1,0 +1,52 @@
+name: Speak reel
+
+# Speaks the lines of some reels with Chatterbox and keeps the take that speech recognition understands best.
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: 'Folder names under video-production/reels, as a JSON list: ["au-03-dal", "au-05-stand-up"]'
+        required: true
+      takes:
+        description: Takes per line
+        default: '5'
+
+permissions:
+  contents: read
+
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        reel: ${{ fromJSON(inputs.reels) }}
+    defaults:
+      run:
+        working-directory: video-production/engine
+    env:
+      REEL: ${{ matrix.reel }}
+      TAKES: ${{ inputs.takes }}
+      MODEL: onnx-community/chatterbox-ONNX
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install onnxruntime==1.32.0 tokenizers==0.22.1 soundfile scipy numpy faster-whisper
+      - name: Get the voice model
+        run: |
+          mkdir -p "$RUNNER_TEMP/voice/onnx" && cd "$RUNNER_TEMP/voice"
+          curl -fsSL --retry 4 -O "https://huggingface.co/$MODEL/resolve/main/tokenizer.json"
+          for part in speech_encoder embed_tokens language_model_q4 conditional_decoder; do
+            for ending in onnx onnx_data; do curl -fsSL --retry 4 -o "onnx/$part.$ending" "https://huggingface.co/$MODEL/resolve/main/onnx/$part.$ending"; done
+          done
+      - run: python speak.py "../reels/$REEL/script.json" "../reels/$REEL/build/voice" "$RUNNER_TEMP/voice"
+      - run: python hear.py "../reels/$REEL/script.json" "../reels/$REEL/build/voice"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ matrix.reel }}
+          path: video-production/reels/${{ matrix.reel }}/build/voice
+          if-no-files-found: error
+          retention-days: 7

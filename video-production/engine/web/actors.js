@@ -95,6 +95,7 @@ const P = {
   prof: { skin: '#a87650', top: '#d9cdb4', pants: '#4a4038', shoes: '#3a2a22', hair: 'short', hairColor: '#a9a5b5', glasses: true, stubble: true, kurta: true, knit: false, seed: 15 },
   guard: { skin: '#8a5a3a', top: '#8a7a4a', pants: '#4a4630', shoes: '#1c1a14', hair: 'short', hairColor: '#8f8a92', stubble: true, knit: false, hat: 'guard', seed: 16 },
   cook: { skin: '#9a633f', top: '#f4f0ea', pants: '#4a4a5a', shoes: '#2a2a2a', hair: 'short', stubble: true, knit: false, hat: 'cook', seed: 17 },
+  chef: { skin: '#9a633f', top: '#f4f0ea', pants: '#4a4a5a', shoes: '#2a2a2a', hair: 'none', stubble: true, knit: false, hat: 'cook', seed: 17 }, // for close-ups: no hair under the hat
   dev: { skin: '#c08560', top: '#e9e4da', pants: '#3a3f52', shoes: '#2a2a2a', hair: 'short', iris: '#5a3a86', stubble: true, short: true, thread: '#d8232f', knit: false, hairColor: '#1a1226', seed: 31 }, // the brother in ROOM 217, with Maa's red thread
   hr: { skin: '#cf9a74', top: '#2a2f52', pants: '#1f2340', shoes: '#15121f', hair: 'bun', lash: true, glasses: true, knit: false, seed: 18 },
   hr2: { skin: '#a5714a', top: '#3a3f4e', pants: '#23273a', shoes: '#15121f', hair: 'short', knit: false, stubble: true, seed: 19 },

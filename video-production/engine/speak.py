@@ -1,9 +1,10 @@
 """Speak every line in script.json with Chatterbox (ONNX, offline). It acts a line, where Kokoro in tts.py reads it.
 
-usage: python speak.py <script.json> <voice out dir> <chatterbox dir> [line ids]
+usage: python speak.py <script.json> <voice out dir> <chatterbox dir> [line ids]     (TAKES=5 for more takes)
 
-A voice in script.json: {"ref": a wav in the chatterbox dir's refs/, "act": 0.3 calm to 0.9 wild, "seed"}. A line may have "say", how it is spelled for
-the voice, and "act" or "seed" of its own. Each line is spoken several times; the take that fits its slot best is kept.
+A voice in script.json: {"ref": a wav in voices/, "act": 0.3 calm to 0.9 wild, "seed"}. A line may have "say", how it is spelled for
+the voice, and "act" or "seed" of its own. Each line is spoken several times; the take that fits its slot best is kept, and every take
+stays in takes/ for hear.py, which picks by ear.
 """
 import json
 import os
@@ -17,7 +18,8 @@ from tokenizers import Tokenizer
 
 RATE, START, STOP = 24000, 6561, 6562
 LAYERS, HEADS, WIDTH = 30, 16, 64
-TAKES, LONGEST = 3, 125  # tokens; 25 are one second
+TAKES, LONGEST = int(os.environ.get("TAKES", 3)), 125  # tokens; 25 are one second
+REFS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voices")
 SILENCE, LEAD_IN, TAIL, PAD = 0.006, 300, 2400, 600
 
 
@@ -27,12 +29,12 @@ class Speaker:
         options.intra_op_num_threads = int(os.environ.get("THREADS", 4))
         def open_(name):
             return ort.InferenceSession(os.path.join(folder, "onnx", name + ".onnx"), options, providers=["CPUExecutionProvider"])
-        self.folder, self.encode, self.embed, self.think, self.decode = folder, open_("speech_encoder"), open_("embed_tokens"), open_("language_model_q4"), open_("conditional_decoder")
+        self.encode, self.embed, self.think, self.decode = open_("speech_encoder"), open_("embed_tokens"), open_("language_model_q4"), open_("conditional_decoder")
         self.words, self.known = Tokenizer.from_file(os.path.join(folder, "tokenizer.json")), {}
 
     def voice(self, ref):
         if ref not in self.known:
-            sound, rate = sf.read(os.path.join(self.folder, "refs", ref), dtype="float32")
+            sound, rate = sf.read(os.path.join(REFS, ref), dtype="float32")
             sound = signal.resample_poly(sound, RATE, rate).astype(np.float32) if rate != RATE else sound
             self.known[ref] = self.encode.run(None, {"audio_values": sound[None, : RATE * 10]})
         return self.known[ref]
@@ -81,7 +83,7 @@ def trim(sound):
 def main(script_path, out, folder, *only):
     with open(script_path, encoding="utf-8") as file:
         script = json.load(file)
-    os.makedirs(out, exist_ok=True)
+    os.makedirs(os.path.join(out, "takes"), exist_ok=True)
     speaker = Speaker(folder)
     for line in script["lines"]:
         if only and line["id"] not in only:
@@ -95,6 +97,8 @@ def main(script_path, out, folder, *only):
         expected = 0.12 + 0.062 * len(text)
         best = min(takes, key=lambda take: abs(np.log(len(take) / RATE / expected)))
         sf.write(os.path.join(out, line["id"] + ".wav"), best, RATE)
+        for number, take in enumerate(takes):
+            sf.write(os.path.join(out, "takes", f"{line['id']}.{number}.wav"), take, RATE)
         print(line["id"], repr(text), "takes", [f"{len(take) / RATE:.2f}" for take in takes], f"kept {len(best) / RATE:.2f}s, slot {line['max']}s", flush=True)
 
 

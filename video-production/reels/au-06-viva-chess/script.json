@@ -1,0 +1,29 @@
+{
+ "title": "Viva?/*Checkmate.*", "slug": "viva-chess", "duration": 31.5, "fps": 30, "coverAt": 15.2,
+ "beat": { "first": 4.26, "interval": 0.35736, "drops": [4.26, 21.42], "silence": [15.88, 21.38] },
+ "song": { "id": "M-3YVX", "file": "aura-beat.wav", "parts": [[0, 12.837], [21.407, 40.12]] },
+ "voices": { "she": { "ref": "af_bella.wav", "act": 0.45 }, "giant": { "ref": "am_onyx.wav", "act": 0.7, "semitones": -3.0, "giant": true, "gain": 1.2 }, "prof": { "ref": "bm_george.wav", "act": 0.5 } },
+ "lines": [
+  { "id": "l1", "who": "she", "at": 0.05, "max": 0.98, "text": "In a *viva,*", "say": "In a vyva," },
+  { "id": "l2", "who": "she", "at": 1.1, "max": 1.35, "text": "every student is a *pawn.*" },
+  { "id": "l3", "who": "she", "at": 2.6, "max": 0.8, "text": "Not *me.*" },
+  { "id": "l4", "who": "giant", "at": 17.6, "max": 1.0, "text": "*CHECK.*", "say": "Check!" },
+  { "id": "l5", "who": "she", "at": 19.4, "max": 0.7, "text": "*Mate.*" },
+  { "id": "l6", "who": "prof", "at": 27.5, "max": 1.25, "text": "Who is your *guide?*" },
+  { "id": "l7", "who": "she", "at": 29.1, "max": 1.4, "text": "My *senior's notes.*" }
+ ],
+ "handle": "@campusloop.space",
+ "captions": [
+  { "text": "In a *viva,*", "at": 0.05, "until": 1.05, "y": 0.73 },
+  { "text": "every student is a *pawn.*", "at": 1.08, "until": 2.48, "y": 0.73 },
+  { "text": "Not *me.*", "at": 2.55, "until": 4.2, "y": 0.75, "size": 1.1 },
+  { "text": "*CHECK.*", "at": 17.58, "until": 18.88, "y": 0.76, "size": 1.35 },
+  { "text": "*Mate.*", "at": 19.38, "until": 21.35, "y": 0.75, "size": 1.2 },
+  { "text": "Who is your *guide?*", "at": 27.48, "until": 28.95, "y": 0.73 },
+  { "text": "My *senior's notes.*", "at": 29.05, "until": 31.2, "y": 0.73 }
+ ],
+ "fx": [
+  { "fx": "boom", "at": 1.25, "gain": 0.25, "secs": 0.4 }, { "fx": "boom", "at": 1.56, "gain": 0.25, "secs": 0.4 }, { "fx": "boom", "at": 1.86, "gain": 0.25, "secs": 0.4 }, { "fx": "boom", "at": 2.17, "gain": 0.25, "secs": 0.4 }, { "fx": "boom", "at": 4.26, "gain": 0.35 },
+  { "fx": "glass", "at": 7.48, "gain": 0.3 }, { "fx": "glass", "at": 8.19, "gain": 0.3 }, { "fx": "glass", "at": 8.91, "gain": 0.3 }, { "fx": "glass", "at": 9.62, "gain": 0.3 }, { "fx": "boom", "at": 13.1, "gain": 0.3, "secs": 1.2 }, { "fx": "boom", "at": 16.8, "gain": 0.3 }, { "fx": "tick", "at": 21.25, "gain": 0.7 }, { "fx": "boom", "at": 21.42, "gain": 0.4, "secs": 1.4, "freq": 90 }, { "fx": "boom", "at": 23.17, "gain": 0.5, "secs": 1.4, "freq": 70 }, { "fx": "ding", "at": 23.55, "gain": 0.4 }, { "fx": "boom", "at": 24.35, "gain": 0.25 }
+ ]
+}

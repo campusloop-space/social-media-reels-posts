@@ -6,6 +6,8 @@
 //   node render.mjs <reel> --resume            keep finished chunks from an interrupted render of the same scene
 //   node render.mjs <reel> --cover              the cover frame with its title, as cover.jpg
 //   node render.mjs <reel> --join              only join finished chunks and add the audio
+//   node render.mjs <reel> --join --silent     join without audio into build/silent.mp4 (the cloud does this)
+//   node render.mjs <reel> --sound             add build/mix.wav to build/silent.mp4
 //
 // Options: --w 1080 --h 1920 --scale 0.8 (size of the 3D layer; text stays sharp) --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
 // The joined file is capped at 9 Mbit/s: Instagram accepts 25 at most, and GitHub warns above 50 MB.
@@ -114,15 +116,23 @@ async function renderChunk(page, first) {
   console.log(`chunk ${first}-${last - 1} done ${elapsed()}`);
 }
 
-function join() {
+const SOUND = ['-c:a', 'aac', '-b:a', '192k', '-ar', '48000'], END = ['-t', String(script.duration), '-movflags', '+faststart'];
+
+function addSound() {
+  const out = path.join(dir, `${script.slug}.mp4`);
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', path.join(build, 'silent.mp4'), '-i', path.join(build, 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', ...SOUND, ...END, out]);
+  console.log('wrote', out);
+}
+
+function join(silent = args.includes('--silent')) {
   const missing = chunkStarts.filter((f) => !fs.existsSync(chunkFile(f)));
   if (missing.length) throw new Error('missing chunks: ' + missing.join(', '));
-  const list = path.join(build, 'concat.txt'), out = path.join(dir, `${script.slug}.mp4`);
+  const list = path.join(build, 'concat.txt'), out = silent ? path.join(build, 'silent.mp4') : path.join(dir, `${script.slug}.mp4`);
   fs.writeFileSync(list, chunkStarts.map((f) => `file '${chunkFile(f)}'`).join('\n'));
-  execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(build, 'mix.wav'),
-    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-maxrate', opt('maxrate', '9M'), '-bufsize', opt('bufsize', '18M'), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, ...(silent ? ['-map', '0:v'] : ['-i', path.join(build, 'mix.wav'), '-map', '0:v', '-map', '1:a']),
+    '-c:v', 'libx264', '-preset', opt('preset', 'slow'), '-crf', opt('crf', '18'), '-maxrate', opt('maxrate', '9M'), '-bufsize', opt('bufsize', '18M'), '-profile:v', 'high', '-pix_fmt', 'yuv420p',
     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
-    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', String(script.duration), '-movflags', '+faststart', out]);
+    ...(silent ? [] : SOUND), ...END, out]);
   console.log('wrote', out, elapsed());
 }
 
@@ -134,7 +144,9 @@ function chunksToRender() {
   return chunkStarts.filter((_, i) => i % count === index - 1);
 }
 
-if (args.includes('--join')) {
+if (args.includes('--sound')) {
+  addSound();
+} else if (args.includes('--join')) {
   join();
 } else {
   const server = await serve(), { port } = server.address(), stills = opt('stills');

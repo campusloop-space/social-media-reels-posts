@@ -67,6 +67,23 @@ export class Tiles {
   }
 }
 
+const fnOf = (o) => [o[0], o[1], o[2], o[3] ?? 1, o[4] || 0, o[5] || 0, o[6] || 0];
+// N written pages that fly, stack and fold into shapes.
+export class Sheets {
+  constructor(scene, n, { w = 0.42, h = 0.58, color = '#e9e2d2', lines = 13, seed = 8 } = {}) {
+    const r = rng(seed), map = canvasTex(256, 354, (g) => { g.fillStyle = color; g.fillRect(0, 0, 256, 354); g.strokeStyle = '#d8576a'; g.lineWidth = 2; g.beginPath(); g.moveTo(40, 0); g.lineTo(40, 354); g.stroke(); for (let i = 0; i < lines; i++) { const y = 34 + i * (310 / lines); g.strokeStyle = '#b9c2dd'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(0, y + 6); g.lineTo(256, y + 6); g.stroke(); g.strokeStyle = '#2a3f9a'; g.lineWidth = 3; g.beginPath(); let x = 48; g.moveTo(x, y); while (x < 205 + r() * 40) { x += 5; g.lineTo(x, y + (r() - 0.5) * 9); } g.stroke(); } });
+    this.n = n; this.m = new THREE.InstancedMesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map, side: THREE.DoubleSide, roughness: 0.9, color: '#cfcbc2' }), n); this.m.frustumCulled = false; this.m.castShadow = true; this.root = this.m; this.r = Array.from({ length: n }, () => [r(), r(), r(), r()]); scene.add(this.m);
+  }
+  put(i, x, y, z, s = 1, a = 0, b = 0, c = 0) { M.compose(P3.set(x, y, z), Q.setFromEuler(EU.set(a, b, c)), S3.set(s, s, s)); this.m.setMatrixAt(i, M); }
+  // Pages are placed when the camera stands (see A.look), so that none hangs right in front of it or of `keep`, the face in the shot.
+  each(fn, keep = null) { this.fn = fn; this.keep = keep; this.m.visible = true; return this; }
+  place(eye) {
+    const line = this.keep ? this.keep.clone().sub(eye) : null, len = line ? line.length() : 0; if (line) line.normalize();
+    for (let i = 0; i < this.n; i++) { const o = fnOf(this.fn(i, this.r[i])); P3.set(o[0], o[1], o[2]).sub(eye); const far = P3.length(), on = line ? P3.dot(line) : 0, off = line ? Math.sqrt(Math.max(0, far * far - on * on)) : 9; if (far < 2.4 || (on > 0 && on < len - 0.4 && off < 0.75)) o[3] = 0.0001; this.put(i, ...o); }
+    this.m.instanceMatrix.needsUpdate = true;
+  }
+}
+
 // Rockets: { t, at: [x, y, z], R, color, mark: true to open as the logo }
 export class Fireworks {
   constructor(scene, target, list, n = 260) {
@@ -87,6 +104,7 @@ export function stage({ scene, camera, logo, script }, { place = 'quad', set = n
   const dots = (n) => { const g = Object.assign(document.createElement('canvas'), { width: n, height: n }).getContext('2d', { willReadFrequently: true }); g.drawImage(logo, 262, 232, 496, 506, 0, 0, n, n); const d = g.getImageData(0, 0, n, n).data, a = []; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (d[(y * n + x) * 4 + 3] > 128) a.push([x, y]); return a; };
   const fine = dots(128).map(([x, y]) => [x / 128 - 0.5, 0.5 - y / 128]);
   A.mark = (cubes, o = {}) => { const n = o.px || 26; return cubes.shape(dots(n), n, n, { h: 6, ...o }); };
+  const inside = new Set(dots(64).map(([x, y]) => y * 64 + x)); A.inLogo = (u, v) => u >= 0 && u < 1 && v >= 0 && v < 1 && inside.has(Math.floor(v * 64) * 64 + Math.floor(u * 64)); // u to the right, v down
   A.fireworks = (list, n) => A.own(new Fireworks(scene, fine, list, n));
 
   // ---- the place ----
@@ -103,9 +121,14 @@ export function stage({ scene, camera, logo, script }, { place = 'quad', set = n
   A.giant = (spec) => { const g = new Giant(spec); g.id = 'giant'; return A.own(g); };
   A.chai = () => A.own(new Chai(scene));
   A.cubes = (n, o) => A.own(new Cubes(scene, n, o)); A.tiles = (x, z, o) => A.own(new Tiles(scene, x, z, o));
+  const papers = []; A.sheets = (n, o) => { papers.push(A.own(new Sheets(scene, n, o))); return papers.at(-1); };
   A.prop = (fn) => { const g = new THREE.Group(); fn(g); return A.own(g); };
   A.tag = (text, { h = 0.34, bg = '#ffffff', fg = '#25143f', wide = 512 } = {}) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: textTex(text, { w: wide, h: 160, bg, fg, size: 120 }), toneMapped: false, depthTest: true, fog: false })); s.scale.set(h * wide / 160, h, 1); return A.own(s); };
   A.tagAt = (s, p, k = 1) => { if (k <= 0) return; s.visible = true; s.userData.s ||= s.scale.clone(); s.position.copy(p); s.scale.copy(s.userData.s).multiplyScalar(outBack(k)); };
+
+  // Turns somebody to stone for this frame; the face stays.
+  const stones = [], rock = mat('#8d8fa3', { rough: 0.95, normal: 'stone', ns: 0.8, rimS: 0.25 });
+  A.stone = (w) => { w.rock ||= (() => { const l = [], g = (m) => (m === w.faceMat ? m : rock); w.root.traverse((o) => { if (o.isMesh) l.push([o, o.material, Array.isArray(o.material) ? o.material.map(g) : g(o.material)]); }); return l; })(); w.rock.forEach(([o, , m]) => { o.material = m; }); stones.push(w); };
 
   // ---- acting ----
   A.saying = (id, t) => script.lines.some((l) => l.who === id && t >= l.at && t < l.at + (l.secs || l.max * 0.8)) && Math.sin(t * 30) > -0.35;
@@ -137,7 +160,7 @@ export function stage({ scene, camera, logo, script }, { place = 'quad', set = n
   A.boom = (p, age, { k = 1, color = '#9fb2ff', smash = 0 } = {}) => { A.crack(p, age, { color, k }); A.ring(p, age, { R: 11 * k, color }); if (smash) A.smash(p, age, { k: smash }); };
   A.float = (p, t, lift, o = {}) => { floating = [p, t, lift, o]; }; A.trails = (p, t, k = 1, slow = 1) => trails.at(p, t, k, slow);
   // Look of the frame: a flash and a colour split on every hit that has happened.
-  A.look = (t, o = {}, hits = [], k = 1) => hits.reduce((g, h) => { const a = t - h; return a < 0 || a > 1 ? g : { ...g, flash: Math.max(g.flash || 0, 0.42 * k * Math.exp(-a * 20)), ab: (g.ab || 0) + 0.012 * k * Math.exp(-a * 5) }; }, { exposure: 1.2, bloom: 0.62, ...o });
+  A.look = (t, o = {}, hits = [], k = 1) => papers.forEach((s) => { if (s.m.visible) s.place(camera.position); }) || hits.reduce((g, h) => { const a = t - h; return a < 0 || a > 1 ? g : { ...g, flash: Math.max(g.flash || 0, 0.42 * k * Math.exp(-a * 20)), ab: (g.ab || 0) + 0.012 * k * Math.exp(-a * 5) }; }, { exposure: 1.2, bloom: 0.62, ...o });
   // In front of a giant's face, which may look down.
   A.faceCam = (t, w, { from = 12, to = 9, drop = -0.9, side = 0, fov = 45, roll = -0.04, hits = [], amp = 0.35, k = 0, color = '#ff6a2a', light = 95 } = {}) => { w.root.updateMatrixWorld(true); const p = w.head.localToWorld(V(0, 0.27, 0.25)), n = w.head.localToWorld(V(0, 0.27, 1.25)).sub(p).normalize(); L.focus(p, 14); A.lamp(p.clone().addScaledVector(n, 7).add(V(0, -6, 0)), light, color); const q = p.clone().addScaledVector(n, lerp(from, to, k)).add(V(side, 0, 0)); A.cam(t, q.toArray(), p.clone().add(V(0, drop, 0)), { fov, roll, hits, amp }); return p; };
 
@@ -145,7 +168,7 @@ export function stage({ scene, camera, logo, script }, { place = 'quad', set = n
   A.reel = () => ({
     shotAt: (t) => shots.findIndex((s) => t >= s.a && t < s.b),
     frame: (t) => {
-      owned.forEach((r) => { r.visible = false; }); A.paint({}); nc = nr = ns = 0; floating = null; cracks.forEach((c) => c.at(V(), -1)); rings.forEach((r) => r.at(V(), -1)); smashes.forEach((s) => s.at(V(), -1)); trails.at(V(), 0, 0); motes.at(V(), 0, 0); L.face.intensity = L.pulse.intensity = 0; W.sky.material.uniforms.mono.value = 0; if (W.setAerial) { W.setAerial(false); W.far.visible = true; } if (A.each) A.each(t);
+      owned.forEach((r) => { r.visible = false; }); stones.splice(0).forEach((w) => w.rock.forEach(([o, m]) => { o.material = m; })); A.paint({}); nc = nr = ns = 0; floating = null; cracks.forEach((c) => c.at(V(), -1)); rings.forEach((r) => r.at(V(), -1)); smashes.forEach((s) => s.at(V(), -1)); trails.at(V(), 0, 0); motes.at(V(), 0, 0); L.face.intensity = L.pulse.intensity = 0; W.sky.material.uniforms.mono.value = 0; if (W.setAerial) { W.setAerial(false); W.far.visible = true; } if (A.each) A.each(t);
       const s = shots.find((q) => t >= q.a && t < q.b) || shots.at(-1), G = s.fn(t, inv(s.a, s.b, t)) || {}, [c, ft, lift, o] = floating || [V(), 0, 0, {}]; float.at(c, ft, lift, { ...o, eye: camera.position }); return G;
     },
   });
