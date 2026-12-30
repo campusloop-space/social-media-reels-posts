@@ -173,8 +173,8 @@
    "as": "x",
    "say": "प्रेज़ेंट, *सर*!",
    "at": 13.424,
-   "secs": 0.87,
-   "max": 0.89
+   "secs": 1.001,
+   "max": 1.021
   },
   {
    "id": "n4",
@@ -183,7 +183,7 @@
    "gap": 0.35,
    "say": "She gave everybody's proxy. Today, everybody gave hers.",
    "act": 0.4,
-   "at": 14.644,
+   "at": 14.775,
    "secs": 4.158,
    "max": 4.178
   },
@@ -194,7 +194,7 @@
    "mood": "panic",
    "who": "g",
    "say": "मेहर. पाँच दस. रीज़न: क्लास *कैंसल्ड*.",
-   "at": 19.152,
+   "at": 19.283,
    "secs": 3.231,
    "max": 3.251
   },
@@ -205,7 +205,7 @@
    "mood": "panic",
    "who": "t",
    "say": "मैंने कब *cancel* की?",
-   "at": 22.733,
+   "at": 22.865,
    "secs": 0.967,
    "max": 0.987
   },
@@ -216,7 +216,7 @@
    "gap": 0.3,
    "say": "Only one person can do Tanvi's voice. Last night, I was there.",
    "act": 0.4,
-   "at": 24.1,
+   "at": 24.231,
    "secs": 4.269,
    "max": 4.289
   },
@@ -229,7 +229,7 @@
    "who": "t",
    "as": "k",
    "say": "कल लैब कैंसल्ड! इंटरव्यू दे आओ! खाना खा *लेना*!",
-   "at": 28.669,
+   "at": 28.8,
    "secs": 3.668,
    "max": 3.688
   },
@@ -240,7 +240,7 @@
    "mood": "tender",
    "who": "p",
    "say": "*मेहर*?",
-   "at": 32.938,
+   "at": 33.069,
    "secs": 0.436,
    "max": 0.456
   },
@@ -251,7 +251,7 @@
    "gap": 1.2,
    "say": "He can do her voice, too. One word, and he passes.",
    "act": 0.4,
-   "at": 33.874,
+   "at": 34.005,
    "secs": 3.394,
    "max": 3.414
   },
@@ -262,7 +262,7 @@
    "mood": "sad",
    "who": "k",
    "say": "*एब्सेंट*, सर.",
-   "at": 38.467,
+   "at": 38.599,
    "secs": 1.284,
    "max": 1.304
   },
@@ -273,7 +273,7 @@
    "mood": "tender",
    "who": "p",
    "say": "*कबीर*?",
-   "at": 40.351,
+   "at": 40.482,
    "secs": 0.371,
    "max": 0.391
   },
@@ -284,7 +284,7 @@
    "mood": "tender",
    "who": "k",
    "say": "...प्रेज़ेंट, *सर*.",
-   "at": 43.122,
+   "at": 43.253,
    "secs": 1.232,
    "max": 1.252
   },
@@ -295,7 +295,7 @@
    "gap": 0.5,
    "say": "For two years, sir had known. He had written it in pencil. Today he picked up the pen.",
    "act": 0.4,
-   "at": 45.254,
+   "at": 45.385,
    "secs": 4.886,
    "max": 4.906
   },
@@ -306,7 +306,7 @@
    "mood": "tender",
    "who": "p",
    "say": "दोनों *चाहिए*. एक बजे तक रुकूँगा.",
-   "at": 50.64,
+   "at": 50.772,
    "secs": 2.766,
    "max": 2.786
   },
@@ -317,7 +317,7 @@
    "gap": 0.7,
    "say": "Three hours away, Meh-her remembered something. Tanvi never asks if you've eaten.",
    "act": 0.3,
-   "at": 53.906,
+   "at": 54.037,
    "secs": 4.861,
    "max": 4.881
   },
@@ -328,12 +328,12 @@
    "mood": "panic",
    "who": "m",
    "say": "भैया... बस *रोको*.",
-   "at": 59.467,
+   "at": 59.598,
    "secs": 1.184,
    "max": 1.204
   }
  ],
- "endAt": 62.967,
+ "endAt": 63.067,
  "captions": [
   {
    "text": "The last lab of the semester.",
@@ -398,158 +398,186 @@
   {
    "text": "PRESENT, *SIR!*",
    "at": 13.424,
-   "until": 14.514
+   "until": 14.645
   },
   {
    "text": "She gave everybody's proxy. Today,",
-   "at": 14.644,
-   "until": 17.139
+   "at": 14.775,
+   "until": 17.27
   },
   {
    "text": "everybody gave *hers.*",
-   "at": 17.139,
-   "until": 19.022
+   "at": 17.27,
+   "until": 19.153
   },
   {
    "text": "Meher. Paanch das. Reason:",
-   "at": 19.152,
-   "until": 21.037
+   "at": 19.283,
+   "until": 21.168
   },
   {
    "text": "class *cancelled.*",
-   "at": 21.037,
-   "until": 22.603
+   "at": 21.168,
+   "until": 22.735
   },
   {
    "text": "Maine kab *cancel* ki?",
-   "at": 22.733,
-   "until": 23.92
+   "at": 22.865,
+   "until": 24.051
   },
   {
    "text": "Only one person can",
-   "at": 24.1,
-   "until": 25.399
+   "at": 24.231,
+   "until": 25.531
   },
   {
    "text": "do Tanvi's voice.",
-   "at": 25.399,
-   "until": 26.575
+   "at": 25.531,
+   "until": 26.706
   },
   {
    "text": "Last night,",
-   "at": 26.575,
-   "until": 27.379
+   "at": 26.706,
+   "until": 27.51
   },
   {
    "text": "I was *there.*",
-   "at": 27.379,
-   "until": 28.589
+   "at": 27.51,
+   "until": 28.72
   },
   {
    "text": "Kal lab cancelled!",
-   "at": 28.669,
-   "until": 29.913
+   "at": 28.8,
+   "until": 30.044
   },
   {
    "text": "Interview de aao!",
-   "at": 29.913,
-   "until": 31.094
+   "at": 30.044,
+   "until": 31.225
   },
   {
    "text": "Khaana kha *lena!*",
-   "at": 31.094,
-   "until": 32.558
+   "at": 31.225,
+   "until": 32.689
   },
   {
    "text": "*Meher?*",
-   "at": 32.938,
-   "until": 33.594
+   "at": 33.069,
+   "until": 33.725
   },
   {
    "text": "He can do her voice, too.",
-   "at": 33.874,
-   "until": 35.51
+   "at": 34.005,
+   "until": 35.641
   },
   {
    "text": "One word,",
-   "at": 35.51,
-   "until": 36.177
+   "at": 35.641,
+   "until": 36.308
   },
   {
    "text": "and he *passes.*",
-   "at": 36.177,
-   "until": 37.487
+   "at": 36.308,
+   "until": 37.619
   },
   {
    "text": "*Absent,* sir.",
-   "at": 38.467,
-   "until": 39.971
+   "at": 38.599,
+   "until": 40.102
   },
   {
    "text": "*Kabir?*",
-   "at": 40.351,
-   "until": 40.942
+   "at": 40.482,
+   "until": 41.073
   },
   {
    "text": "Present, *sir.*",
-   "at": 43.122,
-   "until": 44.574
+   "at": 43.253,
+   "until": 44.705
   },
   {
    "text": "For two years,",
-   "at": 45.254,
-   "until": 46.094
+   "at": 45.385,
+   "until": 46.226
   },
   {
    "text": "sir had known.",
-   "at": 46.094,
-   "until": 46.935
+   "at": 46.226,
+   "until": 47.066
   },
   {
    "text": "He had written it in pencil.",
-   "at": 46.935,
-   "until": 48.511
+   "at": 47.066,
+   "until": 48.643
   },
   {
    "text": "Today he picked up the *pen.*",
-   "at": 48.511,
-   "until": 50.36
+   "at": 48.643,
+   "until": 50.492
   },
   {
    "text": "Dono *chahiye.*",
-   "at": 50.64,
-   "until": 51.846
+   "at": 50.772,
+   "until": 51.977
   },
   {
    "text": "Ek baje tak rukunga.",
-   "at": 51.846,
-   "until": 53.626
+   "at": 51.977,
+   "until": 53.757
   },
   {
    "text": "Three hours away,",
-   "at": 53.906,
-   "until": 54.98
+   "at": 54.037,
+   "until": 55.111
   },
   {
    "text": "Meher remembered something.",
-   "at": 54.98,
-   "until": 56.619
+   "at": 55.111,
+   "until": 56.75
   },
   {
    "text": "Tanvi never asks",
-   "at": 56.619,
-   "until": 57.636
+   "at": 56.75,
+   "until": 57.768
   },
   {
    "text": "if you've *eaten.*",
-   "at": 57.636,
-   "until": 58.987
+   "at": 57.768,
+   "until": 59.118
   },
   {
    "text": "Bhaiya... bus *roko.*",
-   "at": 59.467,
-   "until": 60.871
+   "at": 59.598,
+   "until": 61.002
   }
  ],
- "duration": 64.86666666666666
+ "duration": 64.96666666666667,
+ "song": {
+  "file": "seventyfive-comedy.mp3",
+  "parts": [
+   [
+    11.25,
+    45.005
+   ],
+   [
+    6.734,
+    21.711
+   ],
+   [
+    36.556,
+    40.947
+   ],
+   [
+    61.634,
+    73.498
+   ]
+  ],
+  "files": [
+   "seventyfive-comedy.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3"
+  ],
+  "level": 0.85
+ }
 }

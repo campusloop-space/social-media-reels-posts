@@ -497,5 +497,33 @@
    "until": 59.795
   }
  ],
- "duration": 63.86666666666667
+ "duration": 63.86666666666667,
+ "song": {
+  "file": "seventyfive-comedy.mp3",
+  "parts": [
+   [
+    9.375,
+    43.5
+   ],
+   [
+    6.734,
+    15.255
+   ],
+   [
+    36.556,
+    44.433
+   ],
+   [
+    61.634,
+    74.998
+   ]
+  ],
+  "files": [
+   "seventyfive-comedy.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3"
+  ],
+  "level": 0.85
+ }
 }
