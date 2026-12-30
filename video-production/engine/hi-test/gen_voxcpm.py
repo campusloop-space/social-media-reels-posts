@@ -2,6 +2,7 @@
 import os
 import sys
 
+import torch
 from voxcpm import VoxCPM
 
 from common import TAKES, Folder, lines
@@ -18,7 +19,8 @@ people, wanted = lines()
 
 
 def speak(text, seed, **more):
-    return model.generate(text=text, cfg_value=2.0, inference_timesteps=int(os.environ.get("STEPS", 10)), seed=seed, **more), rate
+    torch.manual_seed(seed)
+    return model.generate(text=text, cfg_value=2.0, inference_timesteps=int(os.environ.get("STEPS", 10)), **more), rate
 
 
 refs = Folder(out, "refs")

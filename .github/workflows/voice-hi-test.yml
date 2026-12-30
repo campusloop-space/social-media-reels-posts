@@ -1,6 +1,7 @@
 name: Voice test (Hindi)
 
-# Speaks the same twelve Hindi and Hinglish lines with each candidate on its own machine, then listens to every take. Runs on this branch only.
+# Speaks the same twelve Hindi and Hinglish lines with each candidate in hi-test/run.json, each on its own machine, then listens to every
+# take. Runs on this branch only.
 on:
   push:
     branches: [voice-hi]
@@ -9,19 +10,26 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: voice-hi-test
-  cancel-in-progress: true
-
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      candidates: ${{ steps.read.outputs.candidates }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: read
+        run: echo "candidates=$(jq -c . video-production/engine/hi-test/run.json)" >> "$GITHUB_OUTPUT"
   test:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
       fail-fast: false
       max-parallel: 5
       matrix:
-        candidate: [maya, voxcpm, zonos, light, yardstick]
+        candidate: ${{ fromJSON(needs.plan.outputs.candidates) }}
     env:
       CANDIDATE: ${{ matrix.candidate }}
       TAKES: '2'
