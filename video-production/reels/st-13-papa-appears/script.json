@@ -2,7 +2,7 @@
  "title": "Spend his money/and Papa *appears*",
  "slug": "papa-appears",
  "fps": 30,
- "coverAt": 2.0,
+ "coverAt": 0.6,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -34,105 +34,1062 @@
    "who": "n",
    "text": "In this college, when you spend your father’s money, he *appears.*",
    "gap": 0.3,
-   "say": "In this college, when you spend your father's money, he appears."
+   "say": "In this college, when you spend your father's money, he appears.",
+   "at": 0.15,
+   "secs": 3.867,
+   "max": 3.887
   },
   {
    "id": "n2",
    "who": "n",
    "text": "At the café, he read the price out loud. *Twice.*",
    "gap": 0.3,
-   "say": "At the cafay, he read the price out loud. Twice."
+   "say": "At the cafay, he read the price out loud. Twice.",
+   "at": 4.317,
+   "secs": 3.733,
+   "max": 3.753
   },
   {
    "id": "n3",
    "who": "n",
    "text": "At the movies, he asked the popcorn man if he was *joking.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 8.35,
+   "secs": 3.619,
+   "max": 3.639
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "Papa, please. People are *looking.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 12.269,
+   "secs": 2.369,
+   "max": 2.389
   },
   {
    "id": "n4",
    "who": "n",
    "text": "At the shoe shop, he said nothing. He just hid his own *chappals.*",
    "gap": 0.6,
-   "say": "At the shoe shop, he said nothing. He just hid his own chuh-puls."
+   "say": "At the shoe shop, he said nothing. He just hid his own chuh-puls.",
+   "at": 15.039,
+   "secs": 4.072,
+   "max": 4.092
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Then Aarav got a job. And his very first *salary.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 19.71,
+   "secs": 3.202,
+   "max": 3.222
   },
   {
    "id": "n6",
    "who": "n",
    "text": "He bought the biggest coffee in the café, and looked to his *side.*",
    "gap": 0.6,
-   "say": "He bought the biggest coffee in the cafay, and looked to his side."
+   "say": "He bought the biggest coffee in the cafay, and looked to his side.",
+   "at": 23.262,
+   "secs": 3.436,
+   "max": 3.456
   },
   {
    "id": "n7",
    "who": "n",
    "text": "The chair was empty. It was his own money *now.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 27.298,
+   "secs": 2.533,
+   "max": 2.553
   },
   {
    "id": "n8",
    "who": "n",
    "text": "So he took the night bus home, and put the payslip in Papa’s *hands.*",
    "gap": 0.5,
-   "say": "So he took the night bus home, and put the pay slip in Papa's hands."
+   "say": "So he took the night bus home, and put the pay slip in Papa's hands.",
+   "at": 30.831,
+   "secs": 3.58,
+   "max": 3.6
   },
   {
    "id": "p1",
    "who": "papa",
    "text": "This is for the *year?*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 34.911,
+   "secs": 1.007,
+   "max": 1.027
   },
   {
    "id": "a2",
    "who": "aarav",
    "text": "No, Papa. For one *month.*",
-   "gap": 1.3
+   "gap": 1.3,
+   "at": 36.519,
+   "secs": 2.008,
+   "max": 2.028
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Papa folded the paper very slowly, like it could *break.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 39.826,
+   "secs": 3.474,
+   "max": 3.494
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Next day, Papa spent a little of it. On the *cheapest* chappals.",
    "gap": 0.4,
-   "say": "Next day, Papa spent a little of it. On the cheapest chuh-puls."
+   "say": "Next day, Papa spent a little of it. On the cheapest chuh-puls.",
+   "at": 44.001,
+   "secs": 4.418,
+   "max": 4.438
   },
   {
    "id": "n11",
    "who": "n",
    "text": "And next to him, out of nowhere, Aarav *appeared.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 48.818,
+   "secs": 3.261,
+   "max": 3.281
   },
   {
    "id": "a3",
    "who": "aarav",
    "text": "Papa. Take the *good* ones.",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 52.43,
+   "secs": 1.398,
+   "max": 1.418
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Papa read the price out loud. *Twice.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 54.628,
+   "secs": 2.815,
+   "max": 2.835
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [
+  {
+   "fx": "amb_cafe",
+   "line": "n1",
+   "plus": -0.15,
+   "gain": 0.5,
+   "secs": 8.299999999999999,
+   "at": 0.0
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 0,
+   "gain": 0.05,
+   "at": 0.15
+  },
+  {
+   "fx": "shimmer",
+   "line": "n1",
+   "plus": 0,
+   "gain": 0.28,
+   "secs": 2.4,
+   "at": 0.15
+  },
+  {
+   "fx": "click",
+   "line": "n1",
+   "plus": 1.714,
+   "gain": 0.2,
+   "at": 1.864
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 1.873,
+   "gain": 0.05,
+   "at": 2.023
+  },
+  {
+   "fx": "whoosh",
+   "line": "n1",
+   "plus": 2.99,
+   "gain": 0.16,
+   "at": 3.14
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 3.309,
+   "gain": 0.24,
+   "at": 3.459
+  },
+  {
+   "fx": "boom",
+   "line": "n1",
+   "plus": 3.309,
+   "gain": 0.18,
+   "freq": 90,
+   "secs": 0.6,
+   "at": 3.459
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 3.588,
+   "gain": 0.2,
+   "at": 3.738
+  },
+  {
+   "fx": "glass",
+   "line": "n2",
+   "plus": 0.25,
+   "gain": 0.03,
+   "at": 4.567
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 1.036,
+   "gain": 0.2,
+   "secs": 0.4,
+   "at": 5.353
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 1.344,
+   "gain": 0.12,
+   "freq": 120,
+   "secs": 0.4,
+   "at": 5.661
+  },
+  {
+   "fx": "knock",
+   "line": "n2",
+   "plus": 3.039,
+   "gain": 0.14,
+   "at": 7.356
+  },
+  {
+   "fx": "crowd",
+   "line": "n2",
+   "plus": 3.194,
+   "gain": 0.06,
+   "at": 7.511
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 3.194,
+   "gain": 0.2,
+   "secs": 0.4,
+   "at": 7.511
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n3",
+   "plus": -0.12,
+   "gain": 0.35,
+   "secs": 6.69,
+   "at": 8.23
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 0,
+   "gain": 0.22,
+   "at": 8.35
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 0.55,
+   "gain": 0.04,
+   "at": 8.9
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 0.8200000000000001,
+   "gain": 0.04,
+   "at": 9.17
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 1.09,
+   "gain": 0.04,
+   "at": 9.44
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 1.36,
+   "gain": 0.04,
+   "at": 9.71
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 1.6300000000000001,
+   "gain": 0.04,
+   "at": 9.98
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 1.9000000000000001,
+   "gain": 0.04,
+   "at": 10.25
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 2.024,
+   "gain": 0.14,
+   "freq": 2000,
+   "at": 10.374
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 2.344,
+   "gain": 0.14,
+   "freq": 2200,
+   "at": 10.694
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 2.664,
+   "gain": 0.14,
+   "freq": 2400,
+   "at": 11.014
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 2.984,
+   "gain": 0.14,
+   "freq": 2600,
+   "at": 11.334
+  },
+  {
+   "fx": "knock",
+   "line": "n3",
+   "plus": 2.796,
+   "gain": 0.1,
+   "at": 11.146
+  },
+  {
+   "fx": "slurp",
+   "line": "a1",
+   "plus": -0.1,
+   "gain": 0.05,
+   "secs": 0.5,
+   "at": 12.169
+  },
+  {
+   "fx": "knock",
+   "line": "a1",
+   "plus": 1.324,
+   "gain": 0.06,
+   "at": 13.593
+  },
+  {
+   "fx": "heart",
+   "line": "a1",
+   "plus": 1.373,
+   "gain": 0.12,
+   "at": 13.642
+  },
+  {
+   "fx": "amb_room",
+   "line": "n4",
+   "plus": -0.1,
+   "gain": 0.9,
+   "secs": 4.67,
+   "at": 14.939
+  },
+  {
+   "fx": "pop",
+   "line": "n4",
+   "plus": 0.28,
+   "gain": 0.24,
+   "at": 15.319
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 0.4,
+   "gain": 0.14,
+   "secs": 0.3,
+   "at": 15.439
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 2.502,
+   "gain": 0.2,
+   "secs": 0.8,
+   "at": 17.541
+  },
+  {
+   "fx": "steps",
+   "line": "n4",
+   "plus": 3.102,
+   "gain": 0.16,
+   "at": 18.141
+  },
+  {
+   "fx": "amb_room",
+   "line": "n5",
+   "plus": -0.1,
+   "gain": 0.8,
+   "secs": 3.55,
+   "at": 19.61
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.05,
+   "gain": 0.06,
+   "freq": 1700,
+   "at": 19.76
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.24,
+   "gain": 0.06,
+   "freq": 2000,
+   "at": 19.95
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.43,
+   "gain": 0.06,
+   "freq": 2300,
+   "at": 20.14
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.6200000000000001,
+   "gain": 0.06,
+   "freq": 1700,
+   "at": 20.33
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.81,
+   "gain": 0.06,
+   "freq": 2000,
+   "at": 20.52
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 1.0,
+   "gain": 0.06,
+   "freq": 2300,
+   "at": 20.71
+  },
+  {
+   "fx": "buzz",
+   "line": "n5",
+   "plus": 1.275,
+   "gain": 0.06,
+   "at": 20.985
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": 1.541,
+   "gain": 0.12,
+   "freq": 392,
+   "at": 21.251
+  },
+  {
+   "fx": "crowd",
+   "line": "n5",
+   "plus": 2.272,
+   "gain": 0.1,
+   "at": 21.982
+  },
+  {
+   "fx": "pop",
+   "line": "n5",
+   "plus": 2.737,
+   "gain": 0.14,
+   "at": 22.447
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n6",
+   "plus": -0.12,
+   "gain": 0.4,
+   "secs": 4.94,
+   "at": 23.142
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.15,
+   "gain": 0.14,
+   "at": 23.412
+  },
+  {
+   "fx": "ding",
+   "line": "n6",
+   "plus": 0.7,
+   "gain": 0.04,
+   "at": 23.962
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 2.085,
+   "gain": 0.18,
+   "secs": 0.5,
+   "at": 25.347
+  },
+  {
+   "fx": "amb_room",
+   "line": "n7",
+   "plus": 0.676,
+   "gain": 0.8,
+   "secs": 2.6,
+   "at": 27.974
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 0.358,
+   "gain": 0.12,
+   "secs": 0.5,
+   "at": 27.656
+  },
+  {
+   "fx": "heart",
+   "line": "n7",
+   "plus": 1.525,
+   "gain": 0.14,
+   "at": 28.823
+  },
+  {
+   "fx": "click",
+   "line": "n7",
+   "plus": 2.783,
+   "gain": 0.22,
+   "at": 30.081
+  },
+  {
+   "fx": "amb_night",
+   "line": "n8",
+   "plus": -0.12,
+   "gain": 1.2,
+   "secs": 2.1,
+   "at": 30.711
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": -0.1,
+   "gain": 0.1,
+   "freq": 52,
+   "secs": 2.0,
+   "at": 30.731
+  },
+  {
+   "fx": "whoosh",
+   "line": "n8",
+   "plus": 0.7,
+   "gain": 0.07,
+   "at": 31.531
+  },
+  {
+   "fx": "whoosh",
+   "line": "n8",
+   "plus": 1.6,
+   "gain": 0.06,
+   "at": 32.431
+  },
+  {
+   "fx": "amb_night",
+   "line": "n8",
+   "plus": 1.619,
+   "gain": 0.7,
+   "secs": 11.27,
+   "at": 32.45
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 1.804,
+   "gain": 0.2,
+   "secs": 0.9,
+   "at": 32.635
+  },
+  {
+   "fx": "click",
+   "line": "p1",
+   "plus": 0.3,
+   "gain": 0.08,
+   "at": 35.211
+  },
+  {
+   "fx": "rustle",
+   "line": "p1",
+   "plus": 0.35,
+   "gain": 0.12,
+   "secs": 0.3,
+   "at": 35.261
+  },
+  {
+   "fx": "tick",
+   "line": "a2",
+   "plus": 1.908,
+   "gain": 0.05,
+   "at": 38.427
+  },
+  {
+   "fx": "heart",
+   "line": "a2",
+   "plus": 2.358,
+   "gain": 0.2,
+   "at": 38.877
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 2.408,
+   "gain": 0.1,
+   "freq": 131,
+   "at": 38.927
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 0.311,
+   "gain": 0.24,
+   "secs": 0.9,
+   "at": 40.137
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 1.318,
+   "gain": 0.24,
+   "secs": 0.8,
+   "at": 41.144
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 2.324,
+   "gain": 0.18,
+   "secs": 0.6,
+   "at": 42.15
+  },
+  {
+   "fx": "heart",
+   "line": "n9",
+   "plus": 3.115,
+   "gain": 0.12,
+   "at": 42.941
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n10",
+   "plus": -0.12,
+   "gain": 0.7,
+   "secs": 16.630000000000003,
+   "at": 43.881
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n10",
+   "plus": -0.12,
+   "gain": 0.2,
+   "secs": 16.630000000000003,
+   "at": 43.881
+  },
+  {
+   "fx": "steps",
+   "line": "n10",
+   "plus": 0.1,
+   "gain": 0.18,
+   "at": 44.101
+  },
+  {
+   "fx": "bird",
+   "line": "n10",
+   "plus": 0.3,
+   "gain": 0.05,
+   "at": 44.301
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 2.421,
+   "gain": 0.14,
+   "secs": 0.4,
+   "at": 46.422
+  },
+  {
+   "fx": "knock",
+   "line": "n10",
+   "plus": 3.057,
+   "gain": 0.08,
+   "at": 47.058
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 0.3,
+   "gain": 0.16,
+   "secs": 0.4,
+   "at": 49.118
+  },
+  {
+   "fx": "shimmer",
+   "line": "n11",
+   "plus": 2.179,
+   "gain": 0.2,
+   "secs": 0.8,
+   "at": 50.997
+  },
+  {
+   "fx": "pop",
+   "line": "n11",
+   "plus": 2.686,
+   "gain": 0.26,
+   "at": 51.504
+  },
+  {
+   "fx": "boom",
+   "line": "n11",
+   "plus": 2.686,
+   "gain": 0.18,
+   "freq": 90,
+   "secs": 0.6,
+   "at": 51.504
+  },
+  {
+   "fx": "steps",
+   "line": "a3",
+   "plus": -0.1,
+   "gain": 0.1,
+   "at": 52.33
+  },
+  {
+   "fx": "rustle",
+   "line": "a3",
+   "plus": 0.943,
+   "gain": 0.14,
+   "secs": 0.4,
+   "at": 53.373
+  },
+  {
+   "fx": "tick",
+   "line": "a3",
+   "plus": 1.322,
+   "gain": 0.12,
+   "at": 53.752
+  },
+  {
+   "fx": "tick",
+   "line": "a3",
+   "plus": 1.622,
+   "gain": 0.12,
+   "at": 54.052
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 0,
+   "gain": 0.2,
+   "secs": 0.4,
+   "at": 54.628
+  },
+  {
+   "fx": "boom",
+   "line": "n12",
+   "plus": 0.2,
+   "gain": 0.12,
+   "freq": 120,
+   "secs": 0.4,
+   "at": 54.828
+  },
+  {
+   "fx": "knock",
+   "line": "n12",
+   "plus": 2.169,
+   "gain": 0.14,
+   "at": 56.797
+  },
+  {
+   "fx": "crowd",
+   "line": "n12",
+   "plus": 2.345,
+   "gain": 0.14,
+   "at": 56.973
+  },
+  {
+   "fx": "shimmer",
+   "line": "n12",
+   "plus": 2.463,
+   "gain": 0.4,
+   "secs": 3.0,
+   "at": 57.091
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.769,
+   "gain": 0.18,
+   "at": 57.397
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 3.415,
+   "gain": 0.16,
+   "freq": 262,
+   "at": 58.043
+  },
+  {
+   "fx": "bird",
+   "line": "n12",
+   "plus": 4.215,
+   "gain": 0.05,
+   "at": 58.843
+  }
+ ],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.13
+  },
+  {
+   "text": "when you spend",
+   "at": 1.13,
+   "until": 2.002
+  },
+  {
+   "text": "your father’s money,",
+   "at": 2.002,
+   "until": 3.2
+  },
+  {
+   "text": "he *appears.*",
+   "at": 3.2,
+   "until": 4.237
+  },
+  {
+   "text": "At the café,",
+   "at": 4.317,
+   "until": 5.322
+  },
+  {
+   "text": "he read the price out loud. *Twice.*",
+   "at": 5.322,
+   "until": 8.27
+  },
+  {
+   "text": "At the movies,",
+   "at": 8.35,
+   "until": 9.269
+  },
+  {
+   "text": "he asked the popcorn man",
+   "at": 9.269,
+   "until": 10.763
+  },
+  {
+   "text": "if he was *joking.*",
+   "at": 10.763,
+   "until": 12.189
+  },
+  {
+   "text": "Papa, please.",
+   "at": 12.269,
+   "until": 13.205
+  },
+  {
+   "text": "People are *looking.*",
+   "at": 13.205,
+   "until": 14.859
+  },
+  {
+   "text": "At the shoe shop,",
+   "at": 15.039,
+   "until": 16.144
+  },
+  {
+   "text": "he said nothing.",
+   "at": 16.144,
+   "until": 17.191
+  },
+  {
+   "text": "He just hid his own *chappals.*",
+   "at": 17.191,
+   "until": 19.33
+  },
+  {
+   "text": "Then Aarav got a job.",
+   "at": 19.71,
+   "until": 21.1
+  },
+  {
+   "text": "And his very first *salary.*",
+   "at": 21.1,
+   "until": 23.132
+  },
+  {
+   "text": "He bought the biggest",
+   "at": 23.262,
+   "until": 24.375
+  },
+  {
+   "text": "coffee in the café,",
+   "at": 24.375,
+   "until": 25.392
+  },
+  {
+   "text": "and looked to his *side.*",
+   "at": 25.392,
+   "until": 26.918
+  },
+  {
+   "text": "The chair was empty.",
+   "at": 27.298,
+   "until": 28.391
+  },
+  {
+   "text": "It was his own money *now.*",
+   "at": 28.391,
+   "until": 30.051
+  },
+  {
+   "text": "So he took the night bus home,",
+   "at": 30.831,
+   "until": 32.401
+  },
+  {
+   "text": "and put the payslip",
+   "at": 32.401,
+   "until": 33.43
+  },
+  {
+   "text": "in Papa’s *hands.*",
+   "at": 33.43,
+   "until": 34.631
+  },
+  {
+   "text": "This is for the *year?*",
+   "at": 34.911,
+   "until": 36.139
+  },
+  {
+   "text": "No, Papa.",
+   "at": 36.519,
+   "until": 37.28
+  },
+  {
+   "text": "For one *month.*",
+   "at": 37.28,
+   "until": 38.746
+  },
+  {
+   "text": "Papa folded the",
+   "at": 39.826,
+   "until": 40.795
+  },
+  {
+   "text": "paper very slowly,",
+   "at": 40.795,
+   "until": 41.934
+  },
+  {
+   "text": "like it could *break.*",
+   "at": 41.934,
+   "until": 43.521
+  },
+  {
+   "text": "Next day,",
+   "at": 44.001,
+   "until": 44.715
+  },
+  {
+   "text": "Papa spent a little of it.",
+   "at": 44.715,
+   "until": 46.534
+  },
+  {
+   "text": "On the *cheapest* chappals.",
+   "at": 46.534,
+   "until": 48.638
+  },
+  {
+   "text": "And next to him,",
+   "at": 48.818,
+   "until": 49.905
+  },
+  {
+   "text": "out of nowhere,",
+   "at": 49.905,
+   "until": 50.932
+  },
+  {
+   "text": "Aarav *appeared.*",
+   "at": 50.932,
+   "until": 52.3
+  },
+  {
+   "text": "Papa. Take the *good* ones.",
+   "at": 52.43,
+   "until": 54.048
+  },
+  {
+   "text": "Papa read the price out loud. *Twice.*",
+   "at": 54.628,
+   "until": 57.643
+  }
+ ],
+ "duration": 60.833333333333336,
+ "song": {
+  "file": "story-mischief.mp3",
+  "parts": [
+   [
+    1.111,
+    13.333
+   ],
+   [
+    22.222,
+    56.738
+   ],
+   [
+    66.817,
+    80.912
+   ]
+  ],
+  "level": 0.85
+ }
 }

@@ -3,7 +3,7 @@
 usage: python songcut.py <script.json> <songs folder> <out.wav>
 
 "song": {"file": "aura-3.mp3", "parts": [[from, to], ...]} in script.json, in seconds of the song.
-A part may name another file, or a rest: [from, to, "daksha-dark.mp3"], [0, 1.5, "silence"].
+More than one piece of music: "files" names the file of every part, or "silence" for a rest ([0, 1.5]).
 A told story may turn the music down with "level", 1 being as loud as in an aura reel.
 """
 import functools
@@ -51,8 +51,7 @@ def main(script_path, songs, out):
         script = json.load(file)
     song = script["song"]
     made, before = np.zeros((0, 2), np.float32), None
-    for start, end, *other in song["parts"]:
-        name = other[0] if other else song["file"]
+    for (start, end), name in zip(song["parts"], song.get("files") or [song["file"]] * len(song["parts"]), strict=True):
         made, before = joined(made, load(songs, name), start, end, JOIN if name == before else CHANGE), name
     length = int(script["duration"] * RATE)
     if len(made) < length - RATE // 20:

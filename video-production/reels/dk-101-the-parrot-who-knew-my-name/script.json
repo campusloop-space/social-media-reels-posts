@@ -1,7 +1,7 @@
 {
  "slug": "the-parrot-who-knew-my-name",
  "fps": 24,
- "coverAt": 1,
+ "coverAt": 1.0,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -10,7 +10,458 @@
    60
   ]
  },
- "fx": [],
+ "fx": [
+  {
+   "fx": "amb_night",
+   "line": "n1",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.66,
+   "at": 0.15
+  },
+  {
+   "fx": "amb_night",
+   "line": "p1",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.62,
+   "at": 3.214
+  },
+  {
+   "fx": "amb_night",
+   "line": "n2",
+   "plus": 0,
+   "gain": 1,
+   "secs": 2.21,
+   "at": 6.229
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n2",
+   "plus": 1.51,
+   "gain": 1,
+   "secs": 3.36,
+   "at": 7.739
+  },
+  {
+   "fx": "amb_night",
+   "line": "a1",
+   "plus": -0.25,
+   "gain": 1,
+   "secs": 1.96,
+   "at": 10.55
+  },
+  {
+   "fx": "amb_night",
+   "line": "p2",
+   "plus": 0,
+   "gain": 1,
+   "secs": 2.98,
+   "at": 11.856
+  },
+  {
+   "fx": "amb_night",
+   "line": "p3",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.45,
+   "at": 14.235
+  },
+  {
+   "fx": "amb_night",
+   "line": "a2",
+   "plus": 0,
+   "gain": 1,
+   "secs": 2.12,
+   "at": 17.089
+  },
+  {
+   "fx": "amb_night",
+   "line": "p4",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.26,
+   "at": 18.611
+  },
+  {
+   "fx": "amb_night",
+   "line": "a3",
+   "plus": 0,
+   "gain": 1,
+   "secs": 2.57,
+   "at": 21.271
+  },
+  {
+   "fx": "amb_night",
+   "line": "n3",
+   "plus": 0,
+   "gain": 1,
+   "secs": 5.31,
+   "at": 23.245
+  },
+  {
+   "fx": "amb_night",
+   "line": "a4",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.67,
+   "at": 27.959
+  },
+  {
+   "fx": "amb_night",
+   "line": "p5",
+   "plus": 0,
+   "gain": 0.5,
+   "secs": 2.31,
+   "at": 31.024
+  },
+  {
+   "fx": "amb_night",
+   "line": "n4",
+   "plus": 0,
+   "gain": 1,
+   "secs": 5.59,
+   "at": 32.735
+  },
+  {
+   "fx": "amb_night",
+   "line": "p6",
+   "plus": 0,
+   "gain": 1,
+   "secs": 2.43,
+   "at": 37.725
+  },
+  {
+   "fx": "amb_night",
+   "line": "n5",
+   "plus": 0,
+   "gain": 1,
+   "secs": 3.76,
+   "at": 39.554
+  },
+  {
+   "fx": "amb_night",
+   "line": "n6",
+   "plus": 0,
+   "gain": 1,
+   "secs": 1.57,
+   "at": 42.717
+  },
+  {
+   "fx": "amb_room",
+   "line": "n6",
+   "plus": 1.32,
+   "gain": 0.7,
+   "secs": 2.21,
+   "at": 44.037
+  },
+  {
+   "fx": "amb_room",
+   "line": "p7",
+   "plus": 0,
+   "gain": 0.7,
+   "secs": 4.32,
+   "at": 45.647
+  },
+  {
+   "fx": "amb_room",
+   "line": "p8",
+   "plus": 0,
+   "gain": 0.7,
+   "secs": 3.91,
+   "at": 49.367
+  },
+  {
+   "fx": "shimmer",
+   "line": "n1",
+   "plus": 0,
+   "gain": 0.16,
+   "secs": 1.4,
+   "at": 0.15
+  },
+  {
+   "fx": "heart",
+   "line": "n1",
+   "plus": 1.48,
+   "gain": 0.3,
+   "at": 1.63
+  },
+  {
+   "fx": "heart",
+   "line": "n1",
+   "plus": 2.33,
+   "gain": 0.24,
+   "at": 2.48
+  },
+  {
+   "fx": "rustle",
+   "line": "p1",
+   "plus": 0.8,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 4.014
+  },
+  {
+   "fx": "steps",
+   "line": "n2",
+   "plus": 0.05,
+   "gain": 0.22,
+   "at": 6.279
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 0.1,
+   "gain": 0.08,
+   "secs": 1.71,
+   "at": 6.329
+  },
+  {
+   "fx": "school",
+   "line": "n2",
+   "plus": 1.76,
+   "gain": 0.05,
+   "pan": -0.5,
+   "at": 7.989
+  },
+  {
+   "fx": "whoosh",
+   "line": "n2",
+   "plus": 1.93,
+   "gain": 0.32,
+   "at": 8.159
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 2.16,
+   "gain": 0.2,
+   "secs": 1.8,
+   "at": 8.389
+  },
+  {
+   "fx": "rustle",
+   "line": "a1",
+   "plus": -0.05,
+   "gain": 0.24,
+   "secs": 0.7,
+   "at": 10.75
+  },
+  {
+   "fx": "boom",
+   "line": "a1",
+   "plus": 0.3,
+   "gain": 0.3,
+   "secs": 0.5,
+   "freq": 120,
+   "at": 11.1
+  },
+  {
+   "fx": "rustle",
+   "line": "p3",
+   "plus": 0.05,
+   "gain": 0.12,
+   "secs": 0.8,
+   "at": 14.285
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 0.57,
+   "gain": 0.12,
+   "secs": 1.1,
+   "freq": 55,
+   "at": 17.659
+  },
+  {
+   "fx": "pop",
+   "line": "p4",
+   "plus": 0.55,
+   "gain": 0.1,
+   "at": 19.161
+  },
+  {
+   "fx": "rustle",
+   "line": "a3",
+   "plus": 0.41,
+   "gain": 0.07,
+   "secs": 0.4,
+   "at": 21.681
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 0,
+   "gain": 0.16,
+   "secs": 0.5,
+   "at": 23.245
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 0.54,
+   "gain": 0.22,
+   "at": 23.785
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 1.29,
+   "gain": 0.09,
+   "secs": 1.49,
+   "at": 24.535
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 2.8,
+   "gain": 0.1,
+   "freq": 700,
+   "at": 26.045
+  },
+  {
+   "fx": "shimmer",
+   "line": "a4",
+   "plus": 0.2,
+   "gain": 0.1,
+   "secs": 2.2,
+   "at": 28.159
+  },
+  {
+   "fx": "chime",
+   "line": "p5",
+   "plus": 1.13,
+   "gain": 0.09,
+   "freq": 262,
+   "at": 32.154
+  },
+  {
+   "fx": "shimmer",
+   "line": "n4",
+   "plus": 0,
+   "gain": 0.12,
+   "secs": 1.4,
+   "at": 32.735
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 0.25,
+   "gain": 0.08,
+   "freq": 523,
+   "at": 32.985
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 3.23,
+   "gain": 0.18,
+   "freq": 600,
+   "at": 35.965
+  },
+  {
+   "fx": "boom",
+   "line": "n4",
+   "plus": 3.81,
+   "gain": 0.36,
+   "secs": 0.45,
+   "freq": 150,
+   "at": 36.545
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 3.77,
+   "gain": 0.2,
+   "secs": 0.5,
+   "at": 36.505
+  },
+  {
+   "fx": "rustle",
+   "line": "p6",
+   "plus": 0.15,
+   "gain": 0.06,
+   "secs": 0.7,
+   "at": 37.875
+  },
+  {
+   "fx": "shimmer",
+   "line": "n5",
+   "plus": 0.3,
+   "gain": 0.08,
+   "secs": 1.8,
+   "at": 39.854
+  },
+  {
+   "fx": "boom",
+   "line": "n6",
+   "plus": 1.32,
+   "gain": 0.42,
+   "secs": 1.6,
+   "freq": 50,
+   "at": 44.037
+  },
+  {
+   "fx": "heart",
+   "line": "p7",
+   "plus": 0.3,
+   "gain": 0.26,
+   "at": 45.947
+  },
+  {
+   "fx": "heart",
+   "line": "p7",
+   "plus": 1.4,
+   "gain": 0.26,
+   "at": 47.047
+  },
+  {
+   "fx": "rustle",
+   "line": "p7",
+   "plus": 0.8,
+   "gain": 0.06,
+   "secs": 1.0,
+   "at": 46.447
+  },
+  {
+   "fx": "whoosh",
+   "line": "p7",
+   "plus": 2.92,
+   "gain": 0.2,
+   "at": 48.567
+  },
+  {
+   "fx": "riser",
+   "line": "p8",
+   "plus": 0.34,
+   "gain": 0.14,
+   "at": 49.707
+  },
+  {
+   "fx": "glass",
+   "line": "p8",
+   "plus": 1.39,
+   "gain": 0.26,
+   "at": 50.757
+  },
+  {
+   "fx": "chime",
+   "line": "p8",
+   "plus": 1.45,
+   "gain": 0.08,
+   "freq": 1568,
+   "at": 50.817
+  },
+  {
+   "fx": "boom",
+   "line": "p8",
+   "plus": 1.41,
+   "gain": 0.5,
+   "secs": 1.8,
+   "freq": 46,
+   "at": 50.777
+  }
+ ],
  "plain": true,
  "handle": "@campusloop.space",
  "tail": 3.4,
@@ -81,126 +532,387 @@
    "who": "n",
    "text": "The parrot told me my own *name.* I had not said it.",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 0.15,
+   "secs": 2.764,
+   "max": 2.784
   },
   {
    "id": "p1",
    "who": "parrot",
    "text": "Prince. Your shoelace is *open.*",
    "gap": 0.5,
-   "act": 0.25
+   "act": 0.25,
+   "at": 3.214,
+   "secs": 2.515,
+   "max": 2.535
   },
   {
    "id": "n2",
    "who": "n",
    "text": "I had come for my notebook. A senior, Veer, had thrown it into the *jungle.*",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 6.229,
+   "secs": 4.271,
+   "max": 4.291
   },
   {
    "id": "a1",
    "who": "prince",
    "text": "You can *talk?*",
    "gap": 0.25,
-   "act": 0.7
+   "act": 0.7,
+   "at": 10.8,
+   "secs": 0.806,
+   "max": 0.826
   },
   {
    "id": "p2",
    "who": "parrot",
    "text": "So can you. I did not *scream.*",
    "gap": 0.5,
-   "act": 0.25
+   "act": 0.25,
+   "at": 11.856,
+   "secs": 1.879,
+   "max": 1.899
   },
   {
    "id": "p3",
    "who": "parrot",
    "text": "My wing is *broken.* Leave me here.",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 14.235,
+   "secs": 2.554,
+   "max": 2.574
   },
   {
    "id": "a2",
    "who": "prince",
    "text": "There are *leopards* here.",
    "gap": 0.25,
-   "act": 0.45
+   "act": 0.45,
+   "at": 17.089,
+   "secs": 1.272,
+   "max": 1.292
   },
   {
    "id": "p4",
    "who": "parrot",
    "text": "Question. Are they worse than *people?*",
    "gap": 0.35,
-   "act": 0.35
+   "act": 0.35,
+   "at": 18.611,
+   "secs": 2.309,
+   "max": 2.329
   },
   {
    "id": "a3",
    "who": "prince",
    "text": "Depends on the *college.*",
    "gap": 0.5,
-   "act": 0.55
+   "act": 0.55,
+   "at": 21.271,
+   "secs": 1.475,
+   "max": 1.495
   },
   {
    "id": "n3",
    "who": "n",
    "text": "I tied her wing with the *ribbon* of my ID card. First time it helped anyone.",
    "gap": 0.3,
-   "act": 0.45
+   "act": 0.45,
+   "at": 23.245,
+   "secs": 4.414,
+   "max": 4.434
   },
   {
    "id": "a4",
    "who": "prince",
    "text": "How do you know my *name?* I never told you.",
    "gap": 0.6,
-   "act": 0.45
+   "act": 0.45,
+   "at": 27.959,
+   "secs": 2.465,
+   "max": 2.485
   },
   {
    "id": "p5",
    "who": "parrot",
    "text": "You *will.*",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 31.024,
+   "secs": 0.911,
+   "max": 0.931
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Then she stood up, very proud, took one step, and fell on her *face.*",
    "gap": 0.2,
-   "act": 0.45
+   "act": 0.45,
+   "at": 32.735,
+   "secs": 4.789,
+   "max": 4.809
   },
   {
    "id": "p6",
    "who": "parrot",
    "text": "I am *inspecting* the ground.",
    "gap": 0.3,
-   "act": 0.35
+   "act": 0.35,
+   "at": 37.725,
+   "secs": 1.53,
+   "max": 1.55
   },
   {
    "id": "n5",
    "who": "n",
    "text": "I laughed. My first laugh in a whole *year.*",
    "gap": 0.5,
-   "act": 0.45
+   "act": 0.45,
+   "at": 39.554,
+   "secs": 2.663,
+   "max": 2.683
   },
   {
    "id": "n6",
    "who": "n",
    "text": "And every insect in the jungle *stopped.*",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 42.717,
+   "secs": 2.13,
+   "max": 2.15
   },
   {
    "id": "p7",
    "who": "parrot",
    "text": "In my world, that sound is a *crime.*",
    "gap": 1.1,
-   "act": 0.25
+   "act": 0.25,
+   "at": 45.647,
+   "secs": 2.62,
+   "max": 2.64
   },
   {
    "id": "p8",
    "who": "parrot",
    "text": "Now they know where I *am.*",
    "gap": 0.8,
-   "act": 0.35
+   "act": 0.35,
+   "at": 49.367,
+   "secs": 1.294,
+   "max": 1.314
   }
- ]
+ ],
+ "endAt": 52.975,
+ "captions": [
+  {
+   "text": "The parrot told me",
+   "at": 0.15,
+   "until": 1.137
+  },
+  {
+   "text": "my own *name.*",
+   "at": 1.137,
+   "until": 1.927
+  },
+  {
+   "text": "I had not said it.",
+   "at": 1.927,
+   "until": 3.134
+  },
+  {
+   "text": "Prince. Your shoelace is *open.*",
+   "at": 3.214,
+   "until": 5.949
+  },
+  {
+   "text": "I had come for my notebook.",
+   "at": 6.229,
+   "until": 7.777
+  },
+  {
+   "text": "A senior, Veer,",
+   "at": 7.777,
+   "until": 8.685
+  },
+  {
+   "text": "had thrown it into the *jungle.*",
+   "at": 8.685,
+   "until": 10.72
+  },
+  {
+   "text": "You can *talk?*",
+   "at": 10.8,
+   "until": 11.826
+  },
+  {
+   "text": "So can you.",
+   "at": 11.856,
+   "until": 12.574
+  },
+  {
+   "text": "I did not *scream.*",
+   "at": 12.574,
+   "until": 13.955
+  },
+  {
+   "text": "My wing is *broken.*",
+   "at": 14.235,
+   "until": 15.713
+  },
+  {
+   "text": "Leave me here.",
+   "at": 15.713,
+   "until": 17.009
+  },
+  {
+   "text": "There are *leopards* here.",
+   "at": 17.089,
+   "until": 18.581
+  },
+  {
+   "text": "Question.",
+   "at": 18.611,
+   "until": 19.216
+  },
+  {
+   "text": "Are they worse than *people?*",
+   "at": 19.216,
+   "until": 21.141
+  },
+  {
+   "text": "Depends on the *college.*",
+   "at": 21.271,
+   "until": 22.965
+  },
+  {
+   "text": "I tied her wing with the",
+   "at": 23.245,
+   "until": 24.662
+  },
+  {
+   "text": "*ribbon* of my ID card.",
+   "at": 24.662,
+   "until": 26.024
+  },
+  {
+   "text": "First time it helped anyone.",
+   "at": 26.024,
+   "until": 27.879
+  },
+  {
+   "text": "How do you know my *name?*",
+   "at": 27.959,
+   "until": 29.427
+  },
+  {
+   "text": "I never told you.",
+   "at": 29.427,
+   "until": 30.644
+  },
+  {
+   "text": "You *will.*",
+   "at": 31.024,
+   "until": 32.155
+  },
+  {
+   "text": "Then she stood up,",
+   "at": 32.735,
+   "until": 34.03
+  },
+  {
+   "text": "very proud,",
+   "at": 34.03,
+   "until": 34.871
+  },
+  {
+   "text": "took one step,",
+   "at": 34.871,
+   "until": 35.906
+  },
+  {
+   "text": "and fell on her *face.*",
+   "at": 35.906,
+   "until": 37.725
+  },
+  {
+   "text": "I am *inspecting* the ground.",
+   "at": 37.725,
+   "until": 39.474
+  },
+  {
+   "text": "I laughed.",
+   "at": 39.554,
+   "until": 40.22
+  },
+  {
+   "text": "My first laugh in",
+   "at": 40.22,
+   "until": 41.274
+  },
+  {
+   "text": "a whole *year.*",
+   "at": 41.274,
+   "until": 42.437
+  },
+  {
+   "text": "And every insect in",
+   "at": 42.717,
+   "until": 43.734
+  },
+  {
+   "text": "the jungle *stopped.*",
+   "at": 43.734,
+   "until": 45.067
+  },
+  {
+   "text": "In my world,",
+   "at": 45.647,
+   "until": 46.564
+  },
+  {
+   "text": "that sound is a *crime.*",
+   "at": 46.564,
+   "until": 48.487
+  },
+  {
+   "text": "Now they know where I *am.*",
+   "at": 49.367,
+   "until": 50.881
+  }
+ ],
+ "duration": 54.875,
+ "song": {
+  "file": "daksha-lonely.mp3",
+  "parts": [
+   [
+    2.532,
+    15.084
+   ],
+   [
+    10.015,
+    42.186
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    54.33,
+    63.6
+   ]
+  ],
+  "files": [
+   "daksha-lonely.mp3",
+   "daksha-lonely.mp3",
+   "silence",
+   "daksha-dark.mp3"
+  ],
+  "level": 0.85
+ }
 }
