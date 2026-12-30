@@ -1,0 +1,153 @@
+{
+ "title": "The bill has one/*extra line*",
+ "slug": "extra-line",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "bhaiya": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the canteen bill always has one extra *line.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Four samosas. One chai. “You are on a *diet.*”",
+   "gap": 0.3,
+   "say": "Four samosas. One chai. You are on a diet."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One plate of momos, eaten alone. “She is not going to *reply.*”",
+   "gap": 0.35,
+   "say": "One plate of momos, eaten alone. She is not going to reply."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One cold coffee, during class. “Sir is *behind you.*”",
+   "gap": 0.5,
+   "say": "One cold coffee, during class. Sir is behind you."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Then, placements. Dev had one shirt, and a tie from the canteen *wall.*",
+   "gap": 0.35,
+   "say": "Then, placements. Dave had one shirt, and a tie from the canteen wall."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Every day, one interview. One rejection. One *chai.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "The first bill said: “Their *loss.*”",
+   "gap": 0.3,
+   "say": "The first bill said: Their loss."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The fifth one said: “Their loss again. Eat *something.*”",
+   "gap": 0.4,
+   "say": "The fifth one said: Their loss again. Eat something."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "After the eleventh, he had no money *left.*",
+   "gap": 0.35
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "Bhaiya, how much do I *owe?*",
+   "gap": 0.4,
+   "say": "Bhai-ya, how much do I owe?"
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "The bill was longer than his arm. And it had one extra *line.*",
+   "gap": 0.5
+  },
+  {
+   "id": "b1",
+   "who": "bhaiya",
+   "text": "All paid. By a boy who failed *twelve* times.",
+   "gap": 0.7
+  },
+  {
+   "id": "d2",
+   "who": "dev",
+   "text": "Who *was* he?",
+   "gap": 0.5
+  },
+  {
+   "id": "b2",
+   "who": "bhaiya",
+   "text": "You’re wearing his *tie.*",
+   "gap": 1.2,
+   "say": "You're wearing his tie."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Number twelve said no. Number thirteen said *yes.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Next January, a new boy sat down, in the same *tie.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "One chai. One extra *line.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "“Take a samosa too. It’s *paid.*”",
+   "gap": 0.2,
+   "say": "Take a samosa too. It's paid."
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

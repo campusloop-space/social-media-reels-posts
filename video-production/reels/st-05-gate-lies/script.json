@@ -1,0 +1,143 @@
+{
+ "title": "The guard writes/down every *lie*",
+ "slug": "gate-lies",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "tara": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "guard": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the guard writes down every *lie* you tell him.",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "“Library, uncle.” At midnight. With a *cricket bat.*",
+   "gap": 0.3,
+   "say": "Library, uncle. At midnight. With a cricket bat."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "“My grandmother is sick.” Fourteen times. She was standing *next to him.*",
+   "gap": 0.35,
+   "say": "My grandmother is sick. Fourteen times. She was standing next to him."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "“Two minutes, uncle.” That was in *August.*",
+   "gap": 0.4,
+   "say": "Two minutes, uncle. That was in August."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "He never stopped anyone. He wrote it down, and opened the *gate.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "On her last day, Tara came to say *goodbye.*",
+   "gap": 0.25
+  },
+  {
+   "id": "t1",
+   "who": "tara",
+   "text": "Uncle, I never lied to *you.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "He picked up the *pen.*",
+   "gap": 0.55
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then he showed her the first page. Twenty years old. Just one *lie.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Name, Raghu. Age, eighteen. “I *study* here.”",
+   "gap": 0.5,
+   "say": "Name, Raghoo. Age, eighteen. I study here."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Tara looked at the guard’s badge. It said *Raghu.*",
+   "gap": 1.1,
+   "say": "Tara looked at the guard's badge. It said Raghoo."
+  },
+  {
+   "id": "g1",
+   "who": "guard",
+   "text": "I had the marks. I did not have the *fees.*",
+   "gap": 0.4
+  },
+  {
+   "id": "g2",
+   "who": "guard",
+   "text": "So I stayed as close as I *could.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "That day, Tara filled one last form. *His.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "In July, a man of thirty-eight came to the gate with a new *bag.*",
+   "gap": 0.35
+  },
+  {
+   "id": "g3",
+   "who": "guard",
+   "text": "I *study* here.",
+   "gap": 0.8
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "This time, nobody wrote it *down.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

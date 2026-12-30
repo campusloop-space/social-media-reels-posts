@@ -1,0 +1,144 @@
+{
+ "title": "The dal knows who/*misses* you",
+ "slug": "dal",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "dadu": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the mess dal tastes of whoever is *thinking* of you.",
+   "gap": 0.3,
+   "say": "In this college, the mess dahl tastes of whoever is thinking of you."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "If it tastes of ghee, it’s your *mother.*",
+   "gap": 0.25,
+   "say": "If it tastes of ghee, it's your mother."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "If it tastes of chalk, it’s the maths sir. Please *attend.*",
+   "gap": 0.3,
+   "say": "If it tastes of chalk, it's the maths sir. Please attend."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "If it tastes of water, it’s nobody. Or it’s *Tuesday.*",
+   "gap": 0.45,
+   "say": "If it tastes of water, it's nobody. Or it's Tuesday."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And every day, at one o’clock, Dev’s dal tasted of *peppermint.*",
+   "gap": 0.35,
+   "say": "And every day, at one o'clock, Dave's dahl tasted of peppermint."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Naturally, he decided it was a *girl.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "He sniffed the whole library. He is now *banned.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "He gave a rose to a girl eating mints. She was hiding *onions.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then he went home, to *Dadu.*",
+   "gap": 0.35,
+   "say": "Then he went home, to Dah-doo."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Dadu had forgotten every name. And he left every *meal.*",
+   "gap": 0.4,
+   "say": "Dah-doo had forgotten every name. And he left every meal."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "But at one o’clock, he put a peppermint in his *pocket.*",
+   "gap": 0.4,
+   "say": "But at one o'clock, he put a peppermint in his pocket."
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "Dadu, who is that *for?*",
+   "gap": 1.1,
+   "say": "Dah-doo, who is that for?"
+  },
+  {
+   "id": "o1",
+   "who": "dadu",
+   "text": "I don’t remember. But he must be *hungry.*",
+   "gap": 1.0,
+   "say": "I don't remember. But he must be hungry."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "He had forgotten the name. Not the *boy.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Back in the mess, at one o’clock, Dev thought of him very *hard.*",
+   "gap": 0.7,
+   "say": "Back in the mess, at one o'clock, Dave thought of him very hard."
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "And at home, Dadu finished his *dal.*",
+   "gap": 0.2,
+   "say": "And at home, Dah-doo finished his dahl."
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

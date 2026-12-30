@@ -1,0 +1,151 @@
+{
+ "title": "Whatever you tell/Maa comes *true*",
+ "slug": "tell-maa",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "zoya": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "maa": {
+   "ref": "af_bella.wav",
+   "act": 0.4,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, whatever you tell your mother on the phone comes *true.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "“I ate, Maa.” A full thali *landed* on his lap.",
+   "gap": 0.3,
+   "say": "I ate, Mah. A full tha-lee landed on his lap."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "“I’m studying, Maa.” The book *grabbed* his face.",
+   "gap": 0.3,
+   "say": "I'm studying, Mah. The book grabbed his face."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "“I was just going to sleep, Maa.” In the middle of a *viva.*",
+   "gap": 0.4,
+   "say": "I was just going to sleep, Mah. In the middle of a vyva."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Our topper had no talent. Just a very trusting *mother.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "But Zoya only ever told one *lie.*",
+   "gap": 0.25
+  },
+  {
+   "id": "z1",
+   "who": "zoya",
+   "text": "I’m *fine,* Maa.",
+   "gap": 0.35,
+   "say": "I'm fine, Mah."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Homesick. Fever. Zero in maths. One call, and she was *fine.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then one night, her mother picked up on the ninth *ring.*",
+   "gap": 0.35
+  },
+  {
+   "id": "z2",
+   "who": "zoya",
+   "text": "Maa? Are *you* okay?",
+   "gap": 0.4,
+   "say": "Mah? Are you okay?"
+  },
+  {
+   "id": "m1",
+   "who": "maa",
+   "text": "I’m *fine,* beta. Did you eat?",
+   "gap": 1.1,
+   "say": "I'm fine, beta. Did you eat?"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Zoya knew that lie. It was her *own.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "And the rule does not work for *mothers.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The last bus was gone. Home was eleven hours *away.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "So she faced her hostel door, and told her mother one last *lie.*",
+   "gap": 0.5
+  },
+  {
+   "id": "z3",
+   "who": "zoya",
+   "text": "Maa, open the door. I’m *outside.*",
+   "gap": 1.0,
+   "say": "Mah, open the door. I'm outside."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "On the phone, she heard a lock *open.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "And then, right in front of *her.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

@@ -1,0 +1,142 @@
+{
+ "title": "Every room has its/own *constitution*",
+ "slug": "article-nine",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, every hostel room writes its own *constitution.*",
+   "gap": 0.25
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Break it, and the room throws you *out.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Article one. The fan stays on *three.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Article four. Dev’s towel is only *Dev’s.*",
+   "gap": 0.35,
+   "say": "Article four. Dave's towel is only Dave's."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Room nineteen has a hundred and six amendments. All about the *fan.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And article nine. Nobody goes out *alone* at night.",
+   "gap": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "That one was for Aarav. There was a *lizard* in the corridor.",
+   "gap": 0.55
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then came the last year. 26 January. Five in the *morning.*",
+   "gap": 0.35,
+   "say": "Then came the last year. Twenty-sixth January. Five in the morning."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Dev had a job, far away. He packed in the dark, and told *nobody.*",
+   "gap": 0.4,
+   "say": "Dave had a job, far away. He packed in the dark, and told nobody."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He turned the handle. The door did not *open.*",
+   "gap": 1.1
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "Article *nine,* bhai.",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Aarav was standing behind him. One slipper. One *torch.*",
+   "gap": 0.4
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "That was only for the *lizard.*",
+   "gap": 0.4
+  },
+  {
+   "id": "a2",
+   "who": "aarav",
+   "text": "Read it *again.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "“Nobody goes out *alone.*” And the door opened.",
+   "gap": 0.6,
+   "say": "Nobody goes out alone. And the door opened."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "The whole room walked him to the bus. Even the *lizard.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "A hundred and six amendments. Never *that* one.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

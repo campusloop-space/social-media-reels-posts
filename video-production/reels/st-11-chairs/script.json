@@ -1,0 +1,147 @@
+{
+ "title": "The *chairs* take/the attendance",
+ "slug": "chairs",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "meera": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "prof": {
+   "ref": "bm_george.wav",
+   "act": 0.5,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, sir doesn’t take the attendance. The *chairs* do.",
+   "gap": 0.3,
+   "say": "In this college, sir doesn't take the attendance. The chairs do."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Every chair has one name. Sit on it, and that name is *present.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "You can’t send a bag. One boy sent a *watermelon.*",
+   "gap": 0.35,
+   "say": "You can't send a bag. One boy sent a watermelon."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The watermelon is *suspended.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The lowest in the whole college was Kabir. Twelve *percent.*",
+   "gap": 0.3,
+   "say": "The lowest in the whole college was Kabeer. Twelve percent."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "His own chair had started seeing other *people.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "And Meera was at home since July, with a broken *leg.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "In October she came back, on crutches. Under seventy-five, no *exam.*",
+   "gap": 0.45
+  },
+  {
+   "id": "p1",
+   "who": "prof",
+   "text": "Meera? You have ninety-eight *percent.*",
+   "gap": 0.35
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "Sir, I was not even *here.*",
+   "gap": 0.3
+  },
+  {
+   "id": "p2",
+   "who": "prof",
+   "text": "Your chair says you *were.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "She touched the seat. It was *warm.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "And on the desk, three months of notes. In terrible *handwriting.*",
+   "gap": 0.5
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "Kabir, you sat *here?*",
+   "gap": 0.4,
+   "say": "Kabeer, you sat here?"
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Yours is under the *fan.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "He had not missed one class. He was just in the wrong *chair.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "So now she sits in his. Terrible *fan.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

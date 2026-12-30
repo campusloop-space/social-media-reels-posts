@@ -73,7 +73,7 @@ changes lie over `plan/schedule.json` and stay on the computer that posts.
 
 Commit and push the reel, because the cloud render uses what is on `main`. Then:
 
-    gh workflow run render-reel.yml -f reel=2026-12-29-end-sem-aura     # frames, 20 machines
+    gh workflow run render-reel.yml -f reel=2026-12-29-end-sem-aura     # frames, 10 machines
     gh run download <run id> -D /tmp/chunks                             # when it has finished
     mkdir -p $R/build/chunks
     find /tmp/chunks -name 'c*.mp4' -exec cp {} $R/build/chunks/ \;

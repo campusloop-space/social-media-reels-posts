@@ -1,0 +1,147 @@
+{
+ "title": "The lift knows/what you *deserve*",
+ "slug": "lift",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "meera": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "nisha": {
+   "ref": "af_bella.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the lift takes you to the floor you *deserve.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "The topper got the roof. With a *breeze.*",
+   "gap": 0.25
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The boy who copied her assignment, name included, got the *basement.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "And whoever ate the birthday cake before the birthday, got minus *two.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "This building has no minus *two.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "So for two years, Meera took the *stairs.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Once, in a fight, she told her best friend: I only needed your *notes.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Then came the last day. Three bags, one bad knee, and no *choice.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "She pressed six. The lift went *down.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Basement. Minus one. Minus *two.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The door opened. And there, on a suitcase, sat *Nisha.*",
+   "gap": 1.1,
+   "say": "The door opened. And there, on a suitcase, sat Neesha."
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "text": "I’ve been taking the *stairs.*",
+   "gap": 0.45,
+   "say": "I've been taking the stairs."
+  },
+  {
+   "id": "i1",
+   "who": "nisha",
+   "text": "Me too. The *other* ones.",
+   "gap": 1.0
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "They pressed every button. The lift did not *move.*",
+   "gap": 0.5
+  },
+  {
+   "id": "m2",
+   "who": "meera",
+   "text": "I’m *sorry,* Nisha.",
+   "gap": 0.3,
+   "say": "I'm sorry, Neesha."
+  },
+  {
+   "id": "i2",
+   "who": "nisha",
+   "text": "I was going to say it *first.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "The doors closed. And the lift began to *climb.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "On the roof, the topper looked *up.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

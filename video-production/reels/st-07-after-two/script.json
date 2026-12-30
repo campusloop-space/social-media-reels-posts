@@ -1,0 +1,148 @@
+{
+ "title": "After 2 a.m. he can/hear you *think*",
+ "slug": "after-two",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, after 2 a.m., your roommate can hear your *thoughts.*",
+   "gap": 0.3,
+   "say": "In this college, after two A M, your roommate can hear your thoughts."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Kabir thought: from tomorrow, I will wake up at five and *run.*",
+   "gap": 0.3,
+   "say": "Kabeer thought: from tomorrow, I will wake up at five and run."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Aarav laughed for four *minutes.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Kabir thought: who ate my last packet of *Maggi?*",
+   "gap": 0.4,
+   "say": "Kabeer thought: who ate my last packet of Maggie?"
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "The other bed went very, very *quiet.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Kabir thought about the girl on the *bus.*",
+   "gap": 0.25,
+   "say": "Kabeer thought about the girl on the bus."
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "She has a boyfriend. *Sleep.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "But in three years, Kabir never heard one thought from *Aarav.*",
+   "gap": 0.4,
+   "say": "But in three years, Kabeer never heard one thought from Aarav."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Every night, at 1:59, Aarav took his bottle and went for *water.*",
+   "gap": 0.4,
+   "say": "Every night, at one fifty-nine, Aarav took his bottle and went for water."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "So one night, Kabir *followed* him.",
+   "gap": 0.4,
+   "say": "So one night, Kabeer followed him."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "He was sitting on the stairs, in the dark. The bottle was already *full.*",
+   "gap": 1.1
+  },
+  {
+   "id": "a2",
+   "who": "aarav",
+   "text": "Fees by Friday. Papa sold the *scooter.*",
+   "gap": 0.45
+  },
+  {
+   "id": "a3",
+   "who": "aarav",
+   "text": "Don’t go in yet. He has a viva tomorrow. Let him *sleep.*",
+   "gap": 1.0,
+   "say": "Don't go in yet. He has a vyva tomorrow. Let him sleep."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Kabir sat down next to him, and thought as loudly as he *could.*",
+   "gap": 0.35,
+   "say": "Kabeer sat down next to him, and thought as loudly as he could."
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "I ate *your* Maggi too.",
+   "gap": 0.5,
+   "say": "I ate your Maggie too."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Aarav laughed for four *minutes.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Nobody goes for water *alone* now.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}
