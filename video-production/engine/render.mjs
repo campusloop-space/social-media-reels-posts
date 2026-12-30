@@ -11,7 +11,8 @@
 //
 // Options: --w 1080 --h 1920 --scale 0.8 (size of the 3D layer; text stays sharp) --workers 3 --chunk 20 --aa 4 --crf 18 --preset slow
 // The joined file is capped at 9 Mbit/s: Instagram accepts 25 at most, and GitHub warns above 50 MB.
-// CHROME_BIN points at another Chromium build, for old Linux hosts.
+// CHROME_BIN points at another Chromium build, for old Linux hosts. GL_FLAGS chooses the renderer: the cloud uses Mesa's
+// llvmpipe, which draws the same picture about seven times as fast as the built-in SwiftShader.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -59,7 +60,7 @@ async function openPage(port) {
   const custom = process.env.CHROME_BIN;
   const browser = await chromium.launch({
     executablePath: custom || undefined,
-    args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-gpu-vsync', ...(custom ? ['--no-sandbox', '--no-zygote'] : [])],
+    args: [...(process.env.GL_FLAGS || '--use-angle=swiftshader --enable-unsafe-swiftshader').split(' '), '--ignore-gpu-blocklist', '--disable-gpu-vsync', ...(custom ? ['--no-sandbox', '--no-zygote'] : [])],
   });
   const page = await browser.newPage({ viewport: { width: 300, height: 300 } });
   page.on('console', (m) => {

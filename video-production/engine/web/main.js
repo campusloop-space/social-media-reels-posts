@@ -15,8 +15,8 @@ renderer.setPixelRatio(1); renderer.setSize(w3, h3, false); renderer.shadowMap.e
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(45, W / H, 0.05, 400);
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.03).texture; scene.environmentIntensity = 0.22; scene.fog = new THREE.FogExp2('#1b1442', 0.0075);
 const { build } = await import(script.story ? '/story.js' : `/reels/${reel}/scene.js`);
-const R = await build({ scene, camera, logo, script, W, H });
-const post = new Post(renderer, scene, camera, w3, h3, +(Q.get('aa') ?? 4));
+const aa = +(Q.get('aa') ?? 4), R = await build({ scene, camera, logo, script, W, H, renderer, w3, h3, aa });
+const post = R.post || new Post(renderer, scene, camera, w3, h3, aa); // a film (cine/film.js) brings its own look
 const SHUTTER = 0.022;
 window.renderAt = (t, { cover = false } = {}) => {
   const T = script.endAt ? Math.min(t, script.endAt) : t; // an episode ends on a still picture

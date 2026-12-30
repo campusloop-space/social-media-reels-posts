@@ -18,6 +18,12 @@ permissions:
   contents: read
   actions: read
 
+# Mesa's llvmpipe is about seven times as fast as Chromium's own software renderer, with the same picture.
+env:
+  GL_FLAGS: --use-gl=angle --use-angle=gl-egl
+  LIBGL_ALWAYS_SOFTWARE: '1'
+  GALLIUM_DRIVER: llvmpipe
+
 jobs:
   frames:
     if: inputs.from_run == ''
@@ -26,7 +32,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     defaults:
       run:
         working-directory: video-production/engine
@@ -42,8 +48,8 @@ jobs:
           cache-dependency-path: video-production/engine/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps --only-shell chromium
-      - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-      - run: node render.mjs "$REEL" --w "${SIZE%x*}" --h "${SIZE#*x}" --workers 2 --shard ${{ matrix.shard }}/20
+      - run: sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2 > /dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2)
+      - run: node render.mjs "$REEL" --w "${SIZE%x*}" --h "${SIZE#*x}" --workers 2 --shard ${{ matrix.shard }}/10
       - uses: actions/upload-artifact@v4
         with:
           name: chunks-${{ matrix.shard }}
@@ -76,7 +82,7 @@ jobs:
         run: |
           npm ci
           npx playwright install --with-deps --only-shell chromium
-          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2 > /dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libgles2)
           node render.mjs "$REEL" --cover
           node render.mjs "$REEL" --join --silent
       - uses: actions/upload-artifact@v4
