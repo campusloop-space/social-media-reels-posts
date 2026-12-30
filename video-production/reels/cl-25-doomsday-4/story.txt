@@ -2,6 +2,7 @@ slug: doomsday-4
 title: Semester Doomsday, the finale
 hook: DOOMSDAY: / THE LAST MINUTE
 mood: epic
+track: ghostpocalypse-4-temptress
 caption: 11:58 PM. One upload button. Every campus. The finale.
  Submit early or submit at 11:59:59?
  Wait for the post-credit scene.

@@ -294,7 +294,7 @@ def compile_story(folder, voice_dir=None):
         sounds.append({"fx": "amb_" + meta["amb"], "at": 0, "secs": total, "gain": AMBIENCE})
     cover = next((s for s in shots if "cover" in s["fx"]), shots[0])
     return {
-        "slug": meta["slug"], "title": meta["title"], "story": True, "talk": reel.talk, "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood in ("epic",) else "Baloo 2",
+        "slug": meta["slug"], "title": meta["title"], "story": True, "talk": reel.talk, "track": meta.get("track", ""), "fps": 30, "duration": total, "mood": mood, "bpm": BPM[mood], "hook": meta.get("hook", ""), "hookFor": round(min(shots[0]["end"], 3.2), 2), "font": "Cinzel" if mood == "epic" and "series" not in meta else "Baloo 2",
         "names": {k: v.replace("_", " ") for k, v in pairs(meta.get("names")).items()}, "overlay": meta.get("overlay", ""), "music": float(meta.get("music", 1)),
         "coverAt": round(cover["at"] + (cover["end"] - cover["at"]) * 0.55, 2), "drops": [s["at"] for s in shots if "drop" in s["fx"]], "voices": reel.used, **card, "lines": reel.lines, "words": reel.captions, "fx": sounds, "shots": shots,
     }

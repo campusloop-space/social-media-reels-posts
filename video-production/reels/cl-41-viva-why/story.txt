@@ -2,6 +2,7 @@ slug: viva-why
 title: The viva that never ended
 hook: HE ONLY ASKS / ONE WORD
 mood: funny
+track: investigations
 caption: Every answer has the same reply. So I asked it back.
  Viva or written: which one takes your soul?
  Viva questions from people who survived: campusloop.space

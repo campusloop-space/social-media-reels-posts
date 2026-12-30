@@ -2,6 +2,7 @@ slug: flatmate-interview
 title: The flatmate interview
 hook: FLATMATE INTERVIEW: / ROUND 3
 mood: funny
+track: monkeys-spinning-monkeys
 caption: Three rounds. One bathroom.
  Dishes now or "it is soaking"?
  Find flatmates who actually wash: campusloop.space

@@ -2,6 +2,7 @@ slug: alarm-boss
 title: January 1st, 5 AM
 hook: JAN 1. 5:00 AM. / HIM.
 mood: phonk
+track: phonk-aura-apalonbeats
 caption: New year, new me. Then he woke up.
  Are you a one-alarm person or a fifteen-alarm person?
  Tag the roommate whose alarm wakes everyone except them.

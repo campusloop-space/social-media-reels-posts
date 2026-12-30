@@ -2,6 +2,7 @@ slug: grade-trade
 title: One mark costs one memory
 hook: ONE MARK COSTS / ONE MEMORY
 mood: eerie
+track: static-motion
 caption: I passed with distinction. I just cannot place the girl in my wallpaper.
  Would you trade: yes or never?
  Watch till the last line.

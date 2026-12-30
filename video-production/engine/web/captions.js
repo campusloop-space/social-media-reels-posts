@@ -16,6 +16,7 @@ export function drawMark(g, W, H, logo, handle, alpha = 0.62) { const S = W / 10
 
 // Conversations: every speaker has a caption colour, and a name above the caption when the header gives one.
 const VOICE = { me: '#d9c2ff', pal: '#ffe0a3', her: '#ffc2d6', her2: '#a9f0e4', topper: '#b9dcff', senior: '#b6f2cf', fresher: '#fff4dc', gamer: '#c3ccff', prof: '#f0e3c6', guard: '#e6d9a0', cook: '#ffd9c2', mom: '#ffc4b8', papa: '#cfe8d6', proxy: '#c9f5ea', dev: '#a9e4ff' };
+const voiceColour = (who) => VOICE[who] || VOICE[who.replace(/\d+$/, '')]; // dev2 speaks in the colour of dev
 function drawName(g, x, y, S, name, color) {
   g.save(); g.font = `800 ${38 * S}px "Baloo 2"`; g.textAlign = 'center'; g.textBaseline = 'middle'; const w = g.measureText(name).width + 40 * S, h = 52 * S; g.fillStyle = 'rgba(18,6,38,.82)'; g.beginPath(); g.roundRect(x - w / 2, y - h / 2, w, h, 14 * S); g.fill(); g.fillStyle = color; g.fillText(name, x, y + 3 * S); g.restore();
 }
@@ -36,8 +37,8 @@ export function drawRec(g, W, H, t) {
 // Story captions: one to three words at a time, popping in on the voice.
 export function drawWords(g, W, H, t, s) {
   const c = s.words.find((q) => t >= q.at && t < q.until); if (!c) return; const S = W / 1080, k = outBack(clamp((t - c.at) / 0.11)), text = s.font === 'Cinzel' ? c.text.toUpperCase() : c.text; let px = (c.star ? 108 : 88) * S; const font = () => `${s.font === 'Cinzel' ? 900 : 800} ${px}px "${s.font}"`; g.font = font(); while (g.measureText(text).width > W * 0.86) { px *= 0.94; g.font = font(); }
-  g.save(); g.translate(W / 2, H * 0.695); const z = 0.8 + 0.2 * k; g.scale(z, z); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.shadowColor = 'rgba(8,2,24,.75)'; g.shadowBlur = 20 * S; g.shadowOffsetY = 5 * S; g.strokeStyle = '#120626'; g.lineWidth = 17 * S; g.strokeText(text, 0, 0); g.shadowColor = 'transparent'; g.fillStyle = c.star ? '#ffd84a' : s.talk ? VOICE[c.who] || '#ffffff' : '#ffffff'; g.fillText(text, 0, 0); g.restore();
-  if (s.names?.[c.who]) drawName(g, W / 2, H * 0.695 - 92 * S, S, s.names[c.who], VOICE[c.who] || '#ffffff');
+  g.save(); g.translate(W / 2, H * 0.695); const z = 0.8 + 0.2 * k; g.scale(z, z); g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.shadowColor = 'rgba(8,2,24,.75)'; g.shadowBlur = 20 * S; g.shadowOffsetY = 5 * S; g.strokeStyle = '#120626'; g.lineWidth = 17 * S; g.strokeText(text, 0, 0); g.shadowColor = 'transparent'; g.fillStyle = c.star ? '#ffd84a' : s.talk ? voiceColour(c.who) || '#ffffff' : '#ffffff'; g.fillText(text, 0, 0); g.restore();
+  if (s.names?.[c.who]) drawName(g, W / 2, H * 0.695 - 92 * S, S, s.names[c.who], voiceColour(c.who) || '#ffffff');
 }
 const rows = (g, text, w) => text.split('/').flatMap((p) => { const out = ['']; for (const q of p.trim().split(' ')) { const n = out.at(-1) ? out.at(-1) + ' ' + q : q; if (g.measureText(n).width > w && out.at(-1)) out.push(q); else out[out.length - 1] = n; } return out; });
 // The premise in a white label for the first seconds, so the reel works with the sound off.

@@ -20,7 +20,17 @@ fi
 
 "$python" "$engine/tts.py" "$dir/script.json" "$dir/build/voice" "$models"
 "$python" "$engine/timeline.py" "$dir" --voice "$dir/build/voice"
-"$python" "$engine/music.py" "$dir/script.json" "$dir/build/music.wav"
+# Recorded music if the story names a track that is available here (exit code 3: it is not), otherwise the composed score.
+status=3
+if grep -q '^track:' "$dir/story.txt"; then
+  status=0
+  "$python" "$engine/track.py" "$dir/script.json" "$dir/build/music.wav" || status=$?
+fi
+case $status in
+  0) ;;
+  3) "$python" "$engine/music.py" "$dir/script.json" "$dir/build/music.wav" ;;
+  *) exit "$status" ;;
+esac
 "$python" "$engine/mix.py" "$dir/script.json" "$dir/build/music.wav" "$dir/build/voice" "$dir/build/mix.wav"
 if [ "${MAKE:-reel}" = sound ]; then exit 0; fi
 

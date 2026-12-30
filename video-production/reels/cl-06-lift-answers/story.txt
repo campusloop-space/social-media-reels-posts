@@ -2,6 +2,7 @@ slug: lift-answers
 title: The lift answers one question a night
 hook: THE LIFT ANSWERS / ONE QUESTION
 mood: eerie
+track: penumbra
 caption: Up means yes. Down means no. It has never been wrong.
  What would you ask it: love or placement?
  Text the friend you would find behind that door.

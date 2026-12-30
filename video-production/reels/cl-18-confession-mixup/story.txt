@@ -2,6 +2,7 @@ slug: confession-mixup
 title: Someone confessed to me
 hook: SOMEONE CONFESSED / TO ME
 mood: funny
+track: scheming-weasel-faster-version
 caption: "To the one in the violet hoodie, third bench." I wore it for ten days straight.
  How many days is one hoodie allowed: 3 or 30?
  Confess anything. Nobody knows it is you: campusloop.space

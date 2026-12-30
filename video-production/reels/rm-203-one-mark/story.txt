@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E3
 next: TO BE CONTINUED / Episode 4. Tomorrow, 9 PM
 mood: eerie
+track: long-road-ahead
 amb: room
 caption: ROOM 217, Season 2, Episode 3. Thirty nine is not forty.
  Was the professor right? Yes or no?
@@ -12,7 +13,7 @@ caption: ROOM 217, Season 2, Episode 3. Thirty nine is not forty.
  campusloop.space
  #room217 #webseries #backlog #professor #examresults #collegelife #campusloop
 ---
-class.dusk | insert sheet | dev@front:hold:shock prof@frontR | sheet=THERMO/Dev/*39 \/ 100*@dev ; fx=cover ; sfx=heart | *One* mark. That is what my brother's life cost.
+class.dusk | insert sheet | dev@front:hold:shock prof@frontR | sheet=./Dev/*39*@dev ; fx=cover ; sfx=heart | *One* mark. That is what my brother's life cost.
 terrace.night | two her me in | her@midL:_:sad me@midR:_:flat | - | me: What did your father *do?* // her: He... *failed* him.
 . | cu her 4 | her@midL:_:sad me@midR | - | her: Dev had a job. *Bangalore.* He just had to pass my father's *paper.* And Papa has never changed a mark. In thirty *years.*
 class.dusk | two dev prof | dev@-0.8,-4.0,55:beg:worry prof@0.8,-4.2,-55:cross:flat | - | dev: Sir, it's one *mark.* Please. // prof: Thirty nine is not *forty.*

@@ -2,6 +2,7 @@ slug: mirror-early
 title: The mirror runs five minutes early
 hook: THIS MIRROR IS / 5 MINUTES EARLY
 mood: eerie
+track: darkest-child-var-a
 caption: It shows me what I will be doing in five minutes. Last night, it showed nothing.
  Would you look: yes or never?
  Watch the window at the end.

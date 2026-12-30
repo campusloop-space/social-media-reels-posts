@@ -2,6 +2,7 @@ slug: menu-prophecy
 title: When the mess serves paneer, run
 hook: IF THE MESS SERVES / PANEER, RUN
 mood: eerie
+track: baba-yaga
 caption: Paneer means inspection. Gulab jamun means fees. One night, we got everything.
  Best mess dish ever: paneer or that one Sunday poori?
  Thank your mess bhaiya today.

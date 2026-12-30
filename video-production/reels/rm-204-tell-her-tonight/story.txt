@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E4
 next: TO BE CONTINUED / Episode 5. Tomorrow, 9 PM
 mood: romance
+track: carefree dreamer@5 disquiet@14
 music: 0.9
 amb: quad
 caption: ROOM 217, Season 2, Episode 4. For three minutes, nobody was missing.
@@ -23,6 +24,7 @@ stage.show | ws in | x7@mic:cheer:grin x1@-2.0,0.6,180:cheer x3@2.0,0.6,180:chee
 . | cu me 0 in | me@midR:_:love her@midL | led=FEST/*NIGHT* ; sfx=heart | me: {0.94} Everybody here is looking at the *stage.*
 . | ecu me 0 in | me@midR:_:love her@midL | sfx=heart,heart+0.7 | me: {0.92} I've been looking at *you.*
 . | ecu her 0 in | her@midL:_:shock me@midR | fx=petals | [1.0] // her: Did your brother have to *tell* you that?
+. | cu me 4 | me@midR:_:love her@midL | led=FEST/*NIGHT* | me: He told me *when.* I already knew *who.*
 . | two her me orbit | her@midL:_:love me@midR:_:love | led=FEST/*NIGHT* ; fx=drop,petals,hearts | her: *Yes,* idiot. The answer is *yes.*
 . | ws out | her@-0.5,-0.4,40:dance:grin me@0.5,-0.4,-40:dance:grin x1@-2.0,0.6,180:cheer x3@2.0,0.6,180:cheer x7@mic:cheer:grin | led=FEST/*NIGHT* ; fx=petals ; sfx=crowd | For three minutes... nobody was *missing.* // [0.7]
 . | insert phone | me@midR:hold:o | phone=Unknown/<Did he get/<the letter?/#GOLU'S PHONE@me ; sfx=ding | Then Golu's phone lit up. In *my* pocket.

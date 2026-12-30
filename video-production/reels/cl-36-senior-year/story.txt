@@ -2,6 +2,7 @@ slug: senior-year
 title: Never ask him which year he is in
 hook: NEVER ASK HIM / WHICH YEAR
 mood: eerie
+track: at-rest
 caption: He is in the 1998 photo. And the 2007 photo. And yesterday, at the canteen.
  Have you met this senior: yes or are you him?
  Tag the one who never leaves.

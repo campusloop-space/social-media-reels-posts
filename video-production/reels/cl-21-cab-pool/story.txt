@@ -2,6 +2,7 @@ slug: cab-pool
 title: Four strangers, one auto
 hook: 4 STRANGERS. / 1 AUTO. 5 AM.
 mood: lofi
+track: wholesome
 caption: We met 800 kilometres from home. We live two houses apart.
  Has this ever happened to you: yes or only in reels?
  Find who is going your way: campusloop.space

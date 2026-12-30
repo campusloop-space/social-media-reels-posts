@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E7
 next: TO BE CONTINUED / Season finale. Tomorrow, 9 PM
 mood: romance
+track: touching-moments-two-higher
 caption: ROOM 217, Season 2, Episode 7. You can disappear without going anywhere.
  Go home or stay? What should Dev do?
  Season finale tomorrow at 9. Follow. Aarav is about to make a mistake.
@@ -14,7 +15,7 @@ caption: ROOM 217, Season 2, Episode 7. You can disappear without going anywhere
 mess.tube | ecu me 0 in | me@0.4,-3.3,180:_:sad dev1@0.2,-5.5#kitchen | fx=cover ; sfx=heart | me: *Bhai?* // [0.6]
 . | cu dev1 0 | dev1@0.2,-5.5:_:sad#kitchen me@0.4,-3.3,180 | - | dev1: {0.94} You're holding up the *line.*
 . | cu topper 4 snap | topper@0.2,-2.0,180:_:angry me@0.4,-3.3,180 | - | topper: Hello? Some of us have *exams!*
-mess.night | ws in | dev@midL:_:sad me@midR:_:sad | sfx=clock | That night, when the lights were *off...* he took off the *mask.*
+mess.night | ws in | dev@midL:_:sad me@midR:_:sad | sfx=tick,tick+0.6 | That night, when the lights were *off...* he took off the *mask.*
 . | two dev me in | dev@midL:_:sad me@midR:_:sad | - | me: You were *here.* The whole *time?*
 . | cu dev 4 in | dev@midL:_:sad me@midR | - | dev: I was leaving. I got to the gate. And I didn't know *where.*
 . | cu dev -4 | dev@midL:_:sad me@midR | - | dev: The cook needed hands. So I stayed. One *night.* Then... two *years.*

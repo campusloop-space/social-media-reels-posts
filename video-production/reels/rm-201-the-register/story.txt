@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E1
 next: TO BE CONTINUED / Episode 2. Tomorrow, 9 PM
 mood: eerie
+track: oppressive-gloom
 caption: ROOM 217, Season 2, Episode 1. Every night. Same time. Same name.
  Did you believe Golu? Yes or no?
  New episode every night at 9. Follow. The guard knows more than he says.
@@ -19,7 +20,7 @@ room.lamp | cu pal 0 in | pal@midL:hug:sad me@midR | fx=cover ; sfx=heart | My b
 mess.tube | ws in | cook@server:_:flat x4@c1:desk x6@b2:desk | thali=x@b1 ; sfx=heart | Under his plate. So my brother was *here.* In this *building.*
 gate.night | two guard me in | guard@0.8,-2.2,-50:_:flat me@-0.7,-1.7,60:_:worry | sign=HOSTEL GATE | me: Uncle. Who comes in at *night?* // guard: Everybody signs the *register,* son.
 . | insert open | me@midL:hold:flat guard@midR | open=GATE/REGISTER/*NIGHT*@me ; sfx=rustle,rustle+0.7 | Page after page. Drunk poets. Late lovers. And then... a *name.*
-. | insert open | me@midL:hold:shock guard@midR | open=2:17/AM/*Dev*@me ; fx=drop | Two seventeen A M. *Dev.*
+. | insert open | me@midL:hold:shock guard@midR | open=2:17/AM/*Dev*@me ; fx=drop | Two seventeen in the morning. *Dev.*
 . | cu me 0 in | me@-0.7,-1.7,60:_:shock guard@0.8,-2.2,-50 | - | me: This page is from... two *years* ago?
 . | cu guard 0 | guard@0.8,-2.2,-50:_:sad me@-0.7,-1.7,60 | - | [0.5] // guard: {0.94} Turn the *page.*
 . | insert open | me@midL:hold:shock guard@midR | open=Dev/Dev/*Dev*@me ; sfx=rustle,rustle+0.5,rustle+1 | *Dev.* // *Dev.* // *Dev.* Every single night.

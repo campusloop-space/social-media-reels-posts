@@ -2,6 +2,7 @@ slug: exam-clock
 title: This clock runs on panic
 hook: THIS CLOCK RUNS / ON PANIC
 mood: eerie
+track: the-descent
 caption: The more you panic, the faster it goes. I found the trick. It did not help.
  First thing you do in an exam: read all questions or write your name nicely?
  PYQs before panic: campusloop.space

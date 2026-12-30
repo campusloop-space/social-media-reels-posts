@@ -5,13 +5,14 @@ series: room-217
 episode: S1 E4
 next: TO BE CONTINUED / Episode 5. Tomorrow, 9 PM
 mood: eerie
+track: penumbra
 caption: ROOM 217, Season 1, Episode 4. Five hundred students. Not one phone call.
  Who would notice if you didn't come back tonight? Tag them.
  New episode every night at 9. Follow for letter number four.
  campusloop.space
  #room217 #webseries #mystery #hostellife #suspense #storytime #campusloop
 ---
-gate.night | ws in | dev@0.3,-4,0>0.8,4.5:walk:sad guard@-1.6,-3.2,40:_:worry | big=2:17/*AM* ; bigk=0.6 ; fx=cover ; sfx=steps | Two years ago, a boy walked out of *my room.* At two seventeen A *M.*
+gate.night | ws in | dev@0.3,-4,0>0.8,4.5:walk:sad guard@-1.6,-3.2,40:_:worry | big=2:17/*AM* ; bigk=0.6 ; fx=cover ; sfx=steps | Two years ago, a boy walked out of *my room.* At two *seventeen* in the morning.
 . | two guard me | guard@0.8,-2.2,-50:_:sad me@-0.7,-1.7,60:_:flat | sign=HOSTEL GATE | guard: Dev? That boy fed *half* this hostel. He even warmed my *tiffin.*
 room.lamp | at:0.2,2.0,3.2>0,1.0,-0.9:52 in | dev@0,-1.4:hold:grin x5@-1.0,-0.6,50:floor:grin x6@1.0,-0.6,-50:floor:grin x1@bedL:_:grin | maggi=x@dev | He knew everyone's *birthday.* // Nobody knew *his.*
 gate.night | cu guard 4 in | guard@0.8,-2.2,-50:_:sad me@-0.7,-1.7,60 | - | guard: Then one night... he just... *walked.* No bag. No *phone.*

@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E5
 next: TO BE CONTINUED / Episode 6. Tomorrow, 9 PM
 mood: lofi
+track: bittersweet
 caption: ROOM 217, Season 2, Episode 5. Now go back and watch how those eleven boys left.
  Who is Dev? You have met him. Write your guess.
  New episode every night at 9. Follow. Tomorrow he looks up.
@@ -20,6 +21,7 @@ mess.night | cu dev1 0 in | dev1@0.2,-5.5:offer:calm#kitchen pal@0.3,-3.3,180:_:
 room.lamp | cu pal 0 | pal@midL:_:sad me@midR | - | pal: He asked for only one thing. Keep the second bed *empty.*
 . | cu me 0 in | me@midR:_:worry pal@midL | - | me: ...Eleven *boys?*
 . | cu pal 4 snap | pal@midL:_:cool me@midR | - | pal: I *snored* them out, bro. Every *one.*
+. | two pal me 8 | pal@midL:_:cool me@midR:cross:side | - | me: Nobody snores that *loud.* // pal: I have a *gift.*
 . | cu me 0 | me@midR:_:sad pal@midL | - | me: Why? Empty for *who?*
 . | ecu pal 0 in | pal@midL:_:sad me@midR | fx=drop ; sfx=heart | pal: {0.9} For *you.* // [0.6]
 . | cu me 4 in | me@midR:_:sad pal@midL | - | me: Golu. He's my *brother.* Where is he?

@@ -2,6 +2,7 @@ slug: kite
 title: On Sankranti, our kites carry messages
 hook: WE DON'T CUT KITES. / WE READ THEM.
 mood: desi
+track: vadodora
 caption: Rule of our roof: if you cut it, you must answer it.
  Who owes you a "sorry": roommate or best friend?
  Happy Makar Sankranti from every rooftop.

@@ -2,6 +2,7 @@ slug: doomsday-2
 title: Semester Doomsday, part 2
 hook: DOOMSDAY 2: / THE GROUP CHAT
 mood: epic
+track: crusade
 caption: Twenty heroes in the group. One reply. Part 2 of 4.
  In your group project, are you the 1 or the 19?
  Tag the one who finished it in August.

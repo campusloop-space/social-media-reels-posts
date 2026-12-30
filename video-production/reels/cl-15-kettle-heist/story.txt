@@ -2,6 +2,7 @@ slug: kettle-heist
 title: Operation Kettle
 hook: MISSION: / ONE KETTLE
 mood: trap
+track: phonk-aura-mondamusic
 caption: Contraband: one kettle. Obstacle: one guard. Time: 2 AM.
  Masala or plain? This decides everything.
  Tag your hostel's most wanted.

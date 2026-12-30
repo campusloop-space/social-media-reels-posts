@@ -2,6 +2,7 @@ slug: monday-boss
 title: Sunday, 11:59 PM
 hook: SUNDAY. / 11:59 PM.
 mood: phonk
+track: phonk-aura-mondamusic
 caption: He comes every week. This time I had a PDF.
  Monday holiday or Saturday off: pick one.
  Send this to someone ironing a shirt right now.

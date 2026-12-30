@@ -5,13 +5,14 @@ series: room-217
 episode: S3 E5
 next: TO BE CONTINUED / Episode 6. Tomorrow, 9 PM
 mood: lofi
+track: wholesome prelude-and-action@14
 caption: ROOM 217, Season 3, Episode 5. Don't ask where he is. Ask what he did.
  Who helped you once and never got a thank you? Tag them now.
  New episode every night at 9. Follow. The last bus leaves at 4:17.
  Your campus, in one place: campusloop.space
  #room217 #webseries #kindness #collegelife #emotional #hostellife #campusloop
 ---
-room.day | insert laptop | me@midR:hold:flat | laptop=CAMPUSLOOP/#Have you seen/*him?*@me ; fx=cover ; sfx=tick,tick+0.4 | I had one day. One *campus.* And one *post.*
+room.day | insert laptop | me@midR:hold:flat | laptop=CAMPUSLOOP/Have you seen/*him?*@me ; fx=cover ; sfx=tick,tick+0.4 | I had one day. One *campus.* And one *post.*
 . | two pal me 8 | pal@midL:_:flat me@midR:hold:worry | laptop=x@me | pal: Bro. That's a photo of a *mask.* // me: It's the only one I *have!*
 . | cu her 0 in | her@midR:_:flat me@midL | - | her: Don't ask where he *is.* // her: Ask what he *did.*
 . | insert phone | me@midR:hold | phone=CampusLoop/#Did Dev ever/#help you?@me ; sfx=ding | So we asked the whole campus. Did Dev ever *help* you?
@@ -21,8 +22,8 @@ library.day | cu topper 4 | topper@b2:_:sad | - | topper: He taught me integrati
 corridor.day | cu x3 -4 | x3@mid:_:sad | sfx=ding | x3: I had fever. He left soup at my *door.*
 mess.day | cu x1 4 | x1@b1:_:smile | sfx=ding | x1: He put a birthday candle... in my *idli.*
 class.day | cu x4 -4 | x4@aisle:_:sad | sfx=ding | x4: I forgot my admit card. He *ran.* Two *kilometres.*
-quad.dusk | ws in | x1@-2.2,-1,20:phone x3@-1.1,-1.6,10:phone topper@0,-1,0:phone x4@1.1,-1.6,-10:phone x6@2.2,-1,-20:phone x7@0.5,-3:phone | big=217/*REPLIES* ; bigk=0.7 ; fx=drop ; sfx=ding,ding+0.3,ding+0.6,ding+0.8 | Two hundred and *seventeen* replies.
-room.lamp | cu me 0 in | me@midR:_:sad her@midL | - | me: He thinks nobody ever *saw* him.
+quad.day | ws in | x1@-2.2,-1,20:phone x3@-1.1,-1.6,10:phone topper@0,-1,0:phone x4@1.1,-1.6,-10:phone x6@2.2,-1,-20:phone x7@0.5,-3:phone | big=217/*REPLIES* ; bigk=0.7 ; fx=drop ; sfx=ding,ding+0.3,ding+0.6,ding+0.8 | Two hundred and *seventeen* replies.
+room.day | cu me 0 in | me@midR:_:sad her@midL | - | me: He thinks nobody ever *saw* him.
 . | cu her 0 in | her@midL:_:sad me@midR | sfx=heart | her: {0.94} Everybody saw. Nobody *said* it.
 . | insert phone | me@midR:hold | phone=CampusLoop/<Boy with a bag./<Bus stand. Now!@me ; sfx=ding ; fx=boom | And then... reply two hundred and *eighteen.*
 . | cu pal 0 snap | pal@midL:_:shock me@midR | - | pal: The last bus! Four *seventeen!*

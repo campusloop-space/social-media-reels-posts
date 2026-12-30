@@ -5,6 +5,7 @@ series: room-217
 episode: S1 E5
 next: TO BE CONTINUED / Episode 6. Tomorrow, 9 PM
 mood: funny
+track: scheming-weasel-faster-version static-motion@7
 caption: ROOM 217, Season 1, Episode 5. One pot. One pillow. One very brave Golu.
  Open the door or hide under the blanket?
  New episode every night at 9. Follow. Golu needs support.
@@ -19,6 +20,7 @@ room.lamp | two pal me 8 in | pal@midL:strong:angry#pot me@midR:cross:flat | fx=
 . | cu me 0 | me@bedR:_:flat pal@bedL:_:asleep#pot | - | me: Golu. // pal: ^I'm awake! I'm the *weapon!*
 room.night | ws in | me@midR:_:worry pal@midL:hug:worry#pot | big=2:17/*AM* ; bigk=0.6 ; sfx=tick,tick+0.5,tick+1 | Two *seventeen.* // [0.4]
 . | cu me 0 in | me@midR:_:shock pal@midL#pot | sfx=steps,steps+0.7 | Footsteps. They stopped... at *our* door.
+. | two pal me 8 | pal@midL:hug:shock#pot me@midR:_:side | - | me: Golu. Use the *pot!* // pal: I *am* using it. I'm *hiding* in it.
 . | at:0.3,1.2,1.4>-1.2,0.1,3.2:34 in | me@bedR | letter=?@-1.1,0.02,3.2*0.8 ; sfx=rustle | And a letter came... *sliding* in.
 . | cu pal 0 snap | pal@midL:_:shock#pot me@midR | - | pal: {0.9} *Mummy.*
 . | hi pal | pal@floor:lie:asleep#pot me@midR:shrug:flat | fx=shake ; sfx=boom | The weapon... *fainted.*

@@ -2,6 +2,7 @@ slug: doomsday-1
 title: Semester Doomsday, part 1
 hook: SEMESTER: / DOOMSDAY
 mood: epic
+track: colossus
 caption: Every semester ends. This one fights back. Part 1 of 4.
  Captain Canteen, Night Owl, The Jugaadu or the guy who has not started?
  Pick your hero before 11:59.

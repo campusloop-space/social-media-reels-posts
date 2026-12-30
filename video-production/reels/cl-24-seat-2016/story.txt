@@ -2,6 +2,7 @@ slug: seat-2016
 title: This bag has saved a seat since 2016
 hook: THIS BAG SAVED A SEAT / SINCE 2016
 mood: eerie
+track: oppressive-gloom
 caption: Library law: a bag means someone is coming back. So nobody touched it. For ten years.
  What would you write to the 2036 batch?
  Leave your batch a time capsule: campusloop.space

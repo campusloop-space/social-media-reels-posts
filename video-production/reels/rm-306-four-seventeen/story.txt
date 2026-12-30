@@ -5,6 +5,7 @@ series: room-217
 episode: S3 E6
 next: TO BE CONTINUED / Episode 7. Tomorrow, 9 PM
 mood: trap
+track: volatile-reaction at-rest@9
 amb: quad
 phone: her
 names: her=Meera
@@ -17,15 +18,15 @@ caption: ROOM 217, Season 3, Episode 6. I was late. Again.
 gate.dusk | ws in | me@-0.6,0,0:run:worry pal@0.7,0.4,0:run:shock x2@1.7,-1.6,-20:_:cool | auto=x@road ; fx=cover ; sfx=tick,tick+0.5,tick+1 | Fifteen minutes. One *bus.* My brother was going to *disappear* again. And I had one very old *auto.*
 . | cu pal 0 | pal@midL:_:shock x2@midR | sfx=buzz | pal: Faster, bhaiya! *Faster!* // x2: ^This *is* faster! This auto is older than your *father!*
 . | cu me 0 in | me@midR:phone:worry | phone=Meera@me | her: It's four *ten!* Aarav, *hurry!*
-. | cu pal 4 snap | pal@midL:strong:angry x2@midR | fx=shake | pal: Stop! I'll *push!*
+. | cu pal 4 snap | pal@midL:strong:angry x2@midR | fx=shake | pal: Stop! I'll *push!* // x2: Mind the *paint!*
 . | fs pal 0 | pal@0,-1:run:angry | sfx=steps,steps+0.5 | Golu got out, and pushed the *auto.*
-. | fs me 0 | me@0,-6>0,2:run:worry | sfx=steps,steps+0.4,steps+0.8 | So I *ran.*
+. | fs me 0 | me@0,-6>0,2:run:worry | sfx=steps,steps+0.4,steps+0.8 | So I *ran.* Faster than I ever ran for an *exam.*
 . | cu me 0 in | me@0,-3>0,1.5:run:sad | sfx=heart,heart+0.7 | When I was five, he ran behind my *cycle.* // Now I ran behind his *bus.*
 . | insert clock | me@mid:hold | clock=4:17/PM@me ; sfx=bell ; fx=boom | Four *seventeen.*
-gate.night | ws out | me@0,1.2,0:_:sad | - | The road was *empty.* // [0.5]
+gate.dusk | ws out | me@0,1.2,0:_:sad | - | The road was *empty.* // [0.5]
 . | insert letter | me@mid:hold:sad | letter=Rule 9:/*let me go.*@me ; sfx=rustle | On the bench... one last *letter.*
-. | hi me | me@mid:knee:sad | sfx=heart | me: {0.92} I was *late.* // me: I'm always *late.*
+. | ms me 8 | me@mid:knee:sad | sfx=heart | me: {0.92} I was *late.* // me: I'm always *late.*
 . | cu me 0 in | me@mid:knee:sad | - | His first letter had two words. *You're late.* // [0.6]
 . | ecu me 0 in | me@mid:_:sad | fx=drop ; sfx=steps | And then... *behind* me... // [0.4]
-. | back me 0 | me@0,-0.5,0:_:shock dev@0.3,-3.6,0:_:calm | sfx=heart | dev: {0.92} You're *late.*
+. | ms me 0 in | me@-0.3,0.6,0:_:shock dev@0.75,-2.0,0:_:calm | bag=x@dev ; sfx=heart | dev: {0.92} You're *late.*
 . | cu dev 0 in | dev@mid:_:smile | bag=x@dev ; fx=boom | [0.9]

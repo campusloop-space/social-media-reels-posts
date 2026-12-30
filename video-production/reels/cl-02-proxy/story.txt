@@ -2,6 +2,7 @@ slug: proxy
 title: Never say present for a friend
 hook: NEVER SAY "PRESENT" / FOR A FRIEND
 mood: eerie
+track: this-house
 caption: Rule number one of my college: never answer for an empty seat.
  He was never getting closer to me. Watch the ID card.
  Would you still give proxy after this? Yes or never again?

@@ -2,6 +2,7 @@ slug: doomsday-3
 title: Semester Doomsday, part 3
 hook: DOOMSDAY 3: / HE SNAPPED
 mood: epic
+track: hitman
 caption: Half of everything. Gone. Part 3 of 4.
  What would hurt more: half the Wi-Fi or half the Maggi?
  The finale is coming. Bring your charger.

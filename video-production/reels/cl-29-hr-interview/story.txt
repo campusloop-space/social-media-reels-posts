@@ -2,6 +2,7 @@ slug: hr-interview
 title: Tell me about your team experience
 hook: MOST HONEST / INTERVIEW EVER
 mood: funny
+track: investigations
 caption: I answered honestly. Then I asked one question back.
  Unpaid internship: yes for experience or no thank you?
  Real openings, no jugaad: campusloop.space

@@ -5,6 +5,7 @@ series: room-217
 episode: S2 E8
 next: SEASON 3 / Starts tomorrow, 9 PM
 mood: epic
+track: colossus
 caption: ROOM 217, Season 2 finale. I thought I was giving him his name back.
  Was Aarav right to say it? Yes or no?
  The last season starts tomorrow at 9. Follow. Somebody is at the gate.
@@ -18,10 +19,11 @@ mess.tube | ws in | me@mid:_:angry dev1@server:_:worry#kitchen x1@a1:desk x3@b1:
 . | cu topper 0 | topper@c1:desk:shock x5@d1:desk | - | topper: Dev? Who carried me to the *hospital?*
 . | cu x3 0 | x3@b1:desk:sad x1@a1:desk | - | x3: You remembered my *birthday.* I never... asked *yours.*
 . | cu x5 0 | x5@d1:desk:sad topper@c1:desk | - | x5: He paid my exam *fee.*
+. | cu x4 0 | x4@a2:desk:sad x6@c2:desk | - | x4: You walked me home. In the *rain.*
 . | ecu dev1 0 in | dev1@0.2,-5.5:_:sad#kitchen | sfx=heart | [0.8]
 . | ecu me 0 in | me@mid:_:flat | fx=drop | I thought I was giving him his name *back.*
 . | ecu dev1 0 | dev1@0.2,-5.5:_:worry#kitchen | sfx=heart | I had just taken away... his *hiding* place.
-mess.day | ws in | cook@server:_:sad | sfx=heart | Next morning. Everyone came to say thank you. The counter was *empty.*
+mess.day | ws in | - | sfx=heart | Next morning. Everyone came to say thank you. The counter was *empty.*
 . | insert letter | me@counter:hold:sad | letter=Don't come/*after me.*@me ; sfx=rustle | "Don't come *after* me."
 gate.day | cu her 0 | her@midL:_:flat me@midR | - | her: He said don't come. So... where do we *start?*
 . | fs pal 0 | pal@0,-5>0,1:run:shock | sfx=steps,steps+0.6 | pal: Bro! Bro! The gate. *Now!*

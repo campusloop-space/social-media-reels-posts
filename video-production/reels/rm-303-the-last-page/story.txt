@@ -5,6 +5,7 @@ series: room-217
 episode: S3 E3
 next: TO BE CONTINUED / Episode 4. Tomorrow, 9 PM
 mood: eerie
+track: this-house
 amb: room
 caption: ROOM 217, Season 3, Episode 3. Two years of onions. For one stuck page.
  Would you tell on your own father? Yes or no?
@@ -12,7 +13,7 @@ caption: ROOM 217, Season 3, Episode 3. Two years of onions. For one stuck page.
  campusloop.space
  #room217 #webseries #examresults #plottwist #collegelife #suspense #campusloop
 ---
-library.night | insert sheet | her@a2:hold:shock me@b2 | sheet=THERMO/Dev/*39 \/ 100*@her ; fx=cover ; sfx=rustle | My brother lost two years for one *mark.* So Meera counted it *again.*
+library.night | insert sheet | her@a2:hold:shock me@b2 | sheet=./Dev/*39*@her ; fx=cover ; sfx=rustle | My brother lost two years for one *mark.* So Meera counted it *again.*
 library.lamp | two her me in | her@a2:hold:flat me@b2:_:worry pal@b1:_:side | sheet=39@her | her: Question one, eight. Question two, *eleven.* All correct. // pal: She counts marks faster than I count *backlogs.*
 . | cu her 4 in | her@a2:hold:worry me@b2 | sheet=39@her | her: Now look at the *last* page.
 . | insert sheet | her@a2:hold:shock me@b2 | sheet=PAGE 17/*NOT/CHECKED*@her ; fx=drop ; sfx=rustle | A page, stuck to the *back.* Never *opened.*

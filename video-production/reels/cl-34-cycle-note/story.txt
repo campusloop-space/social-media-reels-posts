@@ -2,6 +2,7 @@ slug: cycle-note
 title: There was a note under the seat
 hook: NOTE UNDER / A ₹400 CYCLE
 mood: lofi
+track: easy-lemon
 caption: Nine owners. Nine lines. One cycle.
  What would your line say to the next batch?
  Pass your stuff on: campusloop.space Buy and Sell

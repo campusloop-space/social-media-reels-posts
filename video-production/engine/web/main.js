@@ -27,7 +27,7 @@ window.renderAt = (t, { cover = false } = {}) => {
   }
   g.globalAlpha = 1; if (cover) { drawCover(g, W, H, script); if (script.series) drawBadge(g, W, H, script, 1.9, 0.27); drawMark(g, W, H, logo, script.handle || '@campusloop.space'); return 0; }
   drawMark(g, W, H, logo, script.handle || '@campusloop.space'); if (script.captions) drawCaptions(g, W, H, t, script.captions); if (script.overlay === 'rec') drawRec(g, W, H, t); if (script.words) { drawTag(g, W, H, t, script); drawHook(g, W, H, t, script); drawWords(g, W, H, t, script); }
-  if (script.series) { drawBadge(g, W, H, script); drawEnd(g, W, H, t, script); }
+  if (script.series) { if (!script.shots.some((q) => q.big && t >= q.at && t < q.end)) drawBadge(g, W, H, script); drawEnd(g, W, H, t, script); }
   return R.shotAt ? R.shotAt(t) : 0;
 };
 window.__loaded = true;

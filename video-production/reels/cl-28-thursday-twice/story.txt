@@ -2,6 +2,7 @@ slug: thursday-twice
 title: Thursday happens twice here
 hook: THURSDAY HAPPENS / TWICE
 mood: lofi
+track: colorless-aura
 caption: The first one is practice. Only the second one counts. Nobody else remembers it. I thought.
  What would you say on the first Thursday?
  Tell them. Or say it anonymously: campusloop.space

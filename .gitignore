@@ -15,3 +15,5 @@ video-production/.claude/skills/
 
 # Tracks that may be used in a reel but not passed on as files (Pixabay licence).
 video-production/music/private/
+# Downloaded from the music-01 release when a story needs them.
+video-production/music/tracks/

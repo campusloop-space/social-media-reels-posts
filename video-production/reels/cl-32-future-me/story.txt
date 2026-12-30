@@ -2,6 +2,7 @@ slug: future-me
 title: He knew everything about me
 hook: HE KNEW EVERYTHING / ABOUT ME
 mood: eerie
+track: colorless-aura
 caption: An anonymous message at 2 AM. No name. No photo. Only things nobody else knows.
  What would you ask your future self?
  Seal a time capsule for yourself: campusloop.space

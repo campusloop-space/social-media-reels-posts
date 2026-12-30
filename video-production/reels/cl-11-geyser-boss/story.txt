@@ -2,6 +2,7 @@ slug: geyser-boss
 title: One geyser, thirty students
 hook: ONE GEYSER. / THIRTY STUDENTS.
 mood: phonk
+track: phonk-aura-mondamusic
 caption: December water does not negotiate.
  Cold bath or skipping it "just today"?
  Tag the one who finishes the hot water every single morning.

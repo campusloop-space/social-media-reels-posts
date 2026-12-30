@@ -2,6 +2,7 @@ slug: new-sem-me
 title: New semester, new me
 hook: NEW SEM, NEW ME: / DAY 1 TO DAY 7
 mood: funny
+track: carefree
 caption: Day 1: three highlighters. Day 7: a missing person.
  How long does your new-semester energy last: a day or a week?
  Notes for when it dies: campusloop.space

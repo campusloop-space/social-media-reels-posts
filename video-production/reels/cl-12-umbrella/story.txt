@@ -2,6 +2,7 @@ slug: umbrella
 title: Someone kept leaving me an umbrella
 hook: WHO KEEPS LEAVING / THIS UMBRELLA?
 mood: romance
+track: almost-bliss
 caption: Every time it rained, the same umbrella was on lost and found.
  Would you have waited or just taken it?
  Lost something on campus? Someone has posted it: campusloop.space

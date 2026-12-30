@@ -5,6 +5,7 @@ series: room-217
 episode: S1 E7
 next: TO BE CONTINUED / Season finale. Tomorrow, 9 PM
 mood: romance
+track: at-rest
 phone: mom
 names: mom=Maa
 caption: ROOM 217, Season 1, Episode 7. Now you know why he asked for that bed.
@@ -20,7 +21,7 @@ office.day | cu hr 4 | hr@hr:desk:flat me@cand:_:worry | sign=BANGALORE/*OFFICE*
 gate.dusk | ws in | me@0,2,180:walk:flat | sign=HOSTEL GATE | So I took *his* college. *His* hostel. *His* bed.
 terrace.night | two her me in | her@midL:_:sad me@midR:_:sad | - | her: So say it. Who is Dev to *you?* // [0.5]
 . | cu me 0 in | me@midR:_:sad her@midL | - | me: {0.94} He taught me to ride a *cycle.*
-home.day | two dev me | dev@-0.5,-0.82,10:_:grin me@0.55,-0.82,-10:_:smile*0.72 | thali=x@table | me: He ate my *vegetables,* so Maa wouldn't shout.
+home.day | two dev me1 | dev@-0.5,-0.82,10:_:grin me1@0.55,-0.82,-10:_:smile*0.72 | thali=x@table | me: He ate my *vegetables,* so Maa wouldn't shout.
 terrace.night | ecu me 0 in | me@midR:_:sad her@midL | fx=drop ; sfx=heart | me: {0.9} Dev is my *brother.*
 . | ecu her 0 | her@midL:_:shock me@midR | - | [0.6] // her: Does your mother *know?*
 . | cu me 4 | me@midR:_:sad her@midL | - | me: She thinks he's just... *busy.*

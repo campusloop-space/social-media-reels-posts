@@ -1,0 +1,266 @@
+{
+ "almost-bliss": {
+  "title": "Almost Bliss",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 90.0
+ },
+ "at-rest": {
+  "title": "At Rest",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 57.0
+ },
+ "baba-yaga": {
+  "title": "Baba Yaga",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 70.0
+ },
+ "bittersweet": {
+  "title": "Bittersweet",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 73.0
+ },
+ "carefree": {
+  "title": "Carefree",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 96.0
+ },
+ "colorless-aura": {
+  "title": "Colorless Aura",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 50.0
+ },
+ "colossus": {
+  "title": "Colossus",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 86.0
+ },
+ "crusade": {
+  "title": "Crusade",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 89.0
+ },
+ "darkest-child-var-a": {
+  "title": "Darkest Child var A",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 156.0
+ },
+ "disquiet": {
+  "title": "Disquiet",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 70.0
+ },
+ "dreamer": {
+  "title": "Dreamer",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 100.0
+ },
+ "easy-lemon": {
+  "title": "Easy Lemon",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 82.0
+ },
+ "fluffing-a-duck": {
+  "title": "Fluffing a Duck",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 122.0
+ },
+ "ghostpocalypse-4-temptress": {
+  "title": "Ghostpocalypse - 4 Temptress",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 62.0
+ },
+ "heartbreaking": {
+  "title": "Heartbreaking",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 72.0
+ },
+ "hidden-agenda": {
+  "title": "Hidden Agenda",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 132.0
+ },
+ "hitman": {
+  "title": "Hitman",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 76.0
+ },
+ "inspired": {
+  "title": "Inspired",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 120.0
+ },
+ "investigations": {
+  "title": "Investigations",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 94.0
+ },
+ "late-night-radio": {
+  "title": "Late Night Radio",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 72.0
+ },
+ "long-road-ahead": {
+  "title": "Long Road Ahead",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 74.0
+ },
+ "lost-frontier": {
+  "title": "Lost Frontier",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0"
+ },
+ "monkeys-spinning-monkeys": {
+  "title": "Monkeys Spinning Monkeys",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 144.0
+ },
+ "oppressive-gloom": {
+  "title": "Oppressive Gloom",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 58.0
+ },
+ "penumbra": {
+  "title": "Penumbra",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0"
+ },
+ "prelude-and-action": {
+  "title": "Prelude and Action",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 132.0
+ },
+ "scheming-weasel-faster-version": {
+  "title": "Scheming Weasel (faster version)",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 168.0
+ },
+ "sneaky-snitch": {
+  "title": "Sneaky Snitch",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 87.0
+ },
+ "static-motion": {
+  "title": "Static Motion",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0"
+ },
+ "study-and-relax": {
+  "title": "Study And Relax",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 72.0
+ },
+ "the-descent": {
+  "title": "The Descent",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 103.0
+ },
+ "this-house": {
+  "title": "This House",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 74.0
+ },
+ "touching-moments-two-higher": {
+  "title": "Touching Moments Two - Higher",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0"
+ },
+ "vadodora": {
+  "title": "Vadodora",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 97.0
+ },
+ "volatile-reaction": {
+  "title": "Volatile Reaction",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 155.0
+ },
+ "wholesome": {
+  "title": "Wholesome",
+  "author": "Kevin MacLeod",
+  "source": "incompetech.com",
+  "licence": "CC BY 4.0",
+  "bpm": 128.0
+ },
+ "phonk-aura-apalonbeats": {
+  "title": "Phonk Aura",
+  "author": "apalonbeats",
+  "source": "pixabay.com",
+  "licence": "Pixabay Content License",
+  "private": true,
+  "bpm": 114.7
+ },
+ "phonk-aura-mondamusic": {
+  "title": "Phonk Aura",
+  "author": "mondamusic",
+  "source": "pixabay.com",
+  "licence": "Pixabay Content License",
+  "private": true,
+  "bpm": 177.8
+ }
+}

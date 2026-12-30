@@ -2,6 +2,7 @@ slug: lie-corridor
 title: The lights go out when you lie
 hook: LIGHTS GO OUT / WHEN YOU LIE
 mood: eerie
+track: hidden-agenda
 caption: He said he was fine. The whole floor went dark.
  Check on your quiet friend tonight. If things feel heavy, talk to someone you trust.
  Who would you sit with?

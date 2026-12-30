@@ -5,6 +5,7 @@ series: room-217
 episode: S3 E8
 next: LOOK UP / Tag someone you haven't asked
 mood: romance
+track: at-rest inspired@5
 amb: room
 caption: ROOM 217, the last episode. Rule ten is for you.
  Ask one person today: are you really okay? Tag them here.
@@ -12,15 +13,15 @@ caption: ROOM 217, the last episode. Rule ten is for you.
  Thank you for watching. campusloop.space
  #room217 #webseries #finale #mentalhealth #brothers #convocation #campusloop
 ---
-office.dusk | ecu dev 0 in | dev@-0.8,1.2,50:_:sad mom@0.7,1.2,-50 | fx=cover ; sfx=heart | dev: {0.94} Maa... there is no job. There is no *Bangalore.* I'm not an *engineer.*
-. | ecu mom 0 in | mom@0.7,1.2,-50:_:sad dev@-0.8,1.2,50 | - | [0.7] // mom: {0.92} Did you *eat?* // [0.4]
-. | two mom dev in | mom@0.35,1.2,-60:hug:sad dev@-0.35,1.2,60:hug:sad papa@1.6,0.4,-40:_:smile | fx=drop | mom: {0.94} I don't need an engineer. I need you to pick up the *phone.*
-. | cu papa 0 | papa@0.9,1.4,-20:cross:sad dev@-0.8,1.2,50 | - | papa: The rice was fine. // papa: {0.94} I... just wanted you *home.*
-stage.day | cu prof 0 in | prof@mic:hold:flat | book=LIST@prof ; led=CONVO/*CATION* | Convocation. // prof: Roll number... *seventeen.* // [0.6]
-. | cu dev 0 in | dev@mid:_:grin#grad me@-0.9,1.2:_:grin | sfx=heart | dev: {0.94} *Present,* sir.
-. | ws in | dev@micL:cheer:grin#grad prof@micR:_:smile x1@-2.0,0.8,180:cheer x3@2.0,0.8,180:cheer topper@-1.0,1.4,180:cheer x5@1.0,1.4,180:cheer guard@3.0,1.8,180:cheer cook@-3.0,1.8,180:cheer | led=CONVO/*CATION* ; sfx=crowd ; fx=pages | And the whole mess... stood *up.*
-. | two her me | her@midL:_:smile me@midR:_:love | - | her: So what is rule *ten?* // me: He never *told* me.
-. | cu pal 0 snap | pal@mid:_:cool | - | pal: So I can stop *snoring* now? // me: ^You could *stop?*
+office.dusk | ecu dev 0 in | dev@-0.8,1.2,50:_:sad mom@0.7,1.2,-50 | fx=cover ; sfx=heart ; sign=EXAM/*OFFICE* | dev: {0.94} Maa... there is no job. There is no *Bangalore.* I'm not an *engineer.*
+. | ecu mom 0 in | mom@0.7,1.2,-50:_:sad dev@-0.8,1.2,50 | sign=EXAM/*OFFICE* | [0.7] // mom: {0.92} Did you *eat?* // [0.4]
+. | two mom dev in | mom@0.35,1.2,-60:hug:sad dev@-0.35,1.2,60:hug:sad papa@1.6,0.4,-40:_:smile | fx=drop ; sign=EXAM/*OFFICE* | mom: {0.94} I don't need an engineer. I need you to pick up the *phone.*
+. | cu papa 0 | papa@0.9,1.4,-20:cross:sad dev@-0.8,1.2,50 | sign=EXAM/*OFFICE* | papa: The rice was fine. // papa: {0.94} I... just wanted you *home.*
+stage.day | cu prof 0 in | prof@mic:hold:flat | book=LIST@prof ; led=GRADUATION/*DAY* | Convocation. // prof: Roll number... *seventeen.* // [0.6]
+. | cu dev2 0 in | dev2@mid:_:grin#grad | sfx=heart ; led=GRADUATION/*DAY* | dev2: {0.94} *Present,* sir.
+. | ws in | dev2@micL:cheer:grin#grad prof@micR:_:smile x1@-2.0,0.8,180:cheer x3@2.0,0.8,180:cheer topper@-1.0,1.4,180:cheer x5@1.0,1.4,180:cheer guard@3.0,1.8,180:cheer cook@-3.0,1.8,180:cheer | led=GRADUATION/*DAY* ; sfx=crowd ; fx=pages | And the whole mess... stood *up.*
+. | two her me | her@midL:_:smile me@midR:_:love | led=GRADUATION/*DAY* | her: So what is rule *ten?* // me: He never *told* me.
+. | cu pal 0 snap | pal@mid:_:cool | led=GRADUATION/*DAY* | pal: So I can stop *snoring* now? // me: ^You could *stop?*
 room.day | two pal fresher 8 | pal@midL:cross:grin fresher@midR:hug:flat | bag=blue@fresher | A new boy took the second *bed.* // pal: Do you *snore?*
 room.night | hi fresher | fresher@lieR:lie:calm pal@lieL:lie:asleep | sfx=rustle+1.2 | And under his pillow... something *crackled.*
 . | insert letter | fresher@bedR:hold:o | letter=Rule 10:/*Look up.*@fresher ; fx=drop | "If you are not okay... *tell* someone."
