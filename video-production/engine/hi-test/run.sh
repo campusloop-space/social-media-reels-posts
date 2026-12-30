@@ -39,6 +39,11 @@ case $candidate in
     get datasets/google/fleurs 70bb2e84b976b7e960aa89f1c648e09c59f894dd fleurs data/hi_in/dev.tsv data/hi_in/audio/dev.tar.gz
     tar -xzf fleurs/data/hi_in/audio/dev.tar.gz -C fleurs
     python "$here/gen_human.py" "$out" fleurs/data/hi_in/dev.tsv fleurs/dev ;;
+  zonos-cast)
+    sudo apt-get install -yq ffmpeg > /dev/null
+    venv numpy soundfile
+    bash "$here/../get_zonos.sh" zonos zac-encoder.gguf ssl-teacher.gguf
+    python "$here/gen_zonos_cast.py" "$out" zonos "$here/refs" ;;
   human-studio)
     python "$here/gen_human_studio.py" "$out" ;;
   chatterbox)
