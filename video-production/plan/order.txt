@@ -20,6 +20,18 @@ dk-109-things-i-must-not-forget 2027-01-09 21:05
 dk-110-nobody-complained-about-the-dal 2027-01-10 21:05
 dk-111-seen-from-space 2027-01-11 21:05
 dk-112-it-always-stops-in-the-middle 2027-01-12 21:05
+sf-101-one-roll-number 2027-01-02 18:05
+sf-102-rohan 2027-01-03 18:05
+sf-103-the-swimming-pool 2027-01-04 18:05
+sf-104-exhibit-plus-four 2027-01-05 18:05
+sf-105-one-hundred-and-two 2027-01-06 18:05
+sf-106-out-of-order 2027-01-07 18:05
+sf-107-attendance-side 2027-01-08 18:05
+sf-108-one-star 2027-01-09 18:05
+sf-109-the-empty-seat 2027-01-10 18:05
+sf-110-the-slowest-walk 2027-01-11 18:05
+sf-111-five-stars 2027-01-12 18:05
+sf-112-present 2027-01-13 18:05
 # told stories and aura reels
 au-07-you-too 2027-01-01 09:35
 st-13-papa-appears 2027-01-01 13:05
