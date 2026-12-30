@@ -50,6 +50,8 @@ Target −14 LUFS and a true peak under −1 dBTP.
 
 ## 5. Look before you render
 
+`engine/check.sh <reel>` finds unknown sound effects, missing voices, late captions and a song that is too short. Run it before every render.
+
 `engine/stills.sh <reel> <t1,t2,...>` renders small frames and one contact sheet. Take one at 60% of every shot and check:
 faces lit, nobody cropped, captions off faces, giants fully readable, no hard edges in the glow.
 

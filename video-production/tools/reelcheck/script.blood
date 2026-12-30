@@ -1,0 +1,108 @@
+/// The parts of a reel's `script.json` that can go wrong, and the rules they have to follow.
+namespace reelcheck
+
+@derive(std.Json)
+pub struct Line { id: str, who: str, at: f64, max: Option<f64>, text: str }
+
+@derive(std.Json)
+pub struct Caption { text: str, at: f64, until: f64 }
+
+@derive(std.Json)
+pub struct Effect { fx: str, at: f64, secs: Option<f64> }
+
+@derive(std.Json)
+pub struct Song { file: str, parts: Vec<Vec<f64>> }
+
+@derive(std.Json)
+pub struct Script {
+    duration: f64,
+    fps: f64,
+    voices: Map<str, std.json.Value>,
+    lines: Vec<Line> = [],
+    captions: Vec<Caption> = [],
+    fx: Vec<Effect> = [],
+    song: Option<Song>,
+}
+
+/// A sound effect that `engine/sfx.py` can make. Some need `secs` in the script.
+pub struct Maker { name: str, needs_secs: bool }
+
+/// Seconds that two captions may overlap, or the song may fall short, before anybody notices.
+priv const SLACK: f64 = 0.05
+
+priv fn seconds(x: f64) -> str { "${std.text.fmt_f64_fixed(x, 2)}s" }
+
+/// Text between `*stars*` is drawn large, so stars come in pairs.
+pub fn stars_match(text: str) -> bool {
+    let stars: u64 = 0
+    for i in 0..text.len() {
+        if text.byte(i) == 42u8 { stars += 1 }
+    }
+    stars % 2 == 0
+}
+
+priv fn check_lines(s: Script, mut found: Vec<str>) {
+    let seen: Set<str> = Set.new()
+    let before: f64 = 0.0
+    for l in s.lines {
+        if !seen.insert(l.id.clone()) { found.push("line ${l.id} is there twice") }
+        if !s.voices.contains(l.who) { found.push("line ${l.id} is spoken by \"${l.who}\", who has no voice") }
+        if l.at < before { found.push("line ${l.id} starts at ${seconds(l.at)}, before the line above it") }
+        let end = l.at + (l.max ?? 0.0)
+        if l.at < 0.0 || end > s.duration {
+            found.push("line ${l.id} runs to ${seconds(end)}, the reel has ${seconds(s.duration)}")
+        }
+        if !stars_match(l.text) { found.push("line ${l.id} has a star without its partner") }
+        before = l.at
+    }
+}
+
+priv fn check_captions(s: Script, mut found: Vec<str>) {
+    let before: f64 = 0.0
+    for c in s.captions {
+        let name = "caption \"${c.text}\""
+        if c.until <= c.at { found.push("$name ends before it starts") }
+        if c.until > s.duration + SLACK { found.push("$name stays to ${seconds(c.until)}, after the end") }
+        if c.at < before - SLACK { found.push("$name covers the caption before it") }
+        if !stars_match(c.text) { found.push("$name has a star without its partner") }
+        before = c.until
+    }
+}
+
+priv fn check_effects(s: Script, makers: Vec<Maker>, mut found: Vec<str>) {
+    for e in s.fx {
+        let name = "effect \"${e.fx}\" at ${seconds(e.at)}"
+        if e.at < 0.0 || e.at >= s.duration { found.push("$name is outside the reel") }
+        match makers.find_index({ m => m.name == e.fx }) {
+            .None => found.push("$name does not exist in engine/sfx.py"),
+            .Some(i) => if makers[i].needs_secs && e.secs.is_none() { found.push("$name needs \"secs\"") },
+        }
+    }
+}
+
+priv fn check_song(s: Script, mut found: Vec<str>) {
+    if s.song is .Some(song) {
+        let total: f64 = 0.0
+        for p in song.parts {
+            if p.len() != 2 || p[1] <= p[0] {
+                found.push("a part of the song is not [from, to]")
+                return
+            }
+            total += p[1] - p[0]
+        }
+        if total < s.duration - SLACK {
+            found.push("the song parts give ${seconds(total)}, the reel has ${seconds(s.duration)}")
+        }
+    }
+}
+
+/// Everything that is wrong with `s`, in words. An empty list means it can be rendered and mixed.
+pub fn problems(s: Script, makers: Vec<Maker>) -> Vec<str> {
+    let found: Vec<str> = []
+    if s.duration <= 0.0 || s.fps <= 0.0 { found.push("duration and fps have to be above zero") }
+    check_lines(s, mut found)
+    check_captions(s, mut found)
+    check_effects(s, makers, mut found)
+    check_song(s, mut found)
+    found
+}

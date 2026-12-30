@@ -1,0 +1,6 @@
+Package {
+    name: "reelcheck"
+    version: "0.1.0"
+    entry: "reelcheck.main"
+    caps: [.Env, .Fs, .Stdio]
+}

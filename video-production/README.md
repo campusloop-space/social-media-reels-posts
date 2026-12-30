@@ -8,6 +8,7 @@ a parallel cloud render and the skills that drive them.
     stories/            how to write a reel as one text file, and the plot of the series ROOM 217
     music/              list of the recorded tracks with their licences
     plan/               what is posted when
+    tools/reelcheck/    finds mistakes in reel scripts before a render, written in Blood
     studio/             the dashboard at studio.campusloop.space, to watch and manage the reels
     skills/             our own video skills
     skills.json         our skills plus the community video skills we use, with their sources
@@ -66,6 +67,9 @@ changes lie over `plan/schedule.json` and stay on the computer that posts.
     .venv/bin/python engine/tts.py $R/script.json $R/build/voice
     .venv/bin/python engine/mix.py $R/script.json <instrumental.wav> $R/build/voice $R/build/mix.wav
     engine/stills.sh 2026-12-29-end-sem-aura 0.4,8.6,25.9,28.9,35.5,39.8
+    engine/check.sh 2026-12-29-end-sem-aura     # effects, voices, captions, song length; without a name, every planned reel
+
+`check.sh` needs [Blood](https://github.com/anomalyco/blood) 0.0.28. Its tests: `cd tools/reelcheck && blood test`.
 
 Commit and push the reel, because the cloud render uses what is on `main`. Then:
 

@@ -1,0 +1,80 @@
+namespace reelcheck
+
+priv const SFX: str = "def rain(d):\n    pass\n\nMAKERS = {\n    **{\"amb_\" + k: (lambda e, k=k: ambience(k, e[\"secs\"])) for k in (\"room\", \"night\")},\n    \"rain\": lambda e: rain(e[\"secs\"] + 0.15),\n    \"tick\": lambda e: tick(e.get(\"freq\", 2600)), \"boom\": lambda e: boom(e.get(\"secs\", 1.1)),\n}\n"
+
+priv const GOOD: str = "{\"duration\": 10.0, \"fps\": 30, \"voices\": {\"hero\": {\"act\": 0.5}}, \"extra\": [1], \"song\": {\"file\": \"a.mp3\", \"parts\": [[2.0, 8.0], [20.0, 24.0]]}, \"lines\": [{\"id\": \"l1\", \"who\": \"hero\", \"at\": 0.5, \"max\": 1.0, \"text\": \"Not *me.*\"}], \"captions\": [{\"text\": \"Not *me.*\", \"at\": 0.5, \"until\": 1.6}], \"fx\": [{\"fx\": \"boom\", \"at\": 4.0}, {\"fx\": \"amb_room\", \"at\": 0.0, \"secs\": 3.0}]}"
+
+/// The mistakes in the good script after `old` became `new`.
+priv fn with(old: str, new: str) -> Vec<str> fails { std.json.Bad } {
+    problems(std.json.decode<Script>(GOOD.replace(old, new))?, makers(SFX))
+}
+
+test "reads the effects and which of them need secs" {
+    let found = makers(SFX)
+    assert std.text.join(found.map({ m => m.name.clone() }), " ") == "amb_room amb_night rain tick boom"
+    assert std.text.join(found.filter({ m => m.needs_secs }).map({ m => m.name.clone() }), " ") == "amb_room amb_night rain"
+    assert makers("nothing here").is_empty()
+}
+
+test "a good script has no problems" {
+    assert with("", "")?.is_empty()
+}
+
+test "an unknown effect is found" {
+    assert with("\"boom\"", "\"bird\"")? == ["effect \"bird\" at 4.00s does not exist in engine/sfx.py"]
+}
+
+test "an effect without its secs is found" {
+    assert with(", \"secs\": 3.0", "")? == ["effect \"amb_room\" at 0.00s needs \"secs\""]
+}
+
+test "an effect after the end is found" {
+    assert with("\"at\": 4.0", "\"at\": 10.0")? == ["effect \"boom\" at 10.00s is outside the reel"]
+}
+
+test "a line without a voice and a line past the end are found" {
+    assert with("\"who\": \"hero\"", "\"who\": \"giant\"")? == ["line l1 is spoken by \"giant\", who has no voice"]
+    assert with("\"max\": 1.0", "\"max\": 12.0")? == ["line l1 runs to 12.50s, the reel has 10.00s"]
+}
+
+test "a lone star is found in the line and in the caption" {
+    assert with("*me.*", "*me.")?.len() == 2
+}
+
+test "a caption that ends before it starts is found" {
+    assert with("\"until\": 1.6", "\"until\": 0.2")? == ["caption \"Not *me.*\" ends before it starts"]
+}
+
+test "a song that is too short or has a broken part is found" {
+    assert with("[20.0, 24.0]", "[20.0, 23.0]")? == ["the song parts give 9.00s, the reel has 10.00s"]
+    assert with("[20.0, 24.0]", "[24.0, 20.0]")? == ["a part of the song is not [from, to]"]
+}
+
+test "the order file gives the planned reels" {
+    assert planned("# note\nstart 2026-12-31\nau-02-deadline\nau-01-new-year 2026-12-31 21:05\n\n") == ["au-02-deadline", "au-01-new-year"]
+}
+
+test "captions for the post have limits" {
+    assert post_problems("Tag a friend #college").is_empty()
+    assert post_problems("  \n").len() == 1
+    let many = "x"
+    for _ in 0..31u64 { many.push(" #a") }
+    assert post_problems(many) == ["caption.txt has 31 hashtags, Instagram takes 30"]
+}
+
+test "whole reels are checked from their folders" {
+    provide { std.sys.MemFs, std.sys.Stdio.Capture } {
+        for folder in ["engine", "plan", "reels/good", "reels/bad"] { std.sys.Fs.make_dir_all(folder)? }
+        std.sys.write_text("engine/sfx.py", SFX)?
+        std.sys.write_text("plan/order.txt", "start 2026-12-31\ngood\nbad\ngone\n")?
+        std.sys.write_text("reels/good/script.json", GOOD)?
+        std.sys.write_text("reels/good/scene.js", "")?
+        std.sys.write_text("reels/good/caption.txt", "Hello #college")?
+        std.sys.write_text("reels/bad/script.json", GOOD)?
+        assert run([])? == 2
+        let said = std.sys.Stdio.Capture.stdout_text()?
+        assert said.contains("bad: scene.js is missing\nbad: caption.txt cannot be read\ngone: script.json cannot be read\n")
+        assert said.ends_with("3 reels checked, 2 with mistakes\n") && !said.contains("good:")
+        assert run(["good"])? == 0
+    }
+}

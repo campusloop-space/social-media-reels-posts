@@ -1,0 +1,29 @@
+/// Reads the names of the sound effects out of `engine/sfx.py`, so there is no second list to keep up to date.
+namespace reelcheck
+
+priv const TABLE: str = "MAKERS = {"
+priv const ENTRY: str = "\": lambda e: "
+priv const PLACES: str = "for k in ("
+
+/// What follows the first `mark` in `text`, or nothing.
+priv fn after(text: str, mark: str) -> str {
+    let at = text.find(mark) catch { NotFound => return "" }
+    text[at + mark.len()..text.len()].clone()
+}
+
+/// The effects in the `MAKERS` table of `source`. An effect needs `secs` when its entry reads `e["secs"]`.
+pub fn makers(source: str) -> Vec<Maker> {
+    let found: Vec<Maker> = []
+    let table = after(source, TABLE)
+    // The sounds of a place are one line for all places: "amb_" + k for k in ("room", "night").
+    let places = after(table, PLACES).split(")")[0].split("\"")
+    for i in 0..places.len() {
+        if i % 2 == 1 { found.push(Maker { name: "amb_${places[i]}", needs_secs: true }) }
+    }
+    let entries = table.split(ENTRY)
+    for i in 1..entries.len() {
+        let before = entries[i - 1].split("\"")
+        found.push(Maker { name: before[before.len() - 1].clone(), needs_secs: entries[i].contains("e[\"secs\"]") })
+    }
+    found
+}
