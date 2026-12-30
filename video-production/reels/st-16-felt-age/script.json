@@ -34,120 +34,387 @@
    "who": "n",
    "text": "In this college, your ID card shows the age you *feel.*",
    "gap": 0.3,
-   "say": "In this college, your I D card shows the age you feel."
+   "say": "In this college, your I D card shows the age you feel.",
+   "at": 0.15,
+   "secs": 3.282,
+   "max": 3.302
   },
   {
    "id": "n2",
    "who": "n",
    "text": "One viva, and Kabir was *forty-six.*",
    "gap": 0.3,
-   "say": "One vyva, and Kabeer was forty-six."
+   "say": "One vyva, and Kabeer was forty-six.",
+   "at": 3.732,
+   "secs": 2.66,
+   "max": 2.68
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Aarav tells first years: “In our time…” *Seventy-one.*",
    "gap": 0.35,
-   "say": "Aarav tells first years: in our time. Seventy-one."
+   "say": "Aarav tells first years: in our time. Seventy-one.",
+   "at": 6.692,
+   "secs": 3.604,
+   "max": 3.624
   },
   {
    "id": "n4",
    "who": "n",
    "text": "On Youth Day, the chief guest spoke about energy. For three *hours.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 10.646,
+   "secs": 4.099,
+   "max": 4.119
   },
   {
    "id": "n5",
    "who": "n",
    "text": "The whole hall turned *eighty.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 14.944,
+   "secs": 1.741,
+   "max": 1.761
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Meera was twenty. Her card said *sixty-one.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 17.135,
+   "secs": 3.039,
+   "max": 3.059
   },
   {
    "id": "n7",
    "who": "n",
    "text": "She used to run everywhere. Now she only ran *late.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 20.474,
+   "secs": 3.718,
+   "max": 3.738
   },
   {
    "id": "n8",
    "who": "n",
    "text": "And the old mess amma was sixty-one. Her card said *nine.*",
    "gap": 0.4,
-   "say": "And the old mess um-mah was sixty-one. Her card said nine."
+   "say": "And the old mess um-mah was sixty-one. Her card said nine.",
+   "at": 24.592,
+   "secs": 4.214,
+   "max": 4.234
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "Amma, *how?*",
    "gap": 0.35,
-   "say": "Um-mah, how?"
+   "say": "Um-mah, how?",
+   "at": 29.206,
+   "secs": 1.57,
+   "max": 1.59
   },
   {
    "id": "a1",
    "who": "amma",
    "text": "Every winter, I learn one new *thing.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 31.126,
+   "secs": 2.446,
+   "max": 2.466
   },
   {
    "id": "n9",
    "who": "n",
    "text": "This winter, it was a *bicycle.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 33.972,
+   "secs": 2.029,
+   "max": 2.049
   },
   {
    "id": "a2",
    "who": "amma",
    "text": "Hold the seat. Don’t let *go.*",
    "gap": 0.4,
-   "say": "Hold the seat. Don't let go."
+   "say": "Hold the seat. Don't let go.",
+   "at": 36.401,
+   "secs": 1.83,
+   "max": 1.85
   },
   {
    "id": "n10",
    "who": "n",
    "text": "So Meera ran. Past the mess. Past the library. Past the *hostel.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 38.632,
+   "secs": 4.296,
+   "max": 4.316
   },
   {
    "id": "a3",
    "who": "amma",
    "text": "Are you *holding?*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 43.277,
+   "secs": 0.78,
+   "max": 0.8
   },
   {
    "id": "m2",
    "who": "meera",
    "text": "Amma. I let go at the *library.*",
    "gap": 1.0,
-   "say": "Um-mah. I let go at the library."
+   "say": "Um-mah. I let go at the library.",
+   "at": 44.457,
+   "secs": 2.692,
+   "max": 2.712
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Amma screamed. And did not *fall.*",
    "gap": 0.7,
-   "say": "Um-mah screamed. And did not fall."
+   "say": "Um-mah screamed. And did not fall.",
+   "at": 48.149,
+   "secs": 1.946,
+   "max": 1.966
   },
   {
    "id": "n12",
    "who": "n",
    "text": "In Meera’s pocket, the card was changing. Fifty. Thirty. *Twenty.*",
    "gap": 0.6,
-   "say": "In Meera's pocket, the card was changing. Fifty. Thirty. Twenty."
+   "say": "In Meera's pocket, the card was changing. Fifty. Thirty. Twenty.",
+   "at": 50.795,
+   "secs": 4.843,
+   "max": 4.863
   },
   {
    "id": "n13",
    "who": "n",
    "text": "She was running too fast to *look.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 56.238,
+   "secs": 1.977,
+   "max": 1.997
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.151
+  },
+  {
+   "text": "your ID card shows",
+   "at": 1.151,
+   "until": 2.264
+  },
+  {
+   "text": "the age you *feel.*",
+   "at": 2.264,
+   "until": 3.652
+  },
+  {
+   "text": "One viva,",
+   "at": 3.732,
+   "until": 4.482
+  },
+  {
+   "text": "and Kabir was *forty-six.*",
+   "at": 4.482,
+   "until": 6.612
+  },
+  {
+   "text": "Aarav tells first years:",
+   "at": 6.692,
+   "until": 8.336
+  },
+  {
+   "text": "“In our time…” *Seventy-one.*",
+   "at": 8.336,
+   "until": 10.516
+  },
+  {
+   "text": "On Youth Day,",
+   "at": 10.646,
+   "until": 11.488
+  },
+  {
+   "text": "the chief guest",
+   "at": 11.488,
+   "until": 12.443
+  },
+  {
+   "text": "spoke about energy.",
+   "at": 12.443,
+   "until": 13.622
+  },
+  {
+   "text": "For three *hours.*",
+   "at": 13.622,
+   "until": 14.944
+  },
+  {
+   "text": "The whole hall turned *eighty.*",
+   "at": 14.944,
+   "until": 16.905
+  },
+  {
+   "text": "Meera was twenty.",
+   "at": 17.135,
+   "until": 18.364
+  },
+  {
+   "text": "Her card said *sixty-one.*",
+   "at": 18.364,
+   "until": 20.394
+  },
+  {
+   "text": "She used to run everywhere.",
+   "at": 20.474,
+   "until": 22.434
+  },
+  {
+   "text": "Now she only ran *late.*",
+   "at": 22.434,
+   "until": 24.412
+  },
+  {
+   "text": "And the old mess",
+   "at": 24.592,
+   "until": 25.815
+  },
+  {
+   "text": "amma was sixty-one.",
+   "at": 25.815,
+   "until": 27.243
+  },
+  {
+   "text": "Her card said *nine.*",
+   "at": 27.243,
+   "until": 29.026
+  },
+  {
+   "text": "Amma, *how?*",
+   "at": 29.206,
+   "until": 30.996
+  },
+  {
+   "text": "Every winter,",
+   "at": 31.126,
+   "until": 32.021
+  },
+  {
+   "text": "I learn one new *thing.*",
+   "at": 32.021,
+   "until": 33.792
+  },
+  {
+   "text": "This winter,",
+   "at": 33.972,
+   "until": 34.784
+  },
+  {
+   "text": "it was a *bicycle.*",
+   "at": 34.784,
+   "until": 36.221
+  },
+  {
+   "text": "Hold the seat.",
+   "at": 36.401,
+   "until": 37.289
+  },
+  {
+   "text": "Don’t let *go.*",
+   "at": 37.289,
+   "until": 38.452
+  },
+  {
+   "text": "So Meera ran.",
+   "at": 38.632,
+   "until": 39.552
+  },
+  {
+   "text": "Past the mess.",
+   "at": 39.552,
+   "until": 40.534
+  },
+  {
+   "text": "Past the library.",
+   "at": 40.534,
+   "until": 41.7
+  },
+  {
+   "text": "Past the *hostel.*",
+   "at": 41.7,
+   "until": 43.147
+  },
+  {
+   "text": "Are you *holding?*",
+   "at": 43.277,
+   "until": 44.277
+  },
+  {
+   "text": "Amma. I let go at the *library.*",
+   "at": 44.457,
+   "until": 47.369
+  },
+  {
+   "text": "Amma screamed.",
+   "at": 48.149,
+   "until": 48.991
+  },
+  {
+   "text": "And did not *fall.*",
+   "at": 48.991,
+   "until": 50.315
+  },
+  {
+   "text": "In Meera’s pocket,",
+   "at": 50.795,
+   "until": 52.179
+  },
+  {
+   "text": "the card was changing. Fifty.",
+   "at": 52.179,
+   "until": 54.324
+  },
+  {
+   "text": "Thirty. *Twenty.*",
+   "at": 54.324,
+   "until": 55.858
+  },
+  {
+   "text": "She was running too",
+   "at": 56.238,
+   "until": 57.331
+  },
+  {
+   "text": "fast to *look.*",
+   "at": 57.331,
+   "until": 58.416
+  }
+ ],
+ "duration": 61.6,
+ "song": {
+  "file": "story-tender.mp3",
+  "parts": [
+   [
+    4.299,
+    57.544
+   ],
+   [
+    71.261,
+    79.616
+   ]
+  ],
+  "level": 0.85
+ }
 }

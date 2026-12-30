@@ -33,111 +33,359 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, Sunday does not end until somebody says *Monday.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 4.413,
+   "max": 4.433
   },
   {
    "id": "n2",
    "who": "n",
    "text": "So nobody says *it.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 4.864,
+   "secs": 0.998,
+   "max": 1.018
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The warden says: the day after *today.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 6.161,
+   "secs": 2.5,
+   "max": 2.52
   },
   {
    "id": "n4",
    "who": "n",
    "text": "This Sunday was nine days *old.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 9.011,
+   "secs": 2.179,
+   "max": 2.199
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Dev had washed all his clothes. *Both* of them.",
    "gap": 0.35,
-   "say": "Dave had washed all his clothes. Both of them."
+   "say": "Dave had washed all his clothes. Both of them.",
+   "at": 11.54,
+   "secs": 3.339,
+   "max": 3.359
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Kabir had an assignment for that day. He had written his *name.*",
    "gap": 0.35,
-   "say": "Kabeer had an assignment for that day. He had written his name."
+   "say": "Kabeer had an assignment for that day. He had written his name.",
+   "at": 15.229,
+   "secs": 4.178,
+   "max": 4.198
   },
   {
    "id": "n7",
    "who": "n",
    "text": "It was the best week of his *life.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 19.758,
+   "secs": 1.886,
+   "max": 1.906
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Only one first year did not *play.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 22.094,
+   "secs": 2.412,
+   "max": 2.432
   },
   {
    "id": "n9",
    "who": "n",
    "text": "He sat at the gate, in an ironed *shirt.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 24.706,
+   "secs": 2.301,
+   "max": 2.321
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Who are you waiting *for?*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 27.357,
+   "secs": 1.073,
+   "max": 1.093
   },
   {
    "id": "f1",
    "who": "fresher",
    "text": "My mother. She is coming on… that *day.*",
    "gap": 1.1,
-   "say": "My mother. She is coming on, that day."
+   "say": "My mother. She is coming on, that day.",
+   "at": 28.83,
+   "secs": 2.434,
+   "max": 2.454
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Nine days. And the shirt was still *ironed.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 32.364,
+   "secs": 2.96,
+   "max": 2.98
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Kabir went up to the roof. He looked at his empty *page.*",
    "gap": 0.6,
-   "say": "Kabeer went up to the roof. He looked at his empty page."
+   "say": "Kabeer went up to the roof. He looked at his empty page.",
+   "at": 35.924,
+   "secs": 3.818,
+   "max": 3.838
   },
   {
    "id": "k2",
    "who": "kabir",
    "text": "*Monday!*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 40.342,
+   "secs": 0.49,
+   "max": 0.51
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Two hundred slippers hit him. And the sun went *down.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 41.282,
+   "secs": 2.803,
+   "max": 2.823
   },
   {
    "id": "n13",
    "who": "n",
    "text": "At seven in the morning, an auto stopped at the *gate.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 44.785,
+   "secs": 2.609,
+   "max": 2.629
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Kabir got a zero. And six *parathas.*",
    "gap": 0.2,
-   "say": "Kabeer got a zero. And six puh-rah-tahz."
+   "say": "Kabeer got a zero. And six puh-rah-tahz.",
+   "at": 47.994,
+   "secs": 3.367,
+   "max": 3.387
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.285
+  },
+  {
+   "text": "Sunday does not end",
+   "at": 1.285,
+   "until": 2.609
+  },
+  {
+   "text": "until somebody says *Monday.*",
+   "at": 2.609,
+   "until": 4.784
+  },
+  {
+   "text": "So nobody says *it.*",
+   "at": 4.864,
+   "until": 6.081
+  },
+  {
+   "text": "The warden says:",
+   "at": 6.161,
+   "until": 7.233
+  },
+  {
+   "text": "the day after *today.*",
+   "at": 7.233,
+   "until": 8.881
+  },
+  {
+   "text": "This Sunday was nine days *old.*",
+   "at": 9.011,
+   "until": 11.41
+  },
+  {
+   "text": "Dev had washed",
+   "at": 11.54,
+   "until": 12.588
+  },
+  {
+   "text": "all his clothes.",
+   "at": 12.588,
+   "until": 13.766
+  },
+  {
+   "text": "*Both* of them.",
+   "at": 13.766,
+   "until": 15.099
+  },
+  {
+   "text": "Kabir had an assignment",
+   "at": 15.229,
+   "until": 16.765
+  },
+  {
+   "text": "for that day.",
+   "at": 16.765,
+   "until": 17.687
+  },
+  {
+   "text": "He had written his *name.*",
+   "at": 17.687,
+   "until": 19.628
+  },
+  {
+   "text": "It was the best",
+   "at": 19.758,
+   "until": 20.601
+  },
+  {
+   "text": "week of his *life.*",
+   "at": 20.601,
+   "until": 21.864
+  },
+  {
+   "text": "Only one first year",
+   "at": 22.094,
+   "until": 23.427
+  },
+  {
+   "text": "did not *play.*",
+   "at": 23.427,
+   "until": 24.706
+  },
+  {
+   "text": "He sat at the gate,",
+   "at": 24.706,
+   "until": 25.804
+  },
+  {
+   "text": "in an ironed *shirt.*",
+   "at": 25.804,
+   "until": 27.227
+  },
+  {
+   "text": "Who are you waiting *for?*",
+   "at": 27.357,
+   "until": 28.65
+  },
+  {
+   "text": "My mother.",
+   "at": 28.83,
+   "until": 29.494
+  },
+  {
+   "text": "She is coming on…",
+   "at": 29.494,
+   "until": 30.545
+  },
+  {
+   "text": "that *day.*",
+   "at": 30.545,
+   "until": 31.484
+  },
+  {
+   "text": "Nine days.",
+   "at": 32.364,
+   "until": 33.104
+  },
+  {
+   "text": "And the shirt",
+   "at": 33.104,
+   "until": 34.029
+  },
+  {
+   "text": "was still *ironed.*",
+   "at": 34.029,
+   "until": 35.544
+  },
+  {
+   "text": "Kabir went up to the roof.",
+   "at": 35.924,
+   "until": 37.706
+  },
+  {
+   "text": "He looked at his empty *page.*",
+   "at": 37.706,
+   "until": 39.962
+  },
+  {
+   "text": "*Monday!*",
+   "at": 40.342,
+   "until": 41.052
+  },
+  {
+   "text": "Two hundred slippers hit him.",
+   "at": 41.282,
+   "until": 42.807
+  },
+  {
+   "text": "And the sun went *down.*",
+   "at": 42.807,
+   "until": 44.305
+  },
+  {
+   "text": "At seven in the morning,",
+   "at": 44.785,
+   "until": 45.955
+  },
+  {
+   "text": "an auto stopped at the *gate.*",
+   "at": 45.955,
+   "until": 47.614
+  },
+  {
+   "text": "Kabir got a zero.",
+   "at": 47.994,
+   "until": 49.593
+  },
+  {
+   "text": "And six *parathas.*",
+   "at": 49.593,
+   "until": 51.561
+  }
+ ],
+ "duration": 54.766666666666666,
+ "song": {
+  "file": "story-mischief.mp3",
+  "parts": [
+   [
+    0.555,
+    22.222
+   ],
+   [
+    40.0,
+    56.738
+   ],
+   [
+    63.507,
+    79.869
+   ]
+  ],
+  "level": 0.85
+ }
 }

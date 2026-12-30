@@ -33,109 +33,376 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, the gate asks you one question before it *opens.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.616,
+   "max": 3.636
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Dev went out for milk. It asked him *thermodynamics.*",
    "gap": 0.3,
-   "say": "Dave went out for milk. It asked him thermodynamics."
+   "say": "Dave went out for milk. It asked him thermodynamics.",
+   "at": 4.066,
+   "secs": 3.577,
+   "max": 3.597
   },
   {
    "id": "n3",
    "who": "n",
    "text": "He has been inside since *October.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 7.943,
+   "secs": 2.433,
+   "max": 2.453
   },
   {
    "id": "n4",
    "who": "n",
    "text": "One wrong answer, and you go back one *third* of the road.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 10.725,
+   "secs": 3.104,
+   "max": 3.124
   },
   {
    "id": "n5",
    "who": "n",
    "text": "The pizza boy got eleven right. He is now our *topper.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 14.179,
+   "secs": 3.605,
+   "max": 3.625
   },
   {
    "id": "n6",
    "who": "n",
    "text": "In summer, the final years got out. With jobs. With *bags.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 18.234,
+   "secs": 4.465,
+   "max": 4.485
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Only Vikram came back every night. One more year. One more *try.*",
    "gap": 0.35,
-   "say": "Only Vick-rum came back every night. One more year. One more try."
+   "say": "Only Vick-rum came back every night. One more year. One more try.",
+   "at": 23.049,
+   "secs": 4.037,
+   "max": 4.057
   },
   {
    "id": "n8",
    "who": "n",
    "text": "A hundred questions, under one *lamp.*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 27.436,
+   "secs": 2.08,
+   "max": 2.1
   },
   {
    "id": "n9",
    "who": "n",
    "text": "He thought the gate did not *like* him.",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 29.766,
+   "secs": 2.122,
+   "max": 2.142
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Then came the morning of the exam. Fog. His hands were *shaking.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 32.388,
+   "secs": 4.648,
+   "max": 4.668
   },
   {
    "id": "v1",
    "who": "vikram",
    "text": "Go on. *Ask.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 37.436,
+   "secs": 1.093,
+   "max": 1.113
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The gate took a long *time.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 38.929,
+   "secs": 1.833,
+   "max": 1.853
   },
   {
    "id": "g1",
    "who": "gate",
    "text": "What is two plus *two?*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 41.762,
+   "secs": 1.213,
+   "max": 1.233
   },
   {
    "id": "n12",
    "who": "n",
    "text": "It had never asked anybody something so *easy.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 43.775,
+   "secs": 2.487,
+   "max": 2.507
   },
   {
    "id": "v2",
    "who": "vikram",
    "text": "*Four.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 46.662,
+   "secs": 0.58,
+   "max": 0.6
   },
   {
    "id": "g2",
    "who": "gate",
    "text": "Go. And don’t come *back.*",
    "gap": 0.9,
-   "say": "Go. And don't come back."
+   "say": "Go. And don't come back.",
+   "at": 47.742,
+   "secs": 1.827,
+   "max": 1.847
   },
   {
    "id": "n13",
    "who": "n",
    "text": "On the road, he checked with the *calculator.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 50.47,
+   "secs": 2.394,
+   "max": 2.414
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.08
+  },
+  {
+   "text": "the gate asks you one",
+   "at": 1.08,
+   "until": 2.268
+  },
+  {
+   "text": "question before it *opens.*",
+   "at": 2.268,
+   "until": 3.986
+  },
+  {
+   "text": "Dev went out for milk.",
+   "at": 4.066,
+   "until": 5.599
+  },
+  {
+   "text": "It asked him *thermodynamics.*",
+   "at": 5.599,
+   "until": 7.863
+  },
+  {
+   "text": "He has been",
+   "at": 7.943,
+   "until": 8.775
+  },
+  {
+   "text": "inside since *October.*",
+   "at": 8.775,
+   "until": 10.595
+  },
+  {
+   "text": "One wrong answer,",
+   "at": 10.725,
+   "until": 11.676
+  },
+  {
+   "text": "and you go back one",
+   "at": 11.676,
+   "until": 12.728
+  },
+  {
+   "text": "*third* of the road.",
+   "at": 12.728,
+   "until": 14.049
+  },
+  {
+   "text": "The pizza boy",
+   "at": 14.179,
+   "until": 15.095
+  },
+  {
+   "text": "got eleven right.",
+   "at": 15.095,
+   "until": 16.256
+  },
+  {
+   "text": "He is now our *topper.*",
+   "at": 16.256,
+   "until": 18.004
+  },
+  {
+   "text": "In summer,",
+   "at": 18.234,
+   "until": 19.071
+  },
+  {
+   "text": "the final years got out.",
+   "at": 19.071,
+   "until": 20.885
+  },
+  {
+   "text": "With jobs.",
+   "at": 20.885,
+   "until": 21.723
+  },
+  {
+   "text": "With *bags.*",
+   "at": 21.723,
+   "until": 22.919
+  },
+  {
+   "text": "Only Vikram came",
+   "at": 23.049,
+   "until": 24.087
+  },
+  {
+   "text": "back every night.",
+   "at": 24.087,
+   "until": 25.183
+  },
+  {
+   "text": "One more year.",
+   "at": 25.183,
+   "until": 26.106
+  },
+  {
+   "text": "One more *try.*",
+   "at": 26.106,
+   "until": 27.306
+  },
+  {
+   "text": "A hundred questions,",
+   "at": 27.436,
+   "until": 28.552
+  },
+  {
+   "text": "under one *lamp.*",
+   "at": 28.552,
+   "until": 29.736
+  },
+  {
+   "text": "He thought the gate",
+   "at": 29.766,
+   "until": 30.827
+  },
+  {
+   "text": "did not *like* him.",
+   "at": 30.827,
+   "until": 32.108
+  },
+  {
+   "text": "Then came the morning",
+   "at": 32.388,
+   "until": 33.937
+  },
+  {
+   "text": "of the exam. Fog.",
+   "at": 33.937,
+   "until": 35.217
+  },
+  {
+   "text": "His hands were *shaking.*",
+   "at": 35.217,
+   "until": 37.256
+  },
+  {
+   "text": "Go on. *Ask.*",
+   "at": 37.436,
+   "until": 38.749
+  },
+  {
+   "text": "The gate took a long *time.*",
+   "at": 38.929,
+   "until": 40.982
+  },
+  {
+   "text": "What is two plus *two?*",
+   "at": 41.762,
+   "until": 43.195
+  },
+  {
+   "text": "It had never asked",
+   "at": 43.775,
+   "until": 44.77
+  },
+  {
+   "text": "anybody something so *easy.*",
+   "at": 44.77,
+   "until": 46.482
+  },
+  {
+   "text": "*Four.*",
+   "at": 46.662,
+   "until": 47.462
+  },
+  {
+   "text": "Go. And don’t come *back.*",
+   "at": 47.742,
+   "until": 49.79
+  },
+  {
+   "text": "On the road,",
+   "at": 50.47,
+   "until": 51.14
+  },
+  {
+   "text": "he checked with",
+   "at": 51.14,
+   "until": 51.954
+  },
+  {
+   "text": "the *calculator.*",
+   "at": 51.954,
+   "until": 53.063
+  }
+ ],
+ "duration": 56.266666666666666,
+ "song": {
+  "file": "story-night.mp3",
+  "parts": [
+   [
+    3.579,
+    14.003
+   ],
+   [
+    20.927,
+    54.74
+   ],
+   [
+    65.677,
+    69.354
+   ],
+   [
+    73.025,
+    81.378
+   ]
+  ],
+  "level": 0.85
+ }
 }

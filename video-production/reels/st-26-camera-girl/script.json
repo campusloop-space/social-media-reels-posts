@@ -28,103 +28,377 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, if you are not in the photo, everybody *forgets* you.",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.735,
+   "max": 3.755
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Our maths sir missed the class photo. We had no maths for four *months.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 4.185,
+   "secs": 4.889,
+   "max": 4.909
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Dev jumps into every photo now. He is in nine strangers’ *weddings.*",
    "gap": 0.45,
-   "say": "Dave jumps into every photo now. He is in nine strangers' weddings."
+   "say": "Dave jumps into every photo now. He is in nine strangers' weddings.",
+   "at": 9.374,
+   "secs": 4.378,
+   "max": 4.398
   },
   {
    "id": "n4",
    "who": "n",
    "text": "And Nisha always held the *camera.*",
    "gap": 0.35,
-   "say": "And Neesha always held the camera."
+   "say": "And Neesha always held the camera.",
+   "at": 14.202,
+   "secs": 2.085,
+   "max": 2.105
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Every trip. Every *birthday.*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 16.637,
+   "secs": 2.173,
+   "max": 2.193
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Next morning, they asked: who took *this?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 19.06,
+   "secs": 2.507,
+   "max": 2.527
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Must have been a *wall.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 21.868,
+   "secs": 0.981,
+   "max": 1.001
   },
   {
    "id": "n7",
    "who": "n",
    "text": "So every Monday, she introduced herself *again.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 23.349,
+   "secs": 2.683,
+   "max": 2.703
   },
   {
    "id": "n8",
    "who": "n",
    "text": "She knew the price. She just liked them when they *laughed.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 26.431,
+   "secs": 3.616,
+   "max": 3.636
   },
   {
    "id": "n9",
    "who": "n",
    "text": "On the last night, Kabir looked at all the photos *together.*",
    "gap": 0.4,
-   "say": "On the last night, Kabeer looked at all the photos together."
+   "say": "On the last night, Kabeer looked at all the photos together.",
+   "at": 30.648,
+   "secs": 3.207,
+   "max": 3.227
   },
   {
    "id": "k2",
    "who": "kabir",
    "text": "Who are we all *laughing* at?",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 34.254,
+   "secs": 1.204,
+   "max": 1.224
   },
   {
    "id": "n10",
    "who": "n",
    "text": "He zoomed in. In his sunglasses, very small, stood a *girl.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 36.558,
+   "secs": 4.013,
+   "max": 4.033
   },
   {
    "id": "n11",
    "who": "n",
    "text": "They found her at the bus *stop.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 41.272,
+   "secs": 1.61,
+   "max": 1.63
   },
   {
    "id": "k3",
    "who": "kabir",
    "text": "Come. Stand in the *middle.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 43.282,
+   "secs": 1.407,
+   "max": 1.427
   },
   {
    "id": "n12",
    "who": "n",
    "text": "One phone. One brick. Ten *seconds.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 45.189,
+   "secs": 2.601,
+   "max": 2.621
   },
   {
    "id": "n13",
    "who": "n",
    "text": "It was blurred. And everybody was *in* it.",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 48.59,
+   "secs": 2.741,
+   "max": 2.761
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.059
+  },
+  {
+   "text": "if you are not in the photo,",
+   "at": 1.059,
+   "until": 2.573
+  },
+  {
+   "text": "everybody *forgets* you.",
+   "at": 2.573,
+   "until": 4.105
+  },
+  {
+   "text": "Our maths sir missed",
+   "at": 4.185,
+   "until": 5.582
+  },
+  {
+   "text": "the class photo.",
+   "at": 5.582,
+   "until": 6.725
+  },
+  {
+   "text": "We had no maths",
+   "at": 6.725,
+   "until": 7.804
+  },
+  {
+   "text": "for four *months.*",
+   "at": 7.804,
+   "until": 9.294
+  },
+  {
+   "text": "Dev jumps into",
+   "at": 9.374,
+   "until": 10.334
+  },
+  {
+   "text": "every photo now.",
+   "at": 10.334,
+   "until": 11.413
+  },
+  {
+   "text": "He is in",
+   "at": 11.413,
+   "until": 12.013
+  },
+  {
+   "text": "nine strangers’ *weddings.*",
+   "at": 12.013,
+   "until": 13.972
+  },
+  {
+   "text": "And Nisha always",
+   "at": 14.202,
+   "until": 15.19
+  },
+  {
+   "text": "held the *camera.*",
+   "at": 15.19,
+   "until": 16.507
+  },
+  {
+   "text": "Every trip.",
+   "at": 16.637,
+   "until": 17.52
+  },
+  {
+   "text": "Every *birthday.*",
+   "at": 17.52,
+   "until": 19.03
+  },
+  {
+   "text": "Next morning,",
+   "at": 19.06,
+   "until": 19.878
+  },
+  {
+   "text": "they asked:",
+   "at": 19.878,
+   "until": 20.587
+  },
+  {
+   "text": "who took *this?*",
+   "at": 20.587,
+   "until": 21.788
+  },
+  {
+   "text": "Must have been a *wall.*",
+   "at": 21.868,
+   "until": 23.069
+  },
+  {
+   "text": "So every Monday,",
+   "at": 23.349,
+   "until": 24.295
+  },
+  {
+   "text": "she introduced herself *again.*",
+   "at": 24.295,
+   "until": 26.251
+  },
+  {
+   "text": "She knew the price.",
+   "at": 26.431,
+   "until": 27.618
+  },
+  {
+   "text": "She just liked them",
+   "at": 27.618,
+   "until": 28.805
+  },
+  {
+   "text": "when they *laughed.*",
+   "at": 28.805,
+   "until": 30.268
+  },
+  {
+   "text": "On the last night,",
+   "at": 30.648,
+   "until": 31.634
+  },
+  {
+   "text": "Kabir looked at all",
+   "at": 31.634,
+   "until": 32.67
+  },
+  {
+   "text": "the photos *together.*",
+   "at": 32.67,
+   "until": 34.074
+  },
+  {
+   "text": "Who are we all *laughing* at?",
+   "at": 34.254,
+   "until": 35.678
+  },
+  {
+   "text": "He zoomed in.",
+   "at": 36.558,
+   "until": 37.484
+  },
+  {
+   "text": "In his sunglasses,",
+   "at": 37.484,
+   "until": 38.719
+  },
+  {
+   "text": "very small,",
+   "at": 38.719,
+   "until": 39.522
+  },
+  {
+   "text": "stood a *girl.*",
+   "at": 39.522,
+   "until": 40.792
+  },
+  {
+   "text": "They found her at",
+   "at": 41.272,
+   "until": 42.122
+  },
+  {
+   "text": "the bus *stop.*",
+   "at": 42.122,
+   "until": 43.102
+  },
+  {
+   "text": "Come. Stand in the *middle.*",
+   "at": 43.282,
+   "until": 44.909
+  },
+  {
+   "text": "One phone.",
+   "at": 45.189,
+   "until": 45.97
+  },
+  {
+   "text": "One brick.",
+   "at": 45.97,
+   "until": 46.75
+  },
+  {
+   "text": "Ten *seconds.*",
+   "at": 46.75,
+   "until": 48.01
+  },
+  {
+   "text": "It was blurred.",
+   "at": 48.59,
+   "until": 49.626
+  },
+  {
+   "text": "And everybody was *in* it.",
+   "at": 49.626,
+   "until": 51.532
+  }
+ ],
+ "duration": 54.733333333333334,
+ "song": {
+  "file": "story-romance.mp3",
+  "parts": [
+   [
+    3.306,
+    6.567
+   ],
+   [
+    19.644,
+    59.397
+   ],
+   [
+    66.123,
+    69.255
+   ],
+   [
+    72.678,
+    81.265
+   ]
+  ],
+  "level": 0.85
+ }
 }

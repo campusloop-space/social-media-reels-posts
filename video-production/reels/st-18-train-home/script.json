@@ -28,105 +28,375 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, the train home stops wherever somebody *waits* for you.",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 4.113,
+   "max": 4.133
   },
   {
    "id": "n2",
    "who": "n",
    "text": "For Dev, after two *minutes.*",
    "gap": 0.15,
-   "say": "For Dave, after two minutes."
+   "say": "For Dave, after two minutes.",
+   "at": 4.563,
+   "secs": 2.079,
+   "max": 2.099
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The canteen uncle was waiting. For his *money.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 6.793,
+   "secs": 3.337,
+   "max": 3.357
   },
   {
    "id": "n4",
    "who": "n",
    "text": "For Nisha, four aunties. Each with the photo of a *boy.*",
    "gap": 0.35,
-   "say": "For Neesha, four aunties. Each with the photo of a boy."
+   "say": "For Neesha, four aunties. Each with the photo of a boy.",
+   "at": 10.43,
+   "secs": 3.721,
+   "max": 3.741
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Aarav forgot to tell his mother. He has now seen all of *India.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 14.501,
+   "secs": 4.142,
+   "max": 4.162
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Kavin lived two thousand kilometres away. He had never missed *Pongal.*",
    "gap": 0.35,
-   "say": "Kuh-vin lived two thousand kilometres away. He had never missed Pong-gull."
+   "say": "Kuh-vin lived two thousand kilometres away. He had never missed Pong-gull.",
+   "at": 19.093,
+   "secs": 4.33,
+   "max": 4.35
   },
   {
    "id": "n7",
    "who": "n",
    "text": "This year, his parents were away. The house was *locked.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 23.772,
+   "secs": 3.815,
+   "max": 3.835
   },
   {
    "id": "n8",
    "who": "n",
    "text": "He got in anyway. All night, the train did not *stop.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 28.038,
+   "secs": 3.202,
+   "max": 3.222
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Then, at sunrise, the *brakes.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 31.839,
+   "secs": 2.178,
+   "max": 2.198
   },
   {
    "id": "n10",
    "who": "n",
    "text": "He looked out. It was the *hostel.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 34.917,
+   "secs": 2.048,
+   "max": 2.068
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Four friends. One new clay pot. And a cooking video, at half *speed.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 37.465,
+   "secs": 4.879,
+   "max": 4.899
   },
   {
    "id": "n12",
    "who": "n",
    "text": "The milk began to rise. Dev ran to *save* it.",
    "gap": 0.25,
-   "say": "The milk began to rise. Dave ran to save it."
+   "say": "The milk began to rise. Dave ran to save it.",
+   "at": 42.744,
+   "secs": 3.53,
+   "max": 3.55
   },
   {
    "id": "k1",
    "who": "kavin",
    "text": "No! Let it boil *over!*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 46.524,
+   "secs": 1.858,
+   "max": 1.878
   },
   {
    "id": "n13",
    "who": "n",
    "text": "It ran down the pot. And five people shouted: “Pongalo *Pongal!*”",
    "gap": 0.35,
-   "say": "It ran down the pot. And five people shouted: Pong-gullo Pong-gull!"
+   "say": "It ran down the pot. And five people shouted: Pong-gullo Pong-gull!",
+   "at": 48.982,
+   "secs": 4.417,
+   "max": 4.437
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Four of them, completely *wrong.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 53.749,
+   "secs": 2.444,
+   "max": 2.464
   },
   {
    "id": "n15",
    "who": "n",
    "text": "Behind them, the train still said: *Home.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 56.793,
+   "secs": 2.623,
+   "max": 2.643
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.124
+  },
+  {
+   "text": "the train home stops wherever",
+   "at": 1.124,
+   "until": 2.802
+  },
+  {
+   "text": "somebody *waits* for you.",
+   "at": 2.802,
+   "until": 4.483
+  },
+  {
+   "text": "For Dev,",
+   "at": 4.563,
+   "until": 5.213
+  },
+  {
+   "text": "after two *minutes.*",
+   "at": 5.213,
+   "until": 6.793
+  },
+  {
+   "text": "The canteen uncle was waiting.",
+   "at": 6.793,
+   "until": 8.929
+  },
+  {
+   "text": "For his *money.*",
+   "at": 8.929,
+   "until": 10.35
+  },
+  {
+   "text": "For Nisha,",
+   "at": 10.43,
+   "until": 11.174
+  },
+  {
+   "text": "four aunties.",
+   "at": 11.174,
+   "until": 12.104
+  },
+  {
+   "text": "Each with the photo of a *boy.*",
+   "at": 12.104,
+   "until": 14.371
+  },
+  {
+   "text": "Aarav forgot to",
+   "at": 14.501,
+   "until": 15.536
+  },
+  {
+   "text": "tell his mother.",
+   "at": 15.536,
+   "until": 16.633
+  },
+  {
+   "text": "He has now seen all of *India.*",
+   "at": 16.633,
+   "until": 18.863
+  },
+  {
+   "text": "Kavin lived two",
+   "at": 19.093,
+   "until": 20.074
+  },
+  {
+   "text": "thousand kilometres away.",
+   "at": 20.074,
+   "until": 21.633
+  },
+  {
+   "text": "He had never missed *Pongal.*",
+   "at": 21.633,
+   "until": 23.642
+  },
+  {
+   "text": "This year,",
+   "at": 23.772,
+   "until": 24.523
+  },
+  {
+   "text": "his parents were away.",
+   "at": 24.523,
+   "until": 26.024
+  },
+  {
+   "text": "The house was *locked.*",
+   "at": 26.024,
+   "until": 27.808
+  },
+  {
+   "text": "He got in anyway.",
+   "at": 28.038,
+   "until": 29.086
+  },
+  {
+   "text": "All night,",
+   "at": 29.086,
+   "until": 29.749
+  },
+  {
+   "text": "the train did not *stop.*",
+   "at": 29.749,
+   "until": 31.459
+  },
+  {
+   "text": "Then, at sunrise,",
+   "at": 31.839,
+   "until": 33.056
+  },
+  {
+   "text": "the *brakes.*",
+   "at": 33.056,
+   "until": 34.237
+  },
+  {
+   "text": "He looked out.",
+   "at": 34.917,
+   "until": 35.779
+  },
+  {
+   "text": "It was the *hostel.*",
+   "at": 35.779,
+   "until": 37.185
+  },
+  {
+   "text": "Four friends.",
+   "at": 37.465,
+   "until": 38.454
+  },
+  {
+   "text": "One new clay pot.",
+   "at": 38.454,
+   "until": 39.707
+  },
+  {
+   "text": "And a cooking video,",
+   "at": 39.707,
+   "until": 41.157
+  },
+  {
+   "text": "at half *speed.*",
+   "at": 41.157,
+   "until": 42.564
+  },
+  {
+   "text": "The milk began to rise.",
+   "at": 42.744,
+   "until": 44.583
+  },
+  {
+   "text": "Dev ran to *save* it.",
+   "at": 44.583,
+   "until": 46.494
+  },
+  {
+   "text": "No! Let it boil *over!*",
+   "at": 46.524,
+   "until": 48.602
+  },
+  {
+   "text": "It ran down the pot.",
+   "at": 48.982,
+   "until": 50.37
+  },
+  {
+   "text": "And five people shouted:",
+   "at": 50.37,
+   "until": 52.01
+  },
+  {
+   "text": "“Pongalo *Pongal!* ”",
+   "at": 52.01,
+   "until": 53.619
+  },
+  {
+   "text": "Four of them,",
+   "at": 53.749,
+   "until": 54.767
+  },
+  {
+   "text": "completely *wrong.*",
+   "at": 54.767,
+   "until": 56.413
+  },
+  {
+   "text": "Behind them,",
+   "at": 56.793,
+   "until": 57.609
+  },
+  {
+   "text": "the train still said: *Home.*",
+   "at": 57.609,
+   "until": 59.616
+  }
+ ],
+ "duration": 62.8,
+ "song": {
+  "file": "story-festive.mp3",
+  "parts": [
+   [
+    4.218,
+    33.637
+   ],
+   [
+    43.199,
+    56.72
+   ],
+   [
+    62.136,
+    81.996
+   ]
+  ],
+  "level": 0.85
+ }
 }

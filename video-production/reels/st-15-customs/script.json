@@ -33,114 +33,393 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, you come back from home through *customs.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.166,
+   "max": 3.186
   },
   {
    "id": "n2",
    "who": "n",
    "text": "One boy declared four kilos of laddoos. *Three* came out.",
    "gap": 0.3,
-   "say": "One boy declared four kilos of lud-dooz. Three came out."
+   "say": "One boy declared four kilos of lud-dooz. Three came out.",
+   "at": 3.616,
+   "secs": 4.054,
+   "max": 4.074
   },
   {
    "id": "n3",
    "who": "n",
    "text": "One said: new year, new me. They checked the photo. *Same.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 7.97,
+   "secs": 4.402,
+   "max": 4.422
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Everyone had taken their books home. No seal was *broken.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 12.722,
+   "secs": 3.018,
+   "max": 3.038
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Kiran had nothing to declare. Her bag went *beep.*",
    "gap": 0.35,
-   "say": "Kirrun had nothing to declare. Her bag went beep."
+   "say": "Kirrun had nothing to declare. Her bag went beep.",
+   "at": 16.189,
+   "secs": 3.575,
+   "max": 3.595
   },
   {
    "id": "w1",
    "who": "warden",
    "text": "What is in this *jar?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 20.115,
+   "secs": 1.194,
+   "max": 1.214
   },
   {
    "id": "k1",
    "who": "kiran",
    "text": "*Home,* sir.",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 21.608,
+   "secs": 0.702,
+   "max": 0.722
   },
   {
    "id": "n6",
    "who": "n",
    "text": "He opened it. A pressure *cooker.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 22.81,
+   "secs": 1.968,
+   "max": 1.988
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Somebody shouting: who left the *geyser* on?",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 24.978,
+   "secs": 2.309,
+   "max": 2.329
   },
   {
    "id": "w2",
    "who": "warden",
    "text": "Close it. Don’t *waste* it.",
    "gap": 0.55,
-   "say": "Close it. Don't waste it."
+   "say": "Close it. Don't waste it.",
+   "at": 27.687,
+   "secs": 1.673,
+   "max": 1.693
   },
   {
    "id": "n8",
    "who": "n",
    "text": "If she was careful, it would last till *Holi.*",
    "gap": 0.45,
-   "say": "If she was careful, it would last till Hoe-lee."
+   "say": "If she was careful, it would last till Hoe-lee.",
+   "at": 29.91,
+   "secs": 2.8,
+   "max": 2.82
   },
   {
    "id": "n9",
    "who": "n",
    "text": "That night, through the wall, a first year was *crying.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 33.16,
+   "secs": 2.805,
+   "max": 2.825
   },
   {
    "id": "n10",
    "who": "n",
    "text": "So Kiran went into the corridor, and took the lid *off.*",
    "gap": 0.7,
-   "say": "So Kirrun went into the corridor, and took the lid off."
+   "say": "So Kirrun went into the corridor, and took the lid off.",
+   "at": 37.065,
+   "secs": 3.326,
+   "max": 3.346
   },
   {
    "id": "n11",
    "who": "n",
    "text": "By morning, the jar was quiet. And the corridor was *not.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 41.091,
+   "secs": 3.4,
+   "max": 3.42
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Nine o’clock. First class. Everybody came. Everybody *slept.*",
    "gap": 0.5,
-   "say": "Nine o'clock. First class. Everybody came. Everybody slept."
+   "say": "Nine o'clock. First class. Everybody came. Everybody slept.",
+   "at": 44.891,
+   "secs": 4.329,
+   "max": 4.349
   },
   {
    "id": "n13",
    "who": "n",
    "text": "At Holi, she took the jar back to a very quiet *house.*",
    "gap": 0.5,
-   "say": "At Hoe-lee, she took the jar back to a very quiet house."
+   "say": "At Hoe-lee, she took the jar back to a very quiet house.",
+   "at": 49.72,
+   "secs": 3.838,
+   "max": 3.858
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Maa opened it. Sixty girls were *laughing.*",
    "gap": 0.2,
-   "say": "Mah opened it. Sixty girls were laughing."
+   "say": "Mah opened it. Sixty girls were laughing.",
+   "at": 54.058,
+   "secs": 2.753,
+   "max": 2.773
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.055
+  },
+  {
+   "text": "you come back from",
+   "at": 1.055,
+   "until": 2.06
+  },
+  {
+   "text": "home through *customs.*",
+   "at": 2.06,
+   "until": 3.536
+  },
+  {
+   "text": "One boy declared four",
+   "at": 3.616,
+   "until": 5.145
+  },
+  {
+   "text": "kilos of laddoos.",
+   "at": 5.145,
+   "until": 6.407
+  },
+  {
+   "text": "*Three* came out.",
+   "at": 6.407,
+   "until": 7.89
+  },
+  {
+   "text": "One said:",
+   "at": 7.97,
+   "until": 8.739
+  },
+  {
+   "text": "new year, new me.",
+   "at": 8.739,
+   "until": 10.066
+  },
+  {
+   "text": "They checked the photo. *Same.*",
+   "at": 10.066,
+   "until": 12.592
+  },
+  {
+   "text": "Everyone had taken",
+   "at": 12.722,
+   "until": 13.695
+  },
+  {
+   "text": "their books home.",
+   "at": 13.695,
+   "until": 14.62
+  },
+  {
+   "text": "No seal was *broken.*",
+   "at": 14.62,
+   "until": 15.959
+  },
+  {
+   "text": "Kiran had nothing to declare.",
+   "at": 16.189,
+   "until": 18.28
+  },
+  {
+   "text": "Her bag went *beep.*",
+   "at": 18.28,
+   "until": 19.985
+  },
+  {
+   "text": "What is in this *jar?*",
+   "at": 20.115,
+   "until": 21.528
+  },
+  {
+   "text": "*Home,* sir.",
+   "at": 21.608,
+   "until": 22.53
+  },
+  {
+   "text": "He opened it.",
+   "at": 22.81,
+   "until": 23.608
+  },
+  {
+   "text": "A pressure *cooker.*",
+   "at": 23.608,
+   "until": 24.978
+  },
+  {
+   "text": "Somebody shouting:",
+   "at": 24.978,
+   "until": 25.961
+  },
+  {
+   "text": "who left the *geyser* on?",
+   "at": 25.961,
+   "until": 27.507
+  },
+  {
+   "text": "Close it.",
+   "at": 27.687,
+   "until": 28.3
+  },
+  {
+   "text": "Don’t *waste* it.",
+   "at": 28.3,
+   "until": 29.58
+  },
+  {
+   "text": "If she was careful,",
+   "at": 29.91,
+   "until": 31.11
+  },
+  {
+   "text": "it would last till *Holi.*",
+   "at": 31.11,
+   "until": 32.93
+  },
+  {
+   "text": "That night,",
+   "at": 33.16,
+   "until": 33.767
+  },
+  {
+   "text": "through the wall,",
+   "at": 33.767,
+   "until": 34.656
+  },
+  {
+   "text": "a first year was *crying.*",
+   "at": 34.656,
+   "until": 36.185
+  },
+  {
+   "text": "So Kiran went",
+   "at": 37.065,
+   "until": 37.896
+  },
+  {
+   "text": "into the corridor,",
+   "at": 37.896,
+   "until": 39.005
+  },
+  {
+   "text": "and took the lid *off.*",
+   "at": 39.005,
+   "until": 40.611
+  },
+  {
+   "text": "By morning,",
+   "at": 41.091,
+   "until": 41.804
+  },
+  {
+   "text": "the jar was quiet.",
+   "at": 41.804,
+   "until": 42.901
+  },
+  {
+   "text": "And the corridor was *not.*",
+   "at": 42.901,
+   "until": 44.711
+  },
+  {
+   "text": "Nine o’clock.",
+   "at": 44.891,
+   "until": 45.875
+  },
+  {
+   "text": "First class.",
+   "at": 45.875,
+   "until": 46.793
+  },
+  {
+   "text": "Everybody came.",
+   "at": 46.793,
+   "until": 47.908
+  },
+  {
+   "text": "Everybody *slept.*",
+   "at": 47.908,
+   "until": 49.44
+  },
+  {
+   "text": "At Holi,",
+   "at": 49.72,
+   "until": 50.37
+  },
+  {
+   "text": "she took the jar back",
+   "at": 50.37,
+   "until": 51.867
+  },
+  {
+   "text": "to a very quiet *house.*",
+   "at": 51.867,
+   "until": 53.778
+  },
+  {
+   "text": "Maa opened it.",
+   "at": 54.058,
+   "until": 55.016
+  },
+  {
+   "text": "Sixty girls were *laughing.*",
+   "at": 55.016,
+   "until": 57.011
+  }
+ ],
+ "duration": 60.2,
+ "song": {
+  "file": "story-mischief.mp3",
+  "parts": [
+   [
+    13.333,
+    56.738
+   ],
+   [
+    63.507,
+    80.302
+   ]
+  ],
+  "level": 0.85
+ }
 }

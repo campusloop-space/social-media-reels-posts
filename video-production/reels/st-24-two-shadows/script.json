@@ -33,106 +33,350 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, your shadow walks with the person you *love.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.278,
+   "max": 3.298
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Dev’s has been sitting with the samosa man since *July.*",
    "gap": 0.3,
-   "say": "Dave's has been sitting with the samosa man since July."
+   "say": "Dave's has been sitting with the samosa man since July.",
+   "at": 3.728,
+   "secs": 3.259,
+   "max": 3.279
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The strict maths sir has none. At four, it carries his wife’s *bags.*",
    "gap": 0.35,
-   "say": "The strict maths sir has none. At four, it carries his wife's bags."
+   "say": "The strict maths sir has none. At four, it carries his wife's bags.",
+   "at": 7.287,
+   "secs": 4.354,
+   "max": 4.374
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The cricket captain has *forty.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 11.991,
+   "secs": 1.797,
+   "max": 1.817
   },
   {
    "id": "n5",
    "who": "n",
    "text": "In May, people sit around him for the *shade.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 13.988,
+   "secs": 3.392,
+   "max": 3.412
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Only Arjun was normal. One boy, one *shadow.*",
    "gap": 0.35,
-   "say": "Only Urjoon was normal. One boy, one shadow."
+   "say": "Only Urjoon was normal. One boy, one shadow.",
+   "at": 17.83,
+   "secs": 2.901,
+   "max": 2.921
   },
   {
    "id": "n7",
    "who": "n",
    "text": "So he loved nobody. Which was strange. Because there was *Rhea.*",
    "gap": 0.45,
-   "say": "So he loved nobody. Which was strange. Because there was Ree-ah."
+   "say": "So he loved nobody. Which was strange. Because there was Ree-ah.",
+   "at": 21.082,
+   "secs": 4.02,
+   "max": 4.04
   },
   {
    "id": "n8",
    "who": "n",
    "text": "And Rhea had one shadow *too.*",
    "gap": 0.4,
-   "say": "And Ree-ah had one shadow too."
+   "say": "And Ree-ah had one shadow too.",
+   "at": 25.551,
+   "secs": 1.865,
+   "max": 1.885
   },
   {
    "id": "n9",
    "who": "n",
    "text": "So for two years, they shared a library table, and said *nothing.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 27.816,
+   "secs": 4.049,
+   "max": 4.069
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Then, one evening, the sun was very low. Arjun *waved.*",
    "gap": 0.5,
-   "say": "Then, one evening, the sun was very low. Urjoon waved."
+   "say": "Then, one evening, the sun was very low. Urjoon waved.",
+   "at": 32.465,
+   "secs": 3.903,
+   "max": 3.923
   },
   {
    "id": "n11",
    "who": "n",
    "text": "His shadow did *not.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 36.867,
+   "secs": 1.235,
+   "max": 1.255
   },
   {
    "id": "n12",
    "who": "n",
    "text": "It was tying its *hair.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 39.202,
+   "secs": 1.421,
+   "max": 1.441
   },
   {
    "id": "n13",
    "who": "n",
    "text": "And across the road, hers was wearing his stupid *cap.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 41.524,
+   "secs": 3.31,
+   "max": 3.33
   },
   {
    "id": "r1",
    "who": "rhea",
    "text": "Do you want it *back?*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 45.433,
+   "secs": 1.057,
+   "max": 1.077
   },
   {
    "id": "a1",
    "who": "arjun",
    "text": "*No.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 46.99,
+   "secs": 0.361,
+   "max": 0.381
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Their shadows had been holding hands for *years.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 48.251,
+   "secs": 2.692,
+   "max": 2.712
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.044
+  },
+  {
+   "text": "your shadow walks with",
+   "at": 1.044,
+   "until": 2.236
+  },
+  {
+   "text": "the person you *love.*",
+   "at": 2.236,
+   "until": 3.648
+  },
+  {
+   "text": "Dev’s has been sitting with",
+   "at": 3.728,
+   "until": 5.33
+  },
+  {
+   "text": "the samosa man since *July.*",
+   "at": 5.33,
+   "until": 7.207
+  },
+  {
+   "text": "The strict maths sir has none.",
+   "at": 7.287,
+   "until": 9.196
+  },
+  {
+   "text": "At four,",
+   "at": 9.196,
+   "until": 9.792
+  },
+  {
+   "text": "it carries his wife’s *bags.*",
+   "at": 9.792,
+   "until": 11.861
+  },
+  {
+   "text": "The cricket captain has *forty.*",
+   "at": 11.991,
+   "until": 13.988
+  },
+  {
+   "text": "In May,",
+   "at": 13.988,
+   "until": 14.598
+  },
+  {
+   "text": "people sit around him",
+   "at": 14.598,
+   "until": 16.159
+  },
+  {
+   "text": "for the *shade.*",
+   "at": 16.159,
+   "until": 17.6
+  },
+  {
+   "text": "Only Arjun was normal.",
+   "at": 17.83,
+   "until": 19.251
+  },
+  {
+   "text": "One boy,",
+   "at": 19.251,
+   "until": 19.843
+  },
+  {
+   "text": "one *shadow.*",
+   "at": 19.843,
+   "until": 20.952
+  },
+  {
+   "text": "So he loved nobody.",
+   "at": 21.082,
+   "until": 22.323
+  },
+  {
+   "text": "Which was strange.",
+   "at": 22.323,
+   "until": 23.505
+  },
+  {
+   "text": "Because there was *Rhea.*",
+   "at": 23.505,
+   "until": 25.321
+  },
+  {
+   "text": "And Rhea had one shadow *too.*",
+   "at": 25.551,
+   "until": 27.636
+  },
+  {
+   "text": "So for two years,",
+   "at": 27.816,
+   "until": 28.915
+  },
+  {
+   "text": "they shared a library table,",
+   "at": 28.915,
+   "until": 30.65
+  },
+  {
+   "text": "and said *nothing.*",
+   "at": 30.65,
+   "until": 32.085
+  },
+  {
+   "text": "Then, one evening,",
+   "at": 32.465,
+   "until": 33.788
+  },
+  {
+   "text": "the sun was very low.",
+   "at": 33.788,
+   "until": 35.309
+  },
+  {
+   "text": "Arjun *waved.*",
+   "at": 35.309,
+   "until": 36.587
+  },
+  {
+   "text": "His shadow did *not.*",
+   "at": 36.867,
+   "until": 38.322
+  },
+  {
+   "text": "It was tying its *hair.*",
+   "at": 39.202,
+   "until": 40.844
+  },
+  {
+   "text": "And across the road,",
+   "at": 41.524,
+   "until": 42.758
+  },
+  {
+   "text": "hers was wearing",
+   "at": 42.758,
+   "until": 43.767
+  },
+  {
+   "text": "his stupid *cap.*",
+   "at": 43.767,
+   "until": 45.053
+  },
+  {
+   "text": "Do you want it *back?*",
+   "at": 45.433,
+   "until": 46.71
+  },
+  {
+   "text": "*No.*",
+   "at": 46.99,
+   "until": 47.571
+  },
+  {
+   "text": "Their shadows had been",
+   "at": 48.251,
+   "until": 49.493
+  },
+  {
+   "text": "holding hands for *years.*",
+   "at": 49.493,
+   "until": 51.143
+  }
+ ],
+ "duration": 54.333333333333336,
+ "song": {
+  "file": "story-romance.mp3",
+  "parts": [
+   [
+    0.827,
+    19.644
+   ],
+   [
+    32.6,
+    56.211
+   ],
+   [
+    66.123,
+    69.255
+   ],
+   [
+    72.678,
+    81.451
+   ]
+  ],
+  "level": 0.85
+ }
 }

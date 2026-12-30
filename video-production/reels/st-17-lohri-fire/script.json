@@ -34,119 +34,384 @@
    "who": "n",
    "text": "In this college, the Lohri fire only burns while somebody *sings.*",
    "gap": 0.3,
-   "say": "In this college, the Low-ree fire only burns while somebody sings."
+   "say": "In this college, the Low-ree fire only burns while somebody sings.",
+   "at": 0.15,
+   "secs": 4.06,
+   "max": 4.08
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Everybody knew the first line. Nobody knew the *second.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 4.51,
+   "secs": 2.905,
+   "max": 2.925
   },
   {
    "id": "n3",
    "who": "n",
    "text": "So two hundred people sang the only word they were sure of. *“Ho!”*",
    "gap": 0.3,
-   "say": "So two hundred people sang the only word they were sure of. Hoh!"
+   "say": "So two hundred people sang the only word they were sure of. Hoh!",
+   "at": 7.715,
+   "secs": 3.906,
+   "max": 3.926
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The fire was not *impressed.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 11.921,
+   "secs": 1.719,
+   "max": 1.739
   },
   {
    "id": "n5",
    "who": "n",
    "text": "They tried a speaker. Then came the *advertisement.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 13.99,
+   "secs": 2.926,
+   "max": 2.946
   },
   {
    "id": "n6",
    "who": "n",
    "text": "The warden tried. The fire asked him to *stop.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 17.265,
+   "secs": 2.982,
+   "max": 3.002
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Only Simran knew every word. She sat at the back, and said *nothing.*",
    "gap": 0.35,
-   "say": "Only Simrun knew every word. She sat at the back, and said nothing."
+   "say": "Only Simrun knew every word. She sat at the back, and said nothing.",
+   "at": 20.697,
+   "secs": 3.855,
+   "max": 3.875
   },
   {
    "id": "n8",
    "who": "n",
    "text": "At home, Dadi sang. Simran only did the *“Ho!”*",
    "gap": 0.35,
-   "say": "At home, Dah-dee sang. Simrun only did the, hoh!"
+   "say": "At home, Dah-dee sang. Simrun only did the, hoh!",
+   "at": 24.902,
+   "secs": 3.705,
+   "max": 3.725
   },
   {
    "id": "n9",
    "who": "n",
    "text": "This was her first Lohri *away.*",
    "gap": 0.45,
-   "say": "This was her first Low-ree away."
+   "say": "This was her first Low-ree away.",
+   "at": 28.957,
+   "secs": 1.936,
+   "max": 1.956
   },
   {
    "id": "n10",
    "who": "n",
    "text": "The fire was one finger high. She called *home.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 31.343,
+   "secs": 2.952,
+   "max": 2.972
   },
   {
    "id": "s1",
    "who": "simran",
    "text": "Dadi, nobody here knows the *words.*",
    "gap": 0.4,
-   "say": "Dah-dee, nobody here knows the words."
+   "say": "Dah-dee, nobody here knows the words.",
+   "at": 34.645,
+   "secs": 2.748,
+   "max": 2.768
   },
   {
    "id": "d1",
    "who": "dadi",
    "text": "*You* do.",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 37.794,
+   "secs": 0.659,
+   "max": 0.679
   },
   {
    "id": "n11",
    "who": "n",
    "text": "And then, the hostel network *died.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 38.853,
+   "secs": 2.146,
+   "max": 2.166
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Two hundred faces. One small red *coal.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 42.099,
+   "secs": 2.684,
+   "max": 2.704
   },
   {
    "id": "n13",
    "who": "n",
    "text": "So Simran stood up, closed her eyes, and sang the second *line.*",
    "gap": 0.5,
-   "say": "So Simrun stood up, closed her eyes, and sang the second line."
+   "say": "So Simrun stood up, closed her eyes, and sang the second line.",
+   "at": 45.383,
+   "secs": 4.181,
+   "max": 4.201
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Then the third. The fire climbed to the third *floor.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 50.064,
+   "secs": 3.144,
+   "max": 3.164
   },
   {
    "id": "n15",
    "who": "n",
    "text": "And then, the network came *back.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 53.809,
+   "secs": 2.091,
+   "max": 2.111
   },
   {
    "id": "d2",
    "who": "dadi",
    "text": "*Ho!*",
    "gap": 0.2,
-   "say": "Hoh!"
+   "say": "Hoh!",
+   "at": 56.3,
+   "secs": 0.463,
+   "max": 0.483
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.194
+  },
+  {
+   "text": "the Lohri fire only",
+   "at": 1.194,
+   "until": 2.412
+  },
+  {
+   "text": "burns while somebody *sings.*",
+   "at": 2.412,
+   "until": 4.43
+  },
+  {
+   "text": "Everybody knew the first line.",
+   "at": 4.51,
+   "until": 6.085
+  },
+  {
+   "text": "Nobody knew the *second.*",
+   "at": 6.085,
+   "until": 7.635
+  },
+  {
+   "text": "So two hundred people sang the",
+   "at": 7.715,
+   "until": 9.475
+  },
+  {
+   "text": "only word they were sure of.",
+   "at": 9.475,
+   "until": 11.126
+  },
+  {
+   "text": "*“Ho!”*",
+   "at": 11.126,
+   "until": 11.841
+  },
+  {
+   "text": "The fire was not *impressed.*",
+   "at": 11.921,
+   "until": 13.86
+  },
+  {
+   "text": "They tried a speaker.",
+   "at": 13.99,
+   "until": 15.213
+  },
+  {
+   "text": "Then came the *advertisement.*",
+   "at": 15.213,
+   "until": 17.135
+  },
+  {
+   "text": "The warden tried.",
+   "at": 17.265,
+   "until": 18.398
+  },
+  {
+   "text": "The fire asked him to *stop.*",
+   "at": 18.398,
+   "until": 20.467
+  },
+  {
+   "text": "Only Simran knew every word.",
+   "at": 20.697,
+   "until": 22.281
+  },
+  {
+   "text": "She sat at the back,",
+   "at": 22.281,
+   "until": 23.443
+  },
+  {
+   "text": "and said *nothing.*",
+   "at": 23.443,
+   "until": 24.772
+  },
+  {
+   "text": "At home,",
+   "at": 24.902,
+   "until": 25.629
+  },
+  {
+   "text": "Dadi sang.",
+   "at": 25.629,
+   "until": 26.501
+  },
+  {
+   "text": "Simran only did the *“Ho!”*",
+   "at": 26.501,
+   "until": 28.827
+  },
+  {
+   "text": "This was her first Lohri *away.*",
+   "at": 28.957,
+   "until": 31.113
+  },
+  {
+   "text": "The fire was one finger high.",
+   "at": 31.343,
+   "until": 33.138
+  },
+  {
+   "text": "She called *home.*",
+   "at": 33.138,
+   "until": 34.515
+  },
+  {
+   "text": "Dadi, nobody here knows the *words.*",
+   "at": 34.645,
+   "until": 37.614
+  },
+  {
+   "text": "*You* do.",
+   "at": 37.794,
+   "until": 38.673
+  },
+  {
+   "text": "And then,",
+   "at": 38.853,
+   "until": 39.458
+  },
+  {
+   "text": "the hostel network *died.*",
+   "at": 39.458,
+   "until": 41.219
+  },
+  {
+   "text": "Two hundred faces.",
+   "at": 42.099,
+   "until": 43.347
+  },
+  {
+   "text": "One small red *coal.*",
+   "at": 43.347,
+   "until": 45.003
+  },
+  {
+   "text": "So Simran stood up,",
+   "at": 45.383,
+   "until": 46.674
+  },
+  {
+   "text": "closed her eyes,",
+   "at": 46.674,
+   "until": 47.781
+  },
+  {
+   "text": "and sang the second *line.*",
+   "at": 47.781,
+   "until": 49.784
+  },
+  {
+   "text": "Then the third.",
+   "at": 50.064,
+   "until": 50.986
+  },
+  {
+   "text": "The fire climbed to",
+   "at": 50.986,
+   "until": 52.125
+  },
+  {
+   "text": "the third *floor.*",
+   "at": 52.125,
+   "until": 53.429
+  },
+  {
+   "text": "And then,",
+   "at": 53.809,
+   "until": 54.43
+  },
+  {
+   "text": "the network came *back.*",
+   "at": 54.43,
+   "until": 56.12
+  },
+  {
+   "text": "*Ho!*",
+   "at": 56.3,
+   "until": 56.963
+  }
+ ],
+ "duration": 60.166666666666664,
+ "song": {
+  "file": "story-festive.mp3",
+  "parts": [
+   [
+    1.808,
+    38.421
+   ],
+   [
+    43.199,
+    53.958
+   ],
+   [
+    62.136,
+    69.255
+   ],
+   [
+    76.105,
+    81.781
+   ]
+  ],
+  "level": 0.85
+ }
 }

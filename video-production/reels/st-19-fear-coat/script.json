@@ -33,103 +33,347 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, before the exam, you hang up your *fear* like a coat.",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.382,
+   "max": 3.402
   },
   {
    "id": "n2",
    "who": "n",
    "text": "One coat had nineteen pockets. All *Physics.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 3.832,
+   "secs": 3.59,
+   "max": 3.61
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The topper’s was the heaviest. It broke the *hanger.*",
    "gap": 0.35,
-   "say": "The topper's was the heaviest. It broke the hanger."
+   "say": "The topper's was the heaviest. It broke the hanger.",
+   "at": 7.722,
+   "secs": 2.896,
+   "max": 2.916
   },
   {
    "id": "n4",
    "who": "n",
    "text": "One boy’s was much too big for him. It was his *father’s.*",
    "gap": 0.5,
-   "say": "One boy's was much too big for him. It was his father's."
+   "say": "One boy's was much too big for him. It was his father's.",
+   "at": 10.969,
+   "secs": 3.838,
+   "max": 3.858
   },
   {
    "id": "n5",
    "who": "n",
    "text": "And till you come out, a senior has to *wear* it.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 15.307,
+   "secs": 2.33,
+   "max": 2.35
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Aarav took nine. He had already forgotten his own *name.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 17.987,
+   "secs": 3.469,
+   "max": 3.489
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Ira came last. Two minutes left. And her coat would not come *off.*",
    "gap": 0.35,
-   "say": "Eera came last. Two minutes left. And her coat would not come off."
+   "say": "Eera came last. Two minutes left. And her coat would not come off.",
+   "at": 21.906,
+   "secs": 4.198,
+   "max": 4.218
   },
   {
    "id": "i1",
    "who": "ira",
    "text": "Two years. What if it was for *nothing?*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 26.453,
+   "secs": 2.629,
+   "max": 2.649
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "I know this coat. I had the *same* one.",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 29.532,
+   "secs": 2.495,
+   "max": 2.515
   },
   {
    "id": "i2",
    "who": "ira",
    "text": "And did you *pass?*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 32.427,
+   "secs": 1.257,
+   "max": 1.277
   },
   {
    "id": "a2",
    "who": "aarav",
    "text": "Not that *day.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 34.183,
+   "secs": 0.843,
+   "max": 0.863
   },
   {
    "id": "n8",
    "who": "n",
    "text": "The first button *opened.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 36.126,
+   "secs": 1.54,
+   "max": 1.56
   },
   {
    "id": "n9",
    "who": "n",
    "text": "For three hours, he sat outside, and shook *for* her.",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 38.265,
+   "secs": 3.185,
+   "max": 3.205
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Then the doors opened. She held out her *token.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 42.05,
+   "secs": 3.391,
+   "max": 3.411
   },
   {
    "id": "i3",
    "who": "ira",
    "text": "My *coat?*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 45.791,
+   "secs": 0.784,
+   "max": 0.804
   },
   {
    "id": "a3",
    "who": "aarav",
    "text": "Sorry. I *lost* it.",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 47.375,
+   "secs": 1.444,
+   "max": 1.464
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 0.962
+  },
+  {
+   "text": "before the exam,",
+   "at": 0.962,
+   "until": 1.773
+  },
+  {
+   "text": "you hang up your",
+   "at": 1.773,
+   "until": 2.585
+  },
+  {
+   "text": "*fear* like a coat.",
+   "at": 2.585,
+   "until": 3.752
+  },
+  {
+   "text": "One coat had nineteen pockets.",
+   "at": 3.832,
+   "until": 6.225
+  },
+  {
+   "text": "All *Physics.*",
+   "at": 6.225,
+   "until": 7.642
+  },
+  {
+   "text": "The topper’s was the heaviest.",
+   "at": 7.722,
+   "until": 9.377
+  },
+  {
+   "text": "It broke the *hanger.*",
+   "at": 9.377,
+   "until": 10.839
+  },
+  {
+   "text": "One boy’s was much",
+   "at": 10.969,
+   "until": 12.207
+  },
+  {
+   "text": "too big for him.",
+   "at": 12.207,
+   "until": 13.321
+  },
+  {
+   "text": "It was his *father’s.*",
+   "at": 13.321,
+   "until": 15.027
+  },
+  {
+   "text": "And till you come out,",
+   "at": 15.307,
+   "until": 16.382
+  },
+  {
+   "text": "a senior has to *wear* it.",
+   "at": 16.382,
+   "until": 17.857
+  },
+  {
+   "text": "Aarav took nine.",
+   "at": 17.987,
+   "until": 19.01
+  },
+  {
+   "text": "He had already forgotten",
+   "at": 19.01,
+   "until": 20.489
+  },
+  {
+   "text": "his own *name.*",
+   "at": 20.489,
+   "until": 21.676
+  },
+  {
+   "text": "Ira came last.",
+   "at": 21.906,
+   "until": 22.838
+  },
+  {
+   "text": "Two minutes left.",
+   "at": 22.838,
+   "until": 23.946
+  },
+  {
+   "text": "And her coat would",
+   "at": 23.946,
+   "until": 25.112
+  },
+  {
+   "text": "not come *off.*",
+   "at": 25.112,
+   "until": 26.323
+  },
+  {
+   "text": "Two years.",
+   "at": 26.453,
+   "until": 27.187
+  },
+  {
+   "text": "What if it was for *nothing?*",
+   "at": 27.187,
+   "until": 29.302
+  },
+  {
+   "text": "I know this coat.",
+   "at": 29.532,
+   "until": 30.66
+  },
+  {
+   "text": "I had the *same* one.",
+   "at": 30.66,
+   "until": 32.247
+  },
+  {
+   "text": "And did you *pass?*",
+   "at": 32.427,
+   "until": 33.903
+  },
+  {
+   "text": "Not that *day.*",
+   "at": 34.183,
+   "until": 35.246
+  },
+  {
+   "text": "The first button *opened.*",
+   "at": 36.126,
+   "until": 37.885
+  },
+  {
+   "text": "For three hours,",
+   "at": 38.265,
+   "until": 39.271
+  },
+  {
+   "text": "he sat outside,",
+   "at": 39.271,
+   "until": 40.221
+  },
+  {
+   "text": "and shook *for* her.",
+   "at": 40.221,
+   "until": 41.67
+  },
+  {
+   "text": "Then the doors opened.",
+   "at": 42.05,
+   "until": 43.646
+  },
+  {
+   "text": "She held out her *token.*",
+   "at": 43.646,
+   "until": 45.661
+  },
+  {
+   "text": "My *coat?*",
+   "at": 45.791,
+   "until": 46.795
+  },
+  {
+   "text": "Sorry. I *lost* it.",
+   "at": 47.375,
+   "until": 49.019
+  }
+ ],
+ "duration": 52.233333333333334,
+ "song": {
+  "file": "story-hurry.mp3",
+  "parts": [
+   [
+    2.727,
+    7.272
+   ],
+   [
+    3.636,
+    21.816
+   ],
+   [
+    36.36,
+    56.585
+   ],
+   [
+    67.962,
+    77.245
+   ]
+  ],
+  "level": 0.85
+ }
 }

@@ -34,109 +34,372 @@
    "who": "n",
    "text": "In this college, you shrink every time somebody asks: “Placement *hua?*”",
    "gap": 0.3,
-   "say": "In this college, you shrink every time somebody asks: Placement hoo-ah?"
+   "say": "In this college, you shrink every time somebody asks: Placement hoo-ah?",
+   "at": 0.15,
+   "secs": 4.742,
+   "max": 4.762
   },
   {
    "id": "n2",
    "who": "n",
    "text": "One uncle, at one wedding. Ten *centimetres.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 5.192,
+   "secs": 3.069,
+   "max": 3.089
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Naina’s dentist asked. With both hands in her *mouth.*",
    "gap": 0.35,
-   "say": "Nay-nah's dentist asked. With both hands in her mouth."
+   "say": "Nay-nah's dentist asked. With both hands in her mouth.",
+   "at": 8.561,
+   "secs": 3.266,
+   "max": 3.286
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Then the college sent a form. She walked *under* it.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 12.177,
+   "secs": 2.975,
+   "max": 2.995
   },
   {
    "id": "n5",
    "who": "n",
    "text": "By January, she slept in a pencil *box.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 15.502,
+   "secs": 2.65,
+   "max": 2.67
   },
   {
    "id": "n6",
    "who": "n",
    "text": "The interviewer asked: where do you see yourself in five *years?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 18.552,
+   "secs": 4.083,
+   "max": 4.103
   },
   {
    "id": "a1",
    "who": "naina",
    "text": "Higher than this *pen,* sir.",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 22.935,
+   "secs": 1.939,
+   "max": 1.959
   },
   {
    "id": "n7",
    "who": "n",
    "text": "They promised to get *back* to her.",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 25.324,
+   "secs": 1.724,
+   "max": 1.744
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Everybody was very kind. And everybody *asked.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 27.448,
+   "secs": 3.234,
+   "max": 3.254
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Then Meera opened the box, and asked something *else.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 31.582,
+   "secs": 3.268,
+   "max": 3.288
   },
   {
    "id": "m1",
    "who": "meera",
    "text": "There is a very fat dog behind the mess. Want to *see?*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 35.2,
+   "secs": 3.358,
+   "max": 3.378
   },
   {
    "id": "n10",
    "who": "n",
    "text": "In four months, it was the first *new* question.",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 39.558,
+   "secs": 3.247,
+   "max": 3.267
   },
   {
    "id": "n11",
    "who": "n",
    "text": "It was a *very* fat dog.",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 43.306,
+   "secs": 1.815,
+   "max": 1.835
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Naina laughed. And her shoes began to *fit.*",
    "gap": 0.5,
-   "say": "Nay-nah laughed. And her shoes began to fit."
+   "say": "Nay-nah laughed. And her shoes began to fit.",
+   "at": 45.621,
+   "secs": 3.559,
+   "max": 3.579
   },
   {
    "id": "n13",
    "who": "n",
    "text": "No offer. No mail. Five foot *four.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 49.68,
+   "secs": 2.534,
+   "max": 2.554
   },
   {
    "id": "n14",
    "who": "n",
    "text": "The phone rang. An uncle. “Placement *hua?*”",
    "gap": 0.45,
-   "say": "The phone rang. An uncle. Placement hoo-ah?"
+   "say": "The phone rang. An uncle. Placement hoo-ah?",
+   "at": 52.715,
+   "secs": 3.168,
+   "max": 3.188
   },
   {
    "id": "a2",
    "who": "naina",
    "text": "No, uncle. But you should see this *dog.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 56.333,
+   "secs": 2.965,
+   "max": 2.985
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.244
+  },
+  {
+   "text": "you shrink every",
+   "at": 1.244,
+   "until": 2.338
+  },
+  {
+   "text": "time somebody asks:",
+   "at": 2.338,
+   "until": 3.615
+  },
+  {
+   "text": "“Placement *hua?* ”",
+   "at": 3.615,
+   "until": 5.112
+  },
+  {
+   "text": "One uncle,",
+   "at": 5.192,
+   "until": 5.943
+  },
+  {
+   "text": "at one wedding.",
+   "at": 5.943,
+   "until": 7.008
+  },
+  {
+   "text": "Ten *centimetres.*",
+   "at": 7.008,
+   "until": 8.481
+  },
+  {
+   "text": "Naina’s dentist asked.",
+   "at": 8.561,
+   "until": 9.936
+  },
+  {
+   "text": "With both hands in her *mouth.*",
+   "at": 9.936,
+   "until": 12.047
+  },
+  {
+   "text": "Then the college sent a form.",
+   "at": 12.177,
+   "until": 13.854
+  },
+  {
+   "text": "She walked *under* it.",
+   "at": 13.854,
+   "until": 15.372
+  },
+  {
+   "text": "By January,",
+   "at": 15.502,
+   "until": 16.303
+  },
+  {
+   "text": "she slept in a pencil *box.*",
+   "at": 16.303,
+   "until": 18.372
+  },
+  {
+   "text": "The interviewer asked:",
+   "at": 18.552,
+   "until": 19.972
+  },
+  {
+   "text": "where do you see",
+   "at": 19.972,
+   "until": 21.037
+  },
+  {
+   "text": "yourself in five *years?*",
+   "at": 21.037,
+   "until": 22.855
+  },
+  {
+   "text": "Higher than this *pen,* sir.",
+   "at": 22.935,
+   "until": 25.094
+  },
+  {
+   "text": "They promised to get",
+   "at": 25.324,
+   "until": 26.322
+  },
+  {
+   "text": "*back* to her.",
+   "at": 26.322,
+   "until": 27.268
+  },
+  {
+   "text": "Everybody was very kind.",
+   "at": 27.448,
+   "until": 29.13
+  },
+  {
+   "text": "And everybody *asked.*",
+   "at": 29.13,
+   "until": 30.902
+  },
+  {
+   "text": "Then Meera opened the box,",
+   "at": 31.582,
+   "until": 33.187
+  },
+  {
+   "text": "and asked something *else.*",
+   "at": 33.187,
+   "until": 35.07
+  },
+  {
+   "text": "There is a very fat",
+   "at": 35.2,
+   "until": 36.395
+  },
+  {
+   "text": "dog behind the mess.",
+   "at": 36.395,
+   "until": 37.648
+  },
+  {
+   "text": "Want to *see?*",
+   "at": 37.648,
+   "until": 38.778
+  },
+  {
+   "text": "In four months,",
+   "at": 39.558,
+   "until": 40.641
+  },
+  {
+   "text": "it was the first *new* question.",
+   "at": 40.641,
+   "until": 43.026
+  },
+  {
+   "text": "It was a *very* fat dog.",
+   "at": 43.306,
+   "until": 45.341
+  },
+  {
+   "text": "Naina laughed.",
+   "at": 45.621,
+   "until": 46.833
+  },
+  {
+   "text": "And her shoes began to *fit.*",
+   "at": 46.833,
+   "until": 49.4
+  },
+  {
+   "text": "No offer. No mail.",
+   "at": 49.68,
+   "until": 50.98
+  },
+  {
+   "text": "Five foot *four.*",
+   "at": 50.98,
+   "until": 52.435
+  },
+  {
+   "text": "The phone rang.",
+   "at": 52.715,
+   "until": 53.814
+  },
+  {
+   "text": "An uncle.",
+   "at": 53.814,
+   "until": 54.525
+  },
+  {
+   "text": "“Placement *hua?* ”",
+   "at": 54.525,
+   "until": 56.103
+  },
+  {
+   "text": "No, uncle.",
+   "at": 56.333,
+   "until": 57.142
+  },
+  {
+   "text": "But you should see this *dog.*",
+   "at": 57.142,
+   "until": 59.498
+  }
+ ],
+ "duration": 62.7,
+ "song": {
+  "file": "story-hurry.mp3",
+  "parts": [
+   [
+    2.272,
+    7.272
+   ],
+   [
+    14.544,
+    56.585
+   ],
+   [
+    64.091,
+    79.75
+   ]
+  ],
+  "level": 0.85
+ }
 }
