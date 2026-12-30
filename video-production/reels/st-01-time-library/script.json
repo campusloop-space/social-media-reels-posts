@@ -1,0 +1,235 @@
+{
+ "title": "The library/that lends *time*",
+ "slug": "time-library",
+ "duration": 90.0,
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "meera": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "lib": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "at": 0,
+   "max": 3.8,
+   "text": "In this college, the library lends you *time.*"
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "at": 0,
+   "max": 3.27,
+   "text": "Forgot an assignment? Borrow an *hour.*"
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "at": 0,
+   "max": 3.2,
+   "text": "Exam tomorrow? Borrow a whole *night.*"
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "at": 0,
+   "max": 5.6,
+   "text": "The only catch: every hour gets taken back from your *last days* here."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "at": 0,
+   "max": 2.98,
+   "text": "Kabir borrowed more than *anyone.*",
+   "say": "Kabeer borrowed more than anyone."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "at": 0,
+   "max": 5.15,
+   "text": "For assignments. For backlogs. For *five more minutes* of sleep."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "at": 0,
+   "max": 7.17,
+   "text": "His best friend Meera never borrowed a minute. She just *sat with him,* every single night."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "at": 0,
+   "max": 4.4,
+   "text": "Then, in the last month of college, he got a *notice.*"
+  },
+  {
+   "id": "l1",
+   "who": "lib",
+   "at": 0,
+   "max": 2.75,
+   "text": "You owe us *seven days,* Kabir.",
+   "say": "You owe us seven days, Kabeer."
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "at": 0,
+   "max": 2.75,
+   "text": "But… that's the *farewell* week.",
+   "say": "But, that's the farewell week."
+  },
+  {
+   "id": "l2",
+   "who": "lib",
+   "at": 0,
+   "max": 1.02,
+   "text": "I *know.*"
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "at": 0,
+   "max": 5.75,
+   "text": "At midnight, he would be gone. No farewell. No last photo. No *goodbye.*"
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "at": 0,
+   "max": 4.85,
+   "text": "So he packed his bag, and waited at the gate to *disappear.*"
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "at": 0,
+   "max": 3.05,
+   "text": "But at midnight… *nothing* happened.",
+   "say": "But at midnight, nothing happened."
+  },
+  {
+   "id": "k2",
+   "who": "kabir",
+   "at": 0,
+   "max": 2.0,
+   "text": "Why am I still *here?*"
+  },
+  {
+   "id": "l3",
+   "who": "lib",
+   "at": 0,
+   "max": 2.15,
+   "text": "Somebody *paid* for you."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "at": 0,
+   "max": 4.62,
+   "text": "For four years, Meera had been *saving* every spare hour."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "at": 0,
+   "max": 3.12,
+   "text": "She wanted one extra week with *him.*"
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "at": 0,
+   "max": 6.72,
+   "text": "She gave it all away. And when it was still one night short… she paid with *her own.*",
+   "say": "She gave it all away. And when it was still one night short, she paid with her own."
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "at": 0,
+   "max": 3.42,
+   "text": "On farewell night, her chair was *empty.*"
+  },
+  {
+   "id": "k3",
+   "who": "kabir",
+   "at": 0,
+   "max": 2.67,
+   "text": "How much time do I have *left?*"
+  },
+  {
+   "id": "l4",
+   "who": "lib",
+   "at": 0,
+   "max": 1.25,
+   "text": "One *night.*"
+  },
+  {
+   "id": "k4",
+   "who": "kabir",
+   "at": 0,
+   "max": 1.93,
+   "text": "Then give her *half.*"
+  },
+  {
+   "id": "n16",
+   "who": "n",
+   "at": 0,
+   "max": 4.92,
+   "text": "So they got half a night, one terrace, and one cup of *chai.*",
+   "say": "So they got half a night, one terrace, and one cup of chai."
+  },
+  {
+   "id": "m1",
+   "who": "meera",
+   "at": 0,
+   "max": 1.4,
+   "text": "You're *late.*"
+  },
+  {
+   "id": "k5",
+   "who": "kabir",
+   "at": 0,
+   "max": 1.25,
+   "text": "Last *time.*"
+  },
+  {
+   "id": "n17",
+   "who": "n",
+   "at": 0,
+   "max": 6.88,
+   "text": "Kabir had borrowed time for four years. This was the first night he didn't *waste* it.",
+   "say": "Kabeer had borrowed time for four years. This was the first night he didn't waste it."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 """Listen to every take of speak.py and keep the one that is understood best.
 
-usage: python hear.py <script.json> <voice dir>
+usage: python hear.py <script.json> <voice dir> [line ids]
 
 Writes <voice dir>/<line>.wav and heard.json, which says for every line what speech recognition heard. A made-up spelling ("say") is
 compared with both the spelling and the real words, since the listener may write either.
@@ -14,10 +14,13 @@ import sys
 from difflib import SequenceMatcher
 from glob import glob
 
+import numpy as np
 import soundfile as sf
 from faster_whisper import WhisperModel
+from scipy import signal
 
 MODEL = os.environ.get("HEAR_MODEL", "small.en")
+RATE = 16000
 PACE = 0.35  # how much a take that is too long or too short for its slot loses
 
 
@@ -37,15 +40,22 @@ def judge(path, heard, line):
     return likeness(heard, wanted) - PACE * late
 
 
-def main(script_path, folder):
+def sound(path):
+    wave, rate = sf.read(path, dtype="float32")
+    return signal.resample_poly(wave, RATE, rate).astype(np.float32)
+
+
+def main(script_path, folder, *only):
     with open(script_path, encoding="utf-8") as file:
         script = json.load(file)
     model = WhisperModel(MODEL, device="cpu", compute_type="int8")
     report = {}
     for line in script["lines"]:
+        if only and line["id"] not in only:
+            continue
         takes = []
         for path in sorted(glob(os.path.join(folder, "takes", line["id"] + ".*.wav"))):
-            parts, _ = model.transcribe(path, language="en", beam_size=5, condition_on_previous_text=False)
+            parts, _ = model.transcribe(sound(path), language="en", beam_size=5, condition_on_previous_text=False)
             heard = " ".join(part.text.strip() for part in parts)
             takes.append((judge(path, heard, line), path, heard))
         if not takes:

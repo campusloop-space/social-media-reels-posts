@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       reels:
-        description: 'Folder names under video-production/reels, as a JSON list: ["au-03-dal", "au-05-stand-up"]'
+        description: 'Folder names under video-production/reels, as a JSON list. A name may be followed by line ids: ["au-03-dal", "st-01-time-library n1 n2"]'
         required: true
       takes:
         description: Takes per line
@@ -21,12 +21,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        reel: ${{ fromJSON(inputs.reels) }}
+        item: ${{ fromJSON(inputs.reels) }}
     defaults:
       run:
         working-directory: video-production/engine
     env:
-      REEL: ${{ matrix.reel }}
+      ITEM: ${{ matrix.item }}
       TAKES: ${{ inputs.takes }}
       MODEL: onnx-community/chatterbox-ONNX
     steps:
@@ -42,11 +42,14 @@ jobs:
           for part in speech_encoder embed_tokens language_model_q4 conditional_decoder; do
             for ending in onnx onnx_data; do curl -fsSL --retry 4 -o "onnx/$part.$ending" "https://huggingface.co/$MODEL/resolve/main/onnx/$part.$ending"; done
           done
-      - run: python speak.py "../reels/$REEL/script.json" "../reels/$REEL/build/voice" "$RUNNER_TEMP/voice"
-      - run: python hear.py "../reels/$REEL/script.json" "../reels/$REEL/build/voice"
+      - run: |
+          read -r reel lines <<< "$ITEM"
+          python speak.py "../reels/$reel/script.json" "../reels/$reel/build/voice" "$RUNNER_TEMP/voice" $lines
+          python hear.py "../reels/$reel/script.json" "../reels/$reel/build/voice" $lines
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: voice-${{ matrix.reel }}
-          path: video-production/reels/${{ matrix.reel }}/build/voice
+          name: voice-${{ strategy.job-index }}
+          path: video-production/reels/*/build/voice
           if-no-files-found: error
           retention-days: 7
