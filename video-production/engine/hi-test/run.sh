@@ -40,7 +40,7 @@ case $candidate in
     tar -xzf fleurs/data/hi_in/audio/dev.tar.gz -C fleurs
     python "$here/gen_human.py" "$out" fleurs/data/hi_in/dev.tsv fleurs/dev ;;
   zonos-cast)
-    sudo apt-get install -yq ffmpeg > /dev/null
+    command -v ffmpeg || { sudo apt-get update -q > /dev/null; sudo apt-get install -yq --no-install-recommends ffmpeg > /dev/null; }
     venv numpy soundfile
     bash "$here/../get_zonos.sh" zonos zac-encoder.gguf ssl-teacher.gguf
     python "$here/gen_zonos_cast.py" "$out" zonos "$here/refs" ;;
