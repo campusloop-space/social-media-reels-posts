@@ -1,7 +1,7 @@
 {
  "title": "Every resolution/is born *alive*",
  "slug": "resolutions",
- "duration": 64.06666666666666,
+ "duration": 59.2,
  "fps": 30,
  "coverAt": 2.0,
  "beat": {
@@ -36,26 +36,26 @@
    "text": "In this college, every New Year resolution is born as a tiny *creature.*",
    "gap": 0.3,
    "at": 0.15,
-   "secs": 4.59,
-   "max": 4.61
+   "secs": 4.154,
+   "max": 4.174
   },
   {
    "id": "n2",
    "who": "n",
    "text": "It lives for as long as you *keep* it.",
    "gap": 0.3,
-   "at": 5.04,
-   "secs": 2.482,
-   "max": 2.502
+   "at": 4.604,
+   "secs": 2.066,
+   "max": 2.086
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Most of them are dead by the *fourth* of January.",
    "gap": 0.45,
-   "at": 7.822,
-   "secs": 3.164,
-   "max": 3.184
+   "at": 6.97,
+   "secs": 2.682,
+   "max": 2.702
   },
   {
    "id": "n4",
@@ -63,9 +63,9 @@
    "text": "“Wake up at five” died at *five-oh-one.*",
    "gap": 0.35,
    "say": "Wake up at five, died at five oh one.",
-   "at": 11.436,
-   "secs": 2.606,
-   "max": 2.626
+   "at": 10.102,
+   "secs": 2.285,
+   "max": 2.305
   },
   {
    "id": "n5",
@@ -73,9 +73,9 @@
    "text": "“No phone in bed” was last seen in bed. With the *phone.*",
    "gap": 0.35,
    "say": "No phone in bed, was last seen in bed. With the phone.",
-   "at": 14.392,
-   "secs": 3.66,
-   "max": 3.68
+   "at": 12.737,
+   "secs": 3.655,
+   "max": 3.675
   },
   {
    "id": "n6",
@@ -83,36 +83,36 @@
    "text": "“Gym every day” is survived by one *protein shaker.*",
    "gap": 0.5,
    "say": "Gym every day, is survived by one protein shaker.",
-   "at": 18.402,
-   "secs": 3.35,
-   "max": 3.37
+   "at": 16.742,
+   "secs": 3.224,
+   "max": 3.244
   },
   {
    "id": "n7",
    "who": "n",
    "text": "But in December, the warden found one still *alive.*",
    "gap": 0.35,
-   "at": 22.252,
-   "secs": 3.35,
-   "max": 3.37
+   "at": 20.466,
+   "secs": 2.859,
+   "max": 2.879
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Old. Grey. With a tiny *walking stick.*",
    "gap": 0.45,
-   "at": 25.952,
-   "secs": 2.544,
-   "max": 2.564
+   "at": 23.675,
+   "secs": 2.725,
+   "max": 2.745
   },
   {
    "id": "w1",
    "who": "warden",
    "text": "Whose is *this?*",
    "gap": 0.6,
-   "at": 28.946,
-   "secs": 1.118,
-   "max": 1.138
+   "at": 26.85,
+   "secs": 0.997,
+   "max": 1.017
   },
   {
    "id": "n9",
@@ -120,36 +120,36 @@
    "text": "It was *Zoya’s.* She had never told anyone what it was.",
    "gap": 0.45,
    "say": "It was Zoya's. She had never told anyone what it was.",
-   "at": 30.664,
-   "secs": 3.536,
-   "max": 3.556
+   "at": 28.446,
+   "secs": 3.3,
+   "max": 3.32
   },
   {
    "id": "z1",
    "who": "zoya",
    "text": "Sit with whoever is eating *alone.*",
    "gap": 0.7,
-   "at": 34.65,
-   "secs": 2.296,
-   "max": 2.316
+   "at": 32.196,
+   "secs": 1.881,
+   "max": 1.901
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Every lunch. For a whole *year.*",
    "gap": 0.6,
-   "at": 37.646,
-   "secs": 2.11,
-   "max": 2.13
+   "at": 34.777,
+   "secs": 1.978,
+   "max": 1.998
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Then, on the last day of December, Zoya was the one eating *alone.*",
    "gap": 0.6,
-   "at": 40.356,
-   "secs": 4.28,
-   "max": 4.3
+   "at": 37.355,
+   "secs": 4.002,
+   "max": 4.022
   },
   {
    "id": "n12",
@@ -157,27 +157,27 @@
    "text": "So the old creature climbed down, and went from table… to table… to *table.*",
    "gap": 0.7,
    "say": "So the old creature climbed down, and went from table, to table, to table.",
-   "at": 45.236,
-   "secs": 4.838,
-   "max": 4.858
+   "at": 41.957,
+   "secs": 3.757,
+   "max": 3.777
   },
   {
    "id": "n13",
    "who": "n",
    "text": "One plate sat down next to her. Then ten. Then the whole *mess.*",
    "gap": 0.9,
-   "at": 50.774,
-   "secs": 4.094,
-   "max": 4.114
+   "at": 46.413,
+   "secs": 3.718,
+   "max": 3.738
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Next morning, two hundred tiny creatures were born. All with the *same name.*",
    "gap": 0.2,
-   "at": 55.768,
-   "secs": 4.9,
-   "max": 4.92
+   "at": 51.031,
+   "secs": 4.779,
+   "max": 4.799
   }
  ],
  "plain": true,
@@ -187,213 +187,1183 @@
   {
    "text": "In this college,",
    "at": 0.15,
-   "until": 1.237
+   "until": 1.134
   },
   {
    "text": "every New Year resolution is",
-   "at": 1.237,
-   "until": 3.049
+   "at": 1.134,
+   "until": 2.774
   },
   {
    "text": "born as a tiny *creature.*",
-   "at": 3.049,
-   "until": 4.96
+   "at": 2.774,
+   "until": 4.524
   },
   {
    "text": "It lives for as long",
-   "at": 5.04,
-   "until": 6.372
+   "at": 4.604,
+   "until": 5.713
   },
   {
    "text": "as you *keep* it.",
-   "at": 6.372,
-   "until": 7.742
+   "at": 5.713,
+   "until": 6.89
   },
   {
    "text": "Most of them are dead",
-   "at": 7.822,
-   "until": 9.221
+   "at": 6.97,
+   "until": 8.157
   },
   {
    "text": "by the *fourth* of January.",
-   "at": 9.221,
-   "until": 11.206
+   "at": 8.157,
+   "until": 9.872
   },
   {
    "text": "“Wake up at five”",
-   "at": 11.436,
-   "until": 12.587
+   "at": 10.102,
+   "until": 11.112
   },
   {
    "text": "died at *five-oh-one.*",
-   "at": 12.587,
-   "until": 14.262
+   "at": 11.112,
+   "until": 12.607
   },
   {
    "text": "“No phone in bed” was",
-   "at": 14.392,
-   "until": 15.772
+   "at": 12.737,
+   "until": 14.115
   },
   {
    "text": "last seen in bed.",
-   "at": 15.772,
-   "until": 16.912
+   "at": 14.115,
+   "until": 15.254
   },
   {
    "text": "With the *phone.*",
-   "at": 16.912,
-   "until": 18.272
+   "at": 15.254,
+   "until": 16.612
   },
   {
    "text": "“Gym every day” is survived",
-   "at": 18.402,
-   "until": 20.168
+   "at": 16.742,
+   "until": 18.442
   },
   {
    "text": "by one *protein shaker.*",
-   "at": 20.168,
-   "until": 21.972
+   "at": 18.442,
+   "until": 20.186
   },
   {
    "text": "But in December,",
-   "at": 22.252,
-   "until": 23.329
+   "at": 20.466,
+   "until": 21.385
   },
   {
    "text": "the warden found",
-   "at": 23.329,
-   "until": 24.406
+   "at": 21.385,
+   "until": 22.304
   },
   {
    "text": "one still *alive.*",
-   "at": 24.406,
-   "until": 25.822
+   "at": 22.304,
+   "until": 23.545
   },
   {
    "text": "Old. Grey.",
-   "at": 25.952,
-   "until": 26.679
+   "at": 23.675,
+   "until": 24.453
   },
   {
    "text": "With a tiny *walking stick.*",
-   "at": 26.679,
-   "until": 28.716
+   "at": 24.453,
+   "until": 26.62
   },
   {
    "text": "Whose is *this?*",
-   "at": 28.946,
-   "until": 30.284
+   "at": 26.85,
+   "until": 28.066
   },
   {
    "text": "It was *Zoya’s.*",
-   "at": 30.664,
-   "until": 31.743
+   "at": 28.446,
+   "until": 29.453
   },
   {
    "text": "She had never told",
-   "at": 31.743,
-   "until": 32.941
+   "at": 29.453,
+   "until": 30.571
   },
   {
    "text": "anyone what it was.",
-   "at": 32.941,
-   "until": 34.42
+   "at": 30.571,
+   "until": 31.966
   },
   {
    "text": "Sit with whoever",
-   "at": 34.65,
-   "until": 35.738
+   "at": 32.196,
+   "until": 33.087
   },
   {
    "text": "is eating *alone.*",
-   "at": 35.738,
-   "until": 37.166
+   "at": 33.087,
+   "until": 34.297
   },
   {
    "text": "Every lunch.",
-   "at": 37.646,
-   "until": 38.49
+   "at": 34.777,
+   "until": 35.568
   },
   {
    "text": "For a whole *year.*",
-   "at": 38.49,
-   "until": 39.976
+   "at": 35.568,
+   "until": 36.975
   },
   {
    "text": "Then, on the last day of December,",
-   "at": 40.356,
-   "until": 42.557
+   "at": 37.355,
+   "until": 39.413
   },
   {
    "text": "Zoya was the one eating *alone.*",
-   "at": 42.557,
-   "until": 44.856
+   "at": 39.413,
+   "until": 41.577
   },
   {
    "text": "So the old",
-   "at": 45.236,
-   "until": 45.944
+   "at": 41.957,
+   "until": 42.507
   },
   {
    "text": "creature climbed down,",
-   "at": 45.944,
-   "until": 47.36
+   "at": 42.507,
+   "until": 43.606
   },
   {
    "text": "and went from table…",
-   "at": 47.36,
-   "until": 48.658
+   "at": 43.606,
+   "until": 44.614
   },
   {
    "text": "to table…",
-   "at": 48.658,
-   "until": 49.307
+   "at": 44.614,
+   "until": 45.118
   },
   {
    "text": "to *table.*",
-   "at": 49.307,
-   "until": 50.294
+   "at": 45.118,
+   "until": 45.933
   },
   {
    "text": "One plate sat down",
-   "at": 50.774,
-   "until": 51.961
+   "at": 46.413,
+   "until": 47.491
   },
   {
    "text": "next to her.",
-   "at": 51.961,
-   "until": 52.791
+   "at": 47.491,
+   "until": 48.245
   },
   {
    "text": "Then ten.",
-   "at": 52.791,
-   "until": 53.444
+   "at": 48.245,
+   "until": 48.838
   },
   {
    "text": "Then the whole *mess.*",
-   "at": 53.444,
-   "until": 55.088
+   "at": 48.838,
+   "until": 50.351
   },
   {
    "text": "Next morning,",
-   "at": 55.768,
-   "until": 56.664
+   "at": 51.031,
+   "until": 51.906
   },
   {
    "text": "two hundred tiny",
-   "at": 56.664,
-   "until": 57.74
+   "at": 51.906,
+   "until": 52.954
   },
   {
    "text": "creatures were born.",
-   "at": 57.74,
-   "until": 59.055
+   "at": 52.954,
+   "until": 54.237
   },
   {
    "text": "All with the *same name.*",
-   "at": 59.055,
-   "until": 60.868
+   "at": 54.237,
+   "until": 56.01
   }
  ],
- "fx": []
+ "fx": [
+  {
+   "fx": "amb_cafe",
+   "line": "n1",
+   "plus": -0.1,
+   "gain": 0.5,
+   "secs": 4.9,
+   "at": 0.05
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": 0.15,
+   "gain": 0.16,
+   "secs": 0.5,
+   "at": 0.3
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 0.55,
+   "gain": 0.2,
+   "freq": 1800,
+   "at": 0.7
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 0.68,
+   "gain": 0.2,
+   "freq": 2100,
+   "at": 0.83
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 0.82,
+   "gain": 0.24,
+   "at": 0.97
+  },
+  {
+   "fx": "shimmer",
+   "line": "n1",
+   "plus": 0.9,
+   "gain": 0.45,
+   "secs": 1.4,
+   "at": 1.05
+  },
+  {
+   "fx": "whoosh",
+   "line": "n1",
+   "plus": 2.45,
+   "gain": 0.12,
+   "at": 2.6
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 3.0,
+   "gain": 0.12,
+   "at": 3.15
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 3.45,
+   "gain": 0.12,
+   "at": 3.6
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 3.9,
+   "gain": 0.05,
+   "at": 4.05
+  },
+  {
+   "fx": "amb_room",
+   "line": "n2",
+   "plus": -0.1,
+   "gain": 0.9,
+   "secs": 2.8,
+   "at": 4.504
+  },
+  {
+   "fx": "knock",
+   "line": "n2",
+   "plus": 0.3,
+   "gain": 0.08,
+   "at": 4.904
+  },
+  {
+   "fx": "knock",
+   "line": "n2",
+   "plus": 1.1,
+   "gain": 0.08,
+   "at": 5.704
+  },
+  {
+   "fx": "chime",
+   "line": "n2",
+   "plus": 1.3,
+   "gain": 0.1,
+   "freq": 392,
+   "at": 5.904
+  },
+  {
+   "fx": "heart",
+   "line": "n2",
+   "plus": 1.7,
+   "gain": 0.14,
+   "at": 6.304
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n3",
+   "plus": -0.1,
+   "gain": 0.7,
+   "secs": 3.7,
+   "at": 6.87
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 0.1,
+   "gain": 0.16,
+   "secs": 0.8,
+   "at": 7.07
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 1.25,
+   "gain": 0.12,
+   "at": 8.22
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 1.5,
+   "gain": 0.22,
+   "freq": 147,
+   "at": 8.47
+  },
+  {
+   "fx": "amb_room",
+   "line": "n4",
+   "plus": -0.1,
+   "gain": 0.8,
+   "secs": 1.3,
+   "at": 10.002
+  },
+  {
+   "fx": "alarm",
+   "line": "n4",
+   "plus": -0.1,
+   "gain": 0.09,
+   "at": 10.002
+  },
+  {
+   "fx": "knock",
+   "line": "n4",
+   "plus": 0.53,
+   "gain": 0.26,
+   "at": 10.632
+  },
+  {
+   "fx": "boom",
+   "line": "n4",
+   "plus": 0.95,
+   "gain": 0.16,
+   "secs": 0.5,
+   "freq": 110,
+   "at": 11.052
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n4",
+   "plus": 1.15,
+   "gain": 0.6,
+   "secs": 1.8,
+   "at": 11.252
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 1.25,
+   "gain": 0.2,
+   "freq": 131,
+   "at": 11.352
+  },
+  {
+   "fx": "amb_room",
+   "line": "n5",
+   "plus": -0.1,
+   "gain": 0.9,
+   "secs": 4.0,
+   "at": 12.637
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 0.1,
+   "gain": 0.16,
+   "secs": 0.4,
+   "at": 12.837
+  },
+  {
+   "fx": "steps",
+   "line": "n5",
+   "plus": 0.2,
+   "gain": 0.1,
+   "at": 12.937
+  },
+  {
+   "fx": "whoosh",
+   "line": "n5",
+   "plus": 1.27,
+   "gain": 0.12,
+   "at": 14.007
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 1.6,
+   "gain": 0.2,
+   "freq": 1500,
+   "at": 14.337
+  },
+  {
+   "fx": "buzz",
+   "line": "n5",
+   "plus": 2.45,
+   "gain": 0.06,
+   "at": 15.187
+  },
+  {
+   "fx": "click",
+   "line": "n5",
+   "plus": 2.42,
+   "gain": 0.25,
+   "at": 15.157
+  },
+  {
+   "fx": "pop",
+   "line": "n5",
+   "plus": 3.05,
+   "gain": 0.14,
+   "at": 15.787
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n6",
+   "plus": -0.1,
+   "gain": 0.6,
+   "secs": 3.9,
+   "at": 16.642
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 0.0,
+   "gain": 0.12,
+   "freq": 220,
+   "at": 16.742
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 0.45,
+   "gain": 0.12,
+   "freq": 220,
+   "at": 17.192
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 0.8,
+   "gain": 0.12,
+   "freq": 208,
+   "at": 17.542
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 1.2,
+   "gain": 0.12,
+   "freq": 165,
+   "at": 17.942
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 1.65,
+   "gain": 0.16,
+   "secs": 0.5,
+   "at": 18.392
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 2.2,
+   "gain": 0.16,
+   "freq": 110,
+   "at": 18.942
+  },
+  {
+   "fx": "amb_night",
+   "line": "n7",
+   "plus": -0.1,
+   "gain": 1.2,
+   "secs": 6.6,
+   "at": 20.366
+  },
+  {
+   "fx": "steps",
+   "line": "n7",
+   "plus": 0.0,
+   "gain": 0.2,
+   "at": 20.466
+  },
+  {
+   "fx": "click",
+   "line": "n7",
+   "plus": 0.25,
+   "gain": 0.3,
+   "at": 20.716
+  },
+  {
+   "fx": "whoosh",
+   "line": "n7",
+   "plus": 0.7,
+   "gain": 0.09,
+   "at": 21.166
+  },
+  {
+   "fx": "steps",
+   "line": "n7",
+   "plus": 1.0,
+   "gain": 0.16,
+   "at": 21.466
+  },
+  {
+   "fx": "riser",
+   "line": "n7",
+   "plus": 1.0,
+   "gain": 0.08,
+   "at": 21.466
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 2.0,
+   "gain": 0.13,
+   "secs": 0.25,
+   "at": 22.466
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 2.35,
+   "gain": 0.13,
+   "secs": 0.25,
+   "at": 22.816
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 2.7,
+   "gain": 0.13,
+   "secs": 0.25,
+   "at": 23.166
+  },
+  {
+   "fx": "glass",
+   "line": "n7",
+   "plus": 3.1,
+   "gain": 0.05,
+   "at": 23.566
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 0.2,
+   "gain": 0.12,
+   "secs": 0.25,
+   "at": 23.875
+  },
+  {
+   "fx": "tick",
+   "line": "n8",
+   "plus": 1.6,
+   "gain": 0.3,
+   "freq": 900,
+   "at": 25.275
+  },
+  {
+   "fx": "tick",
+   "line": "n8",
+   "plus": 1.95,
+   "gain": 0.3,
+   "freq": 900,
+   "at": 25.625
+  },
+  {
+   "fx": "ding",
+   "line": "n8",
+   "plus": 2.3,
+   "gain": 0.04,
+   "at": 25.975
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "w1",
+   "plus": -0.1,
+   "gain": 0.4,
+   "secs": 8.4,
+   "at": 26.75
+  },
+  {
+   "fx": "rustle",
+   "line": "w1",
+   "plus": 0.0,
+   "gain": 0.18,
+   "secs": 0.4,
+   "at": 26.85
+  },
+  {
+   "fx": "tick",
+   "line": "w1",
+   "plus": 1.5,
+   "gain": 0.2,
+   "freq": 1300,
+   "at": 28.35
+  },
+  {
+   "fx": "whoosh",
+   "line": "n9",
+   "plus": 0.35,
+   "gain": 0.1,
+   "at": 28.796
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 0.45,
+   "gain": 0.14,
+   "secs": 0.4,
+   "at": 28.896
+  },
+  {
+   "fx": "heart",
+   "line": "n9",
+   "plus": 1.9,
+   "gain": 0.16,
+   "at": 30.346
+  },
+  {
+   "fx": "whoosh",
+   "line": "z1",
+   "plus": 1.35,
+   "gain": 0.09,
+   "at": 33.546
+  },
+  {
+   "fx": "rustle",
+   "line": "z1",
+   "plus": 1.55,
+   "gain": 0.24,
+   "secs": 0.3,
+   "at": 33.746
+  },
+  {
+   "fx": "chime",
+   "line": "z1",
+   "plus": 1.75,
+   "gain": 0.14,
+   "freq": 262,
+   "at": 33.946
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n10",
+   "plus": -0.1,
+   "gain": 0.5,
+   "secs": 0.7,
+   "at": 34.677
+  },
+  {
+   "fx": "amb_night",
+   "line": "n10",
+   "plus": 0.56,
+   "gain": 1.2,
+   "secs": 0.7,
+   "at": 35.337
+  },
+  {
+   "fx": "amb_room",
+   "line": "n10",
+   "plus": 1.23,
+   "gain": 0.9,
+   "secs": 0.7,
+   "at": 36.007
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n10",
+   "plus": 1.88,
+   "gain": 0.4,
+   "secs": 0.7,
+   "at": 36.657
+  },
+  {
+   "fx": "click",
+   "line": "n10",
+   "plus": -0.12,
+   "gain": 0.28,
+   "at": 34.657
+  },
+  {
+   "fx": "glass",
+   "line": "n10",
+   "plus": 0.12,
+   "gain": 0.05,
+   "at": 34.897
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": -0.07,
+   "gain": 0.12,
+   "secs": 0.25,
+   "at": 34.707
+  },
+  {
+   "fx": "click",
+   "line": "n10",
+   "plus": 0.56,
+   "gain": 0.28,
+   "at": 35.337
+  },
+  {
+   "fx": "glass",
+   "line": "n10",
+   "plus": 0.8,
+   "gain": 0.05,
+   "at": 35.577
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 0.61,
+   "gain": 0.12,
+   "secs": 0.25,
+   "at": 35.387
+  },
+  {
+   "fx": "click",
+   "line": "n10",
+   "plus": 1.23,
+   "gain": 0.28,
+   "at": 36.007
+  },
+  {
+   "fx": "glass",
+   "line": "n10",
+   "plus": 1.47,
+   "gain": 0.05,
+   "at": 36.247
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 1.28,
+   "gain": 0.12,
+   "secs": 0.25,
+   "at": 36.057
+  },
+  {
+   "fx": "click",
+   "line": "n10",
+   "plus": 1.91,
+   "gain": 0.28,
+   "at": 36.687
+  },
+  {
+   "fx": "glass",
+   "line": "n10",
+   "plus": 2.15,
+   "gain": 0.05,
+   "at": 36.927
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 1.96,
+   "gain": 0.12,
+   "secs": 0.25,
+   "at": 36.737
+  },
+  {
+   "fx": "amb_night",
+   "line": "n11",
+   "plus": -0.1,
+   "gain": 1.3,
+   "secs": 10.4,
+   "at": 37.255
+  },
+  {
+   "fx": "boom",
+   "line": "n11",
+   "plus": 0.0,
+   "gain": 0.16,
+   "freq": 60,
+   "at": 37.355
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": 1.0,
+   "gain": 0.16,
+   "at": 38.355
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": 2.0,
+   "gain": 0.16,
+   "at": 39.355
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 3.0,
+   "gain": 0.12,
+   "secs": 0.3,
+   "at": 40.355
+  },
+  {
+   "fx": "heart",
+   "line": "n11",
+   "plus": 3.3,
+   "gain": 0.14,
+   "at": 40.655
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 0.2,
+   "gain": 0.14,
+   "secs": 0.5,
+   "at": 42.157
+  },
+  {
+   "fx": "whoosh",
+   "line": "n12",
+   "plus": 0.55,
+   "gain": 0.08,
+   "at": 42.507
+  },
+  {
+   "fx": "knock",
+   "line": "n12",
+   "plus": 1.05,
+   "gain": 0.16,
+   "at": 43.007
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 1.98,
+   "gain": 0.26,
+   "freq": 900,
+   "at": 43.937
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.2,
+   "gain": 0.26,
+   "freq": 900,
+   "at": 44.157
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.42,
+   "gain": 0.26,
+   "freq": 900,
+   "at": 44.377
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.64,
+   "gain": 0.26,
+   "freq": 900,
+   "at": 44.597
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.86,
+   "gain": 0.26,
+   "freq": 900,
+   "at": 44.817
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 3.1,
+   "gain": 0.18,
+   "secs": 0.4,
+   "at": 45.057
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 3.85,
+   "gain": 0.18,
+   "secs": 0.4,
+   "at": 45.807
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 4.4,
+   "gain": 0.2,
+   "freq": 900,
+   "at": 46.357
+  },
+  {
+   "fx": "heart",
+   "line": "n12",
+   "plus": 4.7,
+   "gain": 0.18,
+   "at": 46.657
+  },
+  {
+   "fx": "rustle",
+   "line": "n13",
+   "plus": 0.1,
+   "gain": 0.16,
+   "secs": 0.4,
+   "at": 46.513
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 0.42,
+   "gain": 0.12,
+   "at": 46.833
+  },
+  {
+   "fx": "heart",
+   "line": "n13",
+   "plus": 1.1,
+   "gain": 0.16,
+   "at": 47.513
+  },
+  {
+   "fx": "riser",
+   "line": "n13",
+   "plus": 1.5,
+   "gain": 0.08,
+   "at": 47.913
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.0,
+   "gain": 0.07,
+   "at": 48.413
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.09,
+   "gain": 0.07,
+   "at": 48.503
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.18,
+   "gain": 0.07,
+   "at": 48.593
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.27,
+   "gain": 0.07,
+   "at": 48.683
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.36,
+   "gain": 0.07,
+   "at": 48.773
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.45,
+   "gain": 0.07,
+   "at": 48.863
+  },
+  {
+   "fx": "glass",
+   "line": "n13",
+   "plus": 2.54,
+   "gain": 0.07,
+   "at": 48.953
+  },
+  {
+   "fx": "steps",
+   "line": "n13",
+   "plus": 2.0,
+   "gain": 0.18,
+   "at": 48.413
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n13",
+   "plus": 1.95,
+   "gain": 0.9,
+   "secs": 2.95,
+   "at": 48.363
+  },
+  {
+   "fx": "crowd",
+   "line": "n13",
+   "plus": 2.6,
+   "gain": 0.035,
+   "at": 49.013
+  },
+  {
+   "fx": "chime",
+   "line": "n13",
+   "plus": 2.7,
+   "gain": 0.24,
+   "freq": 196,
+   "at": 49.113
+  },
+  {
+   "fx": "shimmer",
+   "line": "n13",
+   "plus": 2.75,
+   "gain": 0.4,
+   "secs": 1.8,
+   "at": 49.163
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n14",
+   "plus": -0.1,
+   "gain": 0.8,
+   "secs": 8.3,
+   "at": 50.931
+  },
+  {
+   "fx": "bird",
+   "line": "n14",
+   "plus": 0.0,
+   "gain": 0.12,
+   "at": 51.031
+  },
+  {
+   "fx": "shimmer",
+   "line": "n14",
+   "plus": 0.5,
+   "gain": 0.5,
+   "secs": 2.4,
+   "at": 51.531
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 0.5,
+   "gain": 0.1,
+   "at": 51.531
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 0.86,
+   "gain": 0.1,
+   "at": 51.891
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 1.22,
+   "gain": 0.1,
+   "at": 52.251
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 1.58,
+   "gain": 0.1,
+   "at": 52.611
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 1.94,
+   "gain": 0.1,
+   "at": 52.971
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 2.3,
+   "gain": 0.1,
+   "at": 53.331
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 2.72,
+   "gain": 0.2,
+   "at": 53.751
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 2.88,
+   "gain": 0.2,
+   "at": 53.911
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 3.02,
+   "gain": 0.2,
+   "at": 54.051
+  },
+  {
+   "fx": "chime",
+   "line": "n14",
+   "plus": 4.05,
+   "gain": 0.22,
+   "freq": 196,
+   "at": 55.081
+  },
+  {
+   "fx": "tick",
+   "line": "n14",
+   "plus": 4.5,
+   "gain": 0.2,
+   "freq": 900,
+   "at": 55.531
+  },
+  {
+   "fx": "bird",
+   "line": "n14",
+   "plus": 5.2,
+   "gain": 0.1,
+   "at": 56.231
+  },
+  {
+   "fx": "heart",
+   "line": "n14",
+   "plus": 5.4,
+   "gain": 0.14,
+   "at": 56.431
+  }
+ ]
 }

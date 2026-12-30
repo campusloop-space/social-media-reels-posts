@@ -4,8 +4,9 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@fontsource/cinzel": "5.1.0",
     "@fontsource/baloo-2": "5.1.0",
+    "@fontsource/cinzel": "5.1.0",
+    "@pixiv/three-vrm": "3.4.0",
     "playwright": "1.61.0",
     "three": "0.169.0"
   }

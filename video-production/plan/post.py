@@ -187,7 +187,8 @@ def container(composio, post):
         try:
             return composio.run('INSTAGRAM_POST_IG_USER_MEDIA', {
                 'ig_user_id': 'me', 'media_type': 'REELS', 'video_url': resolve(post['video']),
-                'cover_url': resolve(post['cover']), 'caption': post['caption'], 'share_to_feed': True})['id']
+                'cover_url': resolve(post['cover']), 'caption': post['caption'], 'share_to_feed': True,
+                'is_ai_generated': True})['id']  # the voices are made by a computer: Instagram wants that said
         except (Stop, OSError) as error:
             problem = error
             print('upload failed:', error, file=sys.stderr)

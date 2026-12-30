@@ -33,7 +33,7 @@ const chunkFile = (frame) => path.join(chunks, `c${String(frame).padStart(5, '0'
 const chunkStarts = Array.from({ length: Math.ceil(FRAMES / CHUNK) }, (_, i) => i * CHUNK);
 const started = Date.now(), elapsed = () => ((Date.now() - started) / 1000).toFixed(0) + 's';
 
-const MIME = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.glb': 'model/gltf-binary' };
+const MIME = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.woff': 'font/woff', '.glb': 'model/gltf-binary', '.vrm': 'model/gltf-binary' };
 
 function serve() {
   const baseFor = (url) => {

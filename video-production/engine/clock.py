@@ -22,14 +22,14 @@ SECONDS_A_LETTER = 0.062
 def pieces(text):
     """The caption phrases of a line: cut at punctuation, long phrases again in the middle, and never one word alone if it fits beside another."""
     found = []
-    for phrase in re.findall(r"[^,.;:?!…]+[,.;:?!…]*[*]*", text):
+    for phrase in re.findall(r"[^,.;:?!…]+[,.;:?!…]*[”’\"]?[*]*", text):
         words, plain = phrase.split(), phrase.replace("*", "").strip()
         parts = min(len(words), -(-len(plain) // WIDE))
         size = -(-len(words) // parts) if parts else 1
         found += [" ".join(words[i:i + size]) for i in range(0, len(words), size)]
     joined = []
     for piece in found:
-        if joined and fits(joined[-1], piece):
+        if joined and piece.lstrip("*")[0] != "“" and fits(joined[-1], piece):  # words in quotes get a caption of their own
             joined[-1] += " " + piece
         else:
             joined.append(piece)

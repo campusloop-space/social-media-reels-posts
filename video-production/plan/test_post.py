@@ -106,6 +106,11 @@ class Publish(unittest.TestCase):
                 post.post_one(self.composio, [(PLAN[1], due), (PLAN[2], False)])
             self.assertEqual(sent.call_count, 1)
 
+    def test_says_that_the_reel_is_made_with_ai(self):
+        self.composio.run.return_value = {"id": "1", "permalink": "p"}
+        post.publish(self.composio, PLAN[1])
+        self.assertIs(self.composio.run.call_args_list[0].args[1]["is_ai_generated"], True)
+
     def test_tries_the_upload_with_both_links_and_then_stops(self):
         self.composio.run.side_effect = post.Stop("no")
         with self.assertRaises(post.Stop):

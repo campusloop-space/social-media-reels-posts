@@ -22,7 +22,8 @@ export function drawPlain(g, W, H, t, lines) {
   rows.forEach((row, r) => { let cx = -(row.reduce((s, p) => s + p.width, 0) + gap * (row.length - 1)) / 2; const y = r * 66 * S; for (const p of row) { g.shadowBlur = 14 * S; g.strokeStyle = 'rgba(12,6,20,.95)'; g.lineWidth = 10 * S; g.strokeText(p.w, cx, y); g.shadowBlur = 0; g.fillStyle = p.gold ? '#ffd76a' : '#ffffff'; g.fillText(p.w, cx, y); cx += p.width + gap; } });
   g.restore();
 }
-export function drawMark(g, W, H, logo, handle, alpha = 0.62) { const S = W / 1080; g.save(); g.globalAlpha = alpha; g.font = `800 ${27 * S}px "Baloo 2"`; const w = g.measureText(handle).width, x = W / 2 - (w + 44 * S) / 2, y = H * 0.093; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 8 * S; g.drawImage(logo, 280, 250, 460, 470, x, y - 19 * S, 34 * S, 35 * S); g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(handle, x + 44 * S, y + 1 * S); g.restore(); }
+// The account name sits small and faint in the lower left: under the captions, above Instagram's own text, never over a face.
+export function drawMark(g, W, H, logo, handle, alpha = 0.46) { const S = W / 1080, x = 46 * S, y = H * 0.792; g.save(); g.globalAlpha = alpha; g.font = `800 ${23 * S}px "Baloo 2"`; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 7 * S; g.drawImage(logo, 280, 250, 460, 470, x, y - 16 * S, 29 * S, 30 * S); g.fillStyle = '#fff'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(handle, x + 38 * S, y + 1 * S); g.restore(); }
 
 // Conversations: every speaker has a caption colour, and a name above the caption when the header gives one.
 const VOICE = { me: '#d9c2ff', pal: '#ffe0a3', her: '#ffc2d6', her2: '#a9f0e4', topper: '#b9dcff', senior: '#b6f2cf', fresher: '#fff4dc', gamer: '#c3ccff', prof: '#f0e3c6', guard: '#e6d9a0', cook: '#ffd9c2', mom: '#ffc4b8', papa: '#cfe8d6', proxy: '#c9f5ea', dev: '#a9e4ff' };
