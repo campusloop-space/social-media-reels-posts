@@ -1,6 +1,8 @@
-import { cover, day, dayKey, h, number, player, STATUS, time, until, when, whenInText } from '../dom.js';
+import { bar, cover, day, dayKey, h, number, player, stage, STATUS, time, until, when, whenInText } from '../dom.js';
 import { hold, postNow } from './reel.js';
 
+const TIMES = ['09:35', '13:05', '18:05', '21:05'], DAYS_AHEAD = 5;
+const DONE = { idea: 'an idea', script: 'a script', voices: 'voices', picture: 'a picture', video: 'a finished video' };
 const sum = (rows, days) => rows.slice(-days).reduce((total, r) => total + r.value, 0);
 
 export function today(studio) {
@@ -11,6 +13,7 @@ export function today(studio) {
     next ? onAir(studio, next) : h('section.quiet', {}, h('h1', {}, studio.board.paused ? 'Posting is switched off' : 'Nothing is planned'),
       h('p', {}, studio.board.paused ? 'Your reels wait until you switch it on.' : 'No reel goes out in the next days.'), h('a.button.main', { href: '#controls' }, 'Open controls')),
     h('section', {}, h('h2', {}, 'Today and tomorrow'), h('div.strip', {}, soon(reels).map((r) => slot(studio, r, next)))),
+    production(studio),
     h('section', {}, h('h2', {}, 'The account'), h('dl.figures', {},
       figure('Followers', account.followers, `${sum(account.follows, 7)} new in 7 days`),
       figure('Accounts reached', account.reach.length ? sum(account.reach, 7) : null, 'last 7 days, day by day'),
@@ -60,4 +63,23 @@ function slot(studio, reel, next) {
   return h(`button.slot.${reel.status}${isNext ? '.next' : ''}`, { onclick: () => studio.open(reel.reel) }, cover(reel),
     h('span.time', {}, `${day(reel.at)} ${time(reel.at)}`), h('span.name', {}, reel.title),
     h('span.state', {}, reel.status === 'posted' ? `${number(reel.numbers?.views)} views` : isNext ? 'Next' : STATUS[reel.status]));
+}
+
+/** The next days as a small line: what is ready, what is in the making, and what is empty. */
+function production(studio) {
+  const { production: line, reels, next } = studio.board;
+  const needed = studio.find(line.needed), there = new Map(reels.map((r) => [Date.parse(r.at), r]));
+  const days = Array.from({ length: DAYS_AHEAD }, (_, i) => dayKey(Date.now() + i * 86400000));
+  const cell = (key, hour) => {
+    const at = Date.parse(`${key}T${hour}:00+05:30`), r = there.get(at);
+    if (!r) return h(`span.cell.${at > Date.now() ? 'free' : 'over'}`, {}, h('span.time', {}, hour), h('span.word', {}, at > Date.now() ? 'Free' : '–'));
+    return h(`button.cell.${r.status}${next?.reel === r.reel ? '.next' : ''}`, { onclick: () => studio.open(r.reel), title: r.title }, h('span.time', {}, hour),
+      r.making ? bar(r.made) : h('span.word', {}, r.status === 'planned' ? 'Ready' : STATUS[r.status]), h('span.name', {}, r.title));
+  };
+  const parts = Object.keys(DONE).filter((k) => line.steps[k]).map((k) => `${line.steps[k]} with ${DONE[k]}`);
+  return h('section.production', {}, h('h2', {}, 'Production line'),
+    h('ol.line', {}, days.map((key) => h('li', {}, h('b', {}, day(`${key}T12:00:00+05:30`)), TIMES.map((hour) => cell(key, hour))))),
+    h('dl.figures', {}, figure('Ready ahead', line.ready, 'finished, waiting for their slot'), figure('In the making', line.making, parts.join(', ') || 'nothing is unfinished'),
+      figure('Empty slots', line.freeCount, line.free.length ? `next: ${line.free.map(whenInText).join('; ')}` : 'every slot of the plan has a reel')),
+    needed && h('p', {}, 'Needed first: ', h('button.plain', { onclick: () => studio.open(needed.reel) }, needed.title), `. ${stage(needed.made)}, planned for ${whenInText(needed.at)}.`));
 }

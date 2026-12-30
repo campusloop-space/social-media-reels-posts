@@ -3,20 +3,27 @@ import json
 import re
 import subprocess
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import changes
 import instagram
+import making
 import paths
 import post
 import previews
-import uploads
 import schedule
+import shows
+import uploads
 
 IST = timezone(timedelta(hours=5, minutes=30))
 LATE = timedelta(minutes=45)  # after its slot, before a reel counts as missed: the poster's second try is 30 minutes later
 LOOK_AHEAD = 4  # days
 OLD_NUMBERS = timedelta(hours=9)
+NEXT_FREE = 4  # how many empty slots Today names
+# An event reel has the event as its first hashtag.
+EVENTS = {'newyear': 'New Year', 'makarsankranti': 'Makar Sankranti', 'republicday': 'Republic Day', 'valentine': 'Valentine’s Day', 'holi': 'Holi', 'friendshipday': 'Friendship Day',
+          'independenceday': 'Independence Day', 'teachersday': 'Teachers’ Day', 'diwali': 'Diwali'}
 POSTED = re.compile(r'^\S+ \S+ posted \d+ (\S+) (https://\S+)')
 CALM = ('nothing to post', 'the last post is less than 2 hours old', 'posts went out in the last 24 hours', 'switched off in the studio')  # answers that need no attention
 
@@ -76,6 +83,8 @@ class Plan:
             return 'checking'
         if p.get('hold'):
             return 'held'
+        if p.get('making'):
+            return 'making'  # the poster passes it by until its video is in the release
         return 'missed' if datetime.fromisoformat(p['at']) + LATE < self.now else 'planned'
 
     def next(self):
@@ -102,15 +111,26 @@ def _tracks(reel):
         return []
 
 
+def kind(reel):
+    return 'series' if post.SERIES.match(reel) else 'aura' if 'aura' in reel or reel.startswith('au-') else 'story'
+
+
+def event(caption):
+    first = re.search(r'#(\w+)', caption)
+    return next((name for tag, name in EVENTS.items() if first and first[1].lower().startswith(tag)), None)
+
+
 def _reel(plan, p):
     before, entry, small = plan.original[p['reel']], plan.on_instagram(p), previews.ready(p['reel'])
     part = re.match(r'(?:rm|dk|sf)-(\d)(\d\d)-', p['reel'])
     status = plan.status(p)
+    unfinished = bool(p.get('making')) and status != 'posted'
     return {
         'reel': p['reel'], 'title': p['title'], 'mood': p['mood'], 'status': status, 'at': p['at'], 'plannedAt': before['at'],
         'caption': p['caption'], 'plannedCaption': before['caption'], 'season': int(part[1]) if part else None, 'episode': int(part[2]) if part else None,
         'link': (entry or {}).get('permalink') or p.get('posted') or plan.logged.get(p['reel']), 'postedAt': (entry or {}).get('timestamp'),
         'numbers': plan.synced.get('numbers', {}).get((entry or {}).get('id')), 'media': (entry or {}).get('id'),
+        'kind': kind(p['reel']), 'event': event(before['caption']), 'making': unfinished, 'made': making.made(p['reel']) if unfinished else None,
         'version': small.get('version'), 'seconds': small.get('seconds'), 'file': p['video'], 'tracks': _tracks(p['reel']),
         'captionLocked': status == 'posted' or p['reel'] in plan.tried}
 
@@ -141,6 +161,8 @@ def _problems(plan, reels, sync):
     for r in reels:
         if r['status'] == 'missed':
             found.append({'text': f"“{r['title']}” missed its slot. It goes out when the poster next has nothing due.", 'reel': r['reel']})
+        if r['status'] == 'making' and datetime.fromisoformat(r['at']) < plan.now:
+            found.append({'text': f"“{r['title']}” was not finished in time for its slot. It goes out later, once its video is ready.", 'reel': r['reel']})
         if r['status'] == 'checking':
             found.append({'text': f"“{r['title']}” was sent to Instagram, but no clear answer came. The studio waits 6 hours before another try.", 'reel': r['reel']})
         if r['status'] == 'held' and r['episode']:
@@ -151,6 +173,23 @@ def _problems(plan, reels, sync):
     return found
 
 
+def _slots(now, last):
+    """The posting times from now to the last day of the plan."""
+    first = now.astimezone(IST).date()
+    days = (first + timedelta(days=d) for d in range((last - first).days + 1))
+    return [at for at in (datetime.fromisoformat(f'{day}T{t}:00+05:30') for day in days for t in schedule.TIMES) if at > now]
+
+
+def production(now, reels):
+    """The line of reels ahead: what is ready, what is in the making, and which slots are empty."""
+    ahead = {datetime.fromisoformat(r['at']): r for r in reels if r['status'] != 'posted'}
+    slots = _slots(now, max((at.astimezone(IST).date() for at in ahead), default=now.astimezone(IST).date()))
+    unfinished = [r for r in reels if r['status'] == 'making']
+    free = [at for at in slots if at not in ahead]
+    return {'ready': sum(r['status'] == 'planned' for r in reels), 'making': len(unfinished), 'steps': Counter(r['made']['step'] or 'idea' for r in unfinished),
+            'needed': unfinished[0]['reel'] if unfinished else None, 'free': [at.isoformat() for at in free[:NEXT_FREE]], 'freeCount': len(free)}
+
+
 def show(sync, job):
     plan = Plan()
     reels = [_reel(plan, p) for p in plan.posts]
@@ -158,6 +197,7 @@ def show(sync, job):
     s = plan.synced
     return {
         'now': plan.now.isoformat(), 'reels': reels, 'next': plan.next(), 'paused': plan.made['paused'], 'job': job,
+        'production': production(plan.now, reels), 'series': shows.everything({r['reel']: r for r in reels}), 'playbook': shows.playbook_version(),
         'runs': [r.isoformat() for r in runs(plan.now)[:3]], 'log': log_lines()[::-1], 'problems': _problems(plan, reels, sync), 'music': _music(reels),
         'account': {'followers': s.get('followers'), 'posts': s.get('posts'), 'at': s.get('at'), 'reach': s.get('reach', []), 'follows': s.get('follows', []),
                     'syncing': sync.running},

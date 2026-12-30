@@ -4,16 +4,35 @@ The dashboard for the reels: https://studio.campusloop.space
 
 | Page | What it is for |
 |---|---|
-| Today | The next reel with its countdown, what needs a look, the last and next posts, the account's numbers |
-| Timetable | Every reel by day and time, with filters and a search |
+| Today | The next reel with its countdown, what needs a look, the last and next posts, the production line (ready ahead, in the making, next free slots), the account's numbers |
+| Timetable | Every reel by day and time, with a search and filters for series, stories, aura and events. Free slots show as dashed boxes |
 | Watch | All reels one after the other. Arrow keys, `j` and `k`, or a swipe change the reel |
+| Series | Each CampusLoop Original as a show: poster, promise, people, episodes and the ideas for season 2. An episode opens with its video, storyboard, cliffhanger and full script |
 | Numbers | Accounts reached and new followers per day, views per reel, all posts in a table |
 | Comments | What people wrote under the last posts |
 | Music | Every track, its licence, and the reels it is in |
+| Playbook | How this account posts and what its audience likes, from `plan/PLAYBOOK.md`, with today's figures beside the rules |
 | Uploads | Reference videos, songs and any other file. Each gets an ID, such as `V-7K3Q`, to paste in a chat |
 | Controls | Posting on or off, a test run that posts nothing, the poster's log, the password |
 
-A click on a reel opens it: move it to another slot, hold it, change its caption, or post it now.
+A click on a reel opens it: move it to another slot, hold it, change its caption, or post it now. A story also shows its storyboard and script there.
+
+## Reels in the making
+
+`plan/schedule.py` marks a reel as "in the making" when its video or cover is not in the GitHub release. So after a finished reel is uploaded there, run `plan/schedule.py` again. Until then the studio shows how far the reel is instead of a broken video, the poster passes it by, and it cannot be posted by hand. `making.py` reads the state from the reel's folder each time, so nobody has to keep a list:
+
+| Step | Done when |
+|---|---|
+| Script | `script.json` has lines |
+| Voices | `build/voice/` has a recording for every line. Half done while some are missing |
+| Picture | There is a `scene.js` and a storyboard, `build/final-sheet.jpg` or `build/sheet.jpg`. Half done with one of the two |
+| Video | The reel's `.mp4` exists and has not changed for 30 seconds |
+
+`shows.py` builds the Series page from `series/`. A new folder there with a `bible.md` and episodes `e01.json`, `e02.json` and so on appears by itself. An entry in `KNOWN` gives its speakers their full names. The poster is the first cover that exists. Until then the page draws one.
+
+A reel counts as an event reel when the first hashtag of its planned caption starts with an event's tag, such as `#newyear2027`. The tags are in `EVENTS` in `board.py`.
+
+The small previews are made within five minutes after a reel is finished and in the plan. Every six hours all of them are compared with the release again.
 
 ## How it works
 

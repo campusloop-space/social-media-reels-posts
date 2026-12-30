@@ -13,6 +13,7 @@ from http.client import HTTPException
 import paths
 
 AT_ONCE = 3
+REST = 300  # seconds between two rounds, so that a reel that was just finished gets its preview soon
 LOOK_AGAIN = 6 * 60 * 60  # a reel can be rendered again and uploaded under the same name
 SMALL_VIDEO = ['-vf', 'scale=540:-2', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26', '-pix_fmt', 'yuv420p', '-threads', '2',
                '-c:a', 'aac', '-b:a', '112k', '-movflags', '+faststart', '-f', 'mp4']
@@ -67,17 +68,26 @@ def make(item):
         return f"{item['reel']}: {error}"
 
 
+def due(items, all_again):
+    """Every reel is looked at again now and then. In between, only those without a preview."""
+    return items if all_again else [i for i in items if not ready(i['reel'])]
+
+
 def forever(plan):
-    """`plan` gives the reels, the next ones to go out first."""
+    """`plan` gives the finished reels, the next ones to go out first."""
     paths.CACHE.mkdir(parents=True, exist_ok=True, mode=0o700)
     for left in [*paths.CACHE.glob('*.big'), *paths.CACHE.glob('*.part')]:
         left.unlink(missing_ok=True)
+    looked = float('-inf')
     while True:
+        all_again = time.monotonic() - looked > LOOK_AGAIN
         try:
             with ThreadPoolExecutor(AT_ONCE) as pool:
-                problems = [p for p in pool.map(make, plan()) if p]
+                problems = [p for p in pool.map(make, due(plan(), all_again)) if p]
         except Exception as fault:  # this thread has nobody above it, so it must outlive any fault
             problems = [repr(fault)]
         for problem in problems:
             print('no preview:', problem, flush=True)
-        time.sleep(300 if problems else LOOK_AGAIN)
+        if all_again and not problems:
+            looked = time.monotonic()
+        time.sleep(REST)

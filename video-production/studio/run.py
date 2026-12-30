@@ -78,7 +78,7 @@ def tunnel():
 
 def next_ones_first():
     plan = board.Plan()
-    return sorted(plan.posts, key=lambda p: (plan.status(p) == 'posted', p['at']))
+    return sorted((p for p in plan.posts if not p.get('making')), key=lambda p: (plan.status(p) == 'posted', p['at']))
 
 
 def serve():

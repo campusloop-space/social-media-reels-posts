@@ -14,7 +14,7 @@ import schedule
 
 TIMES = schedule.TIMES
 SOONEST = timedelta(minutes=5)
-CAPTION, HASHTAGS = 2200, 30  # Instagram's limits
+CAPTION, HASHTAGS = 2200, 5  # Instagram takes 2200 letters; more than five hashtags cost reach (plan/PLAYBOOK.md)
 STAMP = re.compile(r'^[\d-]{10} [\d:]{8} ')
 
 
@@ -104,7 +104,7 @@ def _check_caption(plan, reel, planned, text):
     if len(text) > CAPTION:
         raise Refused(f'Instagram takes {CAPTION} characters. This has {len(text)}.')
     if text.count('#') > HASHTAGS:
-        raise Refused(f'Instagram takes {HASHTAGS} hashtags.')
+        raise Refused(f'Use at most {HASHTAGS} hashtags.')
     if set('#%') & set(post.first_line(text)):
         raise Refused('Leave # and % out of the first line. Instagram may change them, and the poster recognises reels by that line.')
     others = [p['caption'] for p in (*plan.posts, *plan.original.values()) if p['reel'] != reel['reel']] + [m['caption'] for m in plan.media]
@@ -131,6 +131,8 @@ class Poster:
             raise Refused('This reel was just sent to Instagram. Wait until the answer is clear.')
         if found.get('hold'):
             raise Refused('This reel is on hold. Take it off hold first.')
+        if found.get('making'):
+            raise Refused('This reel is still in the making. It can go out once its video is finished.')
         if story := post.serial(found):
             first = next(p for p in plan.posts if post.serial(p) == story and plan.status(p) != 'posted')
             if first is not found:

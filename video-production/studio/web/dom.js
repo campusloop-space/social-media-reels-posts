@@ -69,12 +69,66 @@ export function confirm(title, text, action) {
   });
 }
 
-export const cover = (reel) => (reel.version
+/** How far a reel is. The server works it out from the files. */
+const STEPS = { script: 'Script', voices: 'Voices', picture: 'Picture', video: 'Video' };
+const STAGES = { script: { done: 'Script written' }, voices: { done: 'Voices ready', part: 'Voices begun' }, picture: { done: 'Picture ready', part: 'Picture begun' }, video: { done: 'Video finished' } };
+/** The last step that was reached, in two words. */
+export const stage = (made) => STAGES[made.step]?.[made.steps[made.step]] ?? 'An idea';
+
+const about = (made) => ({
+  script: made.lines ? `${made.lines} lines` : 'not written yet',
+  voices: made.steps.voices === 'done' ? 'all lines spoken' : made.spoken ? `${made.spoken} of ${made.lines} lines` : 'not spoken yet',
+  picture: made.steps.picture === 'done' ? 'storyboard drawn' : made.steps.picture ? 'being built' : 'not drawn yet',
+  video: made.draft ? 'finished, not uploaded yet' : 'not finished yet' });
+
+export const bar = (made) => h('span.steps', { role: 'img', 'aria-label': stage(made) }, Object.keys(STEPS).map((step) => h(`i.${made.steps[step] || 'open'}`)));
+
+export const steps = (made) => h('ol.made', {}, Object.entries(STEPS).map(([step, name]) => h(`li.${made.steps[step] || 'open'}`, {}, h('b', {}, name), ` ${about(made)[step]}`)));
+
+const still = (reel) => reel.made?.still && h('img', { src: `/media/still/${reel.reel}.jpg?v=${reel.made.still}`, alt: '', loading: 'lazy' });
+
+const smallCard = (reel) => h('span.cover.unfinished', {}, still(reel), h('span.far', {}, bar(reel.made), h('span.word', {}, stage(reel.made))));
+
+const card = (reel) => h('div.player.unfinished', {}, still(reel), h('div.far', {}, h('p.head', {}, reel.made.draft ? 'Finished' : 'In the making'), steps(reel.made)));
+
+/** All shots of a reel in one picture, if it was drawn. A press opens it large. */
+export function storyboard(reel) {
+  if (!reel.made?.sheet) return null;
+  const src = `/media/sheet/${reel.reel}.jpg?v=${reel.made.sheet}`;
+  return h('section', {}, h('h2', {}, 'Storyboard'), h('a', { href: src, target: '_blank' }, h('img.sheet', { src, alt: `The shots of “${reel.title}” in one picture. Opens large`, loading: 'lazy' })));
+}
+
+export const cover = (reel) => (reel.making ? smallCard(reel) : reel.version
   ? h('img.cover', { src: `/media/reel/${reel.reel}.jpg?v=${reel.version}`, alt: '', loading: 'lazy', width: '360', height: '640' })
   : h('span.cover.empty', {}, 'Preview is being made'));
 
-export const player = (reel, more = {}) => (reel.version
-  ? h('video.player', { src: `/media/reel/${reel.reel}.mp4?v=${reel.version}`, poster: `/media/reel/${reel.reel}.jpg?v=${reel.version}`, controls: true, playsInline: true, preload: 'metadata', 'aria-label': reel.title, ...more })
-  : h('div.player.empty', {}, 'The preview is being made. ', h('a', { href: reel.file }, 'Open the full file')));
+const film = (reel, src, poster, more) => h('video.player', { src, poster, controls: true, playsInline: true, preload: 'metadata', 'aria-label': reel.title, ...more });
 
-export const STATUS = { posted: 'Posted', planned: 'Planned', held: 'On hold', missed: 'Missed', checking: 'Checking' };
+export const player = (reel, more = {}) => (reel.making
+  ? (reel.made.draft ? film(reel, `/media/draft/${reel.reel}.mp4?v=${reel.made.draft}`, reel.made.still && `/media/still/${reel.reel}.jpg?v=${reel.made.still}`, more) : card(reel))
+  : reel.version ? film(reel, `/media/reel/${reel.reel}.mp4?v=${reel.version}`, `/media/reel/${reel.reel}.jpg?v=${reel.version}`, more)
+  : h('div.player.empty', {}, 'The preview is being made. ', reel.file && h('a', { href: reel.file }, 'Open the full file')));
+
+export const STATUS = { posted: 'Posted', planned: 'Planned', held: 'On hold', missed: 'Missed', checking: 'Checking', making: 'In the making', finished: 'Finished, not in the plan' };
+
+const kept = new Map();
+/** A part of a page that is read when it is needed. What was read once shows at once, so a redraw of the page does not jump. */
+export function later(path, version, fill) {
+  const key = `${path}@${version}`, box = h('div.later');
+  const show = (data) => box.replaceChildren(...[fill(data)].flat().filter(Boolean));
+  const get = async () => {
+    box.replaceChildren(h('p.note', {}, 'Reading…'));
+    try {
+      const reply = await fetch(path);
+      if (reply.status === 401) return location.reload();
+      const data = await reply.json();
+      if (!reply.ok) throw new Error(data.error);
+      kept.set(key, data);
+      show(data);
+    } catch (problem) {
+      box.replaceChildren(h('p.note', {}, problem.message), h('button', { onclick: get }, 'Try again'));
+    }
+  };
+  if (kept.has(key)) show(kept.get(key)); else get();
+  return box;
+}

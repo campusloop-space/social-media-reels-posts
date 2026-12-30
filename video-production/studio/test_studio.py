@@ -10,6 +10,7 @@ import os
 import socket
 import tempfile
 import threading
+import time
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -24,8 +25,11 @@ import board  # noqa: E402
 import changes  # noqa: E402
 import desk  # noqa: E402
 import instagram  # noqa: E402
+import making  # noqa: E402
 import post  # noqa: E402
+import previews  # noqa: E402
 import server  # noqa: E402
+import shows  # noqa: E402
 import uploads  # noqa: E402
 
 NOW = datetime.fromisoformat('2027-01-02T15:00:00+05:30')
@@ -44,6 +48,9 @@ POSTS = [reel('out', '2027-01-01T13:05', posted=OUT), reel('late', '2027-01-02T1
 
 class Case(unittest.TestCase):
     def setUp(self):
+        self.work = ROOM / 'work' / self.id()  # stands in for the repo's reels/, series/ and playbook
+        (self.work / 'reels').mkdir(parents=True)
+        (self.work / 'series').mkdir()
         for folder in ('state', 'config', 'cache'):
             (ROOM / folder).mkdir(exist_ok=True)
             for file in (ROOM / folder).iterdir():
@@ -51,6 +58,7 @@ class Case(unittest.TestCase):
         (ROOM / 'schedule.json').write_text(json.dumps({'account': 'campusloop.space', 'posts': POSTS}))
         (ROOM / 'reels-tried.json').unlink(missing_ok=True)
         for patch in (mock.patch.object(post, 'HERE', ROOM), mock.patch.object(paths, 'UPLOADS', ROOM / 'uploads' / self.id()), mock.patch.object(instagram, 'real_now', lambda: NOW),
+                      mock.patch.multiple(paths, REELS=self.work / 'reels', SERIES=self.work / 'series', PLAYBOOK=self.work / 'PLAYBOOK.md'),
                       mock.patch.object(board.Cron, 'read', classmethod(lambda cls: [(12, 50), (17, 50), (20, 50)]))):
             patch.start()
             self.addCleanup(patch.stop)
@@ -61,6 +69,20 @@ class Case(unittest.TestCase):
             act(*given)
         self.assertIn(words, str(caught.exception))
         self.assertEqual(changes.load(), before)
+
+    def plan(self, *posts):
+        (ROOM / 'schedule.json').write_text(json.dumps({'account': 'campusloop.space', 'posts': posts}))
+
+    def put(self, name, content='x', *, age=60):
+        """A file in the pretended repo, last changed `age` seconds ago."""
+        file = self.work / name
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(content if isinstance(content, str) else json.dumps(content))
+        os.utime(file, (time.time() - age,) * 2)
+        return file
+
+    def show(self):
+        return board.show(mock.Mock(running=False, problem=None), None)
 
     def at(self, name):
         return board.Plan().find(name)['at'][:16]
@@ -107,7 +129,7 @@ class Changes(Case):
         self.assertEqual(changes.load()['reels'], {})
 
     def test_bad_captions_are_refused(self):
-        for text, words in (('', 'first line'), ('late line\nx', 'first line'), ('x' * 2201, '2200'), ('new\n' + '#a ' * 31, '30 hashtags'), ('Exam week #hostel', 'Leave # and %'), ('100% done', 'Leave # and %')):
+        for text, words in (('', 'first line'), ('late line\nx', 'first line'), ('x' * 2201, '2200'), ('new\n' + '#a ' * 6, '5 hashtags'), ('Exam week #hostel', 'Leave # and %'), ('100% done', 'Leave # and %')):
             with self.subTest(text[:20]):
                 self.refused(words, desk.set_caption, 'evening', text)
         self.refused('music licence', desk.set_caption, 'song', 'Another line\n#tag')
@@ -193,6 +215,13 @@ class PostNow(Case):
         self.started = started.start()
         self.addCleanup(started.stop)
 
+    def test_a_reel_without_a_video_is_not_sent(self):
+        self.plan(reel('evening', '2027-01-02T18:05', making=True))
+        with self.assertRaises(desk.Refused) as caught:
+            self.poster.post('evening')
+        self.assertIn('in the making', str(caught.exception))
+        self.started.assert_not_called()
+
     def test_starts_the_poster_for_one_reel(self):
         self.poster.post('song')
         self.started.assert_called_once_with('post', 'song', ['--reel', 'song'])
@@ -204,6 +233,237 @@ class PostNow(Case):
                 self.poster.post(name)
             self.assertIn(words, str(caught.exception))
         self.started.assert_not_called()
+
+
+SCRIPT = {'slug': 'one', 'duration': 58.5, 'lines': [{'id': 'n1', 'who': 'n', 'text': 'It *knew* me.'}, {'id': 'a1', 'who': 'prince', 'text': 'Who?'}]}
+
+
+class HowFar(Case):
+    """The state of a reel comes from its files."""
+
+    def steps(self, name='dk-101-one', **more):
+        return making.made(name, **more)['steps']
+
+    def test_each_file_moves_the_reel_on(self):
+        self.assertEqual(self.steps(), {'script': '', 'voices': '', 'picture': '', 'video': ''})
+        self.put('reels/dk-101-one/script.json', SCRIPT)
+        self.assertEqual(self.steps(), {'script': 'done', 'voices': '', 'picture': '', 'video': ''})
+        self.put('reels/dk-101-one/build/voice/n1.wav')
+        self.assertEqual((self.steps()['voices'], making.made('dk-101-one')['spoken']), ('part', 1))
+        self.put('reels/dk-101-one/build/voice/a1.wav')
+        self.put('reels/dk-101-one/scene.js')
+        self.assertEqual(self.steps(), {'script': 'done', 'voices': 'done', 'picture': 'part', 'video': ''})
+        self.put('reels/dk-101-one/build/sheet.jpg')
+        self.put('reels/dk-101-one/one.mp4')
+        self.assertEqual(set(self.steps().values()), {'done'})
+        self.assertEqual(making.made('dk-101-one')['step'], 'video')
+
+    def test_a_video_that_is_still_written_does_not_count(self):
+        self.put('reels/dk-101-one/script.json', SCRIPT)
+        self.put('reels/dk-101-one/one.mp4', age=2)
+        self.assertEqual(self.steps()['video'], '')
+
+    def test_a_video_in_the_release_is_enough(self):
+        self.assertEqual(set(self.steps(finished=True).values()), {'done'})
+
+    def test_the_final_sheet_comes_before_the_first_one(self):
+        self.put('reels/dk-101-one/build/sheet.jpg')
+        self.assertEqual(making.file_of('dk-101-one', 'sheet').name, 'sheet.jpg')
+        self.put('reels/dk-101-one/build/final-sheet.jpg')
+        self.assertEqual(making.file_of('dk-101-one', 'sheet').name, 'final-sheet.jpg')
+
+    def test_half_a_script_is_no_fault(self):
+        self.put('reels/dk-101-one/script.json', '{"lines": [{"id')
+        self.assertEqual(self.steps()['script'], '')
+
+    def test_no_name_leaves_the_reels(self):
+        self.put('secret/cover.jpg')
+        (self.work / 'reels' / 'link').symlink_to(self.work / 'secret')
+        self.put('reels/dk-101-one/script.json', {**SCRIPT, 'slug': '../../secret/film'})
+        self.put('secret/film.mp4')
+        for name in ('../secret', '..', '.', '', '/etc', 'link', 'a/b', 'A', None):
+            self.assertIsNone(making.file_of(name, 'still'), name)
+        self.assertIsNone(making.file_of('dk-101-one', 'draft'))
+
+
+class InTheMaking(Case):
+    def setUp(self):
+        super().setUp()
+        self.plan(reel('au-one', '2027-01-02T18:05'), reel('st-two', '2027-01-02T21:05', making=True), reel('au-three', '2027-01-03T09:35'),
+                  reel('dk-101-one', '2027-01-04T21:05', making=True), reel('st-old', '2027-01-02T13:05', making=True))
+        self.put('reels/st-two/script.json', SCRIPT)
+
+    def test_the_board_says_so_instead_of_missed(self):
+        shown = {r['reel']: r for r in self.show()['reels']}
+        self.assertEqual({n: r['status'] for n, r in shown.items()}, {'st-old': 'making', 'au-one': 'planned', 'st-two': 'making', 'au-three': 'planned', 'dk-101-one': 'making'})
+        self.assertEqual((shown['st-two']['made']['step'], shown['au-one']['made']), ('script', None))
+
+    def test_the_poster_passes_it_by(self):
+        self.assertEqual(self.show()['next']['reel'], 'au-one')
+
+    def test_a_reel_that_was_not_finished_in_time_needs_a_look(self):
+        self.assertEqual([p['reel'] for p in self.show()['problems'] if p.get('reel')], ['st-old'])
+
+    def test_a_reel_that_is_out_is_not_in_the_making(self):
+        self.plan(reel('st-two', '2027-01-02T13:05', making=True, posted=OUT))
+        self.assertEqual([(r['status'], r['making'], r['made']) for r in self.show()['reels']], [('posted', False, None)])
+
+    def test_a_held_reel_can_be_in_the_making_too(self):
+        desk.set_hold('st-two', True)
+        found = next(r for r in self.show()['reels'] if r['reel'] == 'st-two')
+        self.assertEqual((found['status'], found['making']), ('held', True))
+
+    def test_the_production_line(self):
+        line = self.show()['production']
+        self.assertEqual((line['ready'], line['making'], line['needed']), (2, 3, 'st-old'))
+        self.assertEqual(line['steps'], {'script': 1, 'idea': 2})
+        self.assertEqual([at[:16] for at in line['free']], ['2027-01-03T13:05', '2027-01-03T18:05', '2027-01-03T21:05', '2027-01-04T09:35'])
+        self.assertEqual(line['freeCount'], 6)
+
+    def test_an_empty_plan_has_no_line(self):
+        self.plan()
+        self.assertEqual(self.show()['production'], {'ready': 0, 'making': 0, 'steps': {}, 'needed': None, 'free': ['2027-01-02T18:05:00+05:30', '2027-01-02T21:05:00+05:30'], 'freeCount': 2})
+
+    def test_kinds_and_events(self):
+        for name, kind in (('dk-101-one', 'series'), ('sf-112-present', 'series'), ('au-03-dal', 'aura'), ('2026-12-29-end-sem-aura', 'aura'), ('st-04-kite', 'story'), ('cl-02-proxy', 'story')):
+            self.assertEqual(board.kind(name), kind, name)
+        for caption, event in (('Kite\n#makarsankranti #storytime', 'Makar Sankranti'), ('x #NewYear2027 #a', 'New Year'), ('Not an event #awkward #newyear2027', None), ('no tags', None)):
+            self.assertEqual(board.event(caption), event, caption)
+
+    def test_only_finished_reels_get_a_preview(self):
+        import run
+        self.assertEqual({p['reel'] for p in run.next_ones_first()}, {'au-one', 'au-three'})
+
+    def test_between_two_rounds_only_new_reels_are_looked_at(self):
+        (paths.CACHE / 'au-one.json').write_text('{"version": 1}')
+        items = [{'reel': 'au-one'}, {'reel': 'au-three'}]
+        self.assertEqual(previews.due(items, True), items)
+        self.assertEqual(previews.due(items, False), items[1:])
+
+
+DAKSHA = """# Daksha, season 1: the bible
+
+## The promise
+
+a boy finds a parrot.
+
+**Theme.** Who says "present" for you?
+
+## Who tells the story
+
+Prince tells it.
+
+More.
+
+## Characters
+
+**Prince**, 19, first year. *Wants* to be noticed. *Wound:* nobody asks.
+
+**Uncle**, night guard.
+
+## Season 2: "Absent" (outline, from the second book)
+
+**Start.** Zyn asks.
+"""
+SEVENTY = """# Seventy-Five
+
+**Promise:** two students, one number.
+
+## People
+
+**Meher, 20.** Topper.
+- Wants: 75.
+- Secret: the cafe.
+
+## Season 2: "Sixty Days"
+
+1. Two knocks.
+"""
+
+
+def episode(show, number, title, lines, **more):
+    return {'series': show, 'season': 1, 'episode': number, 'title': title, 'cover': 'IT *KNEW*', 'logline': f'{title} happens.', 'lines': lines, 'planted': ['the lace'], 'hangs_on': 'Who heard it?',
+            'shots': [{'line': 'n1', 'place': 'clearing', 'size': 'close', 'see': 'A parrot.', 'sound': 'insects'}], **more}
+
+
+class Series(Case):
+    def setUp(self):
+        super().setUp()
+        self.put('series/build.py')
+        self.put('series/daksha/bible.md', DAKSHA)
+        self.put('series/daksha/e01.json', episode('daksha', 1, 'One', SCRIPT['lines']))
+        self.put('series/daksha/e02.json', episode('daksha', 2, 'Two', SCRIPT['lines']))
+        self.put('series/seventy-five/bible.md', SEVENTY)
+        self.put('series/seventy-five/e01.json', episode('seventy-five', 1, 'Roll', [
+            {'id': 'n1', 'who': 'n', 'text': 'Five people.', 'en': 'Five people.'}, {'id': 'k1', 'who': 'k', 'voice': 'boy-cold', 'text': 'Haan, *sir.*', 'en': 'Yes, *sir.*'}, {'id': 'x1', 'who': 'x', 'voice': 'cook', 'text': 'Present.'}]))
+        for name in ('dk-101-one', 'dk-102-two', 'sf-101-roll'):
+            self.put(f'reels/{name}/script.json', SCRIPT)
+        self.plan(reel('dk-101-one', '2027-01-01T21:05', posted=OUT), reel('dk-102-two', '2027-01-02T21:05', making=True))
+
+    def shown(self):
+        return {s['id']: s for s in self.show()['series']}
+
+    def test_what_the_bible_says(self):
+        daksha, seventy = self.shown()['daksha'], self.shown()['seventy-five']
+        self.assertEqual((daksha['title'], daksha['promise'], daksha['theme'], daksha['teller']), ('Daksha', 'A boy finds a parrot.', 'Who says "present" for you?', 'Prince tells it.'))
+        self.assertEqual(daksha['cast'], [{'name': 'Prince', 'about': '19, first year.', 'points': ['*Wants* to be noticed.', '*Wound:* nobody asks.']}, {'name': 'Uncle', 'about': 'Night guard.', 'points': []}])
+        self.assertEqual(daksha['ideas'], [{'season': 2, 'title': 'Absent', 'note': 'outline, from the second book', 'text': '**Start.** Zyn asks.'}])
+        self.assertEqual((seventy['title'], seventy['promise']), ('Seventy-Five', 'Two students, one number.'))
+        self.assertEqual(seventy['cast'], [{'name': 'Meher, 20', 'about': 'Topper.', 'points': ['Wants: 75.', 'Secret: the cafe.']}])
+        self.assertEqual(seventy['ideas'][0]['title'], 'Sixty Days')
+
+    def test_the_states_come_from_the_plan_and_the_files(self):
+        one, two = self.shown()['daksha']['episodes']
+        self.assertEqual((one['reel'], one['status'], one['link'], one['made']['steps']['video']), ('dk-101-one', 'posted', OUT, 'done'))
+        self.assertEqual((two['status'], two['at'][:16], two['planned'], two['made']['step']), ('making', '2027-01-02T21:05', True, 'script'))
+        roll = self.shown()['seventy-five']['episodes'][0]
+        self.assertEqual((roll['reel'], roll['status'], roll['at'], roll['planned']), ('sf-101-roll', 'making', None, False))
+        self.put('reels/sf-101-roll/one.mp4')
+        self.assertEqual(self.shown()['seventy-five']['episodes'][0]['status'], 'finished')
+
+    def test_an_episode_before_its_reel_folder(self):
+        self.put('series/daksha/e03.json', episode('daksha', 3, 'Three', SCRIPT['lines']))
+        three = self.shown()['daksha']['episodes'][2]
+        self.assertEqual((three['reel'], three['status'], three['made']['steps']['script'], three['made']['lines']), (None, 'making', 'done', 2))
+
+    def test_the_poster_is_the_first_cover(self):
+        self.assertIsNone(self.shown()['daksha']['poster'])
+        self.put('reels/dk-102-two/cover.jpg')
+        self.assertEqual(self.shown()['daksha']['poster'], 'dk-102-two')
+
+    def test_a_damaged_episode_does_not_close_the_studio(self):
+        self.put('series/daksha/e02.json', '{"title": "Tw')
+        two = self.shown()['daksha']['episodes'][1]
+        self.assertEqual((two['title'], two['reel']), ('Episode 2', 'dk-102-two'))
+        self.assertIn('cannot be read', two['logline'])
+
+    def test_a_new_series_works_without_an_entry(self):
+        self.put('series/night-bus/bible.md', '# Night Bus\n')
+        self.put('series/night-bus/e01.json', episode('night-bus', 1, "It's Late", [{'id': 'd1', 'who': 'driver', 'text': 'Get in.'}]))
+        self.put('reels/nb-101-its-late/script.json', SCRIPT)
+        bus = self.shown()['night-bus']
+        self.assertEqual((bus['title'], bus['cast'], bus['ideas'], bus['episodes'][0]['reel']), ('Night Bus', [], [], 'nb-101-its-late'))
+        self.assertEqual(shows.script('nb-101-its-late')['lines'][0]['who'], 'Driver')
+
+    def test_who_says_what(self):
+        found = shows.script('sf-101-roll')
+        self.assertEqual([(line['who'], line['english']) for line in found['lines']], [('The register', None), ('Kabir, as a boy with a cold', 'Yes, *sir.*'), ('Cook', None)])
+        self.assertEqual((found['hangsOn'], found['planted']), ('Who heard it?', ['the lace']))
+        self.assertEqual(found['shots'], [{'line': 'n1', 'see': 'A parrot.', 'sound': 'insects', 'where': ['clearing', 'close']}])
+
+    def test_the_script_of_a_told_story(self):
+        self.put('reels/st-05-gate/script.json', {'lines': [{'id': 'n1', 'who': 'n', 'text': 'A guard.'}, {'id': 't1', 'who': 'tara', 'text': 'Hi.'}]})
+        self.put('reels/st-05-gate/shots.md', '# x\n\nLine | Seen\n\n1. n1 | A gate | It bows | Low, slow\n')
+        found = shows.script('st-05-gate')
+        self.assertEqual([line['who'] for line in found['lines']], ['Narrator', 'Tara'])
+        self.assertEqual(found['shots'], [{'line': 'n1', 'see': 'A gate', 'joke': 'It bows', 'sound': None, 'where': ['Low, slow']}])
+        self.assertIsNone(shows.script('st-06-nothing'))
+
+    def test_the_real_series_can_be_read(self):
+        """The bibles are written by hand, so this looks at the ones in the repo."""
+        with mock.patch.multiple(paths, SERIES=paths.PROJECT / 'series', REELS=paths.PROJECT / 'reels'):
+            for show in shows.everything({}):
+                self.assertTrue(show['promise'] and show['cast'] and show['ideas'] and show['episodes'], show['id'])
 
 
 class Reading(unittest.TestCase):
@@ -312,7 +572,8 @@ class Web(Case):
     def test_a_stranger_sees_only_the_sign_in_page(self):
         self.assertIn(b'id="sign-in"', self.ask('GET', '/').body)
         (paths.CACHE / 'song.mp4').write_bytes(b'0123456789')
-        for path in ('/api/board', '/media/reel/song.mp4', '/media/music/at-rest.mp3'):
+        self.put('reels/song/cover.jpg')
+        for path in ('/api/board', '/api/playbook', '/api/script/song', '/media/reel/song.mp4', '/media/still/song.jpg', '/media/music/at-rest.mp3'):
             self.assertEqual(self.ask('GET', path).status, 401, path)
         for path in ('pause', 'hold', 'move', 'caption', 'post', 'test', 'sync', 'password', 'sign-out'):
             self.assertEqual(self.ask('POST', f'/api/{path}', {}).status, 401, path)
@@ -392,7 +653,8 @@ class Web(Case):
     def send_part(self, name, offset, body, **headers):
         line = Unix('studio')
         self.addCleanup(line.close)
-        line.request('POST', f'/api/part/{name}/{offset}', body, {'Host': paths.HOST, 'Origin': f'https://{paths.HOST}', 'Content-Type': 'application/octet-stream', **headers})
+        with contextlib.suppress(BrokenPipeError, ConnectionResetError):  # a refused part is answered before its bytes are read, so the line can close first
+            line.request('POST', f'/api/part/{name}/{offset}', body, {'Host': paths.HOST, 'Origin': f'https://{paths.HOST}', 'Content-Type': 'application/octet-stream', **headers})
         reply = line.getresponse()
         reply.body = reply.read()
         return reply
@@ -426,9 +688,29 @@ class Web(Case):
             self.assertEqual((reply.status, reply.headers['Content-Type']), (200, 'application/octet-stream'), file)
             self.assertTrue(reply.headers['Content-Disposition'].startswith('attachment'), file)
 
+    def test_the_script_the_playbook_and_the_pictures_of_a_reel(self):
+        cookie = self.cookie()
+        self.assertEqual(self.ask('GET', '/api/playbook', cookie=cookie).status, 404)
+        self.put('PLAYBOOK.md', '# Playbook')
+        self.assertEqual(json.loads(self.ask('GET', '/api/playbook', cookie=cookie).body), {'text': '# Playbook'})
+        evil = '<img src=x onerror=alert(1)>'
+        self.put('reels/st-one/script.json', {**SCRIPT, 'lines': [{'id': 'n1', 'who': 'n', 'text': evil}]})
+        self.put('reels/st-one/cover.jpg', 'still')
+        self.put('reels/st-one/build/sheet.jpg', 'sheet')
+        self.put('reels/st-one/one.mp4', '0123456789')
+        reply = self.ask('GET', '/api/script/st-one', cookie=cookie)
+        self.assertEqual((reply.headers['Content-Type'], reply.headers['X-Content-Type-Options'], json.loads(reply.body)['lines'][0]['text']), ('application/json; charset=utf-8', 'nosniff', evil))
+        for path, body, kind in (('still/st-one.jpg', b'still', 'image/jpeg'), ('sheet/st-one.jpg', b'sheet', 'image/jpeg'), ('draft/st-one.mp4', b'0123456789', 'video/mp4')):
+            reply = self.ask('GET', f'/media/{path}', cookie=cookie)
+            self.assertEqual((reply.status, reply.body, reply.headers['Content-Type']), (200, body, kind), path)
+            self.assertTrue(reply.headers['Cache-Control'].startswith('private'))
+        for path in ('/api/script/st-none', '/media/still/st-none.jpg', '/media/still/st-one.mp4', '/media/draft/st-one.jpg'):
+            self.assertEqual(self.ask('GET', path, cookie=cookie).status, 404, path)
+
     def test_no_way_out_of_the_folders(self):
         cookie = self.cookie()
-        for path in ('/media/reel/../sign-in.json', '/media/reel/..%2fx.mp4', '/static/../auth.py', '/static/pages/../../auth.py', '/media/music/../library.mp3'):
+        for path in ('/media/reel/../sign-in.json', '/media/reel/..%2fx.mp4', '/static/../auth.py', '/static/pages/../../auth.py', '/media/music/../library.mp3',
+                     '/media/still/../../plan/x.jpg', '/media/still/..%2f..%2fx.jpg', '/media/sheet/...jpg', '/api/script/..', '/api/script/../../plan/schedule', '/api/script/..%2fplan'):
             self.assertEqual(self.ask('GET', path, cookie=cookie).status, 404, path)
 
 

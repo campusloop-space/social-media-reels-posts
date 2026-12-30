@@ -35,8 +35,14 @@ OUT = {"cl-01-semester-wrapped": ("2026-12-30T00:57:00+05:30", "https://www.inst
 def finished():
     """The reels whose video and cover are in the release. A reel that is planned but not finished is marked, and the poster passes it by."""
     request = urllib.request.Request(f"https://api.github.com/repos/{REPO}/releases/tags/{AURA}", headers={"user-agent": "reel-plan"})
-    with urllib.request.urlopen(request, timeout=30) as reply:
-        files = {a["name"] for a in json.load(reply)["assets"]}
+    for tries_left in range(4, -1, -1):
+        try:
+            with urllib.request.urlopen(request, timeout=10) as reply:
+                files = {a["name"] for a in json.load(reply)["assets"]}
+            break
+        except OSError:  # GitHub does not always answer from here
+            if not tries_left:
+                raise
     return {f[:-4] for f in files if f.endswith(".mp4") and f[:-4] + ".jpg" in files}
 
 

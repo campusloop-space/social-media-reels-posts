@@ -16,13 +16,15 @@ from urllib.parse import quote, urlsplit
 import auth
 import board
 import desk
+import making
 import paths
+import shows
 import uploads
 
 COOKIE = '__Host-studio'  # the prefix stops the other campusloop.space sites from setting it
 BODY = 32 * 1024
 CHUNK = 256 * 1024
-NAME = r'[a-z0-9-]{1,80}'
+NAME = making.NAME.pattern
 RANGE = re.compile(r'bytes=(\d*)-(\d*)')
 HEADERS = {
     'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; "
@@ -146,6 +148,14 @@ class Handler(BaseHTTPRequestHandler):
             return self.file(paths.WEB / 'index.html')
         if path == '/api/board':
             return self.tell(board.show(self.server.sync, self.server.poster.job))
+        if path == '/api/playbook':
+            return self.tell({'text': paths.PLAYBOOK.read_text(encoding='utf-8')}) if paths.PLAYBOOK.exists() else self.refuse('The playbook is not written yet.', 404)
+        if found := re.fullmatch(rf'/api/script/({NAME})', path):
+            script = shows.script(found[1])
+            return self.tell(script) if script else self.refuse('This reel has no script here.', 404)
+        if (found := re.fullmatch(rf'/media/(still|sheet|draft)/({NAME})\.(jpg|mp4)', path)) and found[3] == making.ENDINGS[found[1]]:
+            file = making.file_of(found[2], found[1])
+            return self.file(file, KEPT) if file else self.refuse('There is no such file.', 404)
         if found := re.fullmatch(rf'/media/reel/({NAME}\.(?:mp4|jpg))', path):
             return self.file(paths.CACHE / found[1], KEPT)
         if found := re.fullmatch(rf'/media/music/({NAME})\.mp3', path):

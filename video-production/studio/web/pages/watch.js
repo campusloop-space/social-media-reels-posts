@@ -1,7 +1,7 @@
-import { cover, h, player, STATUS, when } from '../dom.js';
+import { cover, h, player, STATUS, when, whenInText } from '../dom.js';
 
 const LISTS = {
-  coming: ['Still to come', (r) => r.status !== 'posted'], posted: ['Posted', (r) => r.status === 'posted'], all: ['All reels', () => true],
+  coming: ['Still to come', (r) => r.status !== 'posted'], ready: ['Ready to go out', (r) => r.status === 'planned'], making: ['In the making', (r) => r.making], posted: ['Posted', (r) => r.status === 'posted'], all: ['All reels', () => true],
 };
 let list = 'coming', onward = localStorage.getItem('onward') !== 'no';
 
@@ -11,13 +11,15 @@ export function watch(studio, wanted) {
   const reels = studio.board.reels.filter(LISTS[list][1]);
   const stage = h('div.stage'), items = h('ol.queue');
   let index = Math.max(0, reels.findIndex((r) => r.reel === wanted));
+  // The next one that plays by itself is one with a video.
+  const following = () => reels.findIndex((r, i) => i > index && (!r.making || r.made.draft));
 
   const show = (to, play) => {
     if (!reels[to]) return;
     index = to;
     const r = reels[index];
-    const video = player(r, { autoplay: play, onended: () => onward && show(index + 1, true) });
-    stage.replaceChildren(video, h('div.about', {}, h('h2', {}, r.title), h('p.note', {}, `${STATUS[r.status]}, ${when(r.at)}`),
+    const video = player(r, { autoplay: play, onended: () => onward && show(following(), true) });
+    stage.replaceChildren(video, h('div.about', {}, h('h2', {}, r.title), h('p.note', {}, `${STATUS[r.status]}, ${r.making ? `planned for ${whenInText(r.at)}` : when(r.at)}`),
       h('div.row', {}, h('button', { disabled: index === 0, onclick: () => show(index - 1, true) }, 'Previous'), h('button', { disabled: index === reels.length - 1, onclick: () => show(index + 1, true) }, 'Next'),
         h('button', { onclick: () => { video.pause?.(); studio.open(r.reel); } }, 'Edit or move'))));
     [...items.querySelectorAll('button')].forEach((b, i) => { if (i === index) { b.setAttribute('aria-current', 'true'); if (play) b.scrollIntoView({ block: 'nearest' }); } else b.removeAttribute('aria-current'); });

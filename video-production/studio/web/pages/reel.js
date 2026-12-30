@@ -1,4 +1,5 @@
-import { confirm, dayKey, h, number, player, send, STATUS, time, toast, when } from '../dom.js';
+import { confirm, dayKey, h, number, player, send, STATUS, steps, storyboard, time, toast, when } from '../dom.js';
+import { script } from '../script.js';
 
 const dialog = document.querySelector('#reel');
 const TIMES = ['09:35', '13:05', '18:05', '21:05'];
@@ -46,11 +47,12 @@ function fill(studio, name) {
     h('div.body', {}, player(r), h('div.side', {},
       h('p', {}, h(`span.tag.${r.status}`, {}, STATUS[r.status]), ` ${r.status === 'posted' && r.postedAt ? when(r.postedAt) : when(r.at)}`),
       r.at !== r.plannedAt && open && h('p.note', {}, `First planned for ${when(r.plannedAt)}.`),
+      r.making && h('p.note', {}, 'The poster passes it by until its video is finished.'), r.making && r.made.draft && steps(r.made),
       r.numbers && h('dl.facts', {}, FACTS.map(([key, text]) => h('div', {}, h('dt', {}, text), h('dd', {}, number(r.numbers[key])))),
         r.seconds && r.numbers.ig_reels_avg_watch_time && h('div', {}, h('dt', {}, 'Watched'), h('dd', {}, `${Math.round(r.numbers.ig_reels_avg_watch_time / 10 / r.seconds)}% of ${Math.round(r.seconds)} s`))),
       open && h('div.row', {}, h('button', { onclick: async () => { if (await hold(studio, r)) again(); } }, r.status === 'held' ? 'Take off hold' : 'Hold'),
-        h('button', { disabled: r.status === 'held' || studio.board.job?.running, onclick: async () => { if (await postNow(studio, r)) again(); } }, 'Post now')),
-      open && slots(studio, r, again), captionForm(studio, r, again), links(studio, r))));
+        !r.making && h('button', { disabled: r.status === 'held' || studio.board.job?.running, onclick: async () => { if (await postNow(studio, r)) again(); } }, 'Post now')),
+      open && slots(studio, r, again), captionForm(studio, r, again), links(studio, r)), words(studio, r)));
   dialog.scrollTop = at;
 }
 
@@ -76,7 +78,7 @@ function slots(studio, r, again) {
   };
   form.addEventListener('change', tell);
   tell();
-  return h('section', {}, h('h3', {}, 'Slot'), form, note, r.season && h('p.note', {}, 'The episode before it promises “Tomorrow, 9 PM”.'));
+  return h('section', {}, h('h3', {}, 'Slot'), form, note, r.season && h('p.note', {}, 'The episodes go out in order, one a day at the same hour.'));
 }
 
 function captionForm(studio, r, again) {
@@ -93,11 +95,24 @@ function captionForm(studio, r, again) {
     h('div.row', {}, save, r.caption !== r.plannedCaption && h('button', { type: 'button', onclick: () => store(null, 'The planned caption is back.') }, 'Bring the planned one back'), count)));
 }
 
+/** The address of an episode's own page. */
+function episodePage(studio, r) {
+  const show = studio.board.series.find((s) => s.episodes.some((e) => e.reel === r.reel));
+  return show && `#series/${show.id}/s${r.season}e${r.episode}`;
+}
+
+/** The script of a reel in the making. An episode has its own page for that. */
+function words(studio, r) {
+  if (!r.making || !r.made.lines || episodePage(studio, r)) return null;
+  return h('div.words', {}, storyboard(r), script(r.reel, JSON.stringify(r.made)));
+}
+
 function links(studio, r) {
-  const names = new Map(studio.board.music.map((t) => [t.id, t.title]));
+  const names = new Map(studio.board.music.map((t) => [t.id, t.title])), page = episodePage(studio, r);
   return h('section', {}, h('h3', {}, 'More'), h('ul.links', {},
     r.link && h('li', {}, h('a', { href: r.link, target: '_blank', rel: 'noopener' }, 'Open on Instagram')),
-    h('li', {}, h('a', { href: r.file }, 'Download in full quality')),
+    page && h('li', {}, h('a', { href: page }, 'Open the page of this episode')),
+    !r.making && h('li', {}, h('a', { href: r.file }, 'Download in full quality')),
     h('li', {}, h('a', { href: `#watch/${r.reel}` }, 'Watch from here')),
     r.tracks.length > 0 && h('li', {}, `Music: ${r.tracks.map((t) => names.get(t) ?? t).join(', ')}`), h('li.note', {}, `Mood: ${r.mood}. Name: ${r.reel}`)));
 }
