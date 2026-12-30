@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# bash run.sh <candidate> <out>: installs one candidate on a cloud machine and speaks the test lines with it. Versions are pinned; no logins.
+set -euo pipefail
+candidate=$1 out=$(realpath -m "$2") here=$(cd "$(dirname "$0")" && pwd) room=${ROOM:-/tmp/voice-hi}
+mkdir -p "$out" "$room" && cd "$room"
+cpu=https://download.pytorch.org/whl/cpu
+
+venv() { python -m venv "$room/env" && . "$room/env/bin/activate" && pip install -q "$@"; }
+# get <repository> <commit> <folder> <files...>
+get() { local repo=$1 commit=$2 folder=$3; shift 3; for file in "$@"; do mkdir -p "$folder/$(dirname "$file")"; curl -fsSL --retry 4 -o "$folder/$file" "https://huggingface.co/$repo/resolve/$commit/$file"; done; }
+
+case $candidate in
+  maya)
+    venv torch==2.8.0 --index-url $cpu && pip install -q transformers==5.6.2 safetensors tokenizers numpy soundfile
+    get maya-research/maya2-native 87a83efdd6551e038246b6b37836a6264713eec3 maya backbone/config.json backbone/tokenizer.json model.safetensors.index.json model-00001-of-00002.safetensors model-00002-of-00002.safetensors
+    get kyutai/mimi 89091b3e466eb6a9d11e537bf26b144f194978f7 maya/mimi config.json model.safetensors preprocessor_config.json
+    python "$here/gen_maya.py" "$out" maya ;;
+  voxcpm)
+    venv torch==2.8.0 torchaudio==2.8.0 --index-url $cpu && pip install -q voxcpm==2.0.3
+    get openbmb/VoxCPM2 7936080b41163874f38610f46f438e2c0757f9fd vox config.json audiovae.pth model.safetensors special_tokens_map.json tokenizer.json tokenizer_config.json
+    python "$here/gen_voxcpm.py" "$out" vox ;;
+  zonos)
+    venv numpy soundfile
+    git clone -q https://github.com/Zyphra/ZONOS3-Mini zonos && cd zonos && git checkout -q 9d9dfaae33f8b8303f22966e7b047fb976f261b2 && git submodule update -q --init servers/ggml/ggml third_party/zyphra-textnorm && cd servers/ggml
+    cmake -B build -DCMAKE_BUILD_TYPE=Release > /dev/null && cmake --build build -j "$(nproc)" | tail -5
+    get Zyphra/ZONOS3-Mini 8843977b1f3340c2bd8d7082692809ad5189e33c . gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf gguf/steer.gguf gguf/voices/Hindi/Ananya_hi_F_1.embedding.npy gguf/voices/Hindi/Arjun_hi_M_1.embedding.npy
+    python "$here/gen_zonos.py" "$out" gguf build/zonos3-cli gguf/voices/Hindi ;;
+  light)
+    venv numpy soundfile onnxruntime==1.32.0 supertonic==1.3.1 "libra-tts[onnx] @ git+https://github.com/ekambrar100/Libra-TTS@b5db690a9158d5e83e5f61b359682842f382c0d5"
+    python "$here/gen_libra.py" "$out" || echo "Libra failed"
+    python "$here/gen_supertonic.py" "$out" || echo "Supertonic failed" ;;
+  yardstick)
+    venv onnxruntime==1.32.0 tokenizers==0.22.1 soundfile scipy numpy
+    get onnx-community/chatterbox-ONNX main english tokenizer.json onnx/{speech_encoder,embed_tokens,language_model_q4,conditional_decoder}.{onnx,onnx_data}
+    python "$here/../speak.py" "$here/english.json" "$room/spoken" english
+    mkdir -p "$out/english-narrator" && cp "$room"/spoken/takes/*.wav "$out/english-narrator/" ;;
+  *) echo "unknown candidate $candidate" && exit 1 ;;
+esac

@@ -1,0 +1,22 @@
+{
+ "characters": {
+  "girl": {"design": "A witty twenty year old Indian college girl from Delhi, bright clear voice, natural conversational Hindi, playful and teasing", "sex": "f"},
+  "boy": {"design": "A lazy, funny twenty year old Indian college boy from Delhi, relaxed warm voice, natural conversational Hindi, a smile in the voice", "sex": "m"},
+  "narrator": {"design": "A thirty year old Indian man with a deep calm dry voice, deadpan storyteller, slow and intimate, close to the microphone", "sex": "m"},
+  "professor": {"design": "A strict fifty five year old Indian professor, low gravelly tired voice, slow and authoritative Hindi", "sex": "m"}
+ },
+ "lines": [
+  {"id": "g1", "who": "girl", "mood": "teasing", "hi": "मैं? तेरी? कभी नहीं।", "mix": "मैं? तेरी? कभी नहीं।", "rom": "Main? Teri? Kabhi nahi."},
+  {"id": "g2", "who": "girl", "mood": "embarrassed", "hi": "अरे नहीं यार, वो बस... प्रोजेक्ट पार्टनर है।", "mix": "अरे नहीं यार, वो बस... project partner है।", "rom": "Arre nahi yaar, woh bas... project partner hai."},
+  {"id": "g3", "who": "girl", "mood": "whispering", "hi": "सुन, पीछे मत देखना। वो वहीं खड़ा है।", "mix": "सुन, पीछे मत देखना। वो वहीं खड़ा है।", "rom": "Sun, peeche mat dekhna. Woh wahin khada hai."},
+  {"id": "b1", "who": "boy", "mood": "teasing", "hi": "तू प्रॉक्सी लगा देगी मेरी?", "mix": "तू proxy लगा देगी मेरी?", "rom": "Tu proxy laga degi meri?"},
+  {"id": "b2", "who": "boy", "mood": "tired", "hi": "भाई, सुबह आठ बजे की क्लास कौन रखता है?", "mix": "भाई, सुबह आठ बजे की class कौन रखता है?", "rom": "Bhai, subah aath baje ki class kaun rakhta hai?"},
+  {"id": "b3", "who": "boy", "mood": "panic", "hi": "असाइनमेंट आज सबमिट करना था? किसी ने बताया क्यों नहीं?", "mix": "Assignment आज submit करना था? किसी ने बताया क्यों नहीं?", "rom": "Assignment aaj submit karna tha? Kisi ne bataya kyun nahi?"},
+  {"id": "n1", "who": "narrator", "mood": "deadpan", "hi": "इस कॉलेज में अटेंडेंस ही सब कुछ है। प्यार बाद में।", "mix": "इस college में attendance ही सब कुछ है। प्यार बाद में।", "rom": "Is college mein attendance hi sab kuch hai. Pyaar baad mein."},
+  {"id": "n2", "who": "narrator", "mood": "deadpan", "hi": "पचहत्तर परसेंट। बस इतना ही चाहिए था।", "mix": "पचहत्तर percent। बस इतना ही चाहिए था।", "rom": "Pachhattar percent. Bas itna hi chahiye tha."},
+  {"id": "n3", "who": "narrator", "mood": "tender", "hi": "और फिर, लाइब्रेरी में, उसने पहली बार उसे देखा।", "mix": "और फिर, library में, उसने पहली बार उसे देखा।", "rom": "Aur phir, library mein, usne pehli baar use dekha."},
+  {"id": "p1", "who": "professor", "mood": "stern", "hi": "अटेंडेंस शॉर्ट है तुम्हारी। एग्ज़ाम में बैठने नहीं दूँगा।", "mix": "Attendance short है तुम्हारी। Exam में बैठने नहीं दूँगा।", "rom": "Attendance short hai tumhari. Exam mein baithne nahi dunga."},
+  {"id": "p2", "who": "professor", "mood": "sarcastic", "hi": "वाह। आज तो आप टाइम पे आ गए।", "mix": "वाह। आज तो आप time पे आ गए।", "rom": "Waah. Aaj toh aap time pe aa gaye."},
+  {"id": "p3", "who": "professor", "mood": "tired", "hi": "मैं इस कॉलेज में तीस साल से पढ़ा रहा हूँ। सब देखा है मैंने।", "mix": "मैं इस college में तीस साल से पढ़ा रहा हूँ। सब देखा है मैंने।", "rom": "Main is college mein tees saal se padha raha hoon. Sab dekha hai maine."}
+ ]
+}

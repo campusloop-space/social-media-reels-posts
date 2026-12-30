@@ -1,0 +1,57 @@
+name: Voice test (Hindi)
+
+# Speaks the same twelve Hindi and Hinglish lines with each candidate on its own machine, then listens to every take. Runs on this branch only.
+on:
+  push:
+    branches: [voice-hi]
+    paths: ['.github/workflows/voice-hi-test.yml', 'video-production/engine/hi-test/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voice-hi-test
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        candidate: [maya, voxcpm, zonos, light, yardstick]
+    env:
+      CANDIDATE: ${{ matrix.candidate }}
+      TAKES: '2'
+    defaults:
+      run:
+        working-directory: video-production/engine/hi-test
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Add swap for the large models
+        run: |
+          sudo fallocate -l 8G /swap2 && sudo chmod 600 /swap2 && sudo mkswap /swap2 && sudo swapon /swap2
+          nproc; free -g; df -h
+      - name: Speak
+        timeout-minutes: 150
+        run: bash run.sh "$CANDIDATE" out
+      - name: Listen
+        if: always()
+        run: |
+          python -m venv /tmp/judge && . /tmp/judge/bin/activate
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q faster-whisper 'torchmetrics[audio]' speechbrain==1.0.3 praat-parselmouth librosa 'huggingface_hub<1' onnxruntime requests
+          python judge.py out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-hi-${{ matrix.candidate }}
+          path: video-production/engine/hi-test/out
+          retention-days: 14
