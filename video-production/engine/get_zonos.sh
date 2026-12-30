@@ -8,8 +8,8 @@ if [ ! -x "$folder/zonos3-cli" ]; then
   room=$(mktemp -d)
   git clone -q https://github.com/Zyphra/ZONOS3-Mini "$room" && cd "$room" && git checkout -q $code
   git submodule update -q --init servers/ggml/ggml third_party/zyphra-textnorm && cd servers/ggml
-  # A plain x86-64-v3 build runs on every machine of the cloud, whichever processor it was built on.
-  cmake -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON > /dev/null
+  # Built for the processor of this machine, which is much faster: keep one folder per processor type.
+  cmake -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF > /dev/null
   cmake --build build -j "$(nproc)" --target zonos3-cli 2>&1 | tail -3
   cp build/zonos3-cli "$folder/"
 fi

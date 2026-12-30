@@ -1,0 +1,59 @@
+name: Speak reel (Hindi)
+
+# Speaks the Hindi and Hinglish lines of some reels with ZONOS3-Mini and keeps the take that speech recognition understands best. A line is
+# Hindi when its voice in script.json has "lang": "hi"; speak-reel.yml does the English ones.
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: 'Folder names under video-production/reels, as a JSON list. A name may be followed by line ids: ["ep-01-proxy", "ep-02-exam n1 n2"]'
+        required: true
+      takes:
+        description: Takes per line
+        default: '5'
+
+permissions:
+  contents: read
+
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        item: ${{ fromJSON(inputs.reels) }}
+    defaults:
+      run:
+        working-directory: video-production/engine
+    env:
+      ITEM: ${{ matrix.item }}
+      TAKES: ${{ inputs.takes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install soundfile scipy numpy faster-whisper==1.2.1
+      - run: command -v ffmpeg || { sudo apt-get update -q; sudo apt-get install -yq --no-install-recommends ffmpeg; }
+      - id: cpu
+        run: echo "type=$(lscpu | sed -n 's/^Model name: *//p' | tr -cs 'A-Za-z0-9' '-')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with:
+          path: ~/zonos
+          key: zonos-${{ steps.cpu.outputs.type }}-${{ hashFiles('video-production/engine/get_zonos.sh') }}
+      - run: bash get_zonos.sh ~/zonos
+      - run: |
+          read -r reel lines <<< "$ITEM"
+          python speak_hi.py "../reels/$reel/script.json" "../reels/$reel/build/voice" ~/zonos $lines
+          python hear_hi.py "../reels/$reel/script.json" "../reels/$reel/build/voice" $lines
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-hi-${{ strategy.job-index }}
+          path: video-production/reels/*/build/voice
+          if-no-files-found: error
+          retention-days: 7

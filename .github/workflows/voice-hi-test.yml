@@ -32,7 +32,7 @@ jobs:
         candidate: ${{ fromJSON(needs.plan.outputs.candidates) }}
     env:
       CANDIDATE: ${{ matrix.candidate }}
-      TAKES: '2'
+      TAKES: '3'
     defaults:
       run:
         working-directory: video-production/engine/hi-test

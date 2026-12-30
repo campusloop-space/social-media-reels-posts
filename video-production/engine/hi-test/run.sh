@@ -44,6 +44,16 @@ case $candidate in
     venv numpy soundfile
     bash "$here/../get_zonos.sh" zonos zac-encoder.gguf ssl-teacher.gguf
     python "$here/gen_zonos_cast.py" "$out" zonos "$here/refs" ;;
+  final-*)
+    command -v ffmpeg || { sudo apt-get update -q > /dev/null; sudo apt-get install -yq --no-install-recommends ffmpeg > /dev/null; }
+    venv numpy soundfile scipy faster-whisper==1.2.1
+    python "$here/../test_speak_hi.py"
+    bash "$here/../get_zonos.sh" zonos
+    part=$(python -c "import json,sys; print(*[l['id'] for l in json.load(open(sys.argv[1]))['lines']][int(sys.argv[2])::5])" "$here/cast.json" "${candidate#final-}")
+    time python "$here/../speak_hi.py" "$here/cast.json" "$out/voice" zonos $part
+    time python "$here/../hear_hi.py" "$here/cast.json" "$out/voice" $part
+    mkdir -p "$out/final" && for file in "$out"/voice/*.wav; do name=$(basename "$file" .wav); cp "$file" "$out/final/$name.0.wav"; done
+    python -c "import json,sys; s=json.load(open(sys.argv[1])); json.dump({l['id']: l['say'] for l in s['lines']}, open(sys.argv[2],'w'))" "$here/cast.json" "$out/final/texts.json" ;;
   human-studio)
     python "$here/gen_human_studio.py" "$out" ;;
   chatterbox)
