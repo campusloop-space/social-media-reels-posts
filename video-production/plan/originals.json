@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T10:08:29+05:30",
+ "updated": "2026-12-31T10:56:36+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -116,8 +116,8 @@
      "text": "He reaches her hiding place an hour before the hunters and finds that she has written him on leaves, so that she does not lose him.",
      "at": "2027-01-09T21:05:00+05:30",
      "seconds": 60,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-109-things-i-must-not-forget/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-109.mp4",
      "instagram": null
     },
     {

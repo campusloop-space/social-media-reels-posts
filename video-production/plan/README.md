@@ -47,7 +47,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 38 | Fri 08 Jan | 21:05 | [Daksha S1 E8: The Wrong One Passed](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-108-the-wrong-one-passed.mp4) | story | ready |
 | 39 | Sat 09 Jan | 13:05 | [The lift knows what you deserve](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-09-lift.mp4) | story | ready |
 | 40 | Sat 09 Jan | 18:05 | [Seventy-Five S1 E8: One Star](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-108-one-star.mp4) | seventyfive | ready |
-| 41 | Sat 09 Jan | 21:05 | [Daksha S1 E9: Things I Must Not Forget](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-109-things-i-must-not-forget.mp4) | daksha | in the making |
+| 41 | Sat 09 Jan | 21:05 | [Daksha S1 E9: Things I Must Not Forget](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-109-things-i-must-not-forget.mp4) | daksha | ready |
 | 42 | Sun 10 Jan | 13:05 | [You come back through customs](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-15-customs.mp4) | story | ready |
 | 43 | Sun 10 Jan | 18:05 | [Seventy-Five S1 E9: The Empty Seat](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-109-the-empty-seat.mp4) | seventyfive | ready |
 | 44 | Sun 10 Jan | 21:05 | [Daksha S1 E10: Nobody Complained About the Dal](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-110-nobody-complained-about-the-dal.mp4) | daksha | in the making |
@@ -61,7 +61,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 52 | Thu 14 Jan | 18:05 | [The kite that says it for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-04-kite.mp4) | story | ready |
 | 53 | Fri 15 Jan | 09:35 | [The train stops where someone waits for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-18-train-home.mp4) | story | ready |
 | 54 | Sat 16 Jan | 21:05 | [Not in the photo? They forget you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-26-camera-girl.mp4) | story | in the making |
-| 55 | Tue 19 Jan | 21:05 | [Hang up your fear before the exam](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-19-fear-coat.mp4) | story | in the making |
+| 55 | Tue 19 Jan | 21:05 | [Hang up your fear before the exam](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-19-fear-coat.mp4) | story | ready |
 | 56 | Sun 24 Jan | 18:05 | [Sunday ends when you say Monday](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-20-endless-sunday.mp4) | story | in the making |
 | 57 | Tue 26 Jan | 09:35 | [Every room has its own constitution](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-14-article-nine.mp4) | story | in the making |
 | 58 | Sat 30 Jan | 21:05 | [Placement hua? And you shrink](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-21-placement-hua.mp4) | story | in the making |
