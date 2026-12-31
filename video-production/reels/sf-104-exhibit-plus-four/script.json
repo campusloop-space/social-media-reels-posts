@@ -1,7 +1,7 @@
 {
  "slug": "exhibit-plus-four",
  "fps": 30,
- "coverAt": 1,
+ "coverAt": 30.6,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -10,7 +10,724 @@
    60
   ]
  },
- "fx": [],
+ "fx": [
+  {
+   "fx": "amb_night",
+   "line": "n1",
+   "plus": -0.1,
+   "gain": 0.42,
+   "secs": 20.8,
+   "at": 0.05
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": -0.03,
+   "gain": 0.2,
+   "secs": 0.9,
+   "at": 0.12
+  },
+  {
+   "fx": "boom",
+   "line": "n1",
+   "plus": 0.01,
+   "gain": 0.3,
+   "secs": 1.6,
+   "freq": 62,
+   "at": 0.16
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": 1.55,
+   "gain": 0.22,
+   "secs": 0.5,
+   "at": 1.7
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 1.57,
+   "gain": 0.1,
+   "freq": 1500,
+   "at": 1.72
+  },
+  {
+   "fx": "rustle",
+   "line": "g1",
+   "plus": 0.101,
+   "gain": 0.16,
+   "secs": 0.7,
+   "at": 2.62
+  },
+  {
+   "fx": "tick",
+   "line": "g1",
+   "plus": 2.931,
+   "gain": 0.1,
+   "freq": 2000,
+   "at": 5.45
+  },
+  {
+   "fx": "pop",
+   "line": "g1",
+   "plus": 2.981,
+   "gain": 0.08,
+   "at": 5.5
+  },
+  {
+   "fx": "click",
+   "line": "g2",
+   "plus": -0.047,
+   "gain": 0.34,
+   "at": 6.85
+  },
+  {
+   "fx": "buzz",
+   "line": "g2",
+   "plus": 0.053,
+   "gain": 0.05,
+   "at": 6.95
+  },
+  {
+   "fx": "whoosh",
+   "line": "v1",
+   "plus": 0.515,
+   "gain": 0.1,
+   "at": 8.7
+  },
+  {
+   "fx": "whoosh",
+   "line": "v1",
+   "plus": 1.715,
+   "gain": 0.14,
+   "at": 9.9
+  },
+  {
+   "fx": "tick",
+   "line": "v1",
+   "plus": 2.265,
+   "gain": 0.1,
+   "freq": 1900,
+   "at": 10.45
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 1.322,
+   "gain": 0.16,
+   "freq": 620,
+   "at": 12.3
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 2.472,
+   "gain": 0.12,
+   "freq": 640,
+   "at": 13.45
+  },
+  {
+   "fx": "rustle",
+   "line": "n1b",
+   "plus": 3.172,
+   "gain": 0.1,
+   "secs": 1.5,
+   "at": 14.15
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 3.242,
+   "gain": 0.11,
+   "freq": 1700,
+   "at": 14.22
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 3.522,
+   "gain": 0.11,
+   "freq": 1790,
+   "at": 14.5
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 3.802,
+   "gain": 0.11,
+   "freq": 1700,
+   "at": 14.78
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 4.082,
+   "gain": 0.11,
+   "freq": 1790,
+   "at": 15.06
+  },
+  {
+   "fx": "tick",
+   "line": "n1b",
+   "plus": 4.362,
+   "gain": 0.11,
+   "freq": 1700,
+   "at": 15.34
+  },
+  {
+   "fx": "steps",
+   "line": "n2",
+   "plus": -0.007,
+   "gain": 0.16,
+   "at": 16.0
+  },
+  {
+   "fx": "knock",
+   "line": "n2",
+   "plus": 1.053,
+   "gain": 0.34,
+   "at": 17.06
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 1.053,
+   "gain": 0.26,
+   "secs": 0.5,
+   "freq": 90,
+   "at": 17.06
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 1.093,
+   "gain": 0.26,
+   "at": 17.1
+  },
+  {
+   "fx": "riser",
+   "line": "n2",
+   "plus": 2.843,
+   "gain": 0.04,
+   "at": 18.85
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 2.993,
+   "gain": 0.08,
+   "secs": 1.2,
+   "at": 19.0
+  },
+  {
+   "fx": "amb_night",
+   "line": "n3",
+   "plus": -0.091,
+   "gain": 0.4,
+   "secs": 2.3,
+   "at": 20.86
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 0.099,
+   "gain": 0.12,
+   "at": 21.05
+  },
+  {
+   "fx": "shimmer",
+   "line": "n3",
+   "plus": 0.849,
+   "gain": 0.07,
+   "secs": 1.2,
+   "at": 21.8
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 0.949,
+   "gain": 0.1,
+   "freq": 988,
+   "at": 21.9
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n4",
+   "plus": -0.105,
+   "gain": 0.4,
+   "secs": 17.6,
+   "at": 23.054
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 0.02,
+   "gain": 0.14,
+   "freq": 2093,
+   "at": 23.179
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 0.154,
+   "gain": 0.09,
+   "freq": 2637,
+   "at": 23.313
+  },
+  {
+   "fx": "steps",
+   "line": "n4",
+   "plus": 0.231,
+   "gain": 0.16,
+   "at": 23.39
+  },
+  {
+   "fx": "splash",
+   "line": "n4",
+   "plus": 1.479,
+   "gain": 0.05,
+   "at": 24.638
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 1.67,
+   "gain": 0.07,
+   "secs": 2.0,
+   "at": 24.829
+  },
+  {
+   "fx": "heart",
+   "line": "n4",
+   "plus": 3.925,
+   "gain": 0.16,
+   "at": 27.084
+  },
+  {
+   "fx": "click",
+   "line": "m1",
+   "plus": 0.045,
+   "gain": 0.22,
+   "at": 28.144
+  },
+  {
+   "fx": "click",
+   "line": "k1",
+   "plus": 0.307,
+   "gain": 0.2,
+   "at": 30.254
+  },
+  {
+   "fx": "pop",
+   "line": "k1",
+   "plus": 0.477,
+   "gain": 0.12,
+   "at": 30.424
+  },
+  {
+   "fx": "buzz",
+   "line": "a1",
+   "plus": -0.053,
+   "gain": 0.22,
+   "at": 30.864
+  },
+  {
+   "fx": "buzz",
+   "line": "a1",
+   "plus": 0.837,
+   "gain": 0.2,
+   "at": 31.754
+  },
+  {
+   "fx": "rustle",
+   "line": "m2",
+   "plus": 0.208,
+   "gain": 0.26,
+   "secs": 0.45,
+   "at": 32.704
+  },
+  {
+   "fx": "rustle",
+   "line": "m2",
+   "plus": 0.958,
+   "gain": 0.28,
+   "secs": 0.45,
+   "at": 33.454
+  },
+  {
+   "fx": "rustle",
+   "line": "m3",
+   "plus": 0.028,
+   "gain": 0.18,
+   "secs": 0.5,
+   "at": 34.884
+  },
+  {
+   "fx": "whoosh",
+   "line": "m3",
+   "plus": 0.048,
+   "gain": 0.09,
+   "at": 34.904
+  },
+  {
+   "fx": "rustle",
+   "line": "k2",
+   "plus": 1.461,
+   "gain": 0.12,
+   "secs": 0.5,
+   "at": 38.354
+  },
+  {
+   "fx": "tick",
+   "line": "k2",
+   "plus": 1.961,
+   "gain": 0.16,
+   "freq": 520,
+   "at": 38.854
+  },
+  {
+   "fx": "chime",
+   "line": "k2",
+   "plus": 2.031,
+   "gain": 0.1,
+   "freq": 1318,
+   "at": 38.924
+  },
+  {
+   "fx": "chime",
+   "line": "m4",
+   "plus": 0.255,
+   "gain": 0.09,
+   "freq": 1568,
+   "at": 39.904
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n5",
+   "plus": -0.078,
+   "gain": 0.26,
+   "secs": 7.5,
+   "at": 40.451
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 0.392,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 40.921
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 1.079,
+   "gain": 0.12,
+   "freq": 480,
+   "at": 41.608
+  },
+  {
+   "fx": "shimmer",
+   "line": "n5",
+   "plus": 1.235,
+   "gain": 0.06,
+   "secs": 1.3,
+   "at": 41.764
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 2.139,
+   "gain": 0.13,
+   "secs": 0.45,
+   "at": 42.668
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 2.284,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 42.813
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 2.537,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 43.066
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 2.766,
+   "gain": 0.13,
+   "secs": 0.45,
+   "at": 43.295
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 2.79,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 43.319
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 3.043,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 43.572
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 3.296,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 43.825
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 3.392,
+   "gain": 0.13,
+   "secs": 0.45,
+   "at": 43.921
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 3.549,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 44.078
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 3.802,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 44.331
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 4.019,
+   "gain": 0.13,
+   "secs": 0.45,
+   "at": 44.548
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 4.055,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 44.584
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 4.308,
+   "gain": 0.05,
+   "freq": 1200,
+   "at": 44.837
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 5.814,
+   "gain": 0.1,
+   "secs": 0.8,
+   "at": 46.343
+  },
+  {
+   "fx": "heart",
+   "line": "n5",
+   "plus": 6.598,
+   "gain": 0.08,
+   "at": 47.127
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n6",
+   "plus": -0.087,
+   "gain": 0.26,
+   "secs": 16.8,
+   "at": 47.925
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 0.223,
+   "gain": 0.14,
+   "freq": 900,
+   "at": 48.235
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 1.313,
+   "gain": 0.16,
+   "freq": 2093,
+   "at": 49.325
+  },
+  {
+   "fx": "steps",
+   "line": "n6",
+   "plus": 1.393,
+   "gain": 0.2,
+   "at": 49.405
+  },
+  {
+   "fx": "chime",
+   "line": "n6",
+   "plus": 1.453,
+   "gain": 0.1,
+   "freq": 2637,
+   "at": 49.465
+  },
+  {
+   "fx": "bird",
+   "line": "n6",
+   "plus": 1.693,
+   "gain": 0.06,
+   "at": 49.705
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 1.953,
+   "gain": 0.12,
+   "at": 49.965
+  },
+  {
+   "fx": "click",
+   "line": "p1",
+   "plus": 1.014,
+   "gain": 0.28,
+   "at": 51.426
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 1.094,
+   "gain": 0.12,
+   "freq": 1400,
+   "at": 51.506
+  },
+  {
+   "fx": "glass",
+   "line": "p1",
+   "plus": 1.604,
+   "gain": 0.12,
+   "at": 52.016
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 1.614,
+   "gain": 0.2,
+   "freq": 2600,
+   "at": 52.026
+  },
+  {
+   "fx": "glass",
+   "line": "p1",
+   "plus": 2.124,
+   "gain": 0.12,
+   "at": 52.536
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 2.134,
+   "gain": 0.2,
+   "freq": 2500,
+   "at": 52.546
+  },
+  {
+   "fx": "heart",
+   "line": "n7",
+   "plus": 1.272,
+   "gain": 0.24,
+   "at": 54.106
+  },
+  {
+   "fx": "heart",
+   "line": "n7",
+   "plus": 2.222,
+   "gain": 0.24,
+   "at": 55.056
+  },
+  {
+   "fx": "heart",
+   "line": "n7",
+   "plus": 2.972,
+   "gain": 0.24,
+   "at": 55.806
+  },
+  {
+   "fx": "tick",
+   "line": "p2",
+   "plus": 0.481,
+   "gain": 0.1,
+   "freq": 560,
+   "at": 56.755
+  },
+  {
+   "fx": "tick",
+   "line": "p2",
+   "plus": 1.081,
+   "gain": 0.1,
+   "freq": 600,
+   "at": 57.355
+  },
+  {
+   "fx": "rustle",
+   "line": "p2",
+   "plus": 1.881,
+   "gain": 0.16,
+   "secs": 0.6,
+   "at": 58.155
+  },
+  {
+   "fx": "rustle",
+   "line": "k3",
+   "plus": -0.083,
+   "gain": 0.22,
+   "secs": 0.35,
+   "at": 58.966
+  },
+  {
+   "fx": "tick",
+   "line": "k3",
+   "plus": 0.137,
+   "gain": 0.16,
+   "freq": 420,
+   "at": 59.186
+  },
+  {
+   "fx": "heart",
+   "line": "k3",
+   "plus": 1.857,
+   "gain": 0.14,
+   "at": 60.906
+  },
+  {
+   "fx": "chime",
+   "line": "k3",
+   "plus": 2.357,
+   "gain": 0.07,
+   "freq": 988,
+   "at": 61.406
+  }
+ ],
  "plain": true,
  "handle": "@campusloop.space",
  "tail": 3.4,
@@ -204,8 +921,8 @@
    "say": "And there she was. The topper. Nine point four C.G.P.A. In an apron.",
    "act": 0.4,
    "at": 23.159,
-   "secs": 4.836,
-   "max": 4.856
+   "secs": 4.64,
+   "max": 4.66
   },
   {
    "id": "m1",
@@ -214,7 +931,7 @@
    "mood": "tired",
    "who": "m",
    "say": "ऑर्डर के लिए *नाम*?",
-   "at": 28.295,
+   "at": 28.099,
    "secs": 1.248,
    "max": 1.268
   },
@@ -225,7 +942,7 @@
    "mood": "embarrassed",
    "who": "k",
    "say": "*बैटमैन*.",
-   "at": 30.143,
+   "at": 29.947,
    "secs": 0.62,
    "max": 0.64
   },
@@ -236,7 +953,7 @@
    "mood": "tender",
    "who": "maa",
    "say": "बेटा, खाना *खाया*?",
-   "at": 31.113,
+   "at": 30.917,
    "secs": 1.429,
    "max": 1.449
   },
@@ -248,7 +965,7 @@
    "act": 0.3,
    "who": "m",
    "say": "हाँ, माँ. *लाइब्रेरी* में हूँ.",
-   "at": 32.692,
+   "at": 32.496,
    "secs": 1.96,
    "max": 1.98
   },
@@ -259,7 +976,7 @@
    "mood": "stern",
    "who": "m",
    "say": "पूछोगे नहीं, मैं यहाँ *क्यों*?",
-   "at": 35.052,
+   "at": 34.856,
    "secs": 1.787,
    "max": 1.807
   },
@@ -270,7 +987,7 @@
    "mood": "tender",
    "who": "k",
    "say": "तुम पूछोगी, बैटमैन *क्यों*?",
-   "at": 37.089,
+   "at": 36.893,
    "secs": 2.356,
    "max": 2.376
   },
@@ -282,7 +999,7 @@
    "act": 0.3,
    "who": "m",
    "say": "*नहीं*.",
-   "at": 39.845,
+   "at": 39.649,
    "secs": 0.38,
    "max": 0.4
   },
@@ -293,9 +1010,9 @@
    "gap": 1.6,
    "say": "Two secrets, one paper cup. He took the mop. She slept for nine whole minutes.",
    "act": 0.3,
-   "at": 40.725,
-   "secs": 4.882,
-   "max": 4.902
+   "at": 40.529,
+   "secs": 5.883,
+   "max": 5.903
   },
   {
    "id": "n6",
@@ -304,7 +1021,7 @@
    "gap": 0.3,
    "say": "At four forty-nine, the door opened.",
    "act": 0.4,
-   "at": 47.207,
+   "at": 48.012,
    "secs": 2.1,
    "max": 2.12
   },
@@ -315,7 +1032,7 @@
    "mood": "deadpan",
    "who": "p",
    "say": "एक चाय. *ढाई* चम्मच चीनी.",
-   "at": 49.606,
+   "at": 50.412,
    "secs": 2.122,
    "max": 2.142
   },
@@ -326,7 +1043,7 @@
    "gap": 0.35,
    "say": "Hostel rule nine: work at night, lose your room.",
    "act": 0.4,
-   "at": 52.028,
+   "at": 52.834,
    "secs": 3.091,
    "max": 3.111
   },
@@ -337,7 +1054,7 @@
    "mood": "deadpan",
    "who": "p",
    "say": "कबीर. यहाँ *काम* करते हो?",
-   "at": 55.469,
+   "at": 56.274,
    "secs": 1.575,
    "max": 1.595
   },
@@ -348,12 +1065,12 @@
    "mood": "plain",
    "who": "k",
    "say": "हाँ, sir. *मैं* करता हूँ.",
-   "at": 58.243,
+   "at": 59.049,
    "secs": 1.585,
    "max": 1.605
   }
  ],
- "endAt": 62.133,
+ "endAt": 62.933,
  "captions": [
   {
    "text": "In this hostel,",
@@ -433,156 +1150,156 @@
   {
    "text": "And there she was.",
    "at": 23.159,
-   "until": 24.503
+   "until": 24.448
   },
   {
    "text": "The topper.",
-   "at": 24.503,
-   "until": 25.376
+   "at": 24.448,
+   "until": 25.286
   },
   {
    "text": "Nine point four CGPA.",
-   "at": 25.376,
-   "until": 26.92
+   "at": 25.286,
+   "until": 26.768
   },
   {
    "text": "In an *apron.*",
-   "at": 26.92,
-   "until": 28.215
+   "at": 26.768,
+   "until": 28.019
   },
   {
    "text": "Order ke liye *naam?*",
-   "at": 28.295,
-   "until": 29.763
+   "at": 28.099,
+   "until": 29.567
   },
   {
    "text": "*Batman.*",
-   "at": 30.143,
-   "until": 30.983
+   "at": 29.947,
+   "until": 30.787
   },
   {
    "text": "Beta, khaana *khaya?*",
-   "at": 31.113,
-   "until": 32.692
+   "at": 30.917,
+   "until": 32.496
   },
   {
    "text": "Haan, Maa.",
-   "at": 32.692,
-   "until": 33.384
+   "at": 32.496,
+   "until": 33.188
   },
   {
    "text": "*Library* mein hoon.",
-   "at": 33.384,
-   "until": 34.872
+   "at": 33.188,
+   "until": 34.676
   },
   {
    "text": "Poochoge nahi,",
-   "at": 35.052,
-   "until": 35.846
+   "at": 34.856,
+   "until": 35.651
   },
   {
    "text": "main yahan *kyun?*",
-   "at": 35.846,
-   "until": 37.059
+   "at": 35.651,
+   "until": 36.863
   },
   {
    "text": "Tum poochogi,",
-   "at": 37.089,
-   "until": 38.229
+   "at": 36.893,
+   "until": 38.033
   },
   {
    "text": "Batman *kyun?*",
-   "at": 38.229,
-   "until": 39.665
+   "at": 38.033,
+   "until": 39.469
   },
   {
    "text": "*Nahi.*",
-   "at": 39.845,
-   "until": 40.445
+   "at": 39.649,
+   "until": 40.249
   },
   {
    "text": "Two secrets,",
-   "at": 40.725,
-   "until": 41.52
+   "at": 40.529,
+   "until": 41.487
   },
   {
    "text": "one paper cup.",
-   "at": 41.52,
-   "until": 42.428
+   "at": 41.487,
+   "until": 42.581
   },
   {
    "text": "He took the mop.",
-   "at": 42.428,
-   "until": 43.45
+   "at": 42.581,
+   "until": 43.813
   },
   {
    "text": "She slept for",
-   "at": 43.45,
-   "until": 44.301
+   "at": 43.813,
+   "until": 44.839
   },
   {
    "text": "nine whole *minutes.*",
-   "at": 44.301,
-   "until": 45.827
+   "at": 44.839,
+   "until": 46.632
   },
   {
    "text": "At four forty-nine,",
-   "at": 47.207,
-   "until": 48.282
+   "at": 48.012,
+   "until": 49.088
   },
   {
    "text": "the door *opened.*",
-   "at": 48.282,
-   "until": 49.526
+   "at": 49.088,
+   "until": 50.332
   },
   {
    "text": "Ek chai.",
-   "at": 49.606,
-   "until": 50.196
+   "at": 50.412,
+   "until": 51.001
   },
   {
    "text": "*Dhaai* chammach cheeni.",
-   "at": 50.196,
-   "until": 51.948
+   "at": 51.001,
+   "until": 52.754
   },
   {
    "text": "Hostel rule nine:",
-   "at": 52.028,
-   "until": 53.115
+   "at": 52.834,
+   "until": 53.921
   },
   {
    "text": "work at night,",
-   "at": 53.115,
-   "until": 54.031
+   "at": 53.921,
+   "until": 54.837
   },
   {
    "text": "lose your *room.*",
-   "at": 54.031,
-   "until": 55.339
+   "at": 54.837,
+   "until": 56.144
   },
   {
    "text": "Kabir. Yahan *kaam* karte ho?",
-   "at": 55.469,
-   "until": 57.263
+   "at": 56.274,
+   "until": 58.069
   },
   {
    "text": "Haan, sir.",
-   "at": 58.243,
-   "until": 58.838
+   "at": 59.049,
+   "until": 59.644
   },
   {
    "text": "*Main* karta hoon.",
-   "at": 58.838,
-   "until": 60.049
+   "at": 59.644,
+   "until": 60.854
   }
  ],
- "duration": 64.03333333333333,
+ "duration": 64.83333333333333,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
    [
     3.75,
-    44.225
+    44.029
    ],
    [
     6.734,
@@ -590,7 +1307,7 @@
    ],
    [
     61.634,
-    73.013
+    74.009
    ]
   ],
   "files": [
