@@ -3,9 +3,10 @@
 usage: python hear_film.py <script.json> <film.mp4>
 
 Cuts every line out of the mixed sound and lets speech recognition write down what it hears. Prints a score for each line (1 is word for
-word; numbers written as digits cost a little) and ends with an error when a line is below LOST.
+word) and ends with an error when a line is below LOST.
 """
 import json
+import re
 import subprocess
 import sys
 
@@ -18,6 +19,25 @@ import hear_hi
 LOST = 0.55
 BEFORE, AFTER = 0.12, 0.2  # seconds around a line
 SILENCE = 0.3              # the listener wants a little nothing at both ends
+
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def number(n):
+    """98 -> ninety eight, for numbers below a million"""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + (f" {ONES[n % 10]}" if n % 10 else "")
+    size, name = (100, "hundred") if n < 1000 else (1000, "thousand")
+    return f"{number(n // size)} {name}" + (f" {number(n % size)}" if n % size else "")
+
+
+def spelled(text):
+    """The listener writes 98% and 40,000 where the script says the words."""
+    words = re.sub(r"\d{1,3}(?:,\d{3})+|\d+", lambda m: number(int(m[0].replace(",", ""))) if len(m[0].replace(",", "")) < 7 else m[0], text)
+    return words.replace("%", " percent")
 
 
 def soundtrack(film):
@@ -37,7 +57,7 @@ def understood(model, wave, line, hindi):
     wanted = [text.replace("*", "") for text in (line.get("say") or line["text"], line["text"])]
     parts, _ = model.transcribe(wave, language="hi" if hindi else "en", beam_size=5, condition_on_previous_text=False)
     heard = " ".join(part.text.strip() for part in parts)
-    return (hear_hi.judge(heard, wanted, line["secs"]) if hindi else hear.likeness(heard, wanted)), heard
+    return (hear_hi.judge(heard, wanted, line["secs"]) if hindi else hear.likeness(spelled(heard), [spelled(text) for text in wanted])), heard
 
 
 def main(script_path, film):
