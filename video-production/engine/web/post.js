@@ -5,6 +5,16 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 
+// One broken pixel (NaN or infinity) from any shader would be spread over the whole picture by the bloom. This pass replaces it with the mean of its healthy neighbours.
+const SAFE = {
+  uniforms: { tDiffuse: { value: null } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  fragmentShader: `varying vec2 vUv; uniform sampler2D tDiffuse;
+    bool bad(vec3 c){ return !(min(c.r, min(c.g, c.b)) > -1e3 && max(c.r, max(c.g, c.b)) < 6e4); }
+    void main(){ vec4 c = texture2D(tDiffuse, vUv); if (bad(c.rgb)) { vec2 e = 1.0/vec2(textureSize(tDiffuse, 0)); vec3 sum = vec3(0.0); float n = 0.0;
+      for (int r = 2; r < 7 && n < 1.0; r += 2) for (int i = 0; i < 8; i++) { float a = float(i)*0.7854; vec3 q = texture2D(tDiffuse, vUv + vec2(cos(a), sin(a))*e*float(r)).rgb; if (!bad(q)) { sum += q; n += 1.0; } }
+      c = vec4(sum/max(n, 1.0), 1.0); } gl_FragColor = c; }`,
+};
 const GRADE = {
   uniforms: { tDiffuse: { value: null }, exposure: { value: 1 }, sat: { value: 1 }, mono: { value: 0 }, flash: { value: 0 }, dark: { value: 0 }, vig: { value: 0.55 }, time: { value: 0 }, tint: { value: new THREE.Color('#ffffff') }, ab: { value: 0 } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
@@ -17,7 +27,7 @@ const GRADE = {
 };
 export class Post {
   constructor(renderer, scene, camera, w, h, samples) {
-    const rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, samples }); this.c = new EffectComposer(renderer, rt); this.c.addPass(new RenderPass(scene, camera));
+    const rt = new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, samples }); this.c = new EffectComposer(renderer, rt); this.c.addPass(new RenderPass(scene, camera)); this.c.addPass(new ShaderPass(SAFE));
     this.bloom = new UnrealBloomPass(new THREE.Vector2(w / 2, h / 2), 0.5, 0.42, 0.95); this.bloom.setSize(w / 2, h / 2); this.c.addPass(this.bloom); this.g = new ShaderPass(GRADE); this.c.addPass(this.g);
   }
   render(t, G = {}) { const u = this.g.uniforms; u.exposure.value = G.exposure ?? 1; u.sat.value = G.sat ?? 1.08; u.mono.value = G.mono ?? 0; u.flash.value = G.flash ?? 0; u.dark.value = G.dark ?? 0; u.vig.value = G.vig ?? 0.55; u.ab.value = G.ab ?? 0; u.time.value = t % 7; u.tint.value.set(G.tint ?? '#ffffff'); this.bloom.strength = (G.bloom ?? 0.6) * 0.72; this.c.render(); }
