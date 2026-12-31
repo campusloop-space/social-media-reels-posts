@@ -2,7 +2,7 @@
  "title": "Your bucket has/the same *rights*",
  "slug": "very-good-bucket",
  "fps": 30,
- "coverAt": 2.0,
+ "coverAt": 3.5,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -33,117 +33,1091 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, your bucket has the same rights as *you.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 3.329,
+   "max": 3.349
   },
   {
    "id": "n2",
    "who": "n",
    "text": "At six, it waits for hot water. You are *asleep.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 3.829,
+   "secs": 3.626,
+   "max": 3.646
   },
   {
    "id": "n3",
    "who": "n",
    "text": "It can vote, too. Our hostel secretary is *green.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 7.805,
+   "secs": 2.982,
+   "max": 3.002
   },
   {
    "id": "n4",
    "who": "n",
    "text": "So Dev sent his everywhere. To maths. To a birthday. To a *date.*",
    "gap": 0.3,
-   "say": "So Dave sent his everywhere. To maths. To a birthday. To a date."
+   "say": "So Dave sent his everywhere. To maths. To a birthday. To a date.",
+   "at": 11.186,
+   "secs": 4.724,
+   "max": 4.744
   },
   {
    "id": "n5",
    "who": "n",
    "text": "She wants to see it *again.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 16.21,
+   "secs": 1.681,
+   "max": 1.701
   },
   {
    "id": "n6",
    "who": "n",
    "text": "After one month, the bucket had friends. Dev had a *bed.*",
    "gap": 0.5,
-   "say": "After one month, the bucket had friends. Dave had a bed."
+   "say": "After one month, the bucket had friends. Dave had a bed.",
+   "at": 18.341,
+   "secs": 4.02,
+   "max": 4.04
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Then a first year stopped *him.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 22.86,
+   "secs": 1.974,
+   "max": 1.994
   },
   {
    "id": "f1",
    "who": "fresher",
    "text": "Thank you for yesterday. You really *listen.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 25.134,
+   "secs": 2.101,
+   "max": 2.121
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Yesterday, Dev was *asleep.*",
    "gap": 0.45,
-   "say": "Yesterday, Dave was asleep."
+   "say": "Yesterday, Dave was asleep.",
+   "at": 27.585,
+   "secs": 1.648,
+   "max": 1.668
   },
   {
    "id": "n9",
    "who": "n",
    "text": "So he followed the *bucket.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 29.683,
+   "secs": 1.509,
+   "max": 1.529
   },
   {
    "id": "n10",
    "who": "n",
    "text": "On the roof, the boy talked to it for two *hours.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 31.542,
+   "secs": 3.577,
+   "max": 3.597
   },
   {
    "id": "n11",
    "who": "n",
    "text": "It did not look at its phone *once.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 35.519,
+   "secs": 2.057,
+   "max": 2.077
   },
   {
    "id": "n12",
    "who": "n",
    "text": "It was empty. So there was *room.*",
-   "gap": 1.2
+   "gap": 1.2,
+   "at": 37.976,
+   "secs": 1.815,
+   "max": 1.835
   },
   {
    "id": "n13",
    "who": "n",
    "text": "The next evening, Dev went *himself.*",
    "gap": 0.4,
-   "say": "The next evening, Dave went himself."
+   "say": "The next evening, Dave went himself.",
+   "at": 40.991,
+   "secs": 2.134,
+   "max": 2.154
   },
   {
    "id": "f2",
    "who": "fresher",
    "text": "Where is the *bucket?*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 43.525,
+   "secs": 1.079,
+   "max": 1.099
   },
   {
    "id": "d1",
    "who": "dev",
    "text": "It sent *me.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 44.954,
+   "secs": 0.863,
+   "max": 0.883
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Dev said nothing, for two *hours.*",
    "gap": 0.5,
-   "say": "Dave said nothing, for two hours."
+   "say": "Dave said nothing, for two hours.",
+   "at": 46.816,
+   "secs": 2.464,
+   "max": 2.484
   },
   {
    "id": "n15",
    "who": "n",
    "text": "He was a very good *bucket.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 49.781,
+   "secs": 1.937,
+   "max": 1.957
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [
+  {
+   "fx": "amb_room",
+   "line": "n1",
+   "plus": -0.15,
+   "gain": 0.6,
+   "secs": 3.86,
+   "at": 0.0
+  },
+  {
+   "fx": "amb_room",
+   "line": "n2",
+   "plus": -0.12,
+   "gain": 0.55,
+   "secs": 4.13,
+   "at": 3.709
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n3",
+   "plus": -0.12,
+   "gain": 0.45,
+   "secs": 3.53,
+   "at": 7.685
+  },
+  {
+   "fx": "amb_room",
+   "line": "n4",
+   "plus": -0.12,
+   "gain": 0.5,
+   "secs": 2.9,
+   "at": 11.066
+  },
+  {
+   "fx": "amb_cafe",
+   "line": "n4",
+   "plus": 2.63,
+   "gain": 0.6,
+   "secs": 1.23,
+   "at": 13.816
+  },
+  {
+   "fx": "amb_night",
+   "line": "n4",
+   "plus": 3.709,
+   "gain": 0.6,
+   "secs": 3.48,
+   "at": 14.895
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n6",
+   "plus": -0.12,
+   "gain": 0.35,
+   "secs": 4.67,
+   "at": 18.221
+  },
+  {
+   "fx": "amb_room",
+   "line": "n7",
+   "plus": -0.12,
+   "gain": 0.5,
+   "secs": 6.97,
+   "at": 22.74
+  },
+  {
+   "fx": "amb_night",
+   "line": "n9",
+   "plus": -0.12,
+   "gain": 0.7,
+   "secs": 11.46,
+   "at": 29.563
+  },
+  {
+   "fx": "amb_night",
+   "line": "n13",
+   "plus": -0.12,
+   "gain": 0.45,
+   "secs": 5.98,
+   "at": 40.871
+  },
+  {
+   "fx": "amb_night",
+   "line": "n14",
+   "plus": -0.12,
+   "gain": 0.75,
+   "secs": 8.59,
+   "at": 46.696
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": -0.1,
+   "gain": 0.2,
+   "freq": 700,
+   "at": 0.05
+  },
+  {
+   "fx": "click",
+   "line": "n1",
+   "plus": 0.15,
+   "gain": 0.12,
+   "at": 0.3
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": 0.9,
+   "gain": 0.14,
+   "secs": 0.3,
+   "at": 1.05
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 1.35,
+   "gain": 0.12,
+   "freq": 1500,
+   "at": 1.5
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 1.57,
+   "gain": 0.1,
+   "freq": 1500,
+   "at": 1.72
+  },
+  {
+   "fx": "click",
+   "line": "n1",
+   "plus": 2.447,
+   "gain": 0.22,
+   "at": 2.597
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 2.547,
+   "gain": 0.2,
+   "freq": 700,
+   "at": 2.697
+  },
+  {
+   "fx": "whoosh",
+   "line": "n2",
+   "plus": -0.12,
+   "gain": 0.08,
+   "at": 3.709
+  },
+  {
+   "fx": "splash",
+   "line": "n2",
+   "plus": -0.02,
+   "gain": 0.08,
+   "at": 3.809
+  },
+  {
+   "fx": "rain",
+   "line": "n2",
+   "plus": -0.12,
+   "gain": 0.06,
+   "secs": 2.4,
+   "at": 3.709
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 0.48,
+   "gain": 0.08,
+   "at": 4.309
+  },
+  {
+   "fx": "slurp",
+   "line": "n2",
+   "plus": 2.456,
+   "gain": 0.05,
+   "secs": 0.6,
+   "at": 6.285
+  },
+  {
+   "fx": "slurp",
+   "line": "n2",
+   "plus": 3.106,
+   "gain": 0.05,
+   "secs": 0.6,
+   "at": 6.935
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 0.33,
+   "gain": 0.14,
+   "secs": 0.3,
+   "at": 8.135
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 0.38,
+   "gain": 0.14,
+   "at": 8.185
+  },
+  {
+   "fx": "knock",
+   "line": "n3",
+   "plus": 0.63,
+   "gain": 0.07,
+   "at": 8.435
+  },
+  {
+   "fx": "brass",
+   "line": "n3",
+   "plus": 1.099,
+   "gain": 0.06,
+   "at": 8.904
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 1.699,
+   "gain": 0.12,
+   "at": 9.504
+  },
+  {
+   "fx": "crowd",
+   "line": "n3",
+   "plus": 1.799,
+   "gain": 0.13,
+   "at": 9.604
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 1.949,
+   "gain": 0.07,
+   "at": 9.754
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.109,
+   "gain": 0.07,
+   "at": 9.914
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.269,
+   "gain": 0.07,
+   "at": 10.074
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.429,
+   "gain": 0.07,
+   "at": 10.234
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.589,
+   "gain": 0.07,
+   "at": 10.394
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.749,
+   "gain": 0.07,
+   "at": 10.554
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 2.909,
+   "gain": 0.07,
+   "at": 10.714
+  },
+  {
+   "fx": "click",
+   "line": "n3",
+   "plus": 3.069,
+   "gain": 0.07,
+   "at": 10.874
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": -0.02,
+   "gain": 0.14,
+   "secs": 0.6,
+   "at": 11.166
+  },
+  {
+   "fx": "click",
+   "line": "n4",
+   "plus": 0.93,
+   "gain": 0.1,
+   "at": 12.116
+  },
+  {
+   "fx": "school",
+   "line": "n4",
+   "plus": 1.887,
+   "gain": 0.1,
+   "at": 13.073
+  },
+  {
+   "fx": "ding",
+   "line": "n4",
+   "plus": 2.137,
+   "gain": 0.1,
+   "at": 13.323
+  },
+  {
+   "fx": "whoosh",
+   "line": "n4",
+   "plus": 2.63,
+   "gain": 0.08,
+   "at": 13.816
+  },
+  {
+   "fx": "pop",
+   "line": "n4",
+   "plus": 2.68,
+   "gain": 0.2,
+   "at": 13.866
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 3.709,
+   "gain": 0.07,
+   "freq": 523,
+   "at": 14.895
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 3.959,
+   "gain": 0.06,
+   "freq": 659,
+   "at": 15.145
+  },
+  {
+   "fx": "heart",
+   "line": "n5",
+   "plus": 0.18,
+   "gain": 0.12,
+   "at": 16.39
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 0.93,
+   "gain": 0.1,
+   "secs": 0.6,
+   "at": 17.14
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 0.98,
+   "gain": 0.12,
+   "secs": 0.3,
+   "at": 17.19
+  },
+  {
+   "fx": "pop",
+   "line": "n5",
+   "plus": 1.18,
+   "gain": 0.16,
+   "at": 17.39
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.0,
+   "gain": 0.06,
+   "at": 18.341
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.16,
+   "gain": 0.06,
+   "at": 18.501
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.32,
+   "gain": 0.06,
+   "at": 18.661
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.48,
+   "gain": 0.06,
+   "at": 18.821
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 0.64,
+   "gain": 0.06,
+   "at": 18.981
+  },
+  {
+   "fx": "pop",
+   "line": "n6",
+   "plus": 0.66,
+   "gain": 0.14,
+   "at": 19.001
+  },
+  {
+   "fx": "pop",
+   "line": "n6",
+   "plus": 1.16,
+   "gain": 0.12,
+   "at": 19.501
+  },
+  {
+   "fx": "click",
+   "line": "n6",
+   "plus": 1.808,
+   "gain": 0.2,
+   "at": 20.149
+  },
+  {
+   "fx": "knock",
+   "line": "n6",
+   "plus": 1.818,
+   "gain": 0.1,
+   "at": 20.159
+  },
+  {
+   "fx": "whoosh",
+   "line": "n6",
+   "plus": 2.413,
+   "gain": 0.1,
+   "at": 20.754
+  },
+  {
+   "fx": "buzz",
+   "line": "n6",
+   "plus": 2.913,
+   "gain": 0.07,
+   "at": 21.254
+  },
+  {
+   "fx": "knock",
+   "line": "n7",
+   "plus": -0.08,
+   "gain": 0.08,
+   "at": 22.78
+  },
+  {
+   "fx": "knock",
+   "line": "n7",
+   "plus": 0.06,
+   "gain": 0.08,
+   "at": 22.92
+  },
+  {
+   "fx": "knock",
+   "line": "n7",
+   "plus": 0.2,
+   "gain": 0.08,
+   "at": 23.06
+  },
+  {
+   "fx": "knock",
+   "line": "n7",
+   "plus": 0.34,
+   "gain": 0.08,
+   "at": 23.2
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 0.36,
+   "gain": 0.14,
+   "secs": 0.3,
+   "at": 23.22
+  },
+  {
+   "fx": "click",
+   "line": "n7",
+   "plus": 0.63,
+   "gain": 0.05,
+   "at": 23.49
+  },
+  {
+   "fx": "click",
+   "line": "n7",
+   "plus": 1.13,
+   "gain": 0.05,
+   "at": 23.99
+  },
+  {
+   "fx": "knock",
+   "line": "f1",
+   "plus": 1.568,
+   "gain": 0.07,
+   "at": 26.702
+  },
+  {
+   "fx": "knock",
+   "line": "f1",
+   "plus": 2.018,
+   "gain": 0.07,
+   "at": 27.152
+  },
+  {
+   "fx": "slurp",
+   "line": "n8",
+   "plus": 0.08,
+   "gain": 0.06,
+   "secs": 0.7,
+   "at": 27.665
+  },
+  {
+   "fx": "tick",
+   "line": "n8",
+   "plus": 1.471,
+   "gain": 0.1,
+   "freq": 420,
+   "at": 29.056
+  },
+  {
+   "fx": "buzz",
+   "line": "n9",
+   "plus": 0.33,
+   "gain": 0.07,
+   "at": 30.013
+  },
+  {
+   "fx": "tick",
+   "line": "n9",
+   "plus": 0.47,
+   "gain": 0.16,
+   "freq": 900,
+   "at": 30.153
+  },
+  {
+   "fx": "buzz",
+   "line": "n9",
+   "plus": 0.93,
+   "gain": 0.07,
+   "at": 30.613
+  },
+  {
+   "fx": "tick",
+   "line": "n9",
+   "plus": 1.07,
+   "gain": 0.16,
+   "freq": 900,
+   "at": 30.753
+  },
+  {
+   "fx": "knock",
+   "line": "n9",
+   "plus": 0.58,
+   "gain": 0.05,
+   "at": 30.263
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 0.78,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 30.463
+  },
+  {
+   "fx": "pop",
+   "line": "n9",
+   "plus": 1.1,
+   "gain": 0.12,
+   "at": 30.783
+  },
+  {
+   "fx": "splash",
+   "line": "n10",
+   "plus": 3.066,
+   "gain": 0.05,
+   "at": 34.608
+  },
+  {
+   "fx": "tick",
+   "line": "n11",
+   "plus": 0.3,
+   "gain": 0.16,
+   "freq": 1200,
+   "at": 35.819
+  },
+  {
+   "fx": "click",
+   "line": "n11",
+   "plus": 1.631,
+   "gain": 0.12,
+   "at": 37.15
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": -0.02,
+   "gain": 0.05,
+   "freq": 196,
+   "at": 37.956
+  },
+  {
+   "fx": "splash",
+   "line": "n12",
+   "plus": 0.88,
+   "gain": 0.03,
+   "at": 38.856
+  },
+  {
+   "fx": "knock",
+   "line": "n13",
+   "plus": 0.28,
+   "gain": 0.08,
+   "at": 41.271
+  },
+  {
+   "fx": "knock",
+   "line": "n13",
+   "plus": 0.66,
+   "gain": 0.08,
+   "at": 41.651
+  },
+  {
+   "fx": "rustle",
+   "line": "n13",
+   "plus": 0.994,
+   "gain": 0.1,
+   "secs": 0.3,
+   "at": 41.985
+  },
+  {
+   "fx": "slurp",
+   "line": "n13",
+   "plus": 1.344,
+   "gain": 0.04,
+   "at": 42.335
+  },
+  {
+   "fx": "knock",
+   "line": "n13",
+   "plus": 1.694,
+   "gain": 0.09,
+   "at": 42.685
+  },
+  {
+   "fx": "knock",
+   "line": "n13",
+   "plus": 1.894,
+   "gain": 0.05,
+   "at": 42.885
+  },
+  {
+   "fx": "knock",
+   "line": "f2",
+   "plus": -0.07,
+   "gain": 0.05,
+   "at": 43.455
+  },
+  {
+   "fx": "knock",
+   "line": "f2",
+   "plus": 0.08,
+   "gain": 0.05,
+   "at": 43.605
+  },
+  {
+   "fx": "knock",
+   "line": "f2",
+   "plus": 0.23,
+   "gain": 0.05,
+   "at": 43.755
+  },
+  {
+   "fx": "tick",
+   "line": "d1",
+   "plus": 0.78,
+   "gain": 0.12,
+   "freq": 500,
+   "at": 45.734
+  },
+  {
+   "fx": "rustle",
+   "line": "n14",
+   "plus": 1.83,
+   "gain": 0.08,
+   "secs": 0.5,
+   "at": 48.646
+  },
+  {
+   "fx": "click",
+   "line": "n15",
+   "plus": 3.237,
+   "gain": 0.06,
+   "at": 53.018
+  },
+  {
+   "fx": "knock",
+   "line": "n15",
+   "plus": 3.657,
+   "gain": 0.07,
+   "at": 53.438
+  },
+  {
+   "fx": "click",
+   "line": "n15",
+   "plus": 3.717,
+   "gain": 0.4,
+   "at": 53.498
+  }
+ ],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.117
+  },
+  {
+   "text": "your bucket has the",
+   "at": 1.117,
+   "until": 2.244
+  },
+  {
+   "text": "same rights as *you.*",
+   "at": 2.244,
+   "until": 3.699
+  },
+  {
+   "text": "At six,",
+   "at": 3.829,
+   "until": 4.445
+  },
+  {
+   "text": "it waits for hot water.",
+   "at": 4.445,
+   "until": 6.155
+  },
+  {
+   "text": "You are *asleep.*",
+   "at": 6.155,
+   "until": 7.675
+  },
+  {
+   "text": "It can vote, too.",
+   "at": 7.805,
+   "until": 8.874
+  },
+  {
+   "text": "Our hostel secretary is *green.*",
+   "at": 8.874,
+   "until": 11.006
+  },
+  {
+   "text": "So Dev sent his everywhere.",
+   "at": 11.186,
+   "until": 13.143
+  },
+  {
+   "text": "To maths.",
+   "at": 13.143,
+   "until": 13.886
+  },
+  {
+   "text": "To a birthday.",
+   "at": 13.886,
+   "until": 14.965
+  },
+  {
+   "text": "To a *date.*",
+   "at": 14.965,
+   "until": 16.13
+  },
+  {
+   "text": "She wants to see it *again.*",
+   "at": 16.21,
+   "until": 18.111
+  },
+  {
+   "text": "After one month,",
+   "at": 18.341,
+   "until": 19.527
+  },
+  {
+   "text": "the bucket had friends.",
+   "at": 19.527,
+   "until": 21.174
+  },
+  {
+   "text": "Dev had a *bed.*",
+   "at": 21.174,
+   "until": 22.58
+  },
+  {
+   "text": "Then a first year stopped *him.*",
+   "at": 22.86,
+   "until": 25.054
+  },
+  {
+   "text": "Thank you for yesterday.",
+   "at": 25.134,
+   "until": 26.272
+  },
+  {
+   "text": "You really *listen.*",
+   "at": 26.272,
+   "until": 27.455
+  },
+  {
+   "text": "Yesterday, Dev was *asleep.*",
+   "at": 27.585,
+   "until": 29.453
+  },
+  {
+   "text": "So he followed the *bucket.*",
+   "at": 29.683,
+   "until": 31.412
+  },
+  {
+   "text": "On the roof,",
+   "at": 31.542,
+   "until": 32.469
+  },
+  {
+   "text": "the boy talked to",
+   "at": 32.469,
+   "until": 33.728
+  },
+  {
+   "text": "it for two *hours.*",
+   "at": 33.728,
+   "until": 35.339
+  },
+  {
+   "text": "It did not look",
+   "at": 35.519,
+   "until": 36.416
+  },
+  {
+   "text": "at its phone *once.*",
+   "at": 36.416,
+   "until": 37.796
+  },
+  {
+   "text": "It was empty.",
+   "at": 37.976,
+   "until": 38.712
+  },
+  {
+   "text": "So there was *room.*",
+   "at": 38.712,
+   "until": 40.011
+  },
+  {
+   "text": "The next evening,",
+   "at": 40.991,
+   "until": 42.005
+  },
+  {
+   "text": "Dev went *himself.*",
+   "at": 42.005,
+   "until": 43.345
+  },
+  {
+   "text": "Where is the *bucket?*",
+   "at": 43.525,
+   "until": 44.824
+  },
+  {
+   "text": "It sent *me.*",
+   "at": 44.954,
+   "until": 46.036
+  },
+  {
+   "text": "Dev said nothing,",
+   "at": 46.816,
+   "until": 48.082
+  },
+  {
+   "text": "for two *hours.*",
+   "at": 48.082,
+   "until": 49.501
+  },
+  {
+   "text": "He was a very good *bucket.*",
+   "at": 49.781,
+   "until": 51.917
+  }
+ ],
+ "duration": 55.13333333333333,
+ "song": {
+  "file": "story-straight-face.mp3",
+  "parts": [
+   [
+    0.0,
+    13.145
+   ],
+   [
+    21.908,
+    56.811
+   ],
+   [
+    70.897,
+    77.982
+   ]
+  ],
+  "level": 0.85
+ }
 }
