@@ -1,7 +1,7 @@
 #!/bin/bash
 # cloud.sh: from a committed reel to a scheduled one. GitHub renders, this computer mixes and uploads.
 #   cloud.sh render <reel>...        push main, make sure GitHub has it, then start a "Render reel" run for each reel
-#   cloud.sh after <reel>:<run>      wait for that run, then finish.sh (at most two at a time here) and look
+#   cloud.sh after <reel>:<run>...   for each: wait for that run, then finish.sh (at most two at a time here) and look
 #   cloud.sh look <reel>             contact sheet of the finished film, and its frozen or black moments
 #   cloud.sh hear <reel>...          start "Hear film": are all spoken lines still understood in the finished film?
 #   cloud.sh heard <run>             its result: every line below 0.8
@@ -56,4 +56,4 @@ ready() {
   git add plan "$@"; for cover in reels/{dk,sf}-*/cover-540.jpg; do [ -f "$cover" ] && git add "$cover"; done
   git commit -qm "$subject"${TRAILER:+$'\n\n'"$TRAILER"}; push && echo "pushed $(git rev-parse --short HEAD)"
 }
-case ${1:-} in render|after|look|hear|heard|heard_one|ready) "$@";; *) sed -n '2,9p' "$self"; exit 2;; esac
+case ${1:-} in after) shift; for one in "$@"; do after "$one" & sleep 3; done; wait;; render|look|hear|heard|heard_one|ready) "$@";; *) sed -n '2,9p' "$self"; exit 2;; esac
