@@ -100,7 +100,7 @@
   {
    "id": "n11",
    "who": "n",
-   "text": "The cupboard, three hundred kilos. Naina, *fifty.*",
+   "text": "The cupboard weighs three hundred kilos. Naina weighs *fifty.*",
    "gap": 0.4,
    "say": "The cupboard, three hundred kilos. Nay-nah, fifty."
   },
