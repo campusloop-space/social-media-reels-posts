@@ -33,7 +33,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 24 | Tue 05 Jan | 09:35 | [Viva? Checkmate.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-06-viva-chess.mp4) | aura | ready |
 | 25 | Tue 05 Jan | 13:05 | [The bill has one extra line](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-12-extra-line.mp4) | story | ready |
 | 26 | Tue 05 Jan | 18:05 | [Seventy-Five S1 E4: Exhibit Plus Four](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-104-exhibit-plus-four.mp4) | seventyfive | in the making |
-| 27 | Tue 05 Jan | 21:05 | [Daksha S1 E5: Tell Him Yourself](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-105-tell-him-yourself.mp4) | daksha | in the making |
+| 27 | Tue 05 Jan | 21:05 | [Daksha S1 E5: Tell Him Yourself](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-105-tell-him-yourself.mp4) | daksha | ready |
 | 28 | Wed 06 Jan | 09:35 | [Extra sheet?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-09-extra-sheet.mp4) | aura | ready |
 | 29 | Wed 06 Jan | 13:05 | [After 2 a.m. he can hear you think](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-07-after-two.mp4) | story | ready |
 | 30 | Wed 06 Jan | 18:05 | [Seventy-Five S1 E5: One Hundred and Two](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-105-one-hundred-and-two.mp4) | seventyfive | in the making |

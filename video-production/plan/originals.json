@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T06:51:55+05:30",
+ "updated": "2026-12-31T07:03:16+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -68,8 +68,8 @@
      "text": "Prince catches his silent uncle teaching the parrot to talk at two at night, and hears what the lessons are for.",
      "at": "2027-01-05T21:05:00+05:30",
      "seconds": 60,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-105-tell-him-yourself/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-105.mp4",
      "instagram": null
     },
     {
@@ -211,7 +211,7 @@
      "hook": "Arrested for playing Uno",
      "text": "Thrown out of the hostel over a card game, Kabir follows the owl to a night cafe and finds the topper behind the counter. Then sir comes in for tea.",
      "at": "2027-01-05T18:05:00+05:30",
-     "seconds": 64,
+     "seconds": 65,
      "cover": null,
      "video": null,
      "instagram": null
