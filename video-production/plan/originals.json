@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:48:25+05:30",
+ "updated": "2026-12-31T08:56:18+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -92,8 +92,8 @@
      "text": "The girl he loves is in hiding and calls him through a feather at sunset, until one evening she knocks on his door ten minutes early.",
      "at": "2027-01-07T21:05:00+05:30",
      "seconds": 58,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-107-four-minutes-at-sunset/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-107.mp4",
      "instagram": null
     },
     {
@@ -224,8 +224,8 @@
      "text": "Kabir has a fever and a two-hour lab. Meher pushes him to class on the warden's chair until she finds out why he is ill.",
      "at": "2027-01-06T18:05:00+05:30",
      "seconds": 63,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-105-one-hundred-and-two/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-105.mp4",
      "instagram": null
     },
     {
