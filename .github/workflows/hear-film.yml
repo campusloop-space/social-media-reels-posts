@@ -1,0 +1,48 @@
+name: Hear film
+
+# Listens to finished reels in the release and says which spoken lines get lost under the music (engine/hear_film.py).
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: 'Folder names under video-production/reels, as a JSON list'
+        required: true
+      release:
+        description: The release that holds the films
+        default: aura-01
+
+permissions:
+  contents: read
+
+jobs:
+  hear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        reel: ${{ fromJSON(inputs.reels) }}
+    defaults:
+      run:
+        working-directory: video-production/engine
+    env:
+      REEL: ${{ matrix.reel }}
+      RELEASE: ${{ inputs.release }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install soundfile scipy numpy faster-whisper==1.2.1
+      - run: |
+          command -v ffmpeg || { sudo apt-get update -q; sudo apt-get install -yq --no-install-recommends ffmpeg; }
+      - run: gh release download "$RELEASE" -R "$GITHUB_REPOSITORY" -p "$REEL.mp4" -O film.mp4
+      - run: |
+          set -o pipefail
+          python hear_film.py "../reels/$REEL/script.json" film.mp4 | tee heard.txt
+      - if: always()
+        run: '{ echo "### $REEL"; echo "~~~"; cat heard.txt; echo "~~~"; } >> "$GITHUB_STEP_SUMMARY"'
