@@ -37,7 +37,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 28 | Wed 06 Jan | 09:35 | [Extra sheet?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-09-extra-sheet.mp4) | aura | ready |
 | 29 | Wed 06 Jan | 13:05 | [After 2 a.m. he can hear you think](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-07-after-two.mp4) | story | ready |
 | 30 | Wed 06 Jan | 18:05 | [Seventy-Five S1 E5: One Hundred and Two](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-105-one-hundred-and-two.mp4) | seventyfive | in the making |
-| 31 | Wed 06 Jan | 21:05 | [Daksha S1 E6: Elbows](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-106-elbows.mp4) | score | in the making |
+| 31 | Wed 06 Jan | 21:05 | [Daksha S1 E6: Elbows](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-106-elbows.mp4) | daksha | in the making |
 | 32 | Thu 07 Jan | 09:35 | [Your weakness?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-10-weakness.mp4) | aura | ready |
 | 33 | Thu 07 Jan | 13:05 | [The dal knows who misses you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-08-dal.mp4) | story | ready |
 | 34 | Thu 07 Jan | 18:05 | [Seventy-Five S1 E6: Out of Order](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-106-out-of-order.mp4) | seventyfive | in the making |
