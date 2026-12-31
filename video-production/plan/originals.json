@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T09:35:28+05:30",
+ "updated": "2026-12-31T09:39:41+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -308,8 +308,8 @@
      "text": "The last lab. He needs it, she is not there, and everybody waits for the best proxy in the college to do her voice.",
      "at": "2027-01-13T18:05:00+05:30",
      "seconds": 66,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-112-present/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-112.mp4",
      "instagram": null
     }
    ]
