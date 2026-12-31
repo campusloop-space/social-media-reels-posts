@@ -71,7 +71,7 @@ async function openPage(port) {
   failed.catch(() => {});
   page.on('pageerror', (e) => { console.error('[pageerror]', e.stack || e.message); fail(e); });
   await page.goto(`http://127.0.0.1:${port}/?reel=${reel}&w=${W}&h=${H}&aa=${AA}&scale=${SCALE}`);
-  await Promise.race([failed, page.waitForFunction(() => window.__loaded === true, null, { timeout: 90000 })]);
+  await Promise.race([failed, page.waitForFunction(() => window.__loaded === true, null, { timeout: 400_000 })]);
   return { browser, page };
 }
 
