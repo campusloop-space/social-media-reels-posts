@@ -1,7 +1,7 @@
 {
  "slug": "elbows",
  "fps": 24,
- "coverAt": 1,
+ "coverAt": 10.24,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -10,7 +10,654 @@
    60
   ]
  },
- "fx": [],
+ "fx": [
+  {
+   "fx": "amb_night",
+   "line": "n1",
+   "plus": -0.12,
+   "gain": 1.0,
+   "secs": 2.25,
+   "at": 0.03
+  },
+  {
+   "fx": "amb_room",
+   "line": "n1",
+   "plus": 2.133,
+   "gain": 0.7,
+   "secs": 1.68,
+   "at": 2.283
+  },
+  {
+   "fx": "amb_night",
+   "line": "n1",
+   "plus": 2.633,
+   "gain": 0.45,
+   "secs": 1.18,
+   "at": 2.783
+  },
+  {
+   "fx": "amb_night",
+   "line": "n2",
+   "plus": -0.12,
+   "gain": 0.9,
+   "secs": 18.92,
+   "at": 3.963
+  },
+  {
+   "fx": "amb_night",
+   "line": "n4",
+   "plus": -0.12,
+   "gain": 0.8,
+   "secs": 1.02,
+   "at": 22.884
+  },
+  {
+   "fx": "amb_room",
+   "line": "n4",
+   "plus": 0.901,
+   "gain": 0.7,
+   "secs": 1.38,
+   "at": 23.905
+  },
+  {
+   "fx": "amb_night",
+   "line": "d3",
+   "plus": -0.12,
+   "gain": 0.6,
+   "secs": 11.48,
+   "at": 25.285
+  },
+  {
+   "fx": "amb_room",
+   "line": "d5",
+   "plus": -0.12,
+   "gain": 1.0,
+   "secs": 10.28,
+   "at": 36.76
+  },
+  {
+   "fx": "amb_night",
+   "line": "a4",
+   "plus": -0.12,
+   "gain": 0.8,
+   "secs": 7.74,
+   "at": 47.036
+  },
+  {
+   "fx": "amb_room",
+   "line": "d8",
+   "plus": -0.3,
+   "gain": 0.6,
+   "secs": 7.37,
+   "at": 55.63
+  },
+  {
+   "fx": "shimmer",
+   "line": "n1",
+   "plus": -0.1,
+   "gain": 0.07,
+   "secs": 2.1,
+   "at": 0.05
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 2.133,
+   "gain": 0.1,
+   "freq": 523,
+   "at": 2.283
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": 2.153,
+   "gain": 0.1,
+   "secs": 0.6,
+   "at": 2.303
+  },
+  {
+   "fx": "shimmer",
+   "line": "n1",
+   "plus": 2.233,
+   "gain": 0.05,
+   "secs": 1.3,
+   "at": 2.383
+  },
+  {
+   "fx": "chime",
+   "line": "n2",
+   "plus": -0.1,
+   "gain": 0.12,
+   "freq": 98,
+   "at": 3.983
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 0.2,
+   "gain": 0.16,
+   "at": 4.283
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 0.75,
+   "gain": 0.16,
+   "at": 4.833
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 1.3,
+   "gain": 0.16,
+   "at": 5.383
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 0.2,
+   "gain": 0.07,
+   "secs": 0.4,
+   "freq": 90,
+   "at": 4.283
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 0.75,
+   "gain": 0.07,
+   "secs": 0.4,
+   "freq": 90,
+   "at": 4.833
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 1.3,
+   "gain": 0.07,
+   "secs": 0.4,
+   "freq": 90,
+   "at": 5.383
+  },
+  {
+   "fx": "boom",
+   "line": "n2",
+   "plus": 2.428,
+   "gain": 0.2,
+   "secs": 1.4,
+   "freq": 52,
+   "at": 6.511
+  },
+  {
+   "fx": "glass",
+   "line": "n2",
+   "plus": 2.448,
+   "gain": 0.1,
+   "at": 6.531
+  },
+  {
+   "fx": "chime",
+   "line": "n2",
+   "plus": 2.478,
+   "gain": 0.14,
+   "freq": 196,
+   "at": 6.561
+  },
+  {
+   "fx": "riser",
+   "line": "n2",
+   "plus": 1.428,
+   "gain": 0.04,
+   "secs": 1.0,
+   "at": 5.511
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 3.274,
+   "gain": 0.14,
+   "secs": 1.6,
+   "at": 7.357
+  },
+  {
+   "fx": "shimmer",
+   "line": "n2",
+   "plus": 3.274,
+   "gain": 0.09,
+   "secs": 2.8,
+   "at": 7.357
+  },
+  {
+   "fx": "chime",
+   "line": "n2",
+   "plus": 4.034,
+   "gain": 0.12,
+   "freq": 392,
+   "at": 8.117
+  },
+  {
+   "fx": "splash",
+   "line": "d1",
+   "plus": -0.35,
+   "gain": 0.05,
+   "at": 9.59
+  },
+  {
+   "fx": "rustle",
+   "line": "d1",
+   "plus": 0.64,
+   "gain": 0.13,
+   "secs": 0.4,
+   "at": 10.58
+  },
+  {
+   "fx": "rustle",
+   "line": "a1",
+   "plus": 0.25,
+   "gain": 0.1,
+   "secs": 0.4,
+   "at": 12.488
+  },
+  {
+   "fx": "rustle",
+   "line": "d2",
+   "plus": -0.1,
+   "gain": 0.13,
+   "secs": 0.22,
+   "at": 13.469
+  },
+  {
+   "fx": "rustle",
+   "line": "d2",
+   "plus": 0.16,
+   "gain": 0.13,
+   "secs": 0.22,
+   "at": 13.729
+  },
+  {
+   "fx": "rustle",
+   "line": "d2",
+   "plus": 0.36,
+   "gain": 0.13,
+   "secs": 0.22,
+   "at": 13.929
+  },
+  {
+   "fx": "rustle",
+   "line": "d2",
+   "plus": 0.75,
+   "gain": 0.13,
+   "secs": 0.22,
+   "at": 14.319
+  },
+  {
+   "fx": "pop",
+   "line": "a2",
+   "plus": 1.942,
+   "gain": 0.07,
+   "at": 16.688
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 0.0,
+   "gain": 0.07,
+   "freq": 1175,
+   "at": 17.028
+  },
+  {
+   "fx": "shimmer",
+   "line": "n3",
+   "plus": 0.0,
+   "gain": 0.07,
+   "secs": 1.6,
+   "at": 17.028
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 2.952,
+   "gain": 0.1,
+   "at": 19.98
+  },
+  {
+   "fx": "splash",
+   "line": "n3",
+   "plus": 3.412,
+   "gain": 0.34,
+   "at": 20.44
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 4.278,
+   "gain": 0.1,
+   "at": 21.306
+  },
+  {
+   "fx": "splash",
+   "line": "n3",
+   "plus": 4.738,
+   "gain": 0.34,
+   "at": 21.766
+  },
+  {
+   "fx": "whoosh",
+   "line": "n4",
+   "plus": 0.481,
+   "gain": 0.13,
+   "at": 23.485
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 0.851,
+   "gain": 0.22,
+   "secs": 0.4,
+   "at": 23.855
+  },
+  {
+   "fx": "boom",
+   "line": "n4",
+   "plus": 0.901,
+   "gain": 0.12,
+   "secs": 0.5,
+   "freq": 80,
+   "at": 23.905
+  },
+  {
+   "fx": "splash",
+   "line": "n4",
+   "plus": 0.961,
+   "gain": 0.1,
+   "at": 23.965
+  },
+  {
+   "fx": "shimmer",
+   "line": "n4",
+   "plus": 1.001,
+   "gain": 0.06,
+   "secs": 1.2,
+   "at": 24.005
+  },
+  {
+   "fx": "heart",
+   "line": "d3",
+   "plus": -0.05,
+   "gain": 0.24,
+   "at": 25.355
+  },
+  {
+   "fx": "heart",
+   "line": "d3",
+   "plus": 0.476,
+   "gain": 0.24,
+   "at": 25.881
+  },
+  {
+   "fx": "heart",
+   "line": "d3",
+   "plus": 1.002,
+   "gain": 0.24,
+   "at": 26.407
+  },
+  {
+   "fx": "heart",
+   "line": "d3",
+   "plus": 1.528,
+   "gain": 0.24,
+   "at": 26.933
+  },
+  {
+   "fx": "heart",
+   "line": "a3",
+   "plus": -0.03,
+   "gain": 0.32,
+   "at": 27.508
+  },
+  {
+   "fx": "heart",
+   "line": "a3",
+   "plus": 0.496,
+   "gain": 0.32,
+   "at": 28.034
+  },
+  {
+   "fx": "heart",
+   "line": "d4",
+   "plus": 0.0,
+   "gain": 0.16,
+   "at": 28.646
+  },
+  {
+   "fx": "heart",
+   "line": "d4",
+   "plus": 0.75,
+   "gain": 0.16,
+   "at": 29.396
+  },
+  {
+   "fx": "heart",
+   "line": "d4",
+   "plus": 1.5,
+   "gain": 0.16,
+   "at": 30.146
+  },
+  {
+   "fx": "heart",
+   "line": "d4",
+   "plus": 2.25,
+   "gain": 0.16,
+   "at": 30.896
+  },
+  {
+   "fx": "rustle",
+   "line": "d4",
+   "plus": 0.0,
+   "gain": 0.07,
+   "secs": 1.2,
+   "at": 28.646
+  },
+  {
+   "fx": "tick",
+   "line": "d4",
+   "plus": 3.061,
+   "gain": 0.06,
+   "freq": 900,
+   "at": 31.707
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": 0.05,
+   "gain": 0.05,
+   "freq": 262,
+   "at": 33.148
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": 0.05,
+   "gain": 0.05,
+   "freq": 330,
+   "at": 33.148
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": 0.05,
+   "gain": 0.05,
+   "freq": 392,
+   "at": 33.148
+  },
+  {
+   "fx": "shimmer",
+   "line": "n5",
+   "plus": 0.1,
+   "gain": 0.05,
+   "secs": 3.2,
+   "at": 33.198
+  },
+  {
+   "fx": "chime",
+   "line": "d5",
+   "plus": 0.0,
+   "gain": 0.05,
+   "freq": 110,
+   "at": 36.88
+  },
+  {
+   "fx": "chime",
+   "line": "d5",
+   "plus": 0.0,
+   "gain": 0.05,
+   "freq": 1480,
+   "at": 36.88
+  },
+  {
+   "fx": "steps",
+   "line": "d5",
+   "plus": 0.05,
+   "gain": 0.1,
+   "at": 36.93
+  },
+  {
+   "fx": "shimmer",
+   "line": "d5",
+   "plus": 3.678,
+   "gain": 0.05,
+   "secs": 1.8,
+   "at": 40.558
+  },
+  {
+   "fx": "rustle",
+   "line": "d5",
+   "plus": 3.978,
+   "gain": 0.06,
+   "secs": 0.5,
+   "at": 40.858
+  },
+  {
+   "fx": "slurp",
+   "line": "d6",
+   "plus": -0.05,
+   "gain": 0.02,
+   "secs": 2.0,
+   "at": 43.697
+  },
+  {
+   "fx": "shimmer",
+   "line": "d6",
+   "plus": 0.0,
+   "gain": 0.04,
+   "secs": 1.5,
+   "at": 43.747
+  },
+  {
+   "fx": "click",
+   "line": "d6",
+   "plus": 1.598,
+   "gain": 0.14,
+   "at": 45.345
+  },
+  {
+   "fx": "click",
+   "line": "d6",
+   "plus": 2.544,
+   "gain": 0.16,
+   "at": 46.291
+  },
+  {
+   "fx": "shimmer",
+   "line": "d6",
+   "plus": 2.644,
+   "gain": 0.05,
+   "secs": 0.8,
+   "at": 46.391
+  },
+  {
+   "fx": "chime",
+   "line": "d7",
+   "plus": 0.35,
+   "gain": 0.1,
+   "freq": 131,
+   "at": 49.331
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 0.05,
+   "gain": 0.12,
+   "secs": 0.5,
+   "at": 51.659
+  },
+  {
+   "fx": "whoosh",
+   "line": "n6",
+   "plus": 0.644,
+   "gain": 0.18,
+   "at": 52.253
+  },
+  {
+   "fx": "splash",
+   "line": "n6",
+   "plus": 1.144,
+   "gain": 0.2,
+   "at": 52.753
+  },
+  {
+   "fx": "splash",
+   "line": "n6",
+   "plus": 1.444,
+   "gain": 0.15,
+   "at": 53.053
+  },
+  {
+   "fx": "splash",
+   "line": "n6",
+   "plus": 1.704,
+   "gain": 0.11,
+   "at": 53.313
+  },
+  {
+   "fx": "splash",
+   "line": "n6",
+   "plus": 1.914,
+   "gain": 0.08,
+   "at": 53.523
+  },
+  {
+   "fx": "rustle",
+   "line": "a5",
+   "plus": 0.35,
+   "gain": 0.09,
+   "secs": 0.6,
+   "at": 54.064
+  },
+  {
+   "fx": "whoosh",
+   "line": "d8",
+   "plus": 1.423,
+   "gain": 0.08,
+   "at": 57.353
+  },
+  {
+   "fx": "chime",
+   "line": "d8",
+   "plus": 1.473,
+   "gain": 0.12,
+   "freq": 147,
+   "at": 57.403
+  },
+  {
+   "fx": "shimmer",
+   "line": "d8",
+   "plus": 1.323,
+   "gain": 0.05,
+   "secs": 1.2,
+   "at": 57.253
+  }
+ ],
  "plain": true,
  "handle": "@campusloop.space",
  "tail": 3.4,
@@ -93,8 +740,8 @@
    "gap": 0.4,
    "act": 0.45,
    "at": 4.083,
-   "secs": 4.919,
-   "max": 4.939
+   "secs": 5.456,
+   "max": 5.476
   },
   {
    "id": "d1",
@@ -102,7 +749,7 @@
    "text": "Question. What are *these?*",
    "gap": 0.3,
    "act": 0.45,
-   "at": 9.403,
+   "at": 9.94,
    "secs": 1.999,
    "max": 2.019
   },
@@ -112,7 +759,7 @@
    "text": "Those are *elbows.*",
    "gap": 0.2,
    "act": 0.55,
-   "at": 11.701,
+   "at": 12.238,
    "secs": 1.131,
    "max": 1.151
   },
@@ -122,7 +769,7 @@
    "text": "What are they *for?*",
    "gap": 0.25,
    "act": 0.45,
-   "at": 13.033,
+   "at": 13.569,
    "secs": 0.927,
    "max": 0.947
   },
@@ -132,7 +779,7 @@
    "text": "Getting a seat on the *bus.*",
    "gap": 0.5,
    "act": 0.55,
-   "at": 14.209,
+   "at": 14.746,
    "secs": 1.782,
    "max": 1.802
   },
@@ -142,9 +789,9 @@
    "text": "She had galaxies under her skin. She also kept stepping off rocks, forgetting she could not *fly.*",
    "gap": 0.3,
    "act": 0.45,
-   "at": 16.492,
-   "secs": 4.877,
-   "max": 4.897
+   "at": 17.028,
+   "secs": 5.675,
+   "max": 5.695
   },
   {
    "id": "n4",
@@ -152,7 +799,7 @@
    "text": "The third time, I *caught* her.",
    "gap": 0.6,
    "act": 0.35,
-   "at": 21.669,
+   "at": 23.004,
    "secs": 1.802,
    "max": 1.822
   },
@@ -162,7 +809,7 @@
    "text": "Your heart is making a lot of *noise.*",
    "gap": 0.3,
    "act": 0.45,
-   "at": 24.07,
+   "at": 25.405,
    "secs": 1.833,
    "max": 1.853
   },
@@ -172,7 +819,7 @@
    "text": "*Ignore* it.",
    "gap": 0.4,
    "act": 0.55,
-   "at": 26.203,
+   "at": 27.538,
    "secs": 0.708,
    "max": 0.728
   },
@@ -182,7 +829,7 @@
    "text": "If you kiss me, my people will see it from *space.*",
    "gap": 0.7,
    "act": 0.45,
-   "at": 27.311,
+   "at": 28.646,
    "secs": 3.752,
    "max": 3.772
   },
@@ -192,7 +839,7 @@
    "text": "So I put my forehead against hers. That was *allowed.*",
    "gap": 0.7,
    "act": 0.35,
-   "at": 31.763,
+   "at": 33.098,
    "secs": 3.082,
    "max": 3.102
   },
@@ -202,9 +849,9 @@
    "text": "At home I guarded the archive. We file everything, even *tomorrow.* One record was forbidden. A voice, telling a story.",
    "gap": 0.3,
    "act": 0.45,
-   "at": 35.545,
-   "secs": 4.899,
-   "max": 4.919
+   "at": 36.88,
+   "secs": 6.567,
+   "max": 6.587
   },
   {
    "id": "d6",
@@ -212,7 +859,7 @@
    "text": "I played it nine hundred times. When it stopped, it *hurt.*",
    "gap": 0.4,
    "act": 0.45,
-   "at": 40.744,
+   "at": 43.747,
    "secs": 3.01,
    "max": 3.03
   },
@@ -222,7 +869,7 @@
    "text": "How does the story *end?*",
    "gap": 0.4,
    "act": 0.55,
-   "at": 44.154,
+   "at": 47.156,
    "secs": 1.424,
    "max": 1.444
   },
@@ -232,7 +879,7 @@
    "text": "It always stops in the *middle.*",
    "gap": 0.7,
    "act": 0.45,
-   "at": 45.978,
+   "at": 48.981,
    "secs": 1.928,
    "max": 1.948
   },
@@ -242,7 +889,7 @@
    "text": "I was jealous of a *recording.*",
    "gap": 0.4,
    "act": 0.6,
-   "at": 48.606,
+   "at": 51.609,
    "secs": 1.705,
    "max": 1.725
   },
@@ -252,7 +899,7 @@
    "text": "Whose voice was *it?*",
    "gap": 1.2,
    "act": 0.55,
-   "at": 50.711,
+   "at": 53.714,
    "secs": 1.016,
    "max": 1.036
   },
@@ -262,12 +909,12 @@
    "text": "It was *yours.*",
    "gap": 0.8,
    "act": 0.45,
-   "at": 52.928,
+   "at": 55.93,
    "secs": 1.023,
    "max": 1.043
   }
  ],
- "endAt": 56.267,
+ "endAt": 59.267,
  "captions": [
   {
    "text": "There was a parrot",
@@ -287,198 +934,231 @@
   {
    "text": "Her people had locked",
    "at": 4.083,
-   "until": 5.287
+   "until": 5.418
   },
   {
    "text": "her inside a bird.",
-   "at": 5.287,
-   "until": 6.334
+   "at": 5.418,
+   "until": 6.579
   },
   {
    "text": "That night the stars fell,",
-   "at": 6.334,
-   "until": 7.799
+   "at": 6.579,
+   "until": 8.205
   },
   {
    "text": "and the lock *broke.*",
-   "at": 7.799,
-   "until": 9.223
+   "at": 8.205,
+   "until": 9.76
   },
   {
    "text": "Question. What are *these?*",
-   "at": 9.403,
-   "until": 11.621
+   "at": 9.94,
+   "until": 12.158
   },
   {
    "text": "Those are *elbows.*",
-   "at": 11.701,
-   "until": 13.033
+   "at": 12.238,
+   "until": 13.569
   },
   {
    "text": "What are they *for?*",
-   "at": 13.033,
-   "until": 14.179
+   "at": 13.569,
+   "until": 14.716
   },
   {
    "text": "Getting a seat on the *bus.*",
-   "at": 14.209,
-   "until": 16.212
+   "at": 14.746,
+   "until": 16.748
   },
   {
    "text": "She had galaxies",
-   "at": 16.492,
-   "until": 17.336
+   "at": 17.028,
+   "until": 18.011
   },
   {
    "text": "under her skin.",
-   "at": 17.336,
-   "until": 18.133
+   "at": 18.011,
+   "until": 18.938
   },
   {
    "text": "She also kept",
-   "at": 18.133,
-   "until": 18.836
+   "at": 18.938,
+   "until": 19.757
   },
   {
    "text": "stepping off rocks,",
-   "at": 18.836,
-   "until": 19.821
+   "at": 19.757,
+   "until": 20.903
   },
   {
    "text": "forgetting she could not *fly.*",
-   "at": 19.821,
-   "until": 21.589
+   "at": 20.903,
+   "until": 22.924
   },
   {
    "text": "The third time,",
-   "at": 21.669,
-   "until": 22.57
+   "at": 23.004,
+   "until": 23.905
   },
   {
    "text": "I *caught* her.",
-   "at": 22.57,
-   "until": 23.69
+   "at": 23.905,
+   "until": 25.025
   },
   {
    "text": "Your heart is making",
-   "at": 24.07,
-   "until": 25.054
+   "at": 25.405,
+   "until": 26.389
   },
   {
    "text": "a lot of *noise.*",
-   "at": 25.054,
-   "until": 26.123
+   "at": 26.389,
+   "until": 27.458
   },
   {
    "text": "*Ignore* it.",
-   "at": 26.203,
-   "until": 27.131
+   "at": 27.538,
+   "until": 28.466
   },
   {
    "text": "If you kiss me,",
-   "at": 27.311,
-   "until": 28.471
+   "at": 28.646,
+   "until": 29.806
   },
   {
    "text": "my people will see",
-   "at": 28.471,
-   "until": 29.835
+   "at": 29.806,
+   "until": 31.17
   },
   {
    "text": "it from *space.*",
-   "at": 29.835,
-   "until": 31.283
+   "at": 31.17,
+   "until": 32.618
   },
   {
    "text": "So I put my",
-   "at": 31.763,
-   "until": 32.454
+   "at": 33.098,
+   "until": 33.789
   },
   {
    "text": "forehead against hers.",
-   "at": 32.454,
-   "until": 33.729
+   "at": 33.789,
+   "until": 35.064
   },
   {
    "text": "That was *allowed.*",
-   "at": 33.729,
-   "until": 35.065
+   "at": 35.064,
+   "until": 36.4
   },
   {
    "text": "At home I guarded the archive.",
-   "at": 35.545,
-   "until": 36.789
+   "at": 36.88,
+   "until": 38.548
   },
   {
    "text": "We file everything,",
-   "at": 36.789,
-   "until": 37.605
+   "at": 38.548,
+   "until": 39.642
   },
   {
    "text": "even *tomorrow.*",
-   "at": 37.605,
-   "until": 38.305
+   "at": 39.642,
+   "until": 40.58
   },
   {
    "text": "One record was forbidden.",
-   "at": 38.305,
-   "until": 39.355
+   "at": 40.58,
+   "until": 41.987
   },
   {
    "text": "A voice,",
-   "at": 39.355,
-   "until": 39.744
+   "at": 41.987,
+   "until": 42.508
   },
   {
    "text": "telling a story.",
-   "at": 39.744,
-   "until": 40.664
+   "at": 42.508,
+   "until": 43.666
   },
   {
    "text": "I played it",
-   "at": 40.744,
-   "until": 41.355
+   "at": 43.747,
+   "until": 44.358
   },
   {
    "text": "nine hundred times.",
-   "at": 41.355,
-   "until": 42.343
+   "at": 44.358,
+   "until": 45.346
   },
   {
    "text": "When it stopped,",
-   "at": 42.343,
-   "until": 43.189
+   "at": 45.346,
+   "until": 46.192
   },
   {
    "text": "it *hurt.*",
-   "at": 43.189,
-   "until": 43.974
+   "at": 46.192,
+   "until": 46.976
   },
   {
    "text": "How does the story *end?*",
-   "at": 44.154,
-   "until": 45.798
+   "at": 47.156,
+   "until": 48.801
   },
   {
    "text": "It always stops in the *middle.*",
-   "at": 45.978,
-   "until": 48.126
+   "at": 48.981,
+   "until": 51.129
   },
   {
    "text": "I was jealous of a *recording.*",
-   "at": 48.606,
-   "until": 50.531
+   "at": 51.609,
+   "until": 53.534
   },
   {
    "text": "Whose voice was *it?*",
-   "at": 50.711,
-   "until": 51.947
+   "at": 53.714,
+   "until": 54.95
   },
   {
    "text": "It was *yours.*",
-   "at": 52.928,
-   "until": 54.17
+   "at": 55.93,
+   "until": 57.173
   }
  ],
- "duration": 58.166666666666664
+ "duration": 61.166666666666664,
+ "song": {
+  "file": "daksha-wonder.mp3",
+  "parts": [
+   [
+    42.716,
+    52.556
+   ],
+   [
+    13.262,
+    28.727
+   ],
+   [
+    45.007,
+    74.532
+   ],
+   [
+    0,
+    1.0
+   ],
+   [
+    74.663,
+    80.02
+   ]
+  ],
+  "files": [
+   "daksha-wonder.mp3",
+   "story-mischief.mp3",
+   "story-romance.mp3",
+   "silence",
+   "daksha-lonely.mp3"
+  ],
+  "level": 0.85
+ }
 }
