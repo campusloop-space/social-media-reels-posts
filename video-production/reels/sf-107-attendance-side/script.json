@@ -566,18 +566,22 @@
    "at": 27.334
   },
   {
-   "fx": "buzz",
+   "fx": "brass",
    "line": "n6",
    "plus": 2.181,
-   "gain": 0.62,
-   "at": 28.995
+   "gain": 0.95,
+   "at": 28.995,
+   "freq": 466,
+   "secs": 0.2
   },
   {
-   "fx": "buzz",
+   "fx": "brass",
    "line": "n6",
    "plus": 2.401,
-   "gain": 0.5,
-   "at": 29.215
+   "gain": 0.85,
+   "at": 29.215,
+   "freq": 699,
+   "secs": 1.0
   },
   {
    "fx": "boom",

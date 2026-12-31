@@ -64,6 +64,16 @@ def buzz(d=0.4):
     t = secs(d); return np.sign(np.sin(2 * np.pi * 160 * t)) * 0.18 * (np.sin(2 * np.pi * 31 * t) > 0) + band(noise(t), 2000, 9000) * 0.16 * (np.sin(2 * np.pi * 23 * t) > 0.2)
 
 
+def brass(f=466, d=0.5):
+    """a wedding band trumpet, close and too loud: it scoops into the note, gets brighter as it gets louder, two players not quite in tune"""
+    t = secs(d); level = np.minimum(1, t / 0.035) * (0.82 + 0.18 * np.minimum(1, t / (d * 0.7))) * np.minimum(1, (d - t) / 0.06); y = np.zeros(len(t))
+    for detune, late in ((1.0, 0.0), (1.011, 0.6)):
+        pitch = f * detune * (1 - 0.07 * np.exp(-t / 0.03)) * (1 + 0.007 * np.sin(2 * np.pi * 5.6 * t + late) * np.minimum(1, t / 0.25)); phase = 2 * np.pi * np.cumsum(pitch) / SR
+        for k in range(1, 23):
+            if k * f < 15000: y += np.sin(k * phase + late * k) * k ** -0.75 * level ** (1 + 0.32 * k) * (1.5 if 900 < k * f < 2600 else 1)
+    return (y / 5.5 + band(noise(t), 1500, 7000) * 0.02 * level) * 0.3
+
+
 def alarm(d=1.1):
     t = secs(d); return (np.sin(2 * np.pi * 1950 * t) + 0.6 * np.sin(2 * np.pi * 2620 * t)) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 17 * t))) * 0.34 * np.minimum(1, (d - t) / 0.05)
 
@@ -136,7 +146,7 @@ MAKERS = {
     **{"amb_" + k: (lambda e, k=k: ambience(k, e["secs"])) for k in ("room", "night", "cafe", "quad")},
     "rain": lambda e: rain(e["secs"] + 0.15),
     "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
-    "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "bell": lambda e: school(), "school": lambda e: school(e.get("secs", 1.3)), "bird": lambda e: scatter(0.9, 0.2, bird, 5), "riser": lambda e: riser(), "glass": lambda e: glass(),
+    "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "brass": lambda e: brass(e.get("freq", 466), e.get("secs", 0.5)), "bell": lambda e: school(), "school": lambda e: school(e.get("secs", 1.3)), "bird": lambda e: scatter(0.9, 0.2, bird, 5), "riser": lambda e: riser(), "glass": lambda e: glass(),
     "click": lambda e: tick(1500), "heart": lambda e: heart(), "crowd": lambda e: crowd(), "steps": lambda e: steps(), "chime": lambda e: bell(e.get("freq", 196), 3.4, 1.0), "shimmer": lambda e: scatter(e["secs"], 0.05, clink, 21) * np.linspace(1, 0.1, len(secs(e["secs"]))),
     "splash": lambda e: boom(0.5, 200) * 0.3 + band(noise(secs(0.5)), 700, 6000) * np.exp(-secs(0.5) * 9),
 }
