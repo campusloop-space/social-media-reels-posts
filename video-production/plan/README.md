@@ -53,7 +53,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 44 | Sun 10 Jan | 21:05 | [Daksha S1 E10: Nobody Complained About the Dal](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-110-nobody-complained-about-the-dal.mp4) | daksha | in the making |
 | 45 | Mon 11 Jan | 18:05 | [Seventy-Five S1 E10: The Slowest Walk](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-110-the-slowest-walk.mp4) | seventyfive | in the making |
 | 46 | Mon 11 Jan | 21:05 | [Daksha S1 E11: Seen From Space](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-111-seen-from-space.mp4) | daksha | in the making |
-| 47 | Tue 12 Jan | 13:05 | [Your ID card shows the age you feel](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-16-felt-age.mp4) | story | in the making |
+| 47 | Tue 12 Jan | 13:05 | [Your ID card shows the age you feel](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-16-felt-age.mp4) | story | ready |
 | 48 | Tue 12 Jan | 18:05 | [Seventy-Five S1 E11: Five Stars](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-111-five-stars.mp4) | seventyfive | in the making |
 | 49 | Tue 12 Jan | 21:05 | [Daksha S1 E12: It Always Stops in the Middle](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-112-it-always-stops-in-the-middle.mp4) | daksha | in the making |
 | 50 | Wed 13 Jan | 13:05 | [This fire burns only while you sing](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-17-lohri-fire.mp4) | story | in the making |
