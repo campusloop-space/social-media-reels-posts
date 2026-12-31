@@ -49,7 +49,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 40 | Sat 09 Jan | 18:05 | [Seventy-Five S1 E8: One Star](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-108-one-star.mp4) | seventyfive | ready |
 | 41 | Sat 09 Jan | 21:05 | [Daksha S1 E9: Things I Must Not Forget](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-109-things-i-must-not-forget.mp4) | daksha | in the making |
 | 42 | Sun 10 Jan | 13:05 | [You come back through customs](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-15-customs.mp4) | story | ready |
-| 43 | Sun 10 Jan | 18:05 | [Seventy-Five S1 E9: The Empty Seat](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-109-the-empty-seat.mp4) | seventyfive | in the making |
+| 43 | Sun 10 Jan | 18:05 | [Seventy-Five S1 E9: The Empty Seat](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-109-the-empty-seat.mp4) | seventyfive | ready |
 | 44 | Sun 10 Jan | 21:05 | [Daksha S1 E10: Nobody Complained About the Dal](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-110-nobody-complained-about-the-dal.mp4) | daksha | in the making |
 | 45 | Mon 11 Jan | 18:05 | [Seventy-Five S1 E10: The Slowest Walk](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-110-the-slowest-walk.mp4) | seventyfive | ready |
 | 46 | Mon 11 Jan | 21:05 | [Daksha S1 E11: Seen From Space](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-111-seen-from-space.mp4) | daksha | in the making |
