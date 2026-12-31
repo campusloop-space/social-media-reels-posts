@@ -52,7 +52,7 @@ for l in S["lines"]:
         x = np.tanh(x * 1.15) * 0.95; x = reverb(x, 1.4 if l["who"].startswith("giant") else 0.5, 0.32 if l["who"].startswith("giant") else 0.14)
     else:
         x = reverb(x, 0.35, 0.12)
-    a = int(l["at"] * SR); x = x[: len(voice) - a]; voice[a:a + len(x)] += x * v.get("gain", 1.0)
+    a = int(l["at"] * SR); x = x[: len(voice) - a]; voice[a:a + len(x)] += x * v.get("gain", 1.0) * l.get("gain", 1.0)
     b = min(N, a + int(min(info.duration, l["max"]) * SR)); duck[a:b] = 1
 
 env = signal.sosfiltfilt(signal.butter(2, 5, fs=SR, output="sos"), duck).clip(0, 1)
