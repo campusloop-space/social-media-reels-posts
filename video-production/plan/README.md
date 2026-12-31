@@ -40,7 +40,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 31 | Wed 06 Jan | 21:05 | [Daksha S1 E6: Elbows](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-106-elbows.mp4) | daksha | in the making |
 | 32 | Thu 07 Jan | 09:35 | [Your weakness?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-10-weakness.mp4) | aura | ready |
 | 33 | Thu 07 Jan | 13:05 | [The dal knows who misses you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-08-dal.mp4) | story | ready |
-| 34 | Thu 07 Jan | 18:05 | [Seventy-Five S1 E6: Out of Order](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-106-out-of-order.mp4) | seventyfive | in the making |
+| 34 | Thu 07 Jan | 18:05 | [Seventy-Five S1 E6: Out of Order](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-106-out-of-order.mp4) | seventyfive | ready |
 | 35 | Thu 07 Jan | 21:05 | [Daksha S1 E7: Four Minutes at Sunset](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-107-four-minutes-at-sunset.mp4) | daksha | in the making |
 | 36 | Fri 08 Jan | 13:05 | [The guard writes down every lie](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-05-gate-lies.mp4) | story | ready |
 | 37 | Fri 08 Jan | 18:05 | [Seventy-Five S1 E7: Attendance Side](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-107-attendance-side.mp4) | seventyfive | in the making |
@@ -48,7 +48,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 39 | Sat 09 Jan | 13:05 | [The lift knows what you deserve](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-09-lift.mp4) | story | ready |
 | 40 | Sat 09 Jan | 18:05 | [Seventy-Five S1 E8: One Star](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-108-one-star.mp4) | seventyfive | in the making |
 | 41 | Sat 09 Jan | 21:05 | [Daksha S1 E9: Things I Must Not Forget](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-109-things-i-must-not-forget.mp4) | daksha | in the making |
-| 42 | Sun 10 Jan | 13:05 | [You come back through customs](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-15-customs.mp4) | story | in the making |
+| 42 | Sun 10 Jan | 13:05 | [You come back through customs](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-15-customs.mp4) | story | ready |
 | 43 | Sun 10 Jan | 18:05 | [Seventy-Five S1 E9: The Empty Seat](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-109-the-empty-seat.mp4) | seventyfive | in the making |
 | 44 | Sun 10 Jan | 21:05 | [Daksha S1 E10: Nobody Complained About the Dal](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-110-nobody-complained-about-the-dal.mp4) | daksha | in the making |
 | 45 | Mon 11 Jan | 18:05 | [Seventy-Five S1 E10: The Slowest Walk](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-110-the-slowest-walk.mp4) | seventyfive | in the making |
