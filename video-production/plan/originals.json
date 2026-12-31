@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T06:32:35+05:30",
+ "updated": "2026-12-31T06:51:55+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -188,8 +188,8 @@
      "text": "With Kabir out of business, amateurs give the proxies. Sir sets a trap with a student he made up at breakfast, and hands the register to the only two who stayed quiet.",
      "at": "2027-01-03T18:05:00+05:30",
      "seconds": 61,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-102-rohan/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-102.mp4",
      "instagram": null
     },
     {
@@ -199,7 +199,7 @@
      "hook": "The pool finally arrived",
      "text": "The campus road is a river, class is open, and there is one umbrella for two people and a register made of paper.",
      "at": "2027-01-04T18:05:00+05:30",
-     "seconds": 63,
+     "seconds": 64,
      "cover": null,
      "video": null,
      "instagram": null
