@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:41:54+05:30",
+ "updated": "2026-12-31T08:48:25+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -248,8 +248,8 @@
      "text": "A wedding procession blocks the road to an evening class. Kabir clears it with one sentence, and then somebody asks him his name on a microphone.",
      "at": "2027-01-08T18:05:00+05:30",
      "seconds": 63,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-107-attendance-side/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-107.mp4",
      "instagram": null
     },
     {
