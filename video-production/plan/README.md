@@ -59,7 +59,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 50 | Wed 13 Jan | 13:05 | [This fire burns only while you sing](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-17-lohri-fire.mp4) | story | ready |
 | 51 | Wed 13 Jan | 18:05 | [Seventy-Five S1 E12: Present](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-112-present.mp4) | seventyfive | ready |
 | 52 | Thu 14 Jan | 18:05 | [The kite that says it for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-04-kite.mp4) | story | ready |
-| 53 | Fri 15 Jan | 09:35 | [The train stops where someone waits for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-18-train-home.mp4) | story | in the making |
+| 53 | Fri 15 Jan | 09:35 | [The train stops where someone waits for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-18-train-home.mp4) | story | ready |
 | 54 | Sat 16 Jan | 21:05 | [Not in the photo? They forget you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-26-camera-girl.mp4) | story | in the making |
 | 55 | Tue 19 Jan | 21:05 | [Hang up your fear before the exam](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-19-fear-coat.mp4) | story | in the making |
 | 56 | Sun 24 Jan | 18:05 | [Sunday ends when you say Monday](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-20-endless-sunday.mp4) | story | in the making |
