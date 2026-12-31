@@ -183,8 +183,8 @@
    "text": "A hundred and six amendments. Never *that* one.",
    "gap": 0.2,
    "at": 56.004,
-   "secs": 2.579,
-   "max": 2.599
+   "secs": 3.414,
+   "max": 3.434
   }
  ],
  "plain": true,
@@ -385,29 +385,29 @@
   {
    "text": "A hundred and six amendments.",
    "at": 56.004,
-   "until": 57.603
+   "until": 58.121
   },
   {
    "text": "Never *that* one.",
-   "at": 57.603,
-   "until": 58.783
+   "at": 58.121,
+   "until": 59.618
   }
  ],
- "duration": 61.96666666666667,
+ "duration": 62.833333333333336,
  "song": {
   "file": "story-night.mp3",
   "parts": [
    [
-    6.204,
-    14.003
+    5.329,
+    35.193
    ],
    [
-    20.927,
+    42.483,
     58.445
    ],
    [
     65.677,
-    82.327
+    82.684
    ]
   ],
   "level": 0.85
