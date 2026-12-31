@@ -60,6 +60,7 @@ async function openPage(port) {
   const custom = process.env.CHROME_BIN;
   const browser = await chromium.launch({
     executablePath: custom || undefined,
+    ...(custom ? { env: { ...process.env, DBUS_SESSION_BUS_ADDRESS: process.env.DBUS_SESSION_BUS_ADDRESS || 'disabled:' } } : {}),  // else every start leaves a dbus-daemon behind
     args: [...(process.env.GL_FLAGS || '--use-angle=swiftshader --enable-unsafe-swiftshader').split(' '), '--ignore-gpu-blocklist', '--disable-gpu-vsync', ...(custom ? ['--no-sandbox', '--no-zygote'] : [])],
   });
   const page = await browser.newPage({ viewport: { width: 300, height: 300 } });
