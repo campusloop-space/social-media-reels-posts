@@ -79,6 +79,9 @@ Commit and push the reel, because the cloud render uses what is on `main`. Then:
     find /tmp/chunks -name 'c*.mp4' -exec cp {} $R/build/chunks/ \;
     node engine/render.mjs 2026-12-29-end-sem-aura --join
 
+For many reels in a row `engine/cloud.sh` does the same with less waiting: `render` starts the runs, `after` finishes one as soon as it is
+rendered, `hear` checks that every spoken line survives the music, `ready` puts it into the plan. Without words it explains itself.
+
 ## Rules
 
 - Another creator's reel may inspire rhythm and look. Characters, story, lines and voices are always ours.
