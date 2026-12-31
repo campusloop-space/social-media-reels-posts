@@ -22,7 +22,7 @@ SECONDS_A_LETTER = 0.062
 def pieces(text):
     """The caption phrases of a line: cut at punctuation, long phrases again in the middle, and never one word alone if it fits beside another."""
     found = []
-    for phrase in re.findall(r"(?:[^,.;:?!…]|(?<=\d)[,.:](?=\d))+[,.;:?!…]*[”’\"]?[*]*", text):  # 1:59 and 74.9 stay whole
+    for phrase in re.findall(r"(?:[^,.;:?!…]|(?<=\d)[,.:](?=\d))+[,.;:?!…]*[”’\"*]*", text):  # 1:59 and 74.9 stay whole
         words, plain = phrase.split(), phrase.replace("*", "").strip()
         parts = min(len(words), -(-len(plain) // WIDE))
         size = -(-len(words) // parts) if parts else 1
