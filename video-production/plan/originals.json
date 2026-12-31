@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T07:03:16+05:30",
+ "updated": "2026-12-31T07:12:46+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -200,8 +200,8 @@
      "text": "The campus road is a river, class is open, and there is one umbrella for two people and a register made of paper.",
      "at": "2027-01-04T18:05:00+05:30",
      "seconds": 64,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-103-the-swimming-pool/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-103.mp4",
      "instagram": null
     },
     {
