@@ -1,6 +1,9 @@
-# Next stories: st-15 to st-26
+# Next stories: st-15 to st-42
 
-Twelve told stories, 55 to 59 seconds each, estimated from the word count and the speed of the finished reels. Script, caption and shots are written. Nothing is voiced, built or scheduled yet.
+Twelve told stories, 55 to 59 seconds each, estimated from the word count and the speed of the finished reels. Script, caption and shots are written.
+
+State on 31 December 2026: `st-14` to `st-20` and `st-26` are made and uploaded, `st-21` is rendering, `st-22` to `st-25` are being built. The second wave, `st-27` to `st-42`, is at the end of this page. The days that count are in `plan/order.txt`.
+
 18:05 and 21:05 belong to the two series until 13 January and are free from 14 January. All times are IST.
 
 | Folder | Best day and time | Event | Why it travels |
@@ -34,3 +37,28 @@ Twelve told stories, 55 to 59 seconds each, estimated from the word count and th
 4. `st-22` to `st-25`.
 
 New props that more than one story can use later: the fat dog (`st-21`), the pigeon (`st-25`), the free shadow (`st-24`), the asking gate (`st-22`).
+
+## Second wave: st-27 to st-42
+
+Sixteen more stories for the evenings after the first seasons of the two series. Scripts, captions and shots are written. Voices and four new tunes are being made, then the films are built in this order, by date.
+
+| Folder | Day and time |
+|---|---|
+| `st-27-home-walks` | Sun 17 Jan, 21:05 |
+| `st-42-by-mistake` | Mon 18 Jan, 21:05 |
+| `st-35-one-awake` | Thu 21 Jan, 21:05 |
+| `st-28-moon-stairs` | Fri 22 Jan, 21:05 |
+| `st-41-very-good-bucket` | Sat 23 Jan, 18:05 |
+| `st-39-honest-cv` | Mon 25 Jan, 18:05 |
+| `st-30-photocopy` | Wed 27 Jan, 18:05 |
+| `st-36-forty-rupees-of-night` | Fri 29 Jan, 18:05 |
+| `st-37-sleep-delivery` | Sun 31 Jan, 21:05 |
+| `st-29-snore` | Tue 2 Feb, 21:05 |
+| `st-40-left-or-right` | Mon 8 Feb, 21:05 |
+| `st-31-same-words` | Wed 10 Feb, 21:05 |
+| `st-32-first-letter` | Thu 11 Feb, 09:35 |
+| `st-33-goa-string` | Thu 11 Feb, 21:05 |
+| `st-38-exact-date` | Fri 12 Feb, 18:05 |
+| `st-34-hug-habit` | Fri 12 Feb, 21:05 |
+
+Days with nothing yet: 20 and 28 January, 1, 3, 4, 6 and 7 February. Season 2 of Daksha and of Seventy-Five is meant for the time from about 22 January. It waits for the numbers of the first episodes, about 5 January.
