@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:56:18+05:30",
+ "updated": "2026-12-31T09:17:26+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -284,8 +284,8 @@
      "text": "One more class and Meher is free and the deal is over. Both of them walk to it as slowly as two people can, and then Kabir tells the truth.",
      "at": "2027-01-11T18:05:00+05:30",
      "seconds": 63,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-110-the-slowest-walk/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-110.mp4",
      "instagram": null
     },
     {
