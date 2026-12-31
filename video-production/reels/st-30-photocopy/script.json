@@ -33,106 +33,352 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, the photocopy machine copies *everything.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 3.75,
+   "max": 3.77
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Dev copied his last samosa. It came out *grey.*",
    "gap": 0.3,
-   "say": "Dave copied his last samosa. It came out grey."
+   "say": "Dave copied his last samosa. It came out grey.",
+   "at": 4.25,
+   "secs": 2.819,
+   "max": 2.839
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Kabir copied himself, and sent the copy to *class.*",
    "gap": 0.25,
-   "say": "Kabeer copied himself, and sent the copy to class."
+   "say": "Kabeer copied himself, and sent the copy to class.",
+   "at": 7.369,
+   "secs": 3.445,
+   "max": 3.465
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The copy got better *marks.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 11.064,
+   "secs": 1.747,
+   "max": 1.767
   },
   {
    "id": "n5",
    "who": "n",
    "text": "By March, there were nine Kabirs. Still nobody washed the *plates.*",
    "gap": 0.45,
-   "say": "By March, there were nine Kabeers. Still nobody washed the plates."
+   "say": "By March, there were nine Kabeers. Still nobody washed the plates.",
+   "at": 13.162,
+   "secs": 4.728,
+   "max": 4.748
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Mohan uncle had run that machine for twenty-six *years.*",
    "gap": 0.35,
-   "say": "Moe-hun uncle had run that machine for twenty-six years."
+   "say": "Moe-hun uncle had run that machine for twenty-six years.",
+   "at": 18.339,
+   "secs": 3.631,
+   "max": 3.651
   },
   {
    "id": "n7",
    "who": "n",
    "text": "We said: two copies, uncle. We never said *hello.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 22.32,
+   "secs": 3.613,
+   "max": 3.633
   },
   {
    "id": "n8",
    "who": "n",
    "text": "Above it hung the sea. A photocopy. Also *grey.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 26.384,
+   "secs": 3.168,
+   "max": 3.188
   },
   {
    "id": "n9",
    "who": "n",
    "text": "He had never seen it in *colour.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 29.901,
+   "secs": 1.695,
+   "max": 1.715
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Uncle, copy yourself. Then you can *go.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 32.096,
+   "secs": 2.462,
+   "max": 2.482
   },
   {
    "id": "m1",
    "who": "mohan",
    "text": "And which one of us gets the *sea?*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 34.958,
+   "secs": 1.854,
+   "max": 1.874
   },
   {
    "id": "n10",
    "who": "n",
    "text": "For the first time, nine Kabirs had the same *idea.*",
    "gap": 0.4,
-   "say": "For the first time, nine Kabeers had the same idea."
+   "say": "For the first time, nine Kabeers had the same idea.",
+   "at": 37.812,
+   "secs": 3.48,
+   "max": 3.5
   },
   {
    "id": "n11",
    "who": "n",
    "text": "On Friday, eight grey boys opened the *shop.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 41.692,
+   "secs": 2.757,
+   "max": 2.777
   },
   {
    "id": "n12",
    "who": "n",
    "text": "And Mohan uncle had a window *seat.*",
    "gap": 0.6,
-   "say": "And Moe-hun uncle had a window seat."
+   "say": "And Moe-hun uncle had a window seat.",
+   "at": 44.799,
+   "secs": 2.282,
+   "max": 2.302
   },
   {
    "id": "n13",
    "who": "n",
    "text": "The sea was not *grey.*",
-   "gap": 1.2
+   "gap": 1.2,
+   "at": 47.681,
+   "secs": 1.974,
+   "max": 1.994
   },
   {
    "id": "n14",
    "who": "n",
    "text": "On Monday, everybody said hello to him. *Twice.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 50.855,
+   "secs": 2.906,
+   "max": 2.926
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.221
+  },
+  {
+   "text": "the photocopy machine",
+   "at": 1.221,
+   "until": 2.59
+  },
+  {
+   "text": "copies *everything.*",
+   "at": 2.59,
+   "until": 4.12
+  },
+  {
+   "text": "Dev copied his last samosa.",
+   "at": 4.25,
+   "until": 5.885
+  },
+  {
+   "text": "It came out *grey.*",
+   "at": 5.885,
+   "until": 7.289
+  },
+  {
+   "text": "Kabir copied himself,",
+   "at": 7.369,
+   "until": 8.836
+  },
+  {
+   "text": "and sent the copy to *class.*",
+   "at": 8.836,
+   "until": 11.034
+  },
+  {
+   "text": "The copy got better *marks.*",
+   "at": 11.064,
+   "until": 13.032
+  },
+  {
+   "text": "By March,",
+   "at": 13.162,
+   "until": 13.884
+  },
+  {
+   "text": "there were nine Kabirs.",
+   "at": 13.884,
+   "until": 15.525
+  },
+  {
+   "text": "Still nobody washed",
+   "at": 15.525,
+   "until": 16.904
+  },
+  {
+   "text": "the *plates.*",
+   "at": 16.904,
+   "until": 18.109
+  },
+  {
+   "text": "Mohan uncle had run that",
+   "at": 18.339,
+   "until": 19.939
+  },
+  {
+   "text": "machine for twenty-six *years.*",
+   "at": 19.939,
+   "until": 22.19
+  },
+  {
+   "text": "We said:",
+   "at": 22.32,
+   "until": 22.989
+  },
+  {
+   "text": "two copies, uncle.",
+   "at": 22.989,
+   "until": 24.328
+  },
+  {
+   "text": "We never said *hello.*",
+   "at": 24.328,
+   "until": 26.154
+  },
+  {
+   "text": "Above it hung the sea.",
+   "at": 26.384,
+   "until": 27.846
+  },
+  {
+   "text": "A photocopy.",
+   "at": 27.846,
+   "until": 28.698
+  },
+  {
+   "text": "Also *grey.*",
+   "at": 28.698,
+   "until": 29.771
+  },
+  {
+   "text": "He had never seen",
+   "at": 29.901,
+   "until": 30.796
+  },
+  {
+   "text": "it in *colour.*",
+   "at": 30.796,
+   "until": 31.816
+  },
+  {
+   "text": "Uncle, copy yourself.",
+   "at": 32.096,
+   "until": 33.413
+  },
+  {
+   "text": "Then you can *go.*",
+   "at": 33.413,
+   "until": 34.778
+  },
+  {
+   "text": "And which one of",
+   "at": 34.958,
+   "until": 35.836
+  },
+  {
+   "text": "us gets the *sea?*",
+   "at": 35.836,
+   "until": 37.032
+  },
+  {
+   "text": "For the first time,",
+   "at": 37.812,
+   "until": 39.141
+  },
+  {
+   "text": "nine Kabirs had the same *idea.*",
+   "at": 39.141,
+   "until": 41.512
+  },
+  {
+   "text": "On Friday,",
+   "at": 41.692,
+   "until": 42.367
+  },
+  {
+   "text": "eight grey boys",
+   "at": 42.367,
+   "until": 43.324
+  },
+  {
+   "text": "opened the *shop.*",
+   "at": 43.324,
+   "until": 44.669
+  },
+  {
+   "text": "And Mohan uncle had",
+   "at": 44.799,
+   "until": 46.028
+  },
+  {
+   "text": "a window *seat.*",
+   "at": 46.028,
+   "until": 47.301
+  },
+  {
+   "text": "The sea was not *grey.*",
+   "at": 47.681,
+   "until": 49.876
+  },
+  {
+   "text": "On Monday,",
+   "at": 50.855,
+   "until": 51.539
+  },
+  {
+   "text": "everybody said hello to him. *Twice.*",
+   "at": 51.539,
+   "until": 53.961
+  }
+ ],
+ "duration": 57.166666666666664,
+ "song": {
+  "file": "story-climb.mp3",
+  "parts": [
+   [
+    12.214,
+    57.265
+   ],
+   [
+    68.18,
+    80.296
+   ]
+  ],
+  "level": 0.85
+ }
 }

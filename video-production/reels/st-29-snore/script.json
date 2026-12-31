@@ -33,100 +33,344 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, nobody can sleep until somebody *snores.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 3.556,
+   "max": 3.576
   },
   {
    "id": "n2",
    "who": "n",
    "text": "So good snorers eat for *free.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 4.056,
+   "secs": 2.378,
+   "max": 2.398
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Floor two has nobody. They have learned *French.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 6.734,
+   "secs": 3.178,
+   "max": 3.198
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The warden faked it once. We all *heard.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 10.212,
+   "secs": 2.845,
+   "max": 2.865
   },
   {
    "id": "n5",
    "who": "n",
    "text": "But nobody snored like Bunty. When he breathed in, the curtains came *too.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 13.457,
+   "secs": 5.08,
+   "max": 5.1
   },
   {
    "id": "j1",
    "who": "jay",
    "text": "Bro, you sound like a *tractor.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 18.938,
+   "secs": 1.732,
+   "max": 1.752
   },
   {
    "id": "b1",
    "who": "bunty",
    "text": "And how did you *sleep?*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 20.97,
+   "secs": 1.418,
+   "max": 1.438
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Jay himself had never snored in his *life.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 22.888,
+   "secs": 2.889,
+   "max": 2.909
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Then college was over. He got a quiet room, in a quiet *street.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 26.227,
+   "secs": 4.198,
+   "max": 4.218
   },
   {
    "id": "n8",
    "who": "n",
    "text": "He tried rain sounds. He tried warm milk. He tried a real *tractor.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 30.925,
+   "secs": 4.846,
+   "max": 4.866
   },
   {
    "id": "n9",
    "who": "n",
    "text": "On the twelfth night, his phone *rang.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 36.272,
+   "secs": 1.911,
+   "max": 1.931
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Nobody said hello. Somebody *snored.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 38.683,
+   "secs": 2.629,
+   "max": 2.649
   },
   {
    "id": "n11",
    "who": "n",
    "text": "And Jay fell *asleep.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 42.112,
+   "secs": 1.58,
+   "max": 1.6
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Six hundred kilometres away, Bunty was sitting on his bed. Wide *awake.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 44.392,
+   "secs": 5.317,
+   "max": 5.337
   },
   {
    "id": "n13",
    "who": "n",
    "text": "He was faking it, as well as he *could.*",
-   "gap": 1.2
+   "gap": 1.2,
+   "at": 50.109,
+   "secs": 2.296,
+   "max": 2.316
   },
   {
    "id": "n14",
    "who": "n",
    "text": "And then, very softly, Jay snored *back.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 53.606,
+   "secs": 3.026,
+   "max": 3.046
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.182
+  },
+  {
+   "text": "nobody can sleep",
+   "at": 1.182,
+   "until": 2.215
+  },
+  {
+   "text": "until somebody *snores.*",
+   "at": 2.215,
+   "until": 3.926
+  },
+  {
+   "text": "So good snorers eat for *free.*",
+   "at": 4.056,
+   "until": 6.654
+  },
+  {
+   "text": "Floor two has nobody.",
+   "at": 6.734,
+   "until": 8.14
+  },
+  {
+   "text": "They have learned *French.*",
+   "at": 8.14,
+   "until": 10.132
+  },
+  {
+   "text": "The warden faked it once.",
+   "at": 10.212,
+   "until": 11.958
+  },
+  {
+   "text": "We all *heard.*",
+   "at": 11.958,
+   "until": 13.277
+  },
+  {
+   "text": "But nobody snored like Bunty.",
+   "at": 13.457,
+   "until": 15.451
+  },
+  {
+   "text": "When he breathed in,",
+   "at": 15.451,
+   "until": 16.865
+  },
+  {
+   "text": "the curtains came *too.*",
+   "at": 16.865,
+   "until": 18.758
+  },
+  {
+   "text": "Bro, you sound like a *tractor.*",
+   "at": 18.938,
+   "until": 20.89
+  },
+  {
+   "text": "And how did you *sleep?*",
+   "at": 20.97,
+   "until": 22.608
+  },
+  {
+   "text": "Jay himself had never",
+   "at": 22.888,
+   "until": 24.333
+  },
+  {
+   "text": "snored in his *life.*",
+   "at": 24.333,
+   "until": 25.997
+  },
+  {
+   "text": "Then college was over.",
+   "at": 26.227,
+   "until": 27.709
+  },
+  {
+   "text": "He got a quiet room,",
+   "at": 27.709,
+   "until": 29.067
+  },
+  {
+   "text": "in a quiet *street.*",
+   "at": 29.067,
+   "until": 30.645
+  },
+  {
+   "text": "He tried rain sounds.",
+   "at": 30.925,
+   "until": 32.474
+  },
+  {
+   "text": "He tried warm milk.",
+   "at": 32.474,
+   "until": 33.887
+  },
+  {
+   "text": "He tried a real *tractor.*",
+   "at": 33.887,
+   "until": 35.992
+  },
+  {
+   "text": "On the twelfth night,",
+   "at": 36.272,
+   "until": 37.318
+  },
+  {
+   "text": "his phone *rang.*",
+   "at": 37.318,
+   "until": 38.403
+  },
+  {
+   "text": "Nobody said hello.",
+   "at": 38.683,
+   "until": 39.997
+  },
+  {
+   "text": "Somebody *snored.*",
+   "at": 39.997,
+   "until": 41.532
+  },
+  {
+   "text": "And Jay fell *asleep.*",
+   "at": 42.112,
+   "until": 43.912
+  },
+  {
+   "text": "Six hundred kilometres away,",
+   "at": 44.392,
+   "until": 46.491
+  },
+  {
+   "text": "Bunty was sitting on his bed.",
+   "at": 46.491,
+   "until": 48.66
+  },
+  {
+   "text": "Wide *awake.*",
+   "at": 48.66,
+   "until": 49.929
+  },
+  {
+   "text": "He was faking it,",
+   "at": 50.109,
+   "until": 51.124
+  },
+  {
+   "text": "as well as he *could.*",
+   "at": 51.124,
+   "until": 52.626
+  },
+  {
+   "text": "And then,",
+   "at": 53.606,
+   "until": 54.345
+  },
+  {
+   "text": "very softly,",
+   "at": 54.345,
+   "until": 55.287
+  },
+  {
+   "text": "Jay snored *back.*",
+   "at": 55.287,
+   "until": 56.832
+  }
+ ],
+ "duration": 60.03333333333333,
+ "song": {
+  "file": "story-lullaby.mp3",
+  "parts": [
+   [
+    1.256,
+    7.537
+   ],
+   [
+    15.075,
+    58.208
+   ],
+   [
+    63.198,
+    65.533
+   ],
+   [
+    75.308,
+    83.592
+   ]
+  ],
+  "level": 0.85
+ }
 }

@@ -28,101 +28,355 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, if two people say the same words together, the world *stops.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 4.657,
+   "max": 4.677
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Forty of us said: good morning, sir. He turned round to an empty *class.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 5.157,
+   "secs": 4.994,
+   "max": 5.014
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The twins do it all day. This year, they had three *birthdays.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 10.451,
+   "secs": 3.582,
+   "max": 3.602
   },
   {
    "id": "n4",
    "who": "n",
    "text": "At the tea stall, Rishi said: one tea, extra *ginger.*",
    "gap": 0.3,
-   "say": "At the tea stall, Ree-shee said: one tea, extra ginger."
+   "say": "At the tea stall, Ree-shee said: one tea, extra ginger.",
+   "at": 14.433,
+   "secs": 4.174,
+   "max": 4.194
   },
   {
    "id": "n5",
    "who": "n",
    "text": "And so did *Maya.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 18.907,
+   "secs": 0.949,
+   "max": 0.969
   },
   {
    "id": "n6",
    "who": "n",
    "text": "The rain stood still. In the *air.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 20.656,
+   "secs": 2.304,
+   "max": 2.324
   },
   {
    "id": "n7",
    "who": "n",
    "text": "For one minute. Only for them. They looked at their *shoes.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 23.41,
+   "secs": 3.327,
+   "max": 3.347
   },
   {
    "id": "n8",
    "who": "n",
    "text": "They came every day for two years. Neither of them liked *ginger.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 27.187,
+   "secs": 3.832,
+   "max": 3.852
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Then, her last evening. Her bus was already *there.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 31.618,
+   "secs": 3.51,
+   "max": 3.53
   },
   {
    "id": "n10",
    "who": "n",
    "text": "One last minute. Somebody had to say *it.*",
-   "gap": 0.7
+   "gap": 0.7,
+   "at": 35.528,
+   "secs": 2.432,
+   "max": 2.452
   },
   {
    "id": "y1",
    "who": "maya",
    "text": "You *first.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 38.66,
+   "secs": 0.969,
+   "max": 0.989
   },
   {
    "id": "n11",
    "who": "n",
    "text": "He had said it *too.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 40.029,
+   "secs": 1.539,
+   "max": 1.559
   },
   {
    "id": "n12",
    "who": "n",
    "text": "So the minute began again. And *again.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 42.068,
+   "secs": 2.679,
+   "max": 2.699
   },
   {
    "id": "n13",
    "who": "n",
    "text": "They talked for eleven *hours.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 45.147,
+   "secs": 2.124,
+   "max": 2.144
   },
   {
    "id": "n14",
    "who": "n",
    "text": "For the tea man, it was one *blink.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 47.87,
+   "secs": 2.407,
+   "max": 2.427
   },
   {
    "id": "n15",
    "who": "n",
    "text": "And the tea was still *hot.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 51.277,
+   "secs": 1.341,
+   "max": 1.361
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.16
+  },
+  {
+   "text": "if two people say",
+   "at": 1.16,
+   "until": 2.226
+  },
+  {
+   "text": "the same words together,",
+   "at": 2.226,
+   "until": 3.685
+  },
+  {
+   "text": "the world *stops.*",
+   "at": 3.685,
+   "until": 5.027
+  },
+  {
+   "text": "Forty of us said:",
+   "at": 5.157,
+   "until": 6.374
+  },
+  {
+   "text": "good morning, sir.",
+   "at": 6.374,
+   "until": 7.654
+  },
+  {
+   "text": "He turned round to",
+   "at": 7.654,
+   "until": 8.935
+  },
+  {
+   "text": "an empty *class.*",
+   "at": 8.935,
+   "until": 10.371
+  },
+  {
+   "text": "The twins do it all day.",
+   "at": 10.451,
+   "until": 11.841
+  },
+  {
+   "text": "This year,",
+   "at": 11.841,
+   "until": 12.483
+  },
+  {
+   "text": "they had three *birthdays.*",
+   "at": 12.483,
+   "until": 14.253
+  },
+  {
+   "text": "At the tea stall,",
+   "at": 14.433,
+   "until": 15.777
+  },
+  {
+   "text": "Rishi said:",
+   "at": 15.777,
+   "until": 16.697
+  },
+  {
+   "text": "one tea,",
+   "at": 16.697,
+   "until": 17.404
+  },
+  {
+   "text": "extra *ginger.*",
+   "at": 17.404,
+   "until": 18.827
+  },
+  {
+   "text": "And so did *Maya.*",
+   "at": 18.907,
+   "until": 20.076
+  },
+  {
+   "text": "The rain stood still.",
+   "at": 20.656,
+   "until": 22.051
+  },
+  {
+   "text": "In the *air.*",
+   "at": 22.051,
+   "until": 23.18
+  },
+  {
+   "text": "For one minute.",
+   "at": 23.41,
+   "until": 24.294
+  },
+  {
+   "text": "Only for them.",
+   "at": 24.294,
+   "until": 25.125
+  },
+  {
+   "text": "They looked at their *shoes.*",
+   "at": 25.125,
+   "until": 26.957
+  },
+  {
+   "text": "They came every day",
+   "at": 27.187,
+   "until": 28.336
+  },
+  {
+   "text": "for two years.",
+   "at": 28.336,
+   "until": 29.212
+  },
+  {
+   "text": "Neither of them liked *ginger.*",
+   "at": 29.212,
+   "until": 31.238
+  },
+  {
+   "text": "Then, her last evening.",
+   "at": 31.618,
+   "until": 33.213
+  },
+  {
+   "text": "Her bus was already *there.*",
+   "at": 33.213,
+   "until": 35.348
+  },
+  {
+   "text": "One last minute.",
+   "at": 35.528,
+   "until": 36.501
+  },
+  {
+   "text": "Somebody had to say *it.*",
+   "at": 36.501,
+   "until": 38.18
+  },
+  {
+   "text": "You *first.*",
+   "at": 38.66,
+   "until": 39.849
+  },
+  {
+   "text": "He had said it *too.*",
+   "at": 40.029,
+   "until": 41.788
+  },
+  {
+   "text": "So the minute began again.",
+   "at": 42.068,
+   "until": 43.854
+  },
+  {
+   "text": "And *again.*",
+   "at": 43.854,
+   "until": 44.967
+  },
+  {
+   "text": "They talked for eleven *hours.*",
+   "at": 45.147,
+   "until": 47.49
+  },
+  {
+   "text": "For the tea man,",
+   "at": 47.87,
+   "until": 48.981
+  },
+  {
+   "text": "it was one *blink.*",
+   "at": 48.981,
+   "until": 50.497
+  },
+  {
+   "text": "And the tea was still *hot.*",
+   "at": 51.277,
+   "until": 52.818
+  }
+ ],
+ "duration": 56.03333333333333,
+ "song": {
+  "file": "story-romance.mp3",
+  "parts": [
+   [
+    1.653,
+    32.6
+   ],
+   [
+    45.446,
+    56.211
+   ],
+   [
+    66.123,
+    69.255
+   ],
+   [
+    72.678,
+    83.867
+   ]
+  ],
+  "level": 0.85
+ }
 }

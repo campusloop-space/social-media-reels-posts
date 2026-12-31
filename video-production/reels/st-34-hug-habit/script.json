@@ -38,97 +38,335 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, when you hug somebody, you keep one of their *habits.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 4.048,
+   "max": 4.068
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Dev hugged the cricket captain. Now he appeals for *everything.*",
    "gap": 0.3,
-   "say": "Dave hugged the cricket captain. Now he appeals for everything."
+   "say": "Dave hugged the cricket captain. Now he appeals for everything.",
+   "at": 4.548,
+   "secs": 3.861,
+   "max": 3.881
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The topper hugged Kabir. She has been asleep since *Tuesday.*",
    "gap": 0.3,
-   "say": "The topper hugged Kabeer. She has been asleep since Tuesday."
+   "say": "The topper hugged Kabeer. She has been asleep since Tuesday.",
+   "at": 8.709,
+   "secs": 3.716,
+   "max": 3.736
   },
   {
    "id": "n4",
    "who": "n",
    "text": "After the farewell, forty people had the same *laugh.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 12.725,
+   "secs": 3.293,
+   "max": 3.313
   },
   {
    "id": "n5",
    "who": "n",
    "text": "But Aarav did not hug. In his family, you get two *pats.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 16.468,
+   "secs": 3.843,
+   "max": 3.863
   },
   {
    "id": "n6",
    "who": "n",
    "text": "And still, he switched off every light. He checked the gas three *times.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 20.712,
+   "secs": 4.595,
+   "max": 4.614
   },
   {
    "id": "n7",
    "who": "n",
    "text": "We have no *gas.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 25.656,
+   "secs": 1.098,
+   "max": 1.118
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Bro, who did you *hug?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 27.254,
+   "secs": 1.437,
+   "max": 1.457
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "Nobody. I *swear.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 28.99,
+   "secs": 1.207,
+   "max": 1.227
   },
   {
    "id": "n8",
    "who": "n",
    "text": "That weekend, at home, his father checked the gas. Once. Twice. Three *times.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 30.698,
+   "secs": 5.855,
+   "max": 5.875
   },
   {
    "id": "a2",
    "who": "aarav",
    "text": "Maa, Papa never *hugged* me.",
    "gap": 0.5,
-   "say": "Mah, Papa never hugged me."
+   "say": "Mah, Papa never hugged me.",
+   "at": 37.453,
+   "secs": 1.762,
+   "max": 1.782
   },
   {
    "id": "m1",
    "who": "maa",
    "text": "Every night, beta. After you fell *asleep.*",
-   "gap": 1.3
+   "gap": 1.3,
+   "at": 39.715,
+   "secs": 2.912,
+   "max": 2.932
   },
   {
    "id": "n9",
    "who": "n",
    "text": "At the station, Papa lifted his hand, for the two *pats.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 43.926,
+   "secs": 4.212,
+   "max": 4.232
   },
   {
    "id": "n10",
    "who": "n",
    "text": "And Aarav hugged *him.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 48.638,
+   "secs": 1.329,
+   "max": 1.349
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Next day, Papa slept till *noon.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 50.967,
+   "secs": 2.205,
+   "max": 2.225
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.122
+  },
+  {
+   "text": "when you hug somebody,",
+   "at": 1.122,
+   "until": 2.417
+  },
+  {
+   "text": "you keep one of their *habits.*",
+   "at": 2.417,
+   "until": 4.418
+  },
+  {
+   "text": "Dev hugged the",
+   "at": 4.548,
+   "until": 5.457
+  },
+  {
+   "text": "cricket captain.",
+   "at": 5.457,
+   "until": 6.479
+  },
+  {
+   "text": "Now he appeals for *everything.*",
+   "at": 6.479,
+   "until": 8.629
+  },
+  {
+   "text": "The topper hugged Kabir.",
+   "at": 8.709,
+   "until": 10.195
+  },
+  {
+   "text": "She has been",
+   "at": 10.195,
+   "until": 10.996
+  },
+  {
+   "text": "asleep since *Tuesday.*",
+   "at": 10.996,
+   "until": 12.645
+  },
+  {
+   "text": "After the farewell,",
+   "at": 12.725,
+   "until": 13.917
+  },
+  {
+   "text": "forty people had",
+   "at": 13.917,
+   "until": 14.939
+  },
+  {
+   "text": "the same *laugh.*",
+   "at": 14.939,
+   "until": 16.238
+  },
+  {
+   "text": "But Aarav did not hug.",
+   "at": 16.468,
+   "until": 17.98
+  },
+  {
+   "text": "In his family,",
+   "at": 17.98,
+   "until": 18.988
+  },
+  {
+   "text": "you get two *pats.*",
+   "at": 18.988,
+   "until": 20.532
+  },
+  {
+   "text": "And still,",
+   "at": 20.712,
+   "until": 21.418
+  },
+  {
+   "text": "he switched off every light.",
+   "at": 21.418,
+   "until": 23.186
+  },
+  {
+   "text": "He checked the",
+   "at": 23.186,
+   "until": 24.128
+  },
+  {
+   "text": "gas three *times.*",
+   "at": 24.128,
+   "until": 25.526
+  },
+  {
+   "text": "We have no *gas.*",
+   "at": 25.656,
+   "until": 26.974
+  },
+  {
+   "text": "Bro, who did you *hug?*",
+   "at": 27.254,
+   "until": 28.91
+  },
+  {
+   "text": "Nobody. I *swear.*",
+   "at": 28.99,
+   "until": 30.418
+  },
+  {
+   "text": "That weekend,",
+   "at": 30.698,
+   "until": 31.756
+  },
+  {
+   "text": "at home,",
+   "at": 31.756,
+   "until": 32.461
+  },
+  {
+   "text": "his father checked the gas. Once.",
+   "at": 32.461,
+   "until": 34.93
+  },
+  {
+   "text": "Twice. Three *times.*",
+   "at": 34.93,
+   "until": 36.773
+  },
+  {
+   "text": "Maa, Papa never *hugged* me.",
+   "at": 37.453,
+   "until": 39.435
+  },
+  {
+   "text": "Every night, beta.",
+   "at": 39.715,
+   "until": 40.98
+  },
+  {
+   "text": "After you fell *asleep.*",
+   "at": 40.98,
+   "until": 42.846
+  },
+  {
+   "text": "At the station,",
+   "at": 43.926,
+   "until": 45.1
+  },
+  {
+   "text": "Papa lifted his hand,",
+   "at": 45.1,
+   "until": 46.688
+  },
+  {
+   "text": "for the two *pats.*",
+   "at": 46.688,
+   "until": 48.358
+  },
+  {
+   "text": "And Aarav hugged *him.*",
+   "at": 48.638,
+   "until": 50.187
+  },
+  {
+   "text": "Next day,",
+   "at": 50.967,
+   "until": 51.641
+  },
+  {
+   "text": "Papa slept till *noon.*",
+   "at": 51.641,
+   "until": 53.372
+  }
+ ],
+ "duration": 56.56666666666667,
+ "song": {
+  "file": "story-home.mp3",
+  "parts": [
+   [
+    5.259,
+    56.39
+   ],
+   [
+    72.07,
+    77.505
+   ]
+  ],
+  "level": 0.85
+ }
 }

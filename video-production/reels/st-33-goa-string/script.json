@@ -33,101 +33,361 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, a promise ties you together until you *keep* it.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 3.276,
+   "max": 3.296
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Dev said: I will pay you tomorrow. That was in *July.*",
    "gap": 0.3,
-   "say": "Dave said: I will pay you tomorrow. That was in July."
+   "say": "Dave said: I will pay you tomorrow. That was in July.",
+   "at": 3.776,
+   "secs": 3.67,
+   "max": 3.69
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The warden promised hot water. He walks with two hundred *boys.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 7.746,
+   "secs": 3.759,
+   "max": 3.779
   },
   {
    "id": "n4",
    "who": "n",
    "text": "And five of us told the biggest lie in *India.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 11.855,
+   "secs": 2.991,
+   "max": 3.011
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Next month, we all go to *Goa.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 15.196,
+   "secs": 1.977,
+   "max": 1.997
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Four years. One string. One fell, all *fell.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 17.673,
+   "secs": 3.182,
+   "max": 3.202
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Somebody had an exam. Somebody had no money. Somebody had a *mother.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 21.205,
+   "secs": 4.483,
+   "max": 4.503
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Then, the last day. Five jobs. Five *cities.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 26.138,
+   "secs": 3.183,
+   "max": 3.203
   },
   {
    "id": "n8",
    "who": "n",
    "text": "So we finally bought the *tickets.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 29.722,
+   "secs": 1.957,
+   "max": 1.977
   },
   {
    "id": "n9",
    "who": "n",
    "text": "The train came. And everybody looked at the *string.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 32.129,
+   "secs": 2.805,
+   "max": 2.825
   },
   {
    "id": "n10",
    "who": "n",
    "text": "If we went, it would *open.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 35.535,
+   "secs": 1.547,
+   "max": 1.567
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The train left without *us.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 38.181,
+   "secs": 1.734,
+   "max": 1.754
   },
   {
    "id": "a1",
    "who": "aarav",
    "text": "So. Next *month?*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 40.415,
+   "secs": 1.267,
+   "max": 1.287
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Now it goes across the whole *country.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 42.481,
+   "secs": 1.769,
+   "max": 1.789
   },
   {
    "id": "n13",
    "who": "n",
    "text": "Some nights, one of us pulls. And four of us pull *back.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 44.65,
+   "secs": 3.414,
+   "max": 3.434
   },
   {
    "id": "n14",
    "who": "n",
    "text": "We have still not seen *Goa.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 48.864,
+   "secs": 1.554,
+   "max": 1.574
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.005
+  },
+  {
+   "text": "a promise ties you together",
+   "at": 1.005,
+   "until": 2.382
+  },
+  {
+   "text": "until you *keep* it.",
+   "at": 2.382,
+   "until": 3.646
+  },
+  {
+   "text": "Dev said:",
+   "at": 3.776,
+   "until": 4.472
+  },
+  {
+   "text": "I will pay you tomorrow.",
+   "at": 4.472,
+   "until": 6.118
+  },
+  {
+   "text": "That was in *July.*",
+   "at": 6.118,
+   "until": 7.666
+  },
+  {
+   "text": "The warden promised hot water.",
+   "at": 7.746,
+   "until": 9.515
+  },
+  {
+   "text": "He walks with",
+   "at": 9.515,
+   "until": 10.345
+  },
+  {
+   "text": "two hundred *boys.*",
+   "at": 10.345,
+   "until": 11.725
+  },
+  {
+   "text": "And five of us told",
+   "at": 11.855,
+   "until": 13.112
+  },
+  {
+   "text": "the biggest lie in *India.*",
+   "at": 13.112,
+   "until": 15.066
+  },
+  {
+   "text": "Next month,",
+   "at": 15.196,
+   "until": 15.952
+  },
+  {
+   "text": "we all go to *Goa.*",
+   "at": 15.952,
+   "until": 17.393
+  },
+  {
+   "text": "Four years.",
+   "at": 17.673,
+   "until": 18.501
+  },
+  {
+   "text": "One string.",
+   "at": 18.501,
+   "until": 19.328
+  },
+  {
+   "text": "One fell,",
+   "at": 19.328,
+   "until": 20.028
+  },
+  {
+   "text": "all *fell.*",
+   "at": 20.028,
+   "until": 21.075
+  },
+  {
+   "text": "Somebody had an exam.",
+   "at": 21.205,
+   "until": 22.618
+  },
+  {
+   "text": "Somebody had no money.",
+   "at": 22.618,
+   "until": 24.092
+  },
+  {
+   "text": "Somebody had a *mother.*",
+   "at": 24.092,
+   "until": 25.908
+  },
+  {
+   "text": "Then, the last day.",
+   "at": 26.138,
+   "until": 27.503
+  },
+  {
+   "text": "Five jobs.",
+   "at": 27.503,
+   "until": 28.282
+  },
+  {
+   "text": "Five *cities.*",
+   "at": 28.282,
+   "until": 29.542
+  },
+  {
+   "text": "So we finally",
+   "at": 29.722,
+   "until": 30.494
+  },
+  {
+   "text": "bought the *tickets.*",
+   "at": 30.494,
+   "until": 31.899
+  },
+  {
+   "text": "The train came.",
+   "at": 32.129,
+   "until": 32.966
+  },
+  {
+   "text": "And everybody looked",
+   "at": 32.966,
+   "until": 34.049
+  },
+  {
+   "text": "at the *string.*",
+   "at": 34.049,
+   "until": 35.154
+  },
+  {
+   "text": "If we went,",
+   "at": 35.535,
+   "until": 36.183
+  },
+  {
+   "text": "it would *open.*",
+   "at": 36.183,
+   "until": 37.301
+  },
+  {
+   "text": "The train left without *us.*",
+   "at": 38.181,
+   "until": 40.135
+  },
+  {
+   "text": "So. Next *month?*",
+   "at": 40.415,
+   "until": 41.901
+  },
+  {
+   "text": "Now it goes across",
+   "at": 42.481,
+   "until": 43.324
+  },
+  {
+   "text": "the whole *country.*",
+   "at": 43.324,
+   "until": 44.47
+  },
+  {
+   "text": "Some nights,",
+   "at": 44.65,
+   "until": 45.434
+  },
+  {
+   "text": "one of us pulls.",
+   "at": 45.434,
+   "until": 46.441
+  },
+  {
+   "text": "And four of us pull *back.*",
+   "at": 46.441,
+   "until": 48.284
+  },
+  {
+   "text": "We have still not seen *Goa.*",
+   "at": 48.864,
+   "until": 50.618
+  }
+ ],
+ "duration": 53.833333333333336,
+ "song": {
+  "file": "story-climb.mp3",
+  "parts": [
+   [
+    12.214,
+    57.265
+   ],
+   [
+    68.18,
+    71.816
+   ],
+   [
+    73.898,
+    79.044
+   ]
+  ],
+  "level": 0.85
+ }
 }

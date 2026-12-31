@@ -33,109 +33,358 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, sir knows the exact day you will need his *maths.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 3.926,
+   "max": 3.946
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Fractions? Your birthday. One cake. Sixty *people.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 4.426,
+   "secs": 5.477,
+   "max": 5.497
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Triangles? Next June. On a *roof.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 10.253,
+   "secs": 2.542,
+   "max": 2.562
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Matrices? Sir looked for a long time. *Never.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 13.145,
+   "secs": 3.065,
+   "max": 3.085
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Kabir has never been so *happy.*",
    "gap": 0.45,
-   "say": "Kabeer has never been so happy."
+   "say": "Kabeer has never been so happy.",
+   "at": 16.51,
+   "secs": 2.035,
+   "max": 2.055
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Naina asked about the lever. Long stick, small *stone.*",
    "gap": 0.35,
-   "say": "Nay-nah asked about the lever. Long stick, small stone."
+   "say": "Nay-nah asked about the lever. Long stick, small stone.",
+   "at": 18.995,
+   "secs": 3.374,
+   "max": 3.394
   },
   {
    "id": "s1",
    "who": "sir",
    "text": "Twelfth of February. Four forty. Good *shoes.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 22.719,
+   "secs": 2.817,
+   "max": 2.837
   },
   {
    "id": "n7",
    "who": "n",
    "text": "She laughed, and wrote it *down.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 25.986,
+   "secs": 2.035,
+   "max": 2.055
   },
   {
    "id": "n8",
    "who": "n",
    "text": "The day came. Four forty. *Nothing.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 28.521,
+   "secs": 2.461,
+   "max": 2.481
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Then, a crash. Thirty years of answer papers had fallen on *somebody.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 31.782,
+   "secs": 4.644,
+   "max": 4.664
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Two shoes looked *out.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 36.876,
+   "secs": 1.557,
+   "max": 1.577
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The cupboard weighs three hundred kilos. Naina weighs *fifty.*",
    "gap": 0.4,
-   "say": "The cupboard weighs three hundred kilos. Nay-nah weighs fifty."
+   "say": "The cupboard weighs three hundred kilos. Nay-nah weighs fifty.",
+   "at": 38.883,
+   "secs": 3.891,
+   "max": 3.911
   },
   {
    "id": "n12",
    "who": "n",
    "text": "A long bench. A small *stone.*",
-   "gap": 1.6
+   "gap": 1.6,
+   "at": 43.174,
+   "secs": 2.111,
+   "max": 2.131
   },
   {
    "id": "a1",
    "who": "naina",
    "text": "Sir, you *knew?*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 46.884,
+   "secs": 1.257,
+   "max": 1.277
   },
   {
    "id": "s2",
    "who": "sir",
    "text": "I knew the day. I did not know if you were *listening.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 48.491,
+   "secs": 2.947,
+   "max": 2.967
   },
   {
    "id": "a2",
    "who": "naina",
    "text": "And when will I need it *again?*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 52.338,
+   "secs": 1.351,
+   "max": 1.371
   },
   {
    "id": "s3",
    "who": "sir",
    "text": "When somebody asks you: *when?*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 54.089,
+   "secs": 1.998,
+   "max": 2.018
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.145
+  },
+  {
+   "text": "sir knows the exact day",
+   "at": 1.145,
+   "until": 2.528
+  },
+  {
+   "text": "you will need his *maths.*",
+   "at": 2.528,
+   "until": 4.296
+  },
+  {
+   "text": "Fractions? Your birthday.",
+   "at": 4.426,
+   "until": 7.115
+  },
+  {
+   "text": "One cake.",
+   "at": 7.115,
+   "until": 8.21
+  },
+  {
+   "text": "Sixty *people.*",
+   "at": 8.21,
+   "until": 10.123
+  },
+  {
+   "text": "Triangles? Next June.",
+   "at": 10.253,
+   "until": 11.833
+  },
+  {
+   "text": "On a *roof.*",
+   "at": 11.833,
+   "until": 13.015
+  },
+  {
+   "text": "Matrices?",
+   "at": 13.145,
+   "until": 13.833
+  },
+  {
+   "text": "Sir looked for a long time. *Never.*",
+   "at": 13.833,
+   "until": 16.43
+  },
+  {
+   "text": "Kabir has never been so *happy.*",
+   "at": 16.51,
+   "until": 18.765
+  },
+  {
+   "text": "Naina asked about the lever.",
+   "at": 18.995,
+   "until": 20.71
+  },
+  {
+   "text": "Long stick,",
+   "at": 20.71,
+   "until": 21.454
+  },
+  {
+   "text": "small *stone.*",
+   "at": 21.454,
+   "until": 22.589
+  },
+  {
+   "text": "Twelfth of February.",
+   "at": 22.719,
+   "until": 23.958
+  },
+  {
+   "text": "Four forty.",
+   "at": 23.958,
+   "until": 24.69
+  },
+  {
+   "text": "Good *shoes.*",
+   "at": 24.69,
+   "until": 25.756
+  },
+  {
+   "text": "She laughed,",
+   "at": 25.986,
+   "until": 26.777
+  },
+  {
+   "text": "and wrote it *down.*",
+   "at": 26.777,
+   "until": 28.241
+  },
+  {
+   "text": "The day came.",
+   "at": 28.521,
+   "until": 29.467
+  },
+  {
+   "text": "Four forty. *Nothing.*",
+   "at": 29.467,
+   "until": 31.202
+  },
+  {
+   "text": "Then, a crash.",
+   "at": 31.782,
+   "until": 32.786
+  },
+  {
+   "text": "Thirty years of answer papers",
+   "at": 32.786,
+   "until": 34.732
+  },
+  {
+   "text": "had fallen on *somebody.*",
+   "at": 34.732,
+   "until": 36.646
+  },
+  {
+   "text": "Two shoes looked *out.*",
+   "at": 36.876,
+   "until": 38.653
+  },
+  {
+   "text": "The cupboard weighs",
+   "at": 38.883,
+   "until": 40.121
+  },
+  {
+   "text": "three hundred kilos.",
+   "at": 40.121,
+   "until": 41.418
+  },
+  {
+   "text": "Naina weighs *fifty.*",
+   "at": 41.418,
+   "until": 42.993
+  },
+  {
+   "text": "A long bench.",
+   "at": 43.174,
+   "until": 44.133
+  },
+  {
+   "text": "A small *stone.*",
+   "at": 44.133,
+   "until": 45.504
+  },
+  {
+   "text": "Sir, you *knew?*",
+   "at": 46.884,
+   "until": 48.361
+  },
+  {
+   "text": "I knew the day.",
+   "at": 48.491,
+   "until": 49.34
+  },
+  {
+   "text": "I did not know",
+   "at": 49.34,
+   "until": 50.139
+  },
+  {
+   "text": "if you were *listening.*",
+   "at": 50.139,
+   "until": 51.658
+  },
+  {
+   "text": "And when will I need it *again?*",
+   "at": 52.338,
+   "until": 53.909
+  },
+  {
+   "text": "When somebody asks you: *when?*",
+   "at": 54.089,
+   "until": 56.287
+  }
+ ],
+ "duration": 59.5,
+ "song": {
+  "file": "story-straight-face.mp3",
+  "parts": [
+   [
+    3.286,
+    56.811
+   ],
+   [
+    72.918,
+    78.894
+   ]
+  ],
+  "level": 0.85
+ }
 }

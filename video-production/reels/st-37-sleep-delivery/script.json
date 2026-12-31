@@ -33,103 +33,349 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, your sleep is delivered at *eleven.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.37,
+   "max": 3.39
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Not in bed? Then your neighbour gets *it.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 3.82,
+   "secs": 2.054,
+   "max": 2.074
   },
   {
    "id": "n3",
    "who": "n",
    "text": "Dev lives next to three gamers. He sleeps for four *people.*",
    "gap": 0.35,
-   "say": "Dave lives next to three gamers. He sleeps for four people."
+   "say": "Dave lives next to three gamers. He sleeps for four people.",
+   "at": 6.224,
+   "secs": 3.787,
+   "max": 3.807
   },
   {
    "id": "n4",
    "who": "n",
    "text": "The topper puts hers in a cupboard. For after the *exams.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 10.36,
+   "secs": 3.55,
+   "max": 3.57
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Kabir always found a note on his *door.*",
    "gap": 0.25,
-   "say": "Kabeer always found a note on his door."
+   "say": "Kabeer always found a note on his door.",
+   "at": 14.31,
+   "secs": 2.43,
+   "max": 2.45
   },
   {
    "id": "m1",
    "who": "man",
    "text": "Sorry we missed you. You were watching *reels.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 16.99,
+   "secs": 2.48,
+   "max": 2.5
   },
   {
    "id": "k1",
    "who": "kabir",
    "text": "Sleep just does not come to *me.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 19.97,
+   "secs": 1.913,
+   "max": 1.933
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Then, one night, at two, his phone *died.*",
-   "gap": 0.8
+   "gap": 0.8,
+   "at": 22.383,
+   "secs": 2.535,
+   "max": 2.555
   },
   {
    "id": "n7",
    "who": "n",
    "text": "Dark. Quiet. And outside his door, somebody was *breathing.*",
-   "gap": 1.0
+   "gap": 1.0,
+   "at": 25.718,
+   "secs": 4.537,
+   "max": 4.557
   },
   {
    "id": "n8",
    "who": "n",
    "text": "An old man. A parcel. Both half *asleep.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 31.255,
+   "secs": 3.02,
+   "max": 3.04
   },
   {
    "id": "k2",
    "who": "kabir",
    "text": "How long have you been *here?*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 34.675,
+   "secs": 1.408,
+   "max": 1.428
   },
   {
    "id": "m2",
    "who": "man",
    "text": "Since eleven. Your light was *on.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 36.383,
+   "secs": 2.07,
+   "max": 2.09
   },
   {
    "id": "n9",
    "who": "n",
    "text": "Every night. For two *years.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 39.553,
+   "secs": 2.169,
+   "max": 2.189
   },
   {
    "id": "n10",
    "who": "n",
    "text": "He never knocked. He did not want to *disturb.*",
-   "gap": 0.9
+   "gap": 0.9,
+   "at": 42.222,
+   "secs": 2.953,
+   "max": 2.973
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Kabir took it with both *hands.*",
    "gap": 0.7,
-   "say": "Kabeer took it with both hands."
+   "say": "Kabeer took it with both hands.",
+   "at": 46.075,
+   "secs": 1.882,
+   "max": 1.902
   },
   {
    "id": "n12",
    "who": "n",
    "text": "Your light is on. He is *outside.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 48.657,
+   "secs": 2.187,
+   "max": 2.207
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.214
+  },
+  {
+   "text": "your sleep is",
+   "at": 1.214,
+   "until": 2.101
+  },
+  {
+   "text": "delivered at *eleven.*",
+   "at": 2.101,
+   "until": 3.74
+  },
+  {
+   "text": "Not in bed?",
+   "at": 3.82,
+   "until": 4.413
+  },
+  {
+   "text": "Then your neighbour gets *it.*",
+   "at": 4.413,
+   "until": 6.094
+  },
+  {
+   "text": "Dev lives next",
+   "at": 6.224,
+   "until": 7.17
+  },
+  {
+   "text": "to three gamers.",
+   "at": 7.17,
+   "until": 8.235
+  },
+  {
+   "text": "He sleeps for four *people.*",
+   "at": 8.235,
+   "until": 10.23
+  },
+  {
+   "text": "The topper puts hers",
+   "at": 10.36,
+   "until": 11.62
+  },
+  {
+   "text": "in a cupboard.",
+   "at": 11.62,
+   "until": 12.536
+  },
+  {
+   "text": "For after the *exams.*",
+   "at": 12.536,
+   "until": 14.13
+  },
+  {
+   "text": "Kabir always found a",
+   "at": 14.31,
+   "until": 15.553
+  },
+  {
+   "text": "note on his *door.*",
+   "at": 15.553,
+   "until": 16.96
+  },
+  {
+   "text": "Sorry we missed you.",
+   "at": 16.99,
+   "until": 18.082
+  },
+  {
+   "text": "You were watching *reels.*",
+   "at": 18.082,
+   "until": 19.69
+  },
+  {
+   "text": "Sleep just does not",
+   "at": 19.97,
+   "until": 21.086
+  },
+  {
+   "text": "come to *me.*",
+   "at": 21.086,
+   "until": 22.103
+  },
+  {
+   "text": "Then, one night,",
+   "at": 22.383,
+   "until": 23.375
+  },
+  {
+   "text": "at two,",
+   "at": 23.375,
+   "until": 23.871
+  },
+  {
+   "text": "his phone *died.*",
+   "at": 23.871,
+   "until": 25.138
+  },
+  {
+   "text": "Dark. Quiet.",
+   "at": 25.718,
+   "until": 26.71
+  },
+  {
+   "text": "And outside his door,",
+   "at": 26.71,
+   "until": 28.341
+  },
+  {
+   "text": "somebody was *breathing.*",
+   "at": 28.341,
+   "until": 30.475
+  },
+  {
+   "text": "An old man.",
+   "at": 31.255,
+   "until": 32.128
+  },
+  {
+   "text": "A parcel.",
+   "at": 32.128,
+   "until": 32.866
+  },
+  {
+   "text": "Both half *asleep.*",
+   "at": 32.866,
+   "until": 34.495
+  },
+  {
+   "text": "How long have you been *here?*",
+   "at": 34.675,
+   "until": 36.303
+  },
+  {
+   "text": "Since eleven.",
+   "at": 36.383,
+   "until": 37.223
+  },
+  {
+   "text": "Your light was *on.*",
+   "at": 37.223,
+   "until": 38.673
+  },
+  {
+   "text": "Every night.",
+   "at": 39.553,
+   "until": 40.502
+  },
+  {
+   "text": "For two *years.*",
+   "at": 40.502,
+   "until": 41.942
+  },
+  {
+   "text": "He never knocked.",
+   "at": 42.222,
+   "until": 43.344
+  },
+  {
+   "text": "He did not want to *disturb.*",
+   "at": 43.344,
+   "until": 45.395
+  },
+  {
+   "text": "Kabir took it with both *hands.*",
+   "at": 46.075,
+   "until": 48.177
+  },
+  {
+   "text": "Your light is on.",
+   "at": 48.657,
+   "until": 49.78
+  },
+  {
+   "text": "He is *outside.*",
+   "at": 49.78,
+   "until": 51.044
+  }
+ ],
+ "duration": 54.233333333333334,
+ "song": {
+  "file": "story-lullaby.mp3",
+  "parts": [
+   [
+    11.306,
+    55.861
+   ],
+   [
+    75.308,
+    84.986
+   ]
+  ],
+  "level": 0.85
+ }
 }

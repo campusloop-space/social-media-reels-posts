@@ -33,109 +33,351 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, in fest week, even the sunrise needs a *sponsor.*",
-   "gap": 0.3
+   "gap": 0.3,
+   "at": 0.15,
+   "secs": 3.705,
+   "max": 3.725
   },
   {
    "id": "n2",
    "who": "n",
    "text": "No sponsor, and it does not *happen.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 4.155,
+   "secs": 2.156,
+   "max": 2.176
   },
   {
    "id": "n3",
    "who": "n",
    "text": "The silence in the library is presented by a brass *band.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 6.661,
+   "secs": 4.145,
+   "max": 4.165
   },
   {
    "id": "n4",
    "who": "n",
    "text": "One breakup had two sponsors, and a lucky *draw.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 11.156,
+   "secs": 3.007,
+   "max": 3.027
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Maths did not find *one.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 14.513,
+   "secs": 1.905,
+   "max": 1.925
   },
   {
    "id": "n6",
    "who": "n",
    "text": "Nikhil had to find them. Two hundred shops a *day.*",
    "gap": 0.35,
-   "say": "Nick-hill had to find them. Two hundred shops a day."
+   "say": "Nick-hill had to find them. Two hundred shops a day.",
+   "at": 16.868,
+   "secs": 2.96,
+   "max": 2.98
   },
   {
    "id": "n7",
    "who": "n",
    "text": "In three years, he had never seen the *stage.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 20.178,
+   "secs": 3.126,
+   "max": 3.146
   },
   {
    "id": "n8",
    "who": "n",
    "text": "On the last evening, the big sponsor did not *pay.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 23.904,
+   "secs": 3.139,
+   "max": 3.159
   },
   {
    "id": "n9",
    "who": "n",
    "text": "So the sun stopped, halfway *down.*",
-   "gap": 1.2
+   "gap": 1.2,
+   "at": 27.393,
+   "secs": 2.192,
+   "max": 2.212
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Nikhil sat down at the tea *stall.*",
    "gap": 0.3,
-   "say": "Nick-hill sat down at the tea stall."
+   "say": "Nick-hill sat down at the tea stall.",
+   "at": 30.785,
+   "secs": 1.977,
+   "max": 1.997
   },
   {
    "id": "c1",
    "who": "chai",
    "text": "What does one night *cost?*",
-   "gap": 0.25
+   "gap": 0.25,
+   "at": 33.062,
+   "secs": 1.583,
+   "max": 1.603
   },
   {
    "id": "k1",
    "who": "nikhil",
    "text": "Fifty thousand *rupees.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 34.895,
+   "secs": 1.322,
+   "max": 1.342
   },
   {
    "id": "n11",
    "who": "n",
    "text": "The tea man opened his box. Forty *rupees.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 36.717,
+   "secs": 3.219,
+   "max": 3.239
   },
   {
    "id": "c2",
    "who": "chai",
    "text": "Then give us forty rupees of *night.*",
-   "gap": 1.1
+   "gap": 1.1,
+   "at": 40.336,
+   "secs": 1.899,
+   "max": 1.919
   },
   {
    "id": "n12",
    "who": "n",
    "text": "It was four minutes. One *song.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 43.335,
+   "secs": 2.129,
+   "max": 2.149
   },
   {
    "id": "n13",
    "who": "n",
    "text": "And Nikhil stood in the first *row.*",
    "gap": 1.0,
-   "say": "And Nick-hill stood in the first row."
+   "say": "And Nick-hill stood in the first row.",
+   "at": 45.964,
+   "secs": 2.008,
+   "max": 2.028
   },
   {
    "id": "n14",
    "who": "n",
    "text": "This night was presented by one tea *stall.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 48.972,
+   "secs": 2.862,
+   "max": 2.882
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.089
+  },
+  {
+   "text": "in fest week,",
+   "at": 1.089,
+   "until": 1.872
+  },
+  {
+   "text": "even the sunrise",
+   "at": 1.872,
+   "until": 2.811
+  },
+  {
+   "text": "needs a *sponsor.*",
+   "at": 2.811,
+   "until": 4.075
+  },
+  {
+   "text": "No sponsor,",
+   "at": 4.155,
+   "until": 4.856
+  },
+  {
+   "text": "and it does not *happen.*",
+   "at": 4.856,
+   "until": 6.531
+  },
+  {
+   "text": "The silence in the library is",
+   "at": 6.661,
+   "until": 8.768
+  },
+  {
+   "text": "presented by a brass *band.*",
+   "at": 8.768,
+   "until": 11.026
+  },
+  {
+   "text": "One breakup had two sponsors,",
+   "at": 11.156,
+   "until": 12.949
+  },
+  {
+   "text": "and a lucky *draw.*",
+   "at": 12.949,
+   "until": 14.383
+  },
+  {
+   "text": "Maths did not find *one.*",
+   "at": 14.513,
+   "until": 16.638
+  },
+  {
+   "text": "Nikhil had to find them.",
+   "at": 16.868,
+   "until": 18.293
+  },
+  {
+   "text": "Two hundred shops a *day.*",
+   "at": 18.293,
+   "until": 20.048
+  },
+  {
+   "text": "In three years,",
+   "at": 20.178,
+   "until": 21.263
+  },
+  {
+   "text": "he had never seen the *stage.*",
+   "at": 21.263,
+   "until": 23.524
+  },
+  {
+   "text": "On the last evening,",
+   "at": 23.904,
+   "until": 25.183
+  },
+  {
+   "text": "the big sponsor did not *pay.*",
+   "at": 25.183,
+   "until": 27.263
+  },
+  {
+   "text": "So the sun stopped,",
+   "at": 27.393,
+   "until": 28.604
+  },
+  {
+   "text": "halfway *down.*",
+   "at": 28.604,
+   "until": 29.805
+  },
+  {
+   "text": "Nikhil sat down at",
+   "at": 30.785,
+   "until": 31.825
+  },
+  {
+   "text": "the tea *stall.*",
+   "at": 31.825,
+   "until": 32.982
+  },
+  {
+   "text": "What does one night *cost?*",
+   "at": 33.062,
+   "until": 34.865
+  },
+  {
+   "text": "Fifty thousand *rupees.*",
+   "at": 34.895,
+   "until": 36.437
+  },
+  {
+   "text": "The tea man opened his box.",
+   "at": 36.717,
+   "until": 38.746
+  },
+  {
+   "text": "Forty *rupees.*",
+   "at": 38.746,
+   "until": 40.156
+  },
+  {
+   "text": "Then give us forty",
+   "at": 40.336,
+   "until": 41.286
+  },
+  {
+   "text": "rupees of *night.*",
+   "at": 41.286,
+   "until": 42.455
+  },
+  {
+   "text": "It was four minutes.",
+   "at": 43.335,
+   "until": 44.673
+  },
+  {
+   "text": "One *song.*",
+   "at": 44.673,
+   "until": 45.684
+  },
+  {
+   "text": "And Nikhil stood in",
+   "at": 45.964,
+   "until": 47.045
+  },
+  {
+   "text": "the first *row.*",
+   "at": 47.045,
+   "until": 48.192
+  },
+  {
+   "text": "This night was presented",
+   "at": 48.972,
+   "until": 50.555
+  },
+  {
+   "text": "by one tea *stall.*",
+   "at": 50.555,
+   "until": 52.034
+  }
+ ],
+ "duration": 55.233333333333334,
+ "song": {
+  "file": "story-festive.mp3",
+  "parts": [
+   [
+    3.616,
+    24.053
+   ],
+   [
+    33.637,
+    38.421
+   ],
+   [
+    43.199,
+    66.972
+   ],
+   [
+    76.105,
+    82.344
+   ]
+  ],
+  "level": 0.85
+ }
 }

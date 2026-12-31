@@ -33,116 +33,381 @@
    "id": "n1",
    "who": "n",
    "text": "In this college, you cannot leave an argument until it is *finished.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 0.15,
+   "secs": 4.359,
+   "max": 4.379
   },
   {
    "id": "n2",
    "who": "n",
    "text": "Two seniors began with cricket. We dry our *towels* on them now.",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 4.859,
+   "secs": 4.564,
+   "max": 4.584
   },
   {
    "id": "n3",
    "who": "n",
    "text": "One boy asked: are you angry? That was last *year.*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 9.774,
+   "secs": 3.245,
+   "max": 3.265
   },
   {
    "id": "n4",
    "who": "n",
    "text": "Somebody is arguing with a wall. The wall is *winning.*",
-   "gap": 0.45
+   "gap": 0.45,
+   "at": 13.369,
+   "secs": 3.096,
+   "max": 3.116
   },
   {
    "id": "n5",
    "who": "n",
    "text": "Then Sana said, the fan in room four turns *left.*",
    "gap": 0.25,
-   "say": "Then Sah-nah said, the fan in room four turns left."
+   "say": "Then Sah-nah said, the fan in room four turns left.",
+   "at": 16.915,
+   "secs": 2.944,
+   "max": 2.964
   },
   {
    "id": "k1",
    "who": "neel",
    "text": "It turns *right.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 20.109,
+   "secs": 0.922,
+   "max": 0.942
   },
   {
    "id": "n6",
    "who": "n",
    "text": "That was in *September.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 21.431,
+   "secs": 1.181,
+   "max": 1.201
   },
   {
    "id": "n7",
    "who": "n",
    "text": "They had lunch there. And Diwali, with one *candle.*",
    "gap": 0.35,
-   "say": "They had lunch there. And Dee-wah-lee, with one candle."
+   "say": "They had lunch there. And Dee-wah-lee, with one candle.",
+   "at": 23.011,
+   "secs": 3.481,
+   "max": 3.501
   },
   {
    "id": "n8",
    "who": "n",
    "text": "By January, it was mostly *tea.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 26.842,
+   "secs": 2.4,
+   "max": 2.42
   },
   {
    "id": "n9",
    "who": "n",
    "text": "One night, while he slept, Sana opened the physics *book.*",
    "gap": 0.35,
-   "say": "One night, while he slept, Sah-nah opened the physics book."
+   "say": "One night, while he slept, Sah-nah opened the physics book.",
+   "at": 29.842,
+   "secs": 3.503,
+   "max": 3.523
   },
   {
    "id": "n10",
    "who": "n",
    "text": "Seen from below, it turns left. Seen from above, *right.*",
-   "gap": 0.5
+   "gap": 0.5,
+   "at": 33.695,
+   "secs": 3.861,
+   "max": 3.881
   },
   {
    "id": "n11",
    "who": "n",
    "text": "Both of them were right. They were *free.*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 38.056,
+   "secs": 2.661,
+   "max": 2.681
   },
   {
    "id": "n12",
    "who": "n",
    "text": "But between the pages, there was a bus ticket. *His.*",
-   "gap": 0.4
+   "gap": 0.4,
+   "at": 41.317,
+   "secs": 3.536,
+   "max": 3.556
   },
   {
    "id": "n13",
    "who": "n",
    "text": "From *September.*",
-   "gap": 1.2
+   "gap": 1.2,
+   "at": 45.253,
+   "secs": 0.965,
+   "max": 0.985
   },
   {
    "id": "n14",
    "who": "n",
    "text": "Sana closed the *book.*",
    "gap": 0.6,
-   "say": "Sah-nah closed the book."
+   "say": "Sah-nah closed the book.",
+   "at": 47.418,
+   "secs": 1.377,
+   "max": 1.397
   },
   {
    "id": "k2",
    "who": "neel",
    "text": "Did you find *anything?*",
-   "gap": 0.35
+   "gap": 0.35,
+   "at": 49.395,
+   "secs": 1.172,
+   "max": 1.192
   },
   {
    "id": "s1",
    "who": "sana",
    "text": "No. Did *you?*",
-   "gap": 0.6
+   "gap": 0.6,
+   "at": 50.917,
+   "secs": 1.261,
+   "max": 1.281
   },
   {
    "id": "k3",
    "who": "neel",
    "text": "Not *yet.*",
-   "gap": 0.2
+   "gap": 0.2,
+   "at": 52.778,
+   "secs": 0.522,
+   "max": 0.542
   }
  ],
  "plain": true,
  "handle": "@campusloop.space",
- "tail": 3.2
+ "tail": 3.2,
+ "fx": [],
+ "captions": [
+  {
+   "text": "In this college,",
+   "at": 0.15,
+   "until": 1.225
+  },
+  {
+   "text": "you cannot leave an argument",
+   "at": 1.225,
+   "until": 3.016
+  },
+  {
+   "text": "until it is *finished.*",
+   "at": 3.016,
+   "until": 4.729
+  },
+  {
+   "text": "Two seniors began",
+   "at": 4.859,
+   "until": 6.135
+  },
+  {
+   "text": "with cricket.",
+   "at": 6.135,
+   "until": 7.142
+  },
+  {
+   "text": "We dry our *towels* on them now.",
+   "at": 7.142,
+   "until": 9.644
+  },
+  {
+   "text": "One boy asked:",
+   "at": 9.774,
+   "until": 10.718
+  },
+  {
+   "text": "are you angry?",
+   "at": 10.718,
+   "until": 11.662
+  },
+  {
+   "text": "That was last *year.*",
+   "at": 11.662,
+   "until": 13.239
+  },
+  {
+   "text": "Somebody is arguing",
+   "at": 13.369,
+   "until": 14.471
+  },
+  {
+   "text": "with a wall.",
+   "at": 14.471,
+   "until": 15.205
+  },
+  {
+   "text": "The wall is *winning.*",
+   "at": 15.205,
+   "until": 16.685
+  },
+  {
+   "text": "Then Sana said,",
+   "at": 16.915,
+   "until": 17.842
+  },
+  {
+   "text": "the fan in room",
+   "at": 17.842,
+   "until": 18.768
+  },
+  {
+   "text": "four turns *left.*",
+   "at": 18.768,
+   "until": 20.079
+  },
+  {
+   "text": "It turns *right.*",
+   "at": 20.109,
+   "until": 21.251
+  },
+  {
+   "text": "That was in *September.*",
+   "at": 21.431,
+   "until": 22.831
+  },
+  {
+   "text": "They had lunch there.",
+   "at": 23.011,
+   "until": 24.441
+  },
+  {
+   "text": "And Diwali,",
+   "at": 24.441,
+   "until": 25.249
+  },
+  {
+   "text": "with one *candle.*",
+   "at": 25.249,
+   "until": 26.712
+  },
+  {
+   "text": "By January,",
+   "at": 26.842,
+   "until": 27.734
+  },
+  {
+   "text": "it was mostly *tea.*",
+   "at": 27.734,
+   "until": 29.462
+  },
+  {
+   "text": "One night,",
+   "at": 29.842,
+   "until": 30.52
+  },
+  {
+   "text": "while he slept,",
+   "at": 30.52,
+   "until": 31.481
+  },
+  {
+   "text": "Sana opened the physics *book.*",
+   "at": 31.481,
+   "until": 33.565
+  },
+  {
+   "text": "Seen from below,",
+   "at": 33.695,
+   "until": 34.835
+  },
+  {
+   "text": "it turns left.",
+   "at": 34.835,
+   "until": 35.847
+  },
+  {
+   "text": "Seen from above, *right.*",
+   "at": 35.847,
+   "until": 37.776
+  },
+  {
+   "text": "Both of them were right.",
+   "at": 38.056,
+   "until": 39.593
+  },
+  {
+   "text": "They were *free.*",
+   "at": 39.593,
+   "until": 40.937
+  },
+  {
+   "text": "But between the pages,",
+   "at": 41.317,
+   "until": 42.832
+  },
+  {
+   "text": "there was a bus ticket. *His.*",
+   "at": 42.832,
+   "until": 45.072
+  },
+  {
+   "text": "From *September.*",
+   "at": 45.253,
+   "until": 46.438
+  },
+  {
+   "text": "Sana closed the *book.*",
+   "at": 47.418,
+   "until": 49.015
+  },
+  {
+   "text": "Did you find *anything?*",
+   "at": 49.395,
+   "until": 50.787
+  },
+  {
+   "text": "No. Did *you?*",
+   "at": 50.917,
+   "until": 52.398
+  },
+  {
+   "text": "Not *yet.*",
+   "at": 52.778,
+   "until": 53.5
+  }
+ ],
+ "duration": 56.7,
+ "song": {
+  "file": "story-romance.mp3",
+  "parts": [
+   [
+    4.937,
+    13.046
+   ],
+   [
+    19.644,
+    56.211
+   ],
+   [
+    66.123,
+    69.255
+   ],
+   [
+    72.678,
+    81.57
+   ]
+  ],
+  "level": 0.85
+ }
 }
