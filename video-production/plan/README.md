@@ -55,7 +55,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 46 | Mon 11 Jan | 21:05 | [Daksha S1 E11: Seen From Space](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-111-seen-from-space.mp4) | daksha | in the making |
 | 47 | Tue 12 Jan | 13:05 | [Your ID card shows the age you feel](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-16-felt-age.mp4) | story | ready |
 | 48 | Tue 12 Jan | 18:05 | [Seventy-Five S1 E11: Five Stars](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-111-five-stars.mp4) | seventyfive | ready |
-| 49 | Tue 12 Jan | 21:05 | [Daksha S1 E12: It Always Stops in the Middle](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-112-it-always-stops-in-the-middle.mp4) | daksha | in the making |
+| 49 | Tue 12 Jan | 21:05 | [Daksha S1 E12: It Always Stops in the Middle](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-112-it-always-stops-in-the-middle.mp4) | daksha | ready |
 | 50 | Wed 13 Jan | 13:05 | [This fire burns only while you sing](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-17-lohri-fire.mp4) | story | ready |
 | 51 | Wed 13 Jan | 18:05 | [Seventy-Five S1 E12: Present](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-112-present.mp4) | seventyfive | ready |
 | 52 | Thu 14 Jan | 18:05 | [The kite that says it for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-04-kite.mp4) | story | ready |

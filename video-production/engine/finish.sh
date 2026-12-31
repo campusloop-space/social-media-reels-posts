@@ -25,12 +25,16 @@ sound() {
     $PYTHON engine/songcut.py "$dir/script.json" $from "$made/song.wav" && $PYTHON engine/mix.py "$dir/script.json" "$made/song.wav" "$made/voice" "$made/mix.wav"
   fi
   node engine/render.mjs "$reel" --sound > /dev/null
+  local peak; peak=$(loudness | cut -d' ' -f2); python3 -c "import sys; sys.exit($peak < -0.2)" || return 0
+  echo "$reel: peak $peak, so the mix goes down 1 dB"  # the compression can push one loud moment over the limit
+  ffmpeg -v error -y -i "$made/mix.wav" -af volume=-1dB "$made/mix-low.wav"; mv "$made/mix-low.wav" "$made/mix.wav"; node engine/render.mjs "$reel" --sound > /dev/null
 }
+loudness() { ffmpeg -hide_banner -nostats -i "$video" -vn -af loudnorm=print_format=json -f null - 2>&1 | python3 -c "import sys,json; t=sys.stdin.read(); d=json.JSONDecoder().raw_decode(t[t.rindex('{'):])[0]; print(d['input_i'], d['input_tp'])"; }
 check() {
   local want got loud; want=$(field "s['duration']"); got=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$video")
   [ "$(ffprobe -v error -show_entries stream=codec_name,width,height -of csv=p=0 "$video" | tr -s ',\n' ' ')" = "h264 1080 1920 aac " ] || { echo "$reel: wrong streams" >&2; return 1; }
   python3 -c "import sys; sys.exit(abs($want - $got) > 0.12)" || { echo "$reel: $got s instead of $want s" >&2; return 1; }
-  loud=$(ffmpeg -hide_banner -nostats -i "$video" -vn -af loudnorm=print_format=json -f null - 2>&1 | python3 -c "import sys,json; t=sys.stdin.read(); d=json.JSONDecoder().raw_decode(t[t.rindex('{'):])[0]; print(d['input_i'], d['input_tp'])")
+  loud=$(loudness)
   python3 -c "import sys; i, p = map(float, sys.argv[1:]); sys.exit(not (-17 < i < -12 and p < 0))" $loud || { echo "$reel: loudness $loud" >&2; return 1; }
   echo "$reel: ${got}s, $(du -h "$video" | cut -f1), loudness and peak $loud"
 }
