@@ -24,7 +24,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 15 | Sat 02 Jan | 21:05 | [Daksha S1 E2: Do Not Laugh](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-102-do-not-laugh.mp4) | story | ready |
 | 16 | Sun 03 Jan | 09:35 | [WiFi died.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-08-wifi.mp4) | phonk | ready |
 | 17 | Sun 03 Jan | 13:05 | [Your backlogs live with you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-10-backlogs.mp4) | story | ready |
-| 18 | Sun 03 Jan | 18:05 | [Seventy-Five S1 E2: Rohan](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-102-rohan.mp4) | score | in the making |
+| 18 | Sun 03 Jan | 18:05 | [Seventy-Five S1 E2: Rohan](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-102-rohan.mp4) | seventyfive | in the making |
 | 19 | Sun 03 Jan | 21:05 | [Daksha S1 E3: Present, Sir](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-103-present-sir.mp4) | score | in the making |
 | 20 | Mon 04 Jan | 09:35 | [Who did the work?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-04-git-blame.mp4) | phonk | ready |
 | 21 | Mon 04 Jan | 13:05 | [The chairs take the attendance](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-11-chairs.mp4) | story | in the making |

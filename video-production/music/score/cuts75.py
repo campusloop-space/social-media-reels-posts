@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REELS = os.path.join(HERE, '..', '..', 'reels')
 COMEDY, LOVE = 'seventyfive-comedy', 'seventyfive-love'
 # The line where the comedy ends.
-TURN = {'sf-101': 'n9', 'sf-102': 'n9', 'sf-103': 'n9', 'sf-104': 'n5', 'sf-105': 'n9', 'sf-106': 'n7', 'sf-107': 'm3', 'sf-108': 'k2', 'sf-109': 'n5', 'sf-110': 'k3', 'sf-111': 'n5', 'sf-112': 'n6'}
+TURN = {'sf-101': 'n9', 'sf-102': 'n5', 'sf-103': 'n9', 'sf-104': 'n5', 'sf-105': 'n9', 'sf-106': 'n7', 'sf-107': 'm3', 'sf-108': 'k2', 'sf-109': 'n5', 'sf-110': 'k3', 'sf-111': 'n5', 'sf-112': 'n6'}
 LEVEL = 0.85
 EARLY, RING = 0.25, 3.2   # the first note comes this long before the line; so much of the last chord may be cut off
 PAUSE = 0.5               # a gap that is long enough for a stop of the band

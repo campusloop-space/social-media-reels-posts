@@ -263,8 +263,8 @@
    "who": "k",
    "say": "*एब्सेंट*, सर.",
    "at": 38.599,
-   "secs": 1.284,
-   "max": 1.304
+   "secs": 1.237,
+   "max": 1.257
   },
   {
    "id": "p3",
@@ -273,7 +273,7 @@
    "mood": "tender",
    "who": "p",
    "say": "*कबीर*?",
-   "at": 40.482,
+   "at": 40.436,
    "secs": 0.371,
    "max": 0.391
   },
@@ -284,7 +284,7 @@
    "mood": "tender",
    "who": "k",
    "say": "...प्रेज़ेंट, *सर*.",
-   "at": 43.253,
+   "at": 43.206,
    "secs": 1.232,
    "max": 1.252
   },
@@ -295,7 +295,7 @@
    "gap": 0.5,
    "say": "For two years, sir had known. He had written it in pencil. Today he picked up the pen.",
    "act": 0.4,
-   "at": 45.385,
+   "at": 45.338,
    "secs": 4.886,
    "max": 4.906
   },
@@ -306,7 +306,7 @@
    "mood": "tender",
    "who": "p",
    "say": "दोनों *चाहिए*. एक बजे तक रुकूँगा.",
-   "at": 50.772,
+   "at": 50.725,
    "secs": 2.766,
    "max": 2.786
   },
@@ -317,7 +317,7 @@
    "gap": 0.7,
    "say": "Three hours away, Meh-her remembered something. Tanvi never asks if you've eaten.",
    "act": 0.3,
-   "at": 54.037,
+   "at": 53.99,
    "secs": 4.861,
    "max": 4.881
   },
@@ -328,12 +328,12 @@
    "mood": "panic",
    "who": "m",
    "say": "भैया... बस *रोको*.",
-   "at": 59.598,
+   "at": 59.551,
    "secs": 1.184,
    "max": 1.204
   }
  ],
- "endAt": 63.067,
+ "endAt": 63.033,
  "captions": [
   {
    "text": "The last lab of the semester.",
@@ -483,75 +483,75 @@
   {
    "text": "*Absent,* sir.",
    "at": 38.599,
-   "until": 40.102
+   "until": 40.056
   },
   {
    "text": "*Kabir?*",
-   "at": 40.482,
-   "until": 41.073
+   "at": 40.436,
+   "until": 41.026
   },
   {
    "text": "Present, *sir.*",
-   "at": 43.253,
-   "until": 44.705
+   "at": 43.206,
+   "until": 44.658
   },
   {
    "text": "For two years,",
-   "at": 45.385,
-   "until": 46.226
+   "at": 45.338,
+   "until": 46.179
   },
   {
    "text": "sir had known.",
-   "at": 46.226,
-   "until": 47.066
+   "at": 46.179,
+   "until": 47.02
   },
   {
    "text": "He had written it in pencil.",
-   "at": 47.066,
-   "until": 48.643
+   "at": 47.02,
+   "until": 48.596
   },
   {
    "text": "Today he picked up the *pen.*",
-   "at": 48.643,
-   "until": 50.492
+   "at": 48.596,
+   "until": 50.445
   },
   {
    "text": "Dono *chahiye.*",
-   "at": 50.772,
-   "until": 51.977
+   "at": 50.725,
+   "until": 51.93
   },
   {
    "text": "Ek baje tak rukunga.",
-   "at": 51.977,
-   "until": 53.757
+   "at": 51.93,
+   "until": 53.71
   },
   {
    "text": "Three hours away,",
-   "at": 54.037,
-   "until": 55.111
+   "at": 53.99,
+   "until": 55.064
   },
   {
    "text": "Meher remembered something.",
-   "at": 55.111,
-   "until": 56.75
+   "at": 55.064,
+   "until": 56.703
   },
   {
    "text": "Tanvi never asks",
-   "at": 56.75,
-   "until": 57.768
+   "at": 56.703,
+   "until": 57.721
   },
   {
    "text": "if you've *eaten.*",
-   "at": 57.768,
-   "until": 59.118
+   "at": 57.721,
+   "until": 59.071
   },
   {
    "text": "Bhaiya... bus *roko.*",
-   "at": 59.598,
-   "until": 61.002
+   "at": 59.551,
+   "until": 60.956
   }
  ],
- "duration": 64.96666666666667,
+ "duration": 64.93333333333334,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
@@ -569,7 +569,7 @@
    ],
    [
     61.634,
-    73.498
+    73.464
    ]
   ],
   "files": [

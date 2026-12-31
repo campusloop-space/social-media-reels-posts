@@ -318,11 +318,11 @@
    "who": "k",
    "say": "और सेवेंटी-फ़ाइव के *बाद*?",
    "at": 61.906,
-   "secs": 2.962,
-   "max": 2.982
+   "secs": 2.278,
+   "max": 2.298
   }
  ],
- "endAt": 67.567,
+ "endAt": 66.867,
  "captions": [
   {
    "text": "This is dal.",
@@ -532,10 +532,10 @@
   {
    "text": "Aur seventy-five ke *baad?*",
    "at": 61.906,
-   "until": 65.088
+   "until": 64.403
   }
  ],
- "duration": 69.46666666666667,
+ "duration": 68.76666666666667,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
@@ -549,7 +549,7 @@
    ],
    [
     61.634,
-    73.891
+    73.191
    ]
   ],
   "files": [

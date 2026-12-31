@@ -138,8 +138,8 @@
    "who": "k",
    "say": "तुम *बैठो*.",
    "at": 4.702,
-   "secs": 1.57,
-   "max": 1.59
+   "secs": 0.46,
+   "max": 0.48
   },
   {
    "id": "m1",
@@ -148,7 +148,7 @@
    "mood": "plain",
    "who": "m",
    "say": "नहीं. *तुम*.",
-   "at": 6.373,
+   "at": 5.262,
    "secs": 0.989,
    "max": 1.009
   },
@@ -159,7 +159,7 @@
    "gap": 0.25,
    "say": "Lab at four. One absent, both absent. Vicky's scooter died at kilometre forty.",
    "act": 0.4,
-   "at": 7.712,
+   "at": 6.601,
    "secs": 4.654,
    "max": 4.674
   },
@@ -170,7 +170,7 @@
    "mood": "sad",
    "who": "v",
    "say": "डेड नहीं है. *रेस्ट* कर रहा है.",
-   "at": 12.616,
+   "at": 11.505,
    "secs": 2.411,
    "max": 2.431
   },
@@ -181,7 +181,7 @@
    "gap": 0.3,
    "say": "That morning, they had gone to her town. To give her mother the scholarship.",
    "act": 0.3,
-   "at": 15.427,
+   "at": 14.317,
    "secs": 4.54,
    "max": 4.56
   },
@@ -192,9 +192,9 @@
    "mood": "tender",
    "who": "maa",
    "say": "खाना *खाया*?",
-   "at": 20.268,
-   "secs": 1.322,
-   "max": 1.342
+   "at": 19.157,
+   "secs": 0.723,
+   "max": 0.743
   },
   {
    "id": "n4",
@@ -203,7 +203,7 @@
    "gap": 0.4,
    "say": "She never asks about the C.G.P.A. She packed a tiffin.",
    "act": 0.3,
-   "at": 21.94,
+   "at": 20.23,
    "secs": 3.734,
    "max": 3.754
   },
@@ -214,7 +214,7 @@
    "mood": "sad",
    "who": "m",
    "say": "Scholarship पिछले साल *बंद* हो गई.",
-   "at": 26.074,
+   "at": 24.364,
    "secs": 2.321,
    "max": 2.341
   },
@@ -225,7 +225,7 @@
    "mood": "tender",
    "who": "k",
    "say": "तो वो *envelope*?",
-   "at": 28.745,
+   "at": 27.035,
    "secs": 0.95,
    "max": 0.97
   },
@@ -236,7 +236,7 @@
    "mood": "sad",
    "who": "m",
    "say": "Cafe. माँ ने पूरी गली में *मिठाई* बाँटी थी.",
-   "at": 29.994,
+   "at": 28.284,
    "secs": 3.314,
    "max": 3.334
   },
@@ -247,7 +247,7 @@
    "mood": "tender",
    "who": "k",
    "say": "उनको पता *चला* तो?",
-   "at": 33.808,
+   "at": 32.098,
    "secs": 1.164,
    "max": 1.184
   },
@@ -258,7 +258,7 @@
    "mood": "plain",
    "who": "m",
    "say": "नहीं *चलेगा*.",
-   "at": 35.173,
+   "at": 33.463,
    "secs": 1.867,
    "max": 1.887
   },
@@ -269,7 +269,7 @@
    "gap": 1.5,
    "say": "He said nothing clever. He took her tiffin, and gave it the seat.",
    "act": 0.3,
-   "at": 37.64,
+   "at": 35.93,
    "secs": 3.649,
    "max": 3.669
   },
@@ -280,7 +280,7 @@
    "gap": 0.4,
    "say": "Eighty minutes of manners. Then one uncle. Four seconds.",
    "act": 0.4,
-   "at": 42.789,
+   "at": 41.079,
    "secs": 3.442,
    "max": 3.462
   },
@@ -291,7 +291,7 @@
    "gap": 0.5,
    "say": "Lab missed. Both absent. They could not stop laughing.",
    "act": 0.4,
-   "at": 46.63,
+   "at": 44.921,
    "secs": 3.779,
    "max": 3.799
   },
@@ -302,7 +302,7 @@
    "gap": 0.6,
    "say": "At the hostel gate, she opened the tiffin. Under the rotis...",
    "act": 0.3,
-   "at": 50.909,
+   "at": 49.2,
    "secs": 3.258,
    "max": 3.278
   },
@@ -313,7 +313,7 @@
    "gap": 0.6,
    "say": "Twelve envelopes. One for every month.",
    "act": 0.4,
-   "at": 54.768,
+   "at": 53.058,
    "secs": 2.821,
    "max": 2.841
   },
@@ -324,12 +324,12 @@
    "gap": 1.0,
    "say": "None of them opened.",
    "act": 0.4,
-   "at": 58.188,
+   "at": 56.478,
    "secs": 1.473,
    "max": 1.493
   }
  ],
- "endAt": 62.167,
+ "endAt": 60.467,
  "captions": [
   {
    "text": "One empty seat.",
@@ -349,201 +349,201 @@
   {
    "text": "Tum *baitho.*",
    "at": 4.702,
-   "until": 6.373
+   "until": 5.262
   },
   {
    "text": "Nahi. *Tum.*",
-   "at": 6.373,
-   "until": 7.582
+   "at": 5.262,
+   "until": 6.471
   },
   {
    "text": "Lab at four.",
-   "at": 7.712,
-   "until": 8.47
+   "at": 6.601,
+   "until": 7.359
   },
   {
    "text": "One absent,",
-   "at": 8.47,
-   "until": 9.173
+   "at": 7.359,
+   "until": 8.062
   },
   {
    "text": "both absent.",
-   "at": 9.173,
-   "until": 9.931
+   "at": 8.062,
+   "until": 8.82
   },
   {
    "text": "Vicky's scooter died",
-   "at": 9.931,
-   "until": 11.121
+   "at": 8.82,
+   "until": 10.011
   },
   {
    "text": "at kilometre *forty.*",
-   "at": 11.121,
-   "until": 12.586
+   "at": 10.011,
+   "until": 11.475
   },
   {
    "text": "Dead nahi hai.",
-   "at": 12.616,
-   "until": 13.631
+   "at": 11.505,
+   "until": 12.521
   },
   {
    "text": "*Rest* kar raha hai.",
-   "at": 13.631,
-   "until": 15.247
+   "at": 12.521,
+   "until": 14.137
   },
   {
    "text": "That morning,",
-   "at": 15.427,
-   "until": 16.248
+   "at": 14.317,
+   "until": 15.137
   },
   {
    "text": "they had gone to her town.",
-   "at": 16.248,
-   "until": 17.78
+   "at": 15.137,
+   "until": 16.669
   },
   {
    "text": "To give her",
-   "at": 17.78,
-   "until": 18.491
+   "at": 16.669,
+   "until": 17.38
   },
   {
    "text": "mother the *scholarship.*",
-   "at": 18.491,
-   "until": 20.188
+   "at": 17.38,
+   "until": 19.077
   },
   {
    "text": "Khaana *khaya?*",
-   "at": 20.268,
-   "until": 21.81
+   "at": 19.157,
+   "until": 20.1
   },
   {
    "text": "She never asks about the CGPA.",
-   "at": 21.94,
-   "until": 24.073
+   "at": 20.23,
+   "until": 22.364
   },
   {
    "text": "She packed a *tiffin.*",
-   "at": 24.073,
-   "until": 25.894
+   "at": 22.364,
+   "until": 24.184
   },
   {
    "text": "Scholarship pichhle saal",
-   "at": 26.074,
-   "until": 27.477
+   "at": 24.364,
+   "until": 25.767
   },
   {
    "text": "*band* ho gayi.",
-   "at": 27.477,
-   "until": 28.615
+   "at": 25.767,
+   "until": 26.905
   },
   {
    "text": "Toh woh *envelope?*",
-   "at": 28.745,
-   "until": 29.914
+   "at": 27.035,
+   "until": 28.204
   },
   {
    "text": "Cafe. Maa ne poori gali",
-   "at": 29.994,
-   "until": 31.587
+   "at": 28.284,
+   "until": 29.878
   },
   {
    "text": "mein *mithai* baanti thi.",
-   "at": 31.587,
-   "until": 33.528
+   "at": 29.878,
+   "until": 31.818
   },
   {
    "text": "Unko pata *chala* toh?",
-   "at": 33.808,
-   "until": 35.173
+   "at": 32.098,
+   "until": 33.463
   },
   {
    "text": "Nahi *chalega.*",
-   "at": 35.173,
-   "until": 37.26
+   "at": 33.463,
+   "until": 35.55
   },
   {
    "text": "He said nothing clever.",
-   "at": 37.64,
-   "until": 38.925
+   "at": 35.93,
+   "until": 37.215
   },
   {
    "text": "He took her tiffin,",
-   "at": 38.925,
-   "until": 40.004
+   "at": 37.215,
+   "until": 38.294
   },
   {
    "text": "and gave it the *seat.*",
-   "at": 40.004,
-   "until": 41.509
+   "at": 38.294,
+   "until": 39.799
   },
   {
    "text": "Eighty minutes of manners.",
-   "at": 42.789,
-   "until": 44.343
+   "at": 41.079,
+   "until": 42.633
   },
   {
    "text": "Then one uncle.",
-   "at": 44.343,
-   "until": 45.287
+   "at": 42.633,
+   "until": 43.577
   },
   {
    "text": "Four *seconds.*",
-   "at": 45.287,
-   "until": 46.45
+   "at": 43.577,
+   "until": 44.741
   },
   {
    "text": "Lab missed.",
-   "at": 46.63,
-   "until": 47.449
+   "at": 44.921,
+   "until": 45.739
   },
   {
    "text": "Both absent.",
-   "at": 47.449,
-   "until": 48.331
+   "at": 45.739,
+   "until": 46.621
   },
   {
    "text": "They could not stop *laughing.*",
-   "at": 48.331,
-   "until": 50.629
+   "at": 46.621,
+   "until": 48.92
   },
   {
    "text": "At the hostel gate,",
-   "at": 50.909,
-   "until": 51.931
+   "at": 49.2,
+   "until": 50.221
   },
   {
    "text": "she opened the tiffin.",
-   "at": 51.931,
-   "until": 53.098
+   "at": 50.221,
+   "until": 51.388
   },
   {
    "text": "Under the *rotis...*",
-   "at": 53.098,
-   "until": 54.388
+   "at": 51.388,
+   "until": 52.678
   },
   {
    "text": "Twelve envelopes.",
-   "at": 54.768,
-   "until": 56.014
+   "at": 53.058,
+   "until": 54.304
   },
   {
    "text": "One for every *month.*",
-   "at": 56.014,
-   "until": 57.808
+   "at": 54.304,
+   "until": 56.098
   },
   {
    "text": "None of them *opened.*",
-   "at": 58.188,
-   "until": 59.882
+   "at": 56.478,
+   "until": 58.172
   }
  ],
- "duration": 64.06666666666666,
+ "duration": 62.36666666666667,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
    [
-    7.5,
-    44.89
+    22.5,
+    58.18
    ],
    [
     6.734,
@@ -551,7 +551,7 @@
    ],
    [
     61.634,
-    73.354
+    73.364
    ]
   ],
   "files": [

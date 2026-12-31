@@ -125,7 +125,10 @@
    "text": "Thirty-one students in class. Fifty-eight said *present.*",
    "gap": 0.25,
    "say": "Thirty-one students in class. Fifty-eight said present.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 0.15,
+   "secs": 3.417,
+   "max": 3.437
   },
   {
    "id": "p1",
@@ -133,7 +136,10 @@
    "gap": 0.15,
    "mood": "tender",
    "who": "p",
-   "say": "*प्रिया*?"
+   "say": "*प्रिया*?",
+   "at": 3.817,
+   "secs": 0.431,
+   "max": 0.451
   },
   {
    "id": "x1",
@@ -142,7 +148,10 @@
    "mood": "deadpan",
    "who": "boy-deep",
    "as": "x",
-   "say": "प्रेज़ेंट, *सर*."
+   "say": "प्रेज़ेंट, *सर*.",
+   "at": 4.398,
+   "secs": 1.015,
+   "max": 1.035
   },
   {
    "id": "n2",
@@ -150,7 +159,10 @@
    "text": "Kabir used to do all the voices. He retired. The amateurs took *over.*",
    "gap": 0.25,
    "say": "Kabeer used to do all the voices. He retired. The amateurs took over.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 5.713,
+   "secs": 4.797,
+   "max": 4.817
   },
   {
    "id": "n3",
@@ -158,7 +170,10 @@
    "text": "He and Meher are one roll number now. One absent, both *absent.*",
    "gap": 0.25,
    "say": "He and Meh-her are one roll number now. One absent, both absent.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 10.76,
+   "secs": 4.835,
+   "max": 4.855
   },
   {
    "id": "p2",
@@ -166,7 +181,10 @@
    "gap": 0.1,
    "mood": "tender",
    "who": "p",
-   "say": "रोल नंबर सिक्स्टी-वन. *रोहन*?"
+   "say": "रोल नंबर सिक्स्टी-वन. *रोहन*?",
+   "at": 15.844,
+   "secs": 2.033,
+   "max": 2.053
   },
   {
    "id": "x2",
@@ -175,7 +193,10 @@
    "mood": "excited",
    "who": "boy-eager",
    "as": "x",
-   "say": "*प्रेज़ेंट*, सर!"
+   "say": "*प्रेज़ेंट*, सर!",
+   "at": 17.977,
+   "secs": 0.82,
+   "max": 0.84
   },
   {
    "id": "x3",
@@ -184,7 +205,10 @@
    "mood": "tired",
    "who": "boy-cold",
    "as": "x",
-   "say": "प्रेज़ेंट, *सर*."
+   "say": "प्रेज़ेंट, *सर*.",
+   "at": 18.797,
+   "secs": 1.111,
+   "max": 1.131
   },
   {
    "id": "x4",
@@ -194,7 +218,10 @@
    "act": 0.3,
    "who": "girl-sleepy",
    "as": "x",
-   "say": "*येस*, सर!"
+   "say": "*येस*, सर!",
+   "at": 19.907,
+   "secs": 0.98,
+   "max": 1.0
   },
   {
    "id": "p3",
@@ -202,7 +229,10 @@
    "gap": 0.4,
    "mood": "teasing",
    "who": "p",
-   "say": "रोहन है ही नहीं. मैंने सुबह *बनाया*."
+   "say": "रोहन है ही नहीं. मैंने सुबह *बनाया*.",
+   "at": 21.387,
+   "secs": 2.145,
+   "max": 2.165
   },
   {
    "id": "p4",
@@ -210,7 +240,10 @@
    "gap": 0.3,
    "mood": "deadpan",
    "who": "p",
-   "say": "आज सब absent. *रोहन* को छोड़ के."
+   "say": "आज सब absent. *रोहन* को छोड़ के.",
+   "at": 23.932,
+   "secs": 2.424,
+   "max": 2.444
   },
   {
    "id": "n4",
@@ -218,7 +251,10 @@
    "text": "He does not exist. And he is still above *seventy-five.*",
    "gap": 0.35,
    "say": "He does not exist. And he is still above seventy-five.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 26.655,
+   "secs": 3.299,
+   "max": 3.319
   },
   {
    "id": "m1",
@@ -226,7 +262,10 @@
    "gap": 0.3,
    "mood": "embarrassed",
    "who": "m",
-   "say": "Sir. हम दोनों *चुप* थे."
+   "say": "Sir. हम दोनों *चुप* थे.",
+   "at": 30.304,
+   "secs": 1.939,
+   "max": 1.959
   },
   {
    "id": "n5",
@@ -234,7 +273,10 @@
    "text": "We two. I heard it. He heard it *louder.*",
    "gap": 0.5,
    "say": "We two. I heard it. He heard it louder.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 32.543,
+   "secs": 2.446,
+   "max": 2.466
   },
   {
    "id": "p5",
@@ -242,7 +284,10 @@
    "gap": 0.15,
    "mood": "deadpan",
    "who": "p",
-   "say": "इसलिए register अब *तुम* लाओगे."
+   "say": "इसलिए register अब *तुम* लाओगे.",
+   "at": 35.489,
+   "secs": 1.781,
+   "max": 1.801
   },
   {
    "id": "n6",
@@ -250,7 +295,10 @@
    "text": "He gave them me. He kept the *pen.*",
    "gap": 0.3,
    "say": "He gave them me. He kept the pen.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 37.42,
+   "secs": 1.9,
+   "max": 1.92
   },
   {
    "id": "t1",
@@ -258,7 +306,10 @@
    "gap": 0.3,
    "mood": "tired",
    "who": "t",
-   "say": "हाय. सी-आर. अनपेड कस्टमर केयर. लेट मत *होना*."
+   "say": "हाय. सी-आर. अनपेड कस्टमर केयर. लेट मत *होना*.",
+   "at": 39.619,
+   "secs": 5.089,
+   "max": 5.109
   },
   {
    "id": "n7",
@@ -266,7 +317,10 @@
    "text": "I am the attendance register. I spent that night in his bag. On half a *samosa.*",
    "gap": 0.3,
    "say": "I am the attendance register. I spent that night in his bag. On half a samosa.",
-   "act": 0.3
+   "act": 0.3,
+   "at": 45.008,
+   "secs": 4.836,
+   "max": 4.856
   },
   {
    "id": "n8",
@@ -274,7 +328,10 @@
    "text": "At two a.m., he took me to the *mirror.*",
    "gap": 2.0,
    "say": "At two A.M., he took me to the mirror.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 50.145,
+   "secs": 2.197,
+   "max": 2.217
   },
   {
    "id": "n9",
@@ -282,7 +339,242 @@
    "text": "Thirty voices. None for his own *name.*",
    "gap": 0.7,
    "say": "Thirty voices. None for his own name.",
-   "act": 0.4
+   "act": 0.4,
+   "at": 54.342,
+   "secs": 2.248,
+   "max": 2.268
   }
- ]
+ ],
+ "endAt": 58.8,
+ "captions": [
+  {
+   "text": "Thirty-one students in class.",
+   "at": 0.15,
+   "until": 1.915
+  },
+  {
+   "text": "Fifty-eight said *present.*",
+   "at": 1.915,
+   "until": 3.787
+  },
+  {
+   "text": "*Priya?*",
+   "at": 3.817,
+   "until": 4.398
+  },
+  {
+   "text": "Present, *sir.*",
+   "at": 4.398,
+   "until": 5.633
+  },
+  {
+   "text": "Kabir used to do",
+   "at": 5.713,
+   "until": 6.864
+  },
+  {
+   "text": "all the voices.",
+   "at": 6.864,
+   "until": 7.951
+  },
+  {
+   "text": "He retired.",
+   "at": 7.951,
+   "until": 8.783
+  },
+  {
+   "text": "The amateurs took *over.*",
+   "at": 8.783,
+   "until": 10.73
+  },
+  {
+   "text": "He and Meher are",
+   "at": 10.76,
+   "until": 12.021
+  },
+  {
+   "text": "one roll number now.",
+   "at": 12.021,
+   "until": 13.562
+  },
+  {
+   "text": "One absent,",
+   "at": 13.562,
+   "until": 14.473
+  },
+  {
+   "text": "both *absent.*",
+   "at": 14.473,
+   "until": 15.814
+  },
+  {
+   "text": "Roll number sixty-one. *Rohan?*",
+   "at": 15.844,
+   "until": 17.977
+  },
+  {
+   "text": "*Present,* sir!",
+   "at": 17.977,
+   "until": 18.797
+  },
+  {
+   "text": "Present, *sir.*",
+   "at": 18.797,
+   "until": 19.907
+  },
+  {
+   "text": "*Yes,* sir!",
+   "at": 19.907,
+   "until": 21.107
+  },
+  {
+   "text": "Rohan hai hi nahi.",
+   "at": 21.387,
+   "until": 22.384
+  },
+  {
+   "text": "Maine subah *banaya.*",
+   "at": 22.384,
+   "until": 23.752
+  },
+  {
+   "text": "Aaj sab absent.",
+   "at": 23.932,
+   "until": 24.988
+  },
+  {
+   "text": "*Rohan* ko chhod ke.",
+   "at": 24.988,
+   "until": 26.575
+  },
+  {
+   "text": "He does not exist.",
+   "at": 26.655,
+   "until": 27.755
+  },
+  {
+   "text": "And he is",
+   "at": 27.755,
+   "until": 28.36
+  },
+  {
+   "text": "still above *seventy-five.*",
+   "at": 28.36,
+   "until": 30.174
+  },
+  {
+   "text": "Sir. Hum dono *chup* the.",
+   "at": 30.304,
+   "until": 32.463
+  },
+  {
+   "text": "We two.",
+   "at": 32.543,
+   "until": 33.032
+  },
+  {
+   "text": "I heard it.",
+   "at": 33.032,
+   "until": 33.739
+  },
+  {
+   "text": "He heard it *louder.*",
+   "at": 33.739,
+   "until": 35.209
+  },
+  {
+   "text": "Isliye register ab *tum* laoge.",
+   "at": 35.489,
+   "until": 37.42
+  },
+  {
+   "text": "He gave them me.",
+   "at": 37.42,
+   "until": 38.319
+  },
+  {
+   "text": "He kept the *pen.*",
+   "at": 38.319,
+   "until": 39.539
+  },
+  {
+   "text": "Hi. CR.",
+   "at": 39.619,
+   "until": 40.535
+  },
+  {
+   "text": "Unpaid customer care.",
+   "at": 40.535,
+   "until": 42.876
+  },
+  {
+   "text": "Late mat *hona.*",
+   "at": 42.876,
+   "until": 44.928
+  },
+  {
+   "text": "I am the attendance register.",
+   "at": 45.008,
+   "until": 46.793
+  },
+  {
+   "text": "I spent that night in his bag.",
+   "at": 46.793,
+   "until": 48.636
+  },
+  {
+   "text": "On half a *samosa.*",
+   "at": 48.636,
+   "until": 50.065
+  },
+  {
+   "text": "At two a. m.,",
+   "at": 50.145,
+   "until": 50.894
+  },
+  {
+   "text": "he took me to the *mirror.*",
+   "at": 50.894,
+   "until": 52.562
+  },
+  {
+   "text": "Thirty voices.",
+   "at": 54.342,
+   "until": 55.198
+  },
+  {
+   "text": "None for his own *name.*",
+   "at": 55.198,
+   "until": 56.81
+  }
+ ],
+ "duration": 60.7,
+ "song": {
+  "file": "seventyfive-comedy.mp3",
+  "parts": [
+   [
+    11.25,
+    43.543
+   ],
+   [
+    6.734,
+    11.403
+   ],
+   [
+    36.556,
+    47.959
+   ],
+   [
+    61.634,
+    73.989
+   ]
+  ],
+  "files": [
+   "seventyfive-comedy.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3",
+   "seventyfive-love.mp3"
+  ],
+  "level": 0.85
+ }
 }

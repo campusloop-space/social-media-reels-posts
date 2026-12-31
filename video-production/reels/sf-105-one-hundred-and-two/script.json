@@ -215,8 +215,8 @@
    "who": "m",
    "say": "कौनसा *काम*?",
    "at": 25.791,
-   "secs": 1.276,
-   "max": 1.296
+   "secs": 0.72,
+   "max": 0.74
   },
   {
    "id": "n7",
@@ -225,7 +225,7 @@
    "gap": 0.3,
    "say": "For five nights, her cafe had sent her home at two. She thought they had become kind.",
    "act": 0.3,
-   "at": 27.567,
+   "at": 27.01,
    "secs": 4.867,
    "max": 4.887
   },
@@ -236,7 +236,7 @@
    "gap": 0.35,
    "say": "Cafes do not become kind.",
    "act": 0.3,
-   "at": 32.734,
+   "at": 32.177,
    "secs": 1.67,
    "max": 1.69
   },
@@ -247,7 +247,7 @@
    "gap": 1.5,
    "say": "Kabeer was doing the other half. So she could sleep.",
    "act": 0.3,
-   "at": 34.754,
+   "at": 34.197,
    "secs": 3.54,
    "max": 3.56
   },
@@ -258,7 +258,7 @@
    "mood": "whispering",
    "who": "m",
    "say": "विकी. चेयर *घुमाओ*.",
-   "at": 39.794,
+   "at": 39.238,
    "secs": 1.897,
    "max": 1.917
   },
@@ -269,7 +269,7 @@
    "gap": 0.5,
    "say": "Zero point nine percent. The topper threw it away like an old ticket.",
    "act": 0.4,
-   "at": 42.192,
+   "at": 41.635,
    "secs": 4.195,
    "max": 4.215
   },
@@ -280,7 +280,7 @@
    "gap": 0.25,
    "say": "That evening, the fever let all his voices out.",
    "act": 0.4,
-   "at": 46.887,
+   "at": 46.33,
    "secs": 3.03,
    "max": 3.05
   },
@@ -292,7 +292,7 @@
    "who": "t",
    "as": "k",
    "say": "एनीथिंग *एल्स*?",
-   "at": 50.166,
+   "at": 49.61,
    "secs": 1.163,
    "max": 1.183
   },
@@ -304,9 +304,9 @@
    "who": "g",
    "as": "k",
    "say": "*रीज़न*?",
-   "at": 51.58,
-   "secs": 2.649,
-   "max": 2.669
+   "at": 51.023,
+   "secs": 0.475,
+   "max": 0.495
   },
   {
    "id": "n12",
@@ -315,7 +315,7 @@
    "gap": 0.5,
    "say": "And then one that I had never heard.",
    "act": 0.3,
-   "at": 54.479,
+   "at": 51.748,
    "secs": 2.429,
    "max": 2.449
   },
@@ -326,7 +326,7 @@
    "mood": "tender",
    "who": "k",
    "say": "...मेहर. *रुक* जाओ.",
-   "at": 57.407,
+   "at": 54.676,
    "secs": 1.301,
    "max": 1.321
   },
@@ -337,7 +337,7 @@
    "mood": "whispering",
    "who": "m",
    "say": "यह किसकी *आवाज़* थी?",
-   "at": 59.509,
+   "at": 56.778,
    "secs": 1.212,
    "max": 1.232
   },
@@ -348,12 +348,12 @@
    "mood": "tender",
    "who": "v",
    "say": "...उसकी *अपनी*.",
-   "at": 61.321,
+   "at": 58.59,
    "secs": 0.704,
    "max": 0.724
   }
  ],
- "endAt": 64.333,
+ "endAt": 61.6,
  "captions": [
   {
    "text": "His highest score",
@@ -458,143 +458,143 @@
   {
    "text": "Kaunsa *kaam?*",
    "at": 25.791,
-   "until": 27.287
+   "until": 26.73
   },
   {
    "text": "For five nights,",
-   "at": 27.567,
-   "until": 28.509
+   "at": 27.01,
+   "until": 27.952
   },
   {
    "text": "her cafe had sent",
-   "at": 28.509,
-   "until": 29.503
+   "at": 27.952,
+   "until": 28.946
   },
   {
    "text": "her home at two.",
-   "at": 29.503,
-   "until": 30.445
+   "at": 28.946,
+   "until": 29.889
   },
   {
    "text": "She thought they",
-   "at": 30.445,
-   "until": 31.387
+   "at": 29.889,
+   "until": 30.831
   },
   {
    "text": "had become *kind.*",
-   "at": 31.387,
-   "until": 32.654
+   "at": 30.831,
+   "until": 32.097
   },
   {
    "text": "Cafes do not become *kind.*",
-   "at": 32.734,
-   "until": 34.624
+   "at": 32.177,
+   "until": 34.067
   },
   {
    "text": "Kabir was doing",
-   "at": 34.754,
-   "until": 35.81
+   "at": 34.197,
+   "until": 35.253
   },
   {
    "text": "the other half.",
-   "at": 35.81,
-   "until": 36.866
+   "at": 35.253,
+   "until": 36.309
   },
   {
    "text": "So she could *sleep.*",
-   "at": 36.866,
-   "until": 38.514
+   "at": 36.309,
+   "until": 37.958
   },
   {
    "text": "Vicky. Chair *ghumao.*",
-   "at": 39.794,
-   "until": 41.912
+   "at": 39.238,
+   "until": 41.355
   },
   {
    "text": "Zero point nine percent.",
-   "at": 42.192,
-   "until": 43.646
+   "at": 41.635,
+   "until": 43.089
   },
   {
    "text": "The topper threw it away",
-   "at": 43.646,
-   "until": 45.1
+   "at": 43.089,
+   "until": 44.544
   },
   {
    "text": "like an old *ticket.*",
-   "at": 45.1,
-   "until": 46.607
+   "at": 44.544,
+   "until": 46.05
   },
   {
    "text": "That evening,",
-   "at": 46.887,
-   "until": 47.744
+   "at": 46.33,
+   "until": 47.187
   },
   {
    "text": "the fever let all",
-   "at": 47.744,
-   "until": 48.83
+   "at": 47.187,
+   "until": 48.273
   },
   {
    "text": "his voices *out.*",
-   "at": 48.83,
-   "until": 50.136
+   "at": 48.273,
+   "until": 49.58
   },
   {
    "text": "Anything *else?*",
-   "at": 50.166,
-   "until": 51.55
+   "at": 49.61,
+   "until": 50.993
   },
   {
    "text": "*Reason?*",
-   "at": 51.58,
-   "until": 54.449
+   "at": 51.023,
+   "until": 51.718
   },
   {
    "text": "And then one that",
-   "at": 54.479,
-   "until": 55.604
+   "at": 51.748,
+   "until": 52.873
   },
   {
    "text": "I had never *heard.*",
-   "at": 55.604,
-   "until": 57.127
+   "at": 52.873,
+   "until": 54.396
   },
   {
    "text": "Meher. *Ruk* jao.",
-   "at": 57.407,
-   "until": 58.929
+   "at": 54.676,
+   "until": 56.198
   },
   {
    "text": "Yeh kiski *awaaz* thi?",
-   "at": 59.509,
-   "until": 60.941
+   "at": 56.778,
+   "until": 58.21
   },
   {
    "text": "Uski *apni.*",
-   "at": 61.321,
-   "until": 62.245
+   "at": 58.59,
+   "until": 59.514
   }
  ],
- "duration": 66.23333333333333,
+ "duration": 63.5,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
    [
-    9.375,
-    43.879
+    24.375,
+    58.322
    ],
    [
     6.734,
-    21.711
+    15.255
    ],
    [
     36.556,
-    40.947
+    44.433
    ],
    [
     61.634,
-    74.015
+    74.809
    ]
   ],
   "files": [

@@ -226,8 +226,8 @@
    "who": "k",
    "say": "*बैटमैन*.",
    "at": 30.143,
-   "secs": 2.555,
-   "max": 2.575
+   "secs": 0.62,
+   "max": 0.64
   },
   {
    "id": "a1",
@@ -236,7 +236,7 @@
    "mood": "tender",
    "who": "maa",
    "say": "बेटा, खाना *खाया*?",
-   "at": 33.048,
+   "at": 31.113,
    "secs": 1.429,
    "max": 1.449
   },
@@ -248,7 +248,7 @@
    "act": 0.3,
    "who": "m",
    "say": "हाँ, माँ. *लाइब्रेरी* में हूँ.",
-   "at": 34.627,
+   "at": 32.692,
    "secs": 1.96,
    "max": 1.98
   },
@@ -259,7 +259,7 @@
    "mood": "stern",
    "who": "m",
    "say": "पूछोगे नहीं, मैं यहाँ *क्यों*?",
-   "at": 36.987,
+   "at": 35.052,
    "secs": 1.787,
    "max": 1.807
   },
@@ -270,7 +270,7 @@
    "mood": "tender",
    "who": "k",
    "say": "तुम पूछोगी, बैटमैन *क्यों*?",
-   "at": 39.024,
+   "at": 37.089,
    "secs": 2.356,
    "max": 2.376
   },
@@ -282,9 +282,9 @@
    "act": 0.3,
    "who": "m",
    "say": "*नहीं*.",
-   "at": 41.78,
-   "secs": 0.958,
-   "max": 0.978
+   "at": 39.845,
+   "secs": 0.38,
+   "max": 0.4
   },
   {
    "id": "n5",
@@ -293,7 +293,7 @@
    "gap": 1.6,
    "say": "Two secrets, one paper cup. He took the mop. She slept for nine whole minutes.",
    "act": 0.3,
-   "at": 43.238,
+   "at": 40.725,
    "secs": 4.882,
    "max": 4.902
   },
@@ -304,7 +304,7 @@
    "gap": 0.3,
    "say": "At four forty-nine, the door opened.",
    "act": 0.4,
-   "at": 49.72,
+   "at": 47.207,
    "secs": 2.1,
    "max": 2.12
   },
@@ -315,7 +315,7 @@
    "mood": "deadpan",
    "who": "p",
    "say": "एक चाय. *ढाई* चम्मच चीनी.",
-   "at": 52.12,
+   "at": 49.606,
    "secs": 2.122,
    "max": 2.142
   },
@@ -326,7 +326,7 @@
    "gap": 0.35,
    "say": "Hostel rule nine: work at night, lose your room.",
    "act": 0.4,
-   "at": 54.541,
+   "at": 52.028,
    "secs": 3.091,
    "max": 3.111
   },
@@ -337,7 +337,7 @@
    "mood": "deadpan",
    "who": "p",
    "say": "कबीर. यहाँ *काम* करते हो?",
-   "at": 57.982,
+   "at": 55.469,
    "secs": 1.575,
    "max": 1.595
   },
@@ -348,12 +348,12 @@
    "mood": "plain",
    "who": "k",
    "say": "हाँ, sir. *मैं* करता हूँ.",
-   "at": 60.757,
+   "at": 58.243,
    "secs": 1.585,
    "max": 1.605
   }
  ],
- "endAt": 64.633,
+ "endAt": 62.133,
  "captions": [
   {
    "text": "In this hostel,",
@@ -458,131 +458,131 @@
   {
    "text": "*Batman.*",
    "at": 30.143,
-   "until": 32.918
+   "until": 30.983
   },
   {
    "text": "Beta, khaana *khaya?*",
-   "at": 33.048,
-   "until": 34.627
+   "at": 31.113,
+   "until": 32.692
   },
   {
    "text": "Haan, Maa.",
-   "at": 34.627,
-   "until": 35.319
+   "at": 32.692,
+   "until": 33.384
   },
   {
    "text": "*Library* mein hoon.",
-   "at": 35.319,
-   "until": 36.807
+   "at": 33.384,
+   "until": 34.872
   },
   {
    "text": "Poochoge nahi,",
-   "at": 36.987,
-   "until": 37.782
+   "at": 35.052,
+   "until": 35.846
   },
   {
    "text": "main yahan *kyun?*",
-   "at": 37.782,
-   "until": 38.994
+   "at": 35.846,
+   "until": 37.059
   },
   {
    "text": "Tum poochogi,",
-   "at": 39.024,
-   "until": 40.164
+   "at": 37.089,
+   "until": 38.229
   },
   {
    "text": "Batman *kyun?*",
-   "at": 40.164,
-   "until": 41.6
+   "at": 38.229,
+   "until": 39.665
   },
   {
    "text": "*Nahi.*",
-   "at": 41.78,
-   "until": 42.958
+   "at": 39.845,
+   "until": 40.445
   },
   {
    "text": "Two secrets,",
-   "at": 43.238,
-   "until": 44.033
+   "at": 40.725,
+   "until": 41.52
   },
   {
    "text": "one paper cup.",
-   "at": 44.033,
-   "until": 44.941
+   "at": 41.52,
+   "until": 42.428
   },
   {
    "text": "He took the mop.",
-   "at": 44.941,
-   "until": 45.963
+   "at": 42.428,
+   "until": 43.45
   },
   {
    "text": "She slept for",
-   "at": 45.963,
-   "until": 46.814
+   "at": 43.45,
+   "until": 44.301
   },
   {
    "text": "nine whole *minutes.*",
-   "at": 46.814,
-   "until": 48.34
+   "at": 44.301,
+   "until": 45.827
   },
   {
    "text": "At four forty-nine,",
-   "at": 49.72,
-   "until": 50.795
+   "at": 47.207,
+   "until": 48.282
   },
   {
    "text": "the door *opened.*",
-   "at": 50.795,
-   "until": 52.04
+   "at": 48.282,
+   "until": 49.526
   },
   {
    "text": "Ek chai.",
-   "at": 52.12,
-   "until": 52.709
+   "at": 49.606,
+   "until": 50.196
   },
   {
    "text": "*Dhaai* chammach cheeni.",
-   "at": 52.709,
-   "until": 54.461
+   "at": 50.196,
+   "until": 51.948
   },
   {
    "text": "Hostel rule nine:",
-   "at": 54.541,
-   "until": 55.629
+   "at": 52.028,
+   "until": 53.115
   },
   {
    "text": "work at night,",
-   "at": 55.629,
-   "until": 56.544
+   "at": 53.115,
+   "until": 54.031
   },
   {
    "text": "lose your *room.*",
-   "at": 56.544,
-   "until": 57.852
+   "at": 54.031,
+   "until": 55.339
   },
   {
    "text": "Kabir. Yahan *kaam* karte ho?",
-   "at": 57.982,
-   "until": 59.777
+   "at": 55.469,
+   "until": 57.263
   },
   {
    "text": "Haan, sir.",
-   "at": 60.757,
-   "until": 61.351
+   "at": 58.243,
+   "until": 58.838
   },
   {
    "text": "*Main* karta hoon.",
-   "at": 61.351,
-   "until": 62.562
+   "at": 58.838,
+   "until": 60.049
   }
  ],
- "duration": 66.53333333333333,
+ "duration": 64.03333333333333,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
    [
-    1.875,
-    44.863
+    3.75,
+    44.225
    ],
    [
     6.734,
@@ -590,7 +590,7 @@
    ],
    [
     61.634,
-    73.0
+    73.013
    ]
   ],
   "files": [
