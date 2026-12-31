@@ -22,6 +22,7 @@ from scipy import signal
 MODEL = os.environ.get("HEAR_MODEL", "small.en")
 RATE = 16000
 PACE = 0.35  # how much a take that is too long or too short for its slot loses
+CUT_OFF, ENDING = 0.3, 10  # how much a take without the last word loses, and the letters that are compared for it
 
 
 def plain(text):
@@ -32,13 +33,18 @@ def likeness(heard, wanted):
     return max(SequenceMatcher(None, plain(heard), plain(text)).ratio() for text in wanted)
 
 
+def ending(heard, wanted):
+    """1 when the take reaches the last word of the line. A line can be understood well and still stop before its point."""
+    return max(SequenceMatcher(None, plain(heard)[-ENDING:], plain(text)[-ENDING:]).ratio() for text in wanted)
+
+
 def judge(path, heard, line):
     """How good a take is: 1 is understood word for word and fits its slot."""
     wanted = [line["text"], line.get("say") or line["text"]]
     seconds = sf.info(path).duration
     slot = line.get("max") or 0.2 + 0.075 * len(wanted[1])  # before the clock has run there is no slot yet
     late = max(0.0, math.log(seconds / slot))
-    return likeness(heard, wanted) - PACE * late
+    return likeness(heard, wanted) - PACE * late - CUT_OFF * (1 - ending(heard, wanted))
 
 
 def sound(path):
@@ -63,7 +69,7 @@ def main(script_path, folder, *only):
             raise SystemExit(f"no takes of {line['id']}")
         score, path, heard = max(takes)
         shutil.copyfile(path, os.path.join(folder, line["id"] + ".wav"))
-        report[line["id"]] = {"wanted": line["text"], "heard": heard, "score": round(score, 2), "take": os.path.basename(path), "all": [take[2] for take in takes]}
+        report[line["id"]] = {"wanted": line["text"], "heard": heard, "score": round(score, 2), "end": round(ending(heard, [line["text"], line.get("say") or line["text"]]), 2), "take": os.path.basename(path), "all": [take[2] for take in takes]}
         print(line["id"], f"{score:.2f}", repr(line["text"]), "->", repr(heard), flush=True)
     with open(os.path.join(folder, "heard.json"), "w", encoding="utf-8") as file:
         json.dump(report, file, indent=1, ensure_ascii=False)

@@ -20,6 +20,6 @@ import json, os, sys
 new, kept, reel = sys.argv[1:]
 heard = json.load(open(new)); old = json.load(open(kept)) if os.path.exists(kept) else {}
 json.dump({**old, **heard}, open(kept, "w"), ensure_ascii=False, indent=1)
-print(reel, len(heard), "lines"); [print("  weak", key, one["score"], "|", one["wanted"], "->", one["heard"]) for key, one in heard.items() if one["score"] < 0.85]
+print(reel, len(heard), "lines"); [print("  weak" if one["score"] < 0.8 else "  no end", key, one["score"], "|", one["wanted"], "->", one["heard"]) for key, one in heard.items() if one["score"] < 0.8 or one.get("end", 1) < 0.6]
 P
 done

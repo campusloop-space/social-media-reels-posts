@@ -18,7 +18,8 @@ from tokenizers import Tokenizer
 
 RATE, START, STOP = 24000, 6561, 6562
 LAYERS, HEADS, WIDTH = 30, 16, 64
-TAKES, LONGEST = int(os.environ.get("TAKES", 3)), 125  # tokens; 25 are one second
+TAKES = int(os.environ.get("TAKES", 3))
+TOKENS = 25  # in one second
 REFS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "voices")
 SILENCE, LEAD_IN, TAIL, PAD = 0.006, 300, 2400, 600
 
@@ -47,7 +48,7 @@ class Speaker:
         given = {"input_ids": ids, "position_ids": places, "exaggeration": np.array([act], dtype=np.float32)}
         past = {f"past_key_values.{layer}.{kv}": np.zeros([1, HEADS, 0, WIDTH], dtype=np.float32) for layer in range(LAYERS) for kv in ("key", "value")}
         spoken, seen = [START], 0
-        for step in range(LONGEST):
+        for step in range(longest(text)):
             inside = self.embed.run(None, given)[0]
             if not step:
                 inside = np.concatenate((condition, inside), axis=1)
@@ -71,6 +72,11 @@ class Speaker:
         odds /= odds.sum()
         last = int(np.searchsorted(np.cumsum(odds), keep)) + 1
         return int(chance.choice(order[:last], p=odds[:last] / odds[:last].sum()))
+
+
+def longest(text):
+    """When a take is given up, in tokens. It must leave a slow speaker time for the last word: a fixed five seconds cut long lines off."""
+    return int(TOKENS * (2.5 + 0.1 * len(text)))
 
 
 def trim(sound):
