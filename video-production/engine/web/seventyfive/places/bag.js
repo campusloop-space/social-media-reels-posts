@@ -1,0 +1,37 @@
+// Inside Kabir's school bag at night: built 2 times as large as life (S), so that a camera has room. The zip runs along z above, warm light falls through it.
+//   const b = insideBag(K); b.at(t, {zip: 0..1 (open), light: 0..1, shake: 0..1}); things that belong in here get the size b.S. The register lies at b.spots.register with root.scale = b.S, its lower right corner over the samosa at b.spots.samosa
+import * as THREE from 'three';
+import { clamp, lerp, noise } from '/lib.js';
+import { placeOf, shaft } from '/cine/places-kit.js';
+import { Paint, V, dust } from './common.js';
+
+const S = 2.0, W = 0.95, H = 1.30, D = 1.45; // half width, height, half length of the inside, in metres of the scene
+
+// Half a samosa: a fat fried pyramid with a crimped edge, bitten on one side; r is its size in life
+export function samosa(P, x, y, z, { s = 1, ry = 0 } = {}) {
+  const crust = (p) => { const n = noise(p.x * 60 + p.z * 41, 3) * 0.5 + noise(p.y * 90 + p.x * 33, 8) * 0.5; return n > 0.25 ? '#a8601f' : n < -0.2 ? '#eab05a' : '#d08a34'; }, g = new THREE.SphereGeometry(0.075, 26, 18), q = g.attributes.position;
+  for (let i = 0; i < q.count; i++) { let a = q.getX(i) / 0.075, b = q.getY(i) / 0.075, c = q.getZ(i) / 0.075; const an = Math.atan2(c, a), tri = 1.0 / Math.max(0.55, Math.cos(((an + Math.PI * 7) % (Math.PI * 2 / 3)) - Math.PI / 3) * 1.15), up = clamp((b + 1) / 2), R = tri * lerp(1.0, 0.30, up ** 1.3), n = Math.hypot(a, c) || 1; a = a / n * Math.min(n * 1.5, 1) * R; c = c / n * Math.min(n * 1.5, 1) * R; if (a > 0.42) a = 0.42 + 0.05 * Math.sin(c * 9) + 0.04 * Math.sin(b * 7); q.setXYZ(i, a * 0.075, Math.max(-0.045, b * 0.075) + 0.045, c * 0.075); }
+  g.computeVertexNormals(); P.add(g, crust, { x, y, z, ry, s, grain: 0, low: 0.8, top: 1.1 }); P.frame(x, y, z, ry); const u = 0.075 * s; for (let i = 0; i < 9; i++) P.ball(u * (0.17 + (i % 3) * 0.05), u * (0.40 + (i % 2) * 0.07), u * (0.20 + (i % 4) * 0.22), u * (-0.55 + i * 0.14), ['#e8c766', '#f0d684', '#6f9c3a', '#d9a63e'][i % 4], { n: 8 }); for (let i = 0; i < 12; i++) P.ball(u * 0.09, u * (-0.85 + i * 0.10), u * 0.06, u * (0.98 - Math.abs(i - 5) * 0.09), i % 2 ? '#c27a2a' : '#e2a24a', { n: 7 }); P.at = null;
+}
+
+export function insideBag(F) {
+  const root = new THREE.Group(), P = new Paint(), G = new Paint(), c = '#1f7a74', dark = '#12504c';
+  // 1  the shell: a tunnel of cloth with folds, seen from inside; both ends closed
+  const nx = 56, nz = 40, pos = [], uv = [], idx = [], ring = (a, z) => { const k = Math.cos(a), s = Math.sin(a), e = 0.62, X = Math.sign(k) * Math.abs(k) ** e * W, Y = H / 2 + Math.sign(s) * Math.abs(s) ** e * H / 2, end = 1 - 0.55 * clamp((Math.abs(z) / D - 0.72) / 0.28) ** 2, f = 0.030 * Math.sin(a * 9 + z * 3.1) + 0.022 * Math.sin(z * 11 + a * 2) + 0.02 * noise(a * 3, z * 4 + 5); return [X * end * (1 + f), Math.max(0, Y + (Y > 0.25 ? f * 0.8 : f * 0.15)), z]; };
+  for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const z = lerp(-D, D, j / nz), a = Math.PI / 2 + 0.115 + (Math.PI * 2 - 0.23) * i / nx; pos.push(...ring(a, z)); uv.push(i / nx, j / nz); } for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + nx + 1; idx.push(a, b, a + 1, b, b + 1, a + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
+  const cv = document.createElement('canvas'); cv.width = cv.height = 512; const x = cv.getContext('2d'); x.fillStyle = '#2a948c'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 512; i += 4) { x.fillStyle = `rgba(8,40,40,${0.16 + 0.08 * ((i / 4) % 3)})`; x.fillRect(i, 0, 1.6, 512); x.fillStyle = `rgba(150,240,225,${0.10 + 0.05 * ((i / 4) % 2)})`; x.fillRect(0, i, 512, 1.4); } x.strokeStyle = '#ff9a3c'; x.lineWidth = 3; x.setLineDash([10, 7]); for (const u of [0.18, 0.82]) { x.beginPath(); x.moveTo(512 * u, 0); x.lineTo(512 * u, 512); x.stroke(); }
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; const shell = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tx, roughness: 0.95, side: THREE.DoubleSide })); shell.receiveShadow = true; root.add(shell);
+  for (const s of [-1, 1]) P.box(W * 1.5, H * 1.1, 0.05, 0, H / 2, s * (D - 0.02), dark, { r: 0.02 }); P.box(W * 1.7, 0.03, D * 1.9, 0, -0.005, 0, '#184f4c', { r: 0.01 });
+  // 2  the zip: two rows of brass teeth that part, and the lamp of the room behind it
+  const teeth = [-1, 1].map((s) => { const T = new Paint(); for (let i = 0; i < 46; i++) T.box(0.045, 0.022, 0.020, 0, 0, -D * 0.86 + i * D * 1.72 / 45 + (s > 0 ? 0.016 : 0), '#e8c25a', { r: 0.004, grain: 5 }); T.box(0.05, 0.012, D * 1.80, s * 0.035, 0.006, 0, '#ff9a3c', { r: 0.003 }); const m = T.mesh({ cast: false }); root.add(m); return m; });
+  G.box(0.9, 0.02, D * 2.2, 0, H + 0.42, 0, '#ffd9a0', { r: 0 }); const sky = G.glow(), beam = shaft([V(-0.10, H, -0.9), V(-0.10, H, 0.9), V(0.10, H, 0.9), V(0.10, H, -0.9)], V(0.10, -1, 0.06).normalize(), 1.25, { color: '#ffd9a0', k: 0.35 }), air = dust(F, 90, [-0.6, 0.1, -1.1], [1.2, 1.1, 2.2], { k: 1.6, seed: 8 }); root.add(sky, beam, air);
+  // 3  what lives at the bottom of a school bag: half a samosa on its paper, one sock, earphones, coins, a ruler, books
+  const sam = V(0.38, 0, 0.38); P.box(0.52, 0.010, 0.44, sam.x + 0.02, 0.020, sam.z + 0.02, '#e9e2cf', { ry: 0.35, r: 0.003 }); P.box(0.30, 0.006, 0.26, sam.x + 0.05, 0.028, sam.z + 0.05, '#b98f4a', { ry: 0.5, r: 0.002 }); samosa(P, sam.x, 0.030, sam.z, { s: 2.5, ry: -0.5 });
+  P.tube([V(-0.62, 0.05, 0.70), V(-0.42, 0.09, 0.86), V(-0.30, 0.06, 0.62), V(-0.52, 0.05, 0.50), V(-0.66, 0.08, 0.66), V(-0.44, 0.12, 0.74), V(-0.22, 0.05, 0.92)], 0.011, '#f7f7fb', { seg: 60 }); P.ball(0.045, -0.20, 0.05, 0.93, '#f7f7fb', { n: 12 }); for (const [a, b, r] of [[0.02, 0.98, 0.07], [0.15, 1.05, 0.06], [-0.05, 1.10, 0.06]]) P.cyl(r, r, 0.014, a, 0.022, b, '#d8c48a', { grain: 5, n: 20 });
+  for (let i = 0; i < 6; i++) P.ball(0.105, -0.66 + i * 0.055, 0.075 + 0.02 * Math.sin(i), -0.25 + i * 0.085, i % 2 ? '#f7efe0' : '#7C3AED', { sy: 0.62, sz: 0.62, n: 12 }); P.box(0.05, 0.62, 0.72, -0.80, 0.36, -0.55, '#d8574a', { rz: -0.10, r: 0.01 }); P.box(0.05, 0.56, 0.66, -0.70, 0.33, -0.60, '#f2c14e', { rz: -0.14, r: 0.01 }); P.box(0.035, 0.90, 0.09, 0.74, 0.46, -0.75, '#ffe07a', { rz: 0.16, rx: 0.1, r: 0.004 });
+  root.add(P.mesh());
+  const spots = { register: V(-0.04, 0.15, -0.26), samosa: sam, zip: V(0, H, 0), cams: { deep: { from: [0.30, 0.86, 1.28], look: [0.0, 0.28, -0.1], fov: 60 }, corner: { from: [0.75, 0.62, 1.20], look: [0.42, 0.22, 0.55], fov: 44 } } };
+  const light = (t, o) => { F.sky({ hour: 1, light: [0.08, 0.98, 0.12] }); F.fog({ density: 0.02, height: 3, rays: 0.2, color: '#0d2b2c' }); F.focus(V(0.2, 0.3, 0.3), 1.8); F.level?.({ sun: 0.10, hemi: 0.42, fill: 0.7, env: 0.45 }); F.lamp(0, V(0.12, H - 0.10, 0.45), 1.9 * o.light * (0.25 + 0.75 * o.zip), '#ffcf90', 2.6); F.lamp(1, V(-0.35, 0.95, 1.0), 0.55 * o.light, '#7fd8ff', 2.4); };
+  return F.own(Object.assign(placeOf(F, { root, spots, light, defaults: { zip: 0.6, light: 1, shake: 0 }, live(t, o) { const w = 0.030 + 0.085 * o.zip; teeth.forEach((m, i) => m.position.set((i ? 1 : -1) * w, H - 0.035, 0)); sky.k(2.2 * o.light * clamp(o.zip * 2)); beam.visible = o.zip > 0.05; beam.at(t); air.at(t); root.position.set(o.shake * 0.02 * Math.sin(t * 31), o.shake * 0.02 * Math.sin(t * 37), 0); } }), { S }));
+}
