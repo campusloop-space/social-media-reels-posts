@@ -86,7 +86,7 @@ const RELIEF = {
     #else
       nThin = 0.6; nVein = 0.35;
     #endif
-    nKeep = 0.62; nSoft = 1.0; nShine = nGloss * (0.35 + 0.65 * nThin); nPower = 18.0; nBack = pow(diffuseColor.rgb, vec3(0.8)) * vec3(1.05, 1.0, 0.5) * nLit;`,
+    nKeep = 0.62; nSoft = 1.0; nShine = nGloss * (0.35 + 0.65 * nThin); nPower = 18.0; nBack = pow(max(diffuseColor.rgb, 0.0), vec3(0.8)) * vec3(1.05, 1.0, 0.5) * nLit;`,
   solid: (mossUv, uv) => `vec3 normal = normalize(vNormal); vec3 nBase = normal; vec4 nTex = ${uv}, nTexM = texture2D(nMossN, ${mossUv}); vec3 nMap = mix(vec3(nTex.xy * 2.0 - 1.0, nTex.b), vec3(nTexM.xy * 2.0 - 1.0, 0.03), nM);`,
 };
 const tangent = (uv) => ` { vec3 q = vec3(nMap.xy * normalScale, 0.0); q.z = sqrt(max(0.05, 1.0 - dot(q.xy, q.xy))); normal = normalize(getTangentFrame(-vViewPosition, normal, ${uv}) * q); } nSoft = 0.45 + nM * 0.4; nKeep = 0.3 + 0.32 * nM; nVein = pow(1.0 - nA.a, 4.0) * (1.0 - nM * 0.6);`;
