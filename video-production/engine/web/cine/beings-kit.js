@@ -21,10 +21,12 @@ export function motes(F, n, code, uniforms = {}, { seed = 1, star = 0, solid = f
   const o = new THREE.Points(g, m); o.frustumCulled = false; o.renderOrder = 6; o.at = (age) => { u.uAge.value = age; }; o.u = u; return o;
 }
 // A glowing sheet: fragment code writes `vec4 o` (rgb light, a strength) from vUv, uAge and its uniforms. write: it hides what is behind it, also from the mist and the blur of the lens
+// Seen from its edge a sheet covers less than a pixel, and vUv there runs far outside of the picture: a power of a negative number is then a line of glowing dashes. So vUv stays inside.
 export function sheet(geometry, code, uniforms = {}, { vertex = '', add = true, write = false, side = THREE.DoubleSide, head = '' } = {}) {
   const names = Object.entries(uniforms).map(([k, v]) => `uniform ${v.value?.isTexture ? 'sampler2D' : v.value?.isColor || v.value?.isVector3 ? 'vec3' : v.value?.isVector4 ? 'vec4' : v.value?.isVector2 ? 'vec2' : 'float'} ${k};`).join(' '), u = { ...uni({ uAge: 0 }), ...uniforms };
-  const m = new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: write, side, blending: add ? THREE.AdditiveBlending : THREE.NormalBlending, vertexShader: `varying vec2 vUv; varying vec3 vP, vN, vE; uniform float uAge; ${names} ${NOISE} void main(){ vUv = uv; vec3 p = position; ${vertex} vP = p; vec4 e = modelViewMatrix*vec4(p, 1.0); vN = normalMatrix*normal; vE = -e.xyz; gl_Position = projectionMatrix*e; }`,
-    fragmentShader: `varying vec2 vUv; varying vec3 vP, vN, vE; uniform float uAge; ${names} ${NOISE} ${head} void main(){ vec4 o = vec4(0.0); ${code} if (o.a <= 0.002) discard; gl_FragColor = o; }` });
+  const at = geometry.attributes.uv, ends = [Math.min, Math.max].map((end) => `vec2(${[0, 1].map((i) => { let v = at ? at.getComponent(0, i) : 0; for (let k = 1; at && k < at.count; k++) v = end(v, at.getComponent(k, i)); return v.toFixed(5); })})`);
+  const m = new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: write, side, blending: add ? THREE.AdditiveBlending : THREE.NormalBlending, vertexShader: `varying vec2 vSheet; varying vec3 vP, vN, vE; uniform float uAge; ${names} ${NOISE} void main(){ vSheet = uv; vec3 p = position; ${vertex} vP = p; vec4 e = modelViewMatrix*vec4(p, 1.0); vN = normalMatrix*normal; vE = -e.xyz; gl_Position = projectionMatrix*e; }`,
+    fragmentShader: `varying vec2 vSheet; varying vec3 vP, vN, vE; uniform float uAge; vec2 vUv; ${names} ${NOISE} ${head} void main(){ vUv = clamp(vSheet, ${ends}); vec4 o = vec4(0.0); ${code} if (!(o.a > 0.002)) discard; gl_FragColor = o; }` });
   const s = new THREE.Mesh(geometry, m); s.frustumCulled = false; s.renderOrder = 5; s.u = u; s.at = (age) => { u.uAge.value = age; }; return s;
 }
 // light falls off fast, or a halo looks like a paper disc after the tone curve
