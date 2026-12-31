@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T11:27:08+05:30",
+ "updated": "2026-12-31T11:32:53+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -128,8 +128,8 @@
      "text": "One Monday the whole college has no feelings left, and the only weapon Prince has is the most embarrassing moment of his life.",
      "at": "2027-01-10T21:05:00+05:30",
      "seconds": 65,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-110-nobody-complained-about-the-dal/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-110.mp4",
      "instagram": null
     },
     {
@@ -140,8 +140,8 @@
      "text": "She comes back with a single memory left, and one kiss can save the town if she is ready to be used up by it.",
      "at": "2027-01-11T21:05:00+05:30",
      "seconds": 60,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-111-seen-from-space/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-111.mp4",
      "instagram": null
     },
     {

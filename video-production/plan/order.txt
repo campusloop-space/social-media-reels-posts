@@ -65,3 +65,20 @@ st-22-gate-question 2027-02-05 18:05
 st-23-invisible-singles 2027-02-09 13:05
 st-24-two-shadows 2027-02-13 21:05
 st-25-friend-in-bush 2027-02-14 21:05
+# the empty days between the first season and Valentine's Day
+st-27-home-walks 2027-01-17 21:05
+st-42-by-mistake 2027-01-18 21:05
+st-35-one-awake 2027-01-21 21:05
+st-28-moon-stairs 2027-01-22 21:05
+st-41-very-good-bucket 2027-01-23 18:05
+st-39-honest-cv 2027-01-25 18:05
+st-30-photocopy 2027-01-27 18:05
+st-36-forty-rupees-of-night 2027-01-29 18:05
+st-37-sleep-delivery 2027-01-31 21:05
+st-29-snore 2027-02-02 21:05
+st-40-left-or-right 2027-02-08 21:05
+st-31-same-words 2027-02-10 21:05
+st-32-first-letter 2027-02-11 09:35
+st-33-goa-string 2027-02-11 21:05
+st-38-exact-date 2027-02-12 18:05
+st-34-hug-habit 2027-02-12 21:05
