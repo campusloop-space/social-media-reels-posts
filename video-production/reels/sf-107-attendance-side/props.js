@@ -1,0 +1,32 @@
+// Things of episode 7: what sticks out from under a turban, the tie of a goalkeeper, one petal.
+import * as THREE from 'three';
+import { lerp } from '/lib.js';
+import { V } from '/seventyfive/places/common.js';
+import { Flesh, KIND } from '/seventyfive/flesh.js';
+import { scalp } from '/seventyfive/hair.js';
+import { skinMat } from '/seventyfive/skin.js';
+
+const HY = 1.57, PI = Math.PI;
+// Pieces on the head of a person: fill(B) paints them in the rest pose
+function onHead(p, fill) { const B = new Flesh(), g = new THREE.Group(); fill(B); const m = new THREE.Mesh(B.geometry(), skinMat(p.look)); m.castShadow = true; g.add(m); p.wear(g, 'head'); return g; }
+const lock = (B, a0, y0, a1, y1, r, c, o = {}) => B.lock(scalp(a0, y0, 0.004), scalp((a0 + a1) / 2, (y0 + y1) / 2, o.up ?? 0.045), scalp(a1, y1, 0.022), r, c, { flat: 0.5, ...o });
+// Kabir's fringe and sides, Meher's two loose strands and her pencil: they stay themselves under the cloth
+export const fringe = (p) => onHead(p, (B) => { for (let i = 0; i < 7; i++) { const a = lerp(-0.80, 0.70, i / 6); lock(B, a - 0.16, 0.425, a + 0.16, 0.365 + 0.018 * Math.sin(i * 2.1), 0.036, p.look.hair, { up: 0.026 }); } for (const s of [1, -1]) for (let i = 0; i < 4; i++) lock(B, s * (1.15 + i * 0.24), 0.355, s * (1.20 + i * 0.25), 0.205 - i * 0.02, 0.042, p.look.hair, { up: 0.026 }); for (let i = 0; i < 7; i++) { const a = PI + lerp(-1.0, 1.0, i / 6); lock(B, a, 0.32, a, 0.06, 0.055, p.look.hair); } });
+export const strands = (p) => onHead(p, (B) => { const h = p.look.hair; for (const s of [1, -1]) { B.lock(scalp(s * 0.72, 0.42, 0.006), scalp(s * 1.05, 0.31, 0.070), scalp(s * 1.12, 0.07 + (s > 0 ? 0.03 : 0), 0.040), 0.027, h, { flat: 0.45 }); B.lock(scalp(s * 0.40, 0.425, 0.006), scalp(s * 0.74, 0.385, 0.058), scalp(s * 1.0, 0.27, 0.036), 0.027, h, { flat: 0.45 }); for (let i = 0; i < 3; i++) lock(B, s * (1.3 + i * 0.25), 0.38, s * (1.35 + i * 0.25), 0.16, 0.042, h); } for (let i = 0; i < 6; i++) { const a = PI + lerp(-0.9, 0.9, i / 5); lock(B, a, 0.32, a, 0.05, 0.055, h); }
+  const q = { rot: [0.15, 0, 1.22] }, d = V(-Math.sin(1.22), Math.cos(1.22), 0), at = (k) => [0.06 + d.x * k, HY + 0.625 + d.y * k, 0.05]; B.cyl(0.0155, 0.0155, 0.62, 'head', '#f7b918', { at: at(0), ...q, n: 6, kind: KIND.gloss }); B.cyl(0.0165, 0.0165, 0.032, 'head', '#cfd3d8', { at: at(0.322), ...q, kind: KIND.metal }); B.cyl(0.0160, 0.0150, 0.035, 'head', '#ef7d92', { at: at(0.354), ...q, kind: KIND.rubber }); B.cyl(0.0155, 0.004, 0.045, 'head', '#e9c79a', { at: at(-0.332), rot: [0.15, 0, 1.22 + PI], n: 6 }); B.cyl(0.005, 0.0015, 0.014, 'head', '#26222b', { at: at(-0.360), rot: [0.15, 0, 1.22 + PI], n: 6 }); });
+// What a turban does to hair after an evening
+export const hairUp = (p) => onHead(p, (B) => { for (let i = 0; i < 26; i++) { const a = i * 2.4, r = 0.05 + 0.20 * Math.sqrt((i % 13) / 13), x = Math.sin(a) * r, z = Math.cos(a) * r - 0.03, h = 0.135 + 0.055 * Math.sin(i * 1.7); B.lock(V(x * 0.9, HY + 0.56 - r * 0.25, z * 0.9), V(x * 1.02, HY + 0.62 + h * 0.6, z), V(x * 1.22 + 0.02 * Math.sin(i), HY + 0.60 + h, z * 1.15), 0.036, p.look.hair, { flat: 0.7 }); } });
+// The goalkeeper: a tie round the forehead, a handkerchief that hangs from his teeth
+export function goalkeeper(p) {
+  const tie = onHead(p, (B) => { const c = '#e8402f'; B.ring(0.281, 0.026, 'head', c, { at: [0, HY + 0.445, -0.002], rot: [PI / 2 - 0.10, 0, 0], scale: [1.03, 0.95, 1.25] }); B.ball(0.040, 'head', c, { at: [-0.235, HY + 0.43, 0.165], scale: [0.8, 1, 1] }); B.lock(V(-0.245, HY + 0.43, 0.165), V(-0.325, HY + 0.30, 0.20), V(-0.300, HY + 0.02, 0.22), 0.046, c, { kind: 0, flat: 0.3, tip: 0.9 }); B.lock(V(-0.245, HY + 0.43, 0.165), V(-0.345, HY + 0.36, 0.13), V(-0.350, HY + 0.13, 0.13), 0.034, c, { kind: 0, flat: 0.3, tip: 0.9 }); });
+  const cloth = onHead(p, (B) => { const w = '#fff8ea', pts = [[-0.042, 0.140, 0.288], [0.042, 0.140, 0.288], [-0.105, -0.075, 0.325], [0.100, -0.060, 0.322], [-0.045, -0.150, 0.318], [0.070, -0.165, 0.318]].map(([x, y, z]) => V(x, HY + y, z)), c = new THREE.Color(w), red = new THREE.Color('#e8402f'), n = V(0, 0.1, 1).normalize(), m = n.clone().negate(); for (const [i, j, k] of [[0, 2, 1], [1, 2, 3], [2, 4, 3], [3, 4, 5]]) for (const [a, b] of [[[i, j, k], n], [[i, k, j], m]]) for (const q of a) B.push(pts[q], b, q > 3 ? red : c, 0, 'head'); });
+  return { tie, cloth };
+}
+// The petal of the evening: a rose petal, lighter than reg.keep.petal, so that it is seen on the red cover; it covers that one
+export function petal(K) {
+  const N = 26, M = 7, pos = [], col = [], idx = [], pale = new THREE.Color('#ffe0d2'), pink = new THREE.Color('#ff4f80'), c = new THREE.Color(), g = new THREE.BufferGeometry();
+  for (let j = 0; j <= M; j++) for (let i = 0; i <= N; i++) { const a = i / N * PI * 2, q = j / M, up = Math.cos(a), notch = 0.16 * Math.exp(-((Math.min(a, 2 * PI - a) / 0.34) ** 2)), w = 0.78 + 0.22 * up, r = 0.036 * q, x = Math.sin(a) * r * w, z = -up * r * (1.12 - notch); pos.push(x, 0.002 + 0.007 * q * q + 0.002 * q * Math.sin(a * 3 + 1), z); c.copy(pale).lerp(pink, Math.min(1, Math.max(0, 0.42 - z / 0.055))); if (j === M) c.lerp(pale, 0.35); col.push(c.r, c.g, c.b); if (j < M && i < N) { const k = j * (N + 1) + i; idx.push(k, k + N + 1, k + 1, k + 1, k + N + 1, k + N + 2); } }
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx); g.computeVertexNormals(); const root = new THREE.Group(), m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.55, side: THREE.DoubleSide })); m.castShadow = true; root.add(m); return K.own(Object.assign(root, { root }));
+}
+// A wire from a to b that hangs: the microphone and the loudspeakers
+export function cable(K, r = 0.009) { const g = new THREE.Group(), m = new THREE.MeshStandardMaterial({ color: '#23242e', roughness: 0.5 }); let mesh = null; g.at = (a, b, sag = 0.5) => { g.visible = true; const c = new THREE.CatmullRomCurve3(Array.from({ length: 9 }, (_, i) => { const k = i / 8, p = a.clone().lerp(b, k); p.y = Math.max(0.02, p.y - Math.sin(k * PI) * sag); return p; })), q = new THREE.TubeGeometry(c, 28, r, 6); if (mesh) { mesh.geometry.dispose(); mesh.geometry = q; } else { mesh = new THREE.Mesh(q, m); mesh.frustumCulled = false; g.add(mesh); } return g; }; return K.own(Object.assign(g, { root: g })); }
