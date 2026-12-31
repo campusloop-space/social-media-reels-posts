@@ -43,8 +43,9 @@ hear() { again 15 gh workflow run hear-film.yml -R $REPO -f "reels=$(python3 -c 
 heard_one() {
   local id end name log i; IFS=$'\t' read -r id end name <<< "$1"
   for i in 1 2 3 4 5 6 7 8; do log=$(timeout 9 gh api --allow-escape-sequences "repos/$REPO/actions/jobs/$id/logs" 2> /dev/null) && [ -n "$log" ] && break; done
-  echo "== $name: $end
-$(sed 's/^[^ ]* //' <<< "$log" | tr -cd '[:print:]\n\200-\377' | grep -E '^(LOST|    ) [a-z]+[0-9]+[a-z]? [0-9.-]+ ' | awk '{s = ($1 == "LOST") ? $3 : $2; if (s + 0 < 0.8) print}')"
+  log=$(sed 's/^[^ ]* //' <<< "$log" | tr -cd '[:print:]\n\200-\377' | grep -E '^(LOST|    ) [a-z]+[0-9]+[a-z]? [0-9.-]+ ')
+  echo "== $name: $end, $(grep -c . <<< "$log") lines compared
+$(awk '{s = ($1 == "LOST") ? $3 : $2; if (s + 0 < 0.8) print}' <<< "$log")"
 }
 heard() {
   again 15 gh run view "$1" -R $REPO --json jobs --jq '.jobs[] | [.databaseId, .conclusion, .name] | @tsv' > "$OUT/jobs"
