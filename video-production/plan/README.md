@@ -45,7 +45,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 36 | Fri 08 Jan | 13:05 | [The guard writes down every lie](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-05-gate-lies.mp4) | story | ready |
 | 37 | Fri 08 Jan | 18:05 | [Seventy-Five S1 E7: Attendance Side](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-107-attendance-side.mp4) | seventyfive | in the making |
 | 38 | Fri 08 Jan | 21:05 | [Daksha S1 E8: The Wrong One Passed](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-108-the-wrong-one-passed.mp4) | story | in the making |
-| 39 | Sat 09 Jan | 13:05 | [The lift knows what you deserve](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-09-lift.mp4) | story | in the making |
+| 39 | Sat 09 Jan | 13:05 | [The lift knows what you deserve](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-09-lift.mp4) | story | ready |
 | 40 | Sat 09 Jan | 18:05 | [Seventy-Five S1 E8: One Star](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-108-one-star.mp4) | seventyfive | in the making |
 | 41 | Sat 09 Jan | 21:05 | [Daksha S1 E9: Things I Must Not Forget](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-109-things-i-must-not-forget.mp4) | daksha | in the making |
 | 42 | Sun 10 Jan | 13:05 | [You come back through customs](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-15-customs.mp4) | story | in the making |

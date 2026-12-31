@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T07:12:46+05:30",
+ "updated": "2026-12-31T08:14:58+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -212,8 +212,8 @@
      "text": "Thrown out of the hostel over a card game, Kabir follows the owl to a night cafe and finds the topper behind the counter. Then sir comes in for tea.",
      "at": "2027-01-05T18:05:00+05:30",
      "seconds": 65,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-104-exhibit-plus-four/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-104.mp4",
      "instagram": null
     },
     {
