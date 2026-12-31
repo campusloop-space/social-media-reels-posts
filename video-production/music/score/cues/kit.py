@@ -79,3 +79,8 @@ def tanpura(c, gain=-6, root=38, wet=2.0):
             k += 1
     play.track = tr
     return play
+
+
+def less(dyn, by):
+    """Written dynamics (a number or points), a little softer."""
+    return [(b, v - by) for b, v in dyn] if isinstance(dyn, list) else dyn - by

@@ -1,0 +1,122 @@
+{
+ "name": "story-home",
+ "file": "story-home.mp3",
+ "seconds": 82.0,
+ "loop": false,
+ "key": "C major",
+ "bpm": [
+  80,
+  70
+ ],
+ "turn": 49.5,
+ "melody": "C E D, C E D G, F E D C D",
+ "use": "a poor home, a father, a first letter: small and unsure, then warm",
+ "sections": [
+  {
+   "name": "fingers",
+   "start": 0.0,
+   "end": 6.01,
+   "what": "three piano notes, fingertips on a table"
+  },
+  {
+   "name": "one-hand",
+   "start": 6.01,
+   "end": 18.192,
+   "what": "the tune, note by note, with pauses"
+  },
+  {
+   "name": "two-hands",
+   "start": 18.192,
+   "end": 30.333,
+   "what": "the left hand dares to walk"
+  },
+  {
+   "name": "higher",
+   "start": 30.333,
+   "end": 42.413,
+   "what": "the same three notes higher, strings far away"
+  },
+  {
+   "name": "not-yet",
+   "start": 42.413,
+   "end": 49.5,
+   "what": "it begins again and stops before the note it does not know"
+  },
+  {
+   "name": "whole",
+   "start": 49.5,
+   "end": 63.182,
+   "what": "the whole tune: piano, guitar, low strings"
+  },
+  {
+   "name": "home",
+   "start": 63.182,
+   "end": 74.037,
+   "what": "an octave higher, all strings"
+  },
+  {
+   "name": "soft-end",
+   "start": 74.037,
+   "end": 82.0,
+   "what": "last chord, three notes, it rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 6.01,
+   "what": "the tune begins"
+  },
+  {
+   "at": 49.5,
+   "what": "the tune is whole"
+  },
+  {
+   "at": 63.18,
+   "what": "all strings"
+  },
+  {
+   "at": 74.04,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 48.15,
+   "to": 49.5,
+   "what": "one note waits"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 82
+  }
+ ],
+ "bars": [
+  0.0,
+  3.005,
+  6.01,
+  9.073,
+  12.181,
+  15.129,
+  18.192,
+  21.254,
+  24.202,
+  27.15,
+  30.333,
+  33.396,
+  36.343,
+  39.291,
+  42.413,
+  45.598,
+  49.5,
+  53.045,
+  56.39,
+  59.711,
+  63.182,
+  66.668,
+  70.102,
+  74.037,
+  77.986
+ ]
+}

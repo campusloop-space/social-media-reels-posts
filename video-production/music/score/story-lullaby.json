@@ -1,0 +1,138 @@
+{
+ "name": "story-lullaby",
+ "file": "story-lullaby.mp3",
+ "seconds": 86.0,
+ "loop": false,
+ "key": "A flat major",
+ "bpm": [
+  96,
+  74
+ ],
+ "meter": "3/4",
+ "turn": 51.0,
+ "melody": "Eb D Db Bb, C B Bb",
+ "use": "sleep, snoring, somebody who stays awake for somebody",
+ "sections": [
+  {
+   "name": "asleep",
+   "start": 0.0,
+   "end": 3.769,
+   "what": "a snore and a swaying bass"
+  },
+  {
+   "name": "nodding",
+   "start": 3.769,
+   "end": 18.843,
+   "what": "the tune on the vibraphone, a snore at every phrase"
+  },
+  {
+   "name": "talks-in-its-sleep",
+   "start": 18.843,
+   "end": 26.381,
+   "what": "the bassoon answers"
+  },
+  {
+   "name": "two-of-them",
+   "start": 26.381,
+   "end": 41.455,
+   "what": "clarinet and vibraphone"
+  },
+  {
+   "name": "nobody-awake",
+   "start": 41.455,
+   "end": 51.0,
+   "what": "slower, softer, then nothing"
+  },
+  {
+   "name": "lullaby",
+   "start": 51.0,
+   "end": 60.705,
+   "what": "the same tune, true: vibraphone, harp, low strings"
+  },
+  {
+   "name": "for-somebody",
+   "start": 60.705,
+   "end": 78.265,
+   "what": "violins carry it, the snore is breath"
+  },
+  {
+   "name": "soft-end",
+   "start": 78.265,
+   "end": 86.0,
+   "what": "last chord, one small snore, it rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 3.77,
+   "what": "the tune begins"
+  },
+  {
+   "at": 51.0,
+   "what": "the lullaby begins"
+  },
+  {
+   "at": 60.7,
+   "what": "violins"
+  },
+  {
+   "at": 78.27,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 49.26,
+   "to": 51.0,
+   "what": "nobody is awake"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 86
+  }
+ ],
+ "bars": [
+  0.0,
+  1.884,
+  3.769,
+  5.689,
+  7.537,
+  9.386,
+  11.306,
+  13.226,
+  15.075,
+  16.923,
+  18.843,
+  20.752,
+  22.612,
+  24.472,
+  26.381,
+  28.301,
+  30.149,
+  31.998,
+  33.918,
+  35.838,
+  37.687,
+  39.535,
+  41.455,
+  43.401,
+  45.481,
+  47.824,
+  51.0,
+  53.51,
+  55.861,
+  58.208,
+  60.705,
+  63.198,
+  65.533,
+  67.865,
+  70.345,
+  72.836,
+  75.308,
+  78.265,
+  81.14,
+  84.045
+ ]
+}

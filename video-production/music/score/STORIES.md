@@ -64,6 +64,60 @@ Found by `python -B cuts.py` and cut once with `engine/songcut.py`. "off" is how
 | `st-24-two-shadows` | `{"file": "story-romance.mp3", "parts": [[0.827, 19.644], [32.6, 56.211], [66.123, 69.255], [72.678, 81.451]], "level": 0.85}` | -0.2 s | 3.6 s |
 | `st-25-friend-in-bush` | `{"file": "story-tender.mp3", "parts": [[1.228, 46.022], [52.0, 57.544], [71.261, 78.723]], "level": 0.85}` | -0.1 s | 3.1 s |
 
+## The sixteen stories from `st-27` to `st-42`
+
+Four cues were written for them: `story-home`, `story-climb`, `story-lullaby` and `story-straight-face`. Days are from `plan/order.txt`, lengths
+from the recorded voices, both read on 2026-12-31.
+
+How often: `story-straight-face` 4, `story-home` 3, `story-climb` 3, `story-lullaby` 3, `story-romance` 2, `story-festive` 1.
+
+Since these stories the turn is looked for only between 55 and 80 % of the length. Five of them have an even longer pause just before their last
+line, and music that turns there has no time to be warm. All 22 older stories keep the line that they had.
+
+| reel | day | cue | why | where the turn is |
+|---|---|---|---|---|
+| `st-27-home-walks` | 01-17 | `story-home` | The piano is Roshni’s painted one: three notes, a pause, four notes. When Dev sits down he plays seven notes of it in the film itself, and then guitar and strings are there too. | 46.5 s of 57 s (81%), 1.85 s after the last word of n13 “Nobody said anything. Dev sat down, and …” (`OWN` in `cuts.py`); the turn of the cue is at 49.5 s |
+| `st-42-by-mistake` | 01-18 | `story-straight-face` | A letter, a vote, a queue at an office: stamps. The kind half begins when the whole class stands there. | 35.7 s of 55 s (65%), a1 “What are you doing here?”; the turn of the cue is at 49.8 s |
+| `st-35-one-awake` | 01-21 | `story-lullaby` | Three people asleep on a table need the snoring bassoon; Dev, who types so that she can sleep, needs the lullaby. | 35.1 s of 55 s (64%), n9 “He did not know the topic. Or the subject.”; the turn of the cue is at 51.0 s |
+| `st-28-moon-stairs` | 01-22 | `story-climb` | Every laugh is a step, and so is every bar. The tune stops one step below the top, like her stairs; at the turn nobody laughs and it floats. | 38.3 s of 55 s (70%), n12 “Nobody was laughing now.”; the turn of the cue is at 50.0 s |
+| `st-41-very-good-bucket` | 01-23 | `story-straight-face` | Equal rights for buckets, read out by a bassoon. Warm when Dev goes himself. | 41.0 s of 55 s (74%), n13 “The next evening, Dev went himself.”; the turn of the cue is at 49.8 s |
+| `st-39-honest-cv` | 01-25 | `story-straight-face` | An interview is a very serious form. The march takes its hat off when two papers shake hands. | 42.5 s of 54 s (79%), n9 “So the half page shook hands with the …”; the turn of the cue is at 49.8 s |
+| `st-30-photocopy` | 01-27 | `story-climb` | Copies that climb: the same three steps, each time one higher. The ground goes when nine Kabirs have one idea, and uncle travels to the sea. | 37.8 s of 57 s (66%), n10 “For the first time, nine Kabirs had the …”; the turn of the cue is at 50.0 s |
+| `st-36-forty-rupees-of-night` | 01-29 | `story-festive` | Fest week, brass bands and drums; one string alone when the sun stops, and the drums are back for the one song. | 30.8 s of 55 s (56%), n10 “Nikhil sat down at the tea stall.”; the turn of the cue is at 48.5 s |
+| `st-37-sleep-delivery` | 01-31 | `story-lullaby` | Sleep comes by post: vibraphone and slow steps in the corridor, and a lullaby for the old man at the door. | 39.6 s of 54 s (73%), n9 “Every night. For two years.”; the turn of the cue is at 51.0 s |
+| `st-29-snore` | 02-02 | `story-lullaby` | A waltz that snores in tune. The snoring stops for a real lullaby exactly when Jay falls asleep. | 42.1 s of 60 s (70%), n11 “And Jay fell asleep.”; the turn of the cue is at 51.0 s |
+| `st-40-left-or-right` | 02-08 | `story-romance` | An argument that is love. The plucks quarrel politely until all strings find the bus ticket. | 41.3 s of 57 s (73%), n12 “But between the pages, there was a bus …”; the turn of the cue is at 52.8 s |
+| `st-31-same-words` | 02-10 | `story-romance` | Shy, slow, two lines that wait for each other. No new cue is as much in love. | 38.7 s of 56 s (69%), y1 “You first.”; the turn of the cue is at 52.8 s |
+| `st-32-first-letter` | 02-11 | `story-home` | One finger, one letter. The unsure piano is Tuli with her chalk, and the strings are the old letter that gets up for her. | 35.4 s of 56 s (64%), n10 “On the grass, the very first letter got up.”; the turn of the cue is at 49.5 s |
+| `st-33-goa-string` | 02-11 | `story-climb` | Five friends on one string, plucked and stubborn. When the train leaves, it lets go of the ground. | 38.2 s of 54 s (71%), n11 “The train left without us.”; the turn of the cue is at 50.0 s |
+| `st-38-exact-date` | 02-12 | `story-straight-face` | Sir reads out dates like a public office, everything exactly on time. Kind when he says that he knew. | 46.9 s of 60 s (79%), a1 “Sir, you knew?”; the turn of the cue is at 49.8 s |
+| `st-34-hug-habit` | 02-12 | `story-home` | Two pats are two careful notes. The hug at the station is the first time the tune is played whole. | 43.9 s of 57 s (78%), n9 “At the station, Papa lifted his hand, …”; the turn of the cue is at 49.5 s |
+
+The music turns at most 0.4 s from the line in all sixteen.
+
+| reel | "song" | off | rings |
+|---|---|---|---|
+| `st-27-home-walks` | `{"file": "story-home.mp3", "parts": [[3.005, 53.045], [70.102, 77.229]], "level": 0.85}` | +0.0 s | 3.2 s |
+| `st-42-by-mistake` | `{"file": "story-straight-face.mp3", "parts": [[1.095, 4.382], [13.145, 21.908], [26.289, 56.811], [63.77, 70.897], [72.918, 78.587]], "level": 0.85}` | -0.2 s | 3.7 s |
+| `st-35-one-awake` | `{"file": "story-lullaby.mp3", "parts": [[1.256, 26.381], [41.455, 58.208], [63.198, 65.533], [75.308, 85.995]], "level": 0.85}` | -0.4 s | 7.7 s |
+| `st-28-moon-stairs` | `{"file": "story-climb.mp3", "parts": [[3.562, 12.214], [20.357, 57.265], [68.18, 71.816], [73.898, 79.468]], "level": 0.85}` | +0.0 s | 3.5 s |
+| `st-41-very-good-bucket` | `{"file": "story-straight-face.mp3", "parts": [[0.0, 13.145], [21.908, 56.811], [70.897, 77.982]], "level": 0.85}` | +0.0 s | 3.1 s |
+| `st-39-honest-cv` | `{"file": "story-straight-face.mp3", "parts": [[3.286, 21.908], [26.289, 53.401], [70.897, 79.064]], "level": 0.85}` | -0.3 s | 4.2 s |
+| `st-30-photocopy` | `{"file": "story-climb.mp3", "parts": [[12.214, 57.265], [68.18, 80.296]], "level": 0.85}` | -0.0 s | 4.3 s |
+| `st-36-forty-rupees-of-night` | `{"file": "story-festive.mp3", "parts": [[3.616, 24.053], [33.637, 38.421], [43.199, 66.972], [76.105, 82.344]], "level": 0.85}` | -0.3 s | 3.7 s |
+| `st-37-sleep-delivery` | `{"file": "story-lullaby.mp3", "parts": [[11.306, 55.861], [75.308, 84.986]], "level": 0.85}` | +0.1 s | 6.7 s |
+| `st-29-snore` | `{"file": "story-lullaby.mp3", "parts": [[1.256, 7.537], [15.075, 58.208], [63.198, 65.533], [75.308, 83.592]], "level": 0.85}` | +0.1 s | 5.3 s |
+| `st-40-left-or-right` | `{"file": "story-romance.mp3", "parts": [[4.937, 13.046], [19.644, 56.211], [66.123, 69.255], [72.678, 81.57]], "level": 0.85}` | -0.1 s | 3.7 s |
+| `st-31-same-words` | `{"file": "story-romance.mp3", "parts": [[1.653, 32.6], [45.446, 56.211], [66.123, 69.255], [72.678, 83.867]], "level": 0.85}` | -0.4 s | 6.0 s |
+| `st-32-first-letter` | `{"file": "story-home.mp3", "parts": [[2.254, 18.192], [30.333, 56.39], [63.182, 76.953]], "level": 0.85}` | -0.3 s | 3.0 s |
+| `st-33-goa-string` | `{"file": "story-climb.mp3", "parts": [[12.214, 57.265], [68.18, 71.816], [73.898, 79.044]], "level": 0.85}` | -0.4 s | 3.0 s |
+| `st-38-exact-date` | `{"file": "story-straight-face.mp3", "parts": [[3.286, 56.811], [72.918, 78.894]], "level": 0.85}` | -0.4 s | 4.0 s |
+| `st-34-hug-habit` | `{"file": "story-home.mp3", "parts": [[5.259, 56.39], [72.07, 77.505]], "level": 0.85}` | +0.3 s | 3.5 s |
+
+- `st-37` and `st-29` are two told stories in a row with `story-lullaby` (01-31 and 02-02). If that is too much, move one of them.
+- `st-32` and `st-34` have `story-home` on neighbouring days (02-11 and 02-12), with `st-33` and `st-38` between them.
+- `st-36`: the turn is at 56 %, close to the edge of the span. If its voice changes, look at the line that `cuts.py` prints.
+
 ## To watch when they are cut
 
 - `st-15`, shot 12: the crying behind the wall wants no music. The cue is nearly empty there; take the level down on n9 as well.

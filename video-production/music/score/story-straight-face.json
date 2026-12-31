@@ -1,0 +1,132 @@
+{
+ "name": "story-straight-face",
+ "file": "story-straight-face.mp3",
+ "seconds": 83.0,
+ "loop": false,
+ "key": "B flat major",
+ "bpm": [
+  112,
+  67
+ ],
+ "turn": 49.8,
+ "melody": "Bb Bb Bb, F E F, Eb D C D Bb",
+ "use": "silly rules told with a straight face, then kind",
+ "sections": [
+  {
+   "name": "stamps",
+   "start": 0.0,
+   "end": 4.382,
+   "what": "three stamps, a nose in the air, a counter bell"
+  },
+  {
+   "name": "the-form",
+   "start": 4.382,
+   "end": 21.908,
+   "what": "the bassoon reads the rule, the clarinet repeats it"
+  },
+  {
+   "name": "paragraph-two",
+   "start": 21.908,
+   "end": 30.671,
+   "what": "clarinet and plucked violins, a grumbling bassoon"
+  },
+  {
+   "name": "proud",
+   "start": 30.671,
+   "end": 39.434,
+   "what": "everybody, with horns and boots"
+  },
+  {
+   "name": "looks-up",
+   "start": 39.434,
+   "end": 49.8,
+   "what": "once more, slower; the third stamp does not come"
+  },
+  {
+   "name": "hat-off",
+   "start": 49.8,
+   "end": 63.77,
+   "what": "the same tune, sung, with low strings and harp"
+  },
+  {
+   "name": "kind",
+   "start": 63.77,
+   "end": 74.94,
+   "what": "violins join"
+  },
+  {
+   "name": "approved",
+   "start": 74.94,
+   "end": 83.0,
+   "what": "last chord, three small stamps, it rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 4.38,
+   "what": "the tune begins"
+  },
+  {
+   "at": 30.67,
+   "what": "everybody"
+  },
+  {
+   "at": 49.8,
+   "what": "the hat comes off"
+  },
+  {
+   "at": 63.77,
+   "what": "violins"
+  },
+  {
+   "at": 74.94,
+   "what": "last chord"
+  }
+ ],
+ "stops": [
+  {
+   "from": 48.15,
+   "to": 49.8,
+   "what": "nobody stamps"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 83
+  }
+ ],
+ "bars": [
+  0.0,
+  2.191,
+  4.382,
+  6.572,
+  8.763,
+  10.954,
+  13.145,
+  15.335,
+  17.526,
+  19.717,
+  21.908,
+  24.098,
+  26.289,
+  28.48,
+  30.671,
+  32.861,
+  35.052,
+  37.243,
+  39.434,
+  41.624,
+  43.815,
+  46.155,
+  49.8,
+  53.401,
+  56.811,
+  60.208,
+  63.77,
+  67.357,
+  70.897,
+  74.94,
+  78.953
+ ]
+}

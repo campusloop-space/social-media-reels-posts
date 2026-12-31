@@ -1,4 +1,10 @@
-"""Small synthesized sound effects. MAKERS maps a name to a function of the script's fx entry."""
+"""Small synthesized sound effects. MAKERS maps a name to a function of the script's fx entry.
+
+One sound is a recording: assets/piano.flac holds three notes of an upright piano (C#4, D#4 and G4, 2.8 s each) from the
+Versilian Community Sample Library, https://github.com/sgossner/VCSL, public domain (CC0 1.0).
+"""
+import os
+
 import numpy as np
 from scipy import signal
 
@@ -132,6 +138,18 @@ def clink(q):
     t = secs(0.25); f = q.uniform(2300, 4300); return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.53 * t)) * np.exp(-t * 26) * q.uniform(0.3, 1)
 
 
+PIANO = {277.18: 0, 311.13: 1, 392.0: 2}   # pitch of each recorded note, in the order of the file
+
+
+def piano(f, d=1.6):
+    """One note of a real upright piano. It is meant for the octave above middle C, where a recorded note is close."""
+    import soundfile as sf
+    x = sf.read(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "piano.flac"))[0]
+    near = min(PIANO, key=lambda p: abs(np.log2(f / p))); size = len(x) // len(PIANO); note = x[PIANO[near] * size:(PIANO[near] + 1) * size]
+    t = secs(d); n = np.interp(np.arange(len(t)) * f / near, np.arange(size), note, right=0.0)
+    return n * np.minimum(1, (d - t) / 0.12)
+
+
 def ambience(kind, d):
     """The sound of the place under a conversation, about 15 to 25 dB below the voices."""
     t = secs(d); hum = band(noise(t), 60, 260); air = band(noise(t), 300, 2400)
@@ -145,7 +163,7 @@ def ambience(kind, d):
 MAKERS = {
     **{"amb_" + k: (lambda e, k=k: ambience(k, e["secs"])) for k in ("room", "night", "cafe", "quad")},
     "rain": lambda e: rain(e["secs"] + 0.15),
-    "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
+    "tick": lambda e: tick(e.get("freq", 2600)), "slurp": lambda e: slurp(e.get("secs", 0.72)), "piano": lambda e: piano(e.get("freq", 261.63), e.get("secs", 1.6)), "boom": lambda e: boom(e.get("secs", 1.1), e.get("freq", 78)), "rustle": lambda e: rustle(e.get("secs", 1.0)),
     "whoosh": lambda e: whoosh(), "pop": lambda e: pop(), "ding": lambda e: ding(), "knock": lambda e: knock(), "buzz": lambda e: buzz(), "alarm": lambda e: alarm(), "brass": lambda e: brass(e.get("freq", 466), e.get("secs", 0.5)), "bell": lambda e: school(), "school": lambda e: school(e.get("secs", 1.3)), "bird": lambda e: scatter(0.9, 0.2, bird, 5), "riser": lambda e: riser(), "glass": lambda e: glass(),
     "click": lambda e: tick(1500), "heart": lambda e: heart(), "crowd": lambda e: crowd(), "steps": lambda e: steps(), "chime": lambda e: bell(e.get("freq", 196), 3.4, 1.0), "shimmer": lambda e: scatter(e["secs"], 0.05, clink, 21) * np.linspace(1, 0.1, len(secs(e["secs"]))),
     "splash": lambda e: boom(0.5, 200) * 0.3 + band(noise(secs(0.5)), 700, 6000) * np.exp(-secs(0.5) * 9),

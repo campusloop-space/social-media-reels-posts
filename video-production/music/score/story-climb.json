@@ -1,0 +1,130 @@
+{
+ "name": "story-climb",
+ "file": "story-climb.mp3",
+ "seconds": 84.0,
+ "loop": false,
+ "key": "E major with a raised fourth, plain E major from the turn",
+ "bpm": [
+  120,
+  66
+ ],
+ "turn": 50.0,
+ "melody": "E F# G#, F# G# A#, G# A# B, D#",
+ "use": "wonder and stubbornness: stairs to the moon, a promise, a sea in colour",
+ "sections": [
+  {
+   "name": "first-step",
+   "start": 0.0,
+   "end": 4.071,
+   "what": "a celesta tries three stairs at a time"
+  },
+  {
+   "name": "stairs",
+   "start": 4.071,
+   "end": 20.357,
+   "what": "plucked strings climb with it, the last step is missing"
+  },
+  {
+   "name": "shade",
+   "start": 20.357,
+   "end": 28.5,
+   "what": "another staircase, lower"
+  },
+  {
+   "name": "higher",
+   "start": 28.5,
+   "end": 44.785,
+   "what": "everybody climbs, short bows and a triangle"
+  },
+  {
+   "name": "missing-step",
+   "start": 44.785,
+   "end": 50.0,
+   "what": "the last step again and again, then nothing under the feet"
+  },
+  {
+   "name": "float",
+   "start": 50.0,
+   "end": 64.474,
+   "what": "low flute, pad and harp, no bass"
+  },
+  {
+   "name": "higher-still",
+   "start": 64.474,
+   "end": 75.979,
+   "what": "violins carry it, one step below the top"
+  },
+  {
+   "name": "arrived",
+   "start": 75.979,
+   "end": 84.0,
+   "what": "the missing note, the ground is back, it rings"
+  }
+ ],
+ "hits": [
+  {
+   "at": 4.07,
+   "what": "the bass steps in"
+  },
+  {
+   "at": 28.5,
+   "what": "everybody climbs"
+  },
+  {
+   "at": 50.0,
+   "what": "the ground falls away"
+  },
+  {
+   "at": 75.98,
+   "what": "last chord, the missing step"
+  }
+ ],
+ "stops": [
+  {
+   "from": 48.47,
+   "to": 50.0,
+   "what": "one step hangs in the air"
+  }
+ ],
+ "voice_room": [
+  {
+   "from": 0,
+   "to": 84
+  }
+ ],
+ "bars": [
+  0.0,
+  2.036,
+  4.071,
+  6.107,
+  8.143,
+  10.178,
+  12.214,
+  14.25,
+  16.285,
+  18.321,
+  20.357,
+  22.392,
+  24.428,
+  26.464,
+  28.5,
+  30.535,
+  32.571,
+  34.607,
+  36.642,
+  38.678,
+  40.714,
+  42.749,
+  44.785,
+  46.892,
+  50.0,
+  53.732,
+  57.265,
+  60.784,
+  64.474,
+  68.18,
+  71.816,
+  75.979,
+  79.99
+ ]
+}

@@ -1,6 +1,6 @@
 # score: original film music for the animated reels
 
-Thirteen cues, written for these reels as Python files and played by a small sampler on real recorded instruments. Every
+Seventeen cues, written for these reels as Python files and played by a small sampler on real recorded instruments. Every
 melody, chord and rhythm is original, and every recording is in the public domain (CC0). A few sounds are computed. Nobody else can claim the
 music, so no platform has a reason to mute it.
 
@@ -12,6 +12,10 @@ music, so no platform has a reason to mute it.
 | `story-festive.mp3` | 83 s | Lohri, kites, Pongal: big drum, claps, plucked strings, harmonium; one string alone from 48.5 s, drums again at 64.6 s |
 | `story-hurry.mp3` | 80 s | exams, placements, running late: a clock, light drums, strings that push; a wall at 47.0 s, the gentle answer at 49.0 s |
 | `story-romance.mp3` | 84 s | slow and shy: plucked steel strings, a cello line, all strings at 52.8 s |
+| `story-home.mp3` | 82 s | an upright piano played a little unsure, fingers on a table; guitar and strings sit down beside it at 49.5 s |
+| `story-climb.mp3` | 84 s | celesta and plucked strings go up and stop one step below the top; at 50.0 s the ground is gone and it floats; the missing step is the last note |
+| `story-lullaby.mp3` | 86 s | a sleepy waltz: vibraphone, low horn, a bassoon that snores; a true lullaby from 51.0 s |
+| `story-straight-face.mp3` | 83 s | a serious march for silly rules: bassoon, plucked strings, wood block, a counter bell; the hat comes off at 49.8 s |
 | `seventyfive-comedy.mp3` | 75 s, loops | sneaky and quick; the band stops every 8 bars so that a joke can land |
 | `seventyfive-love.mp3` | 75 s | the same melody, slow; ends on a chord that does not close (cliffhanger) |
 | `daksha-lonely.mp3` | 80 s | night, forest: drone, breathy flute, solo piano |
@@ -30,10 +34,10 @@ Beside each MP3 lies a JSON file with the same name:
 - `hits`: the moments that want a picture change.
 - `stops`: silence or near silence, for a punchline or a held breath.
 - `bars`: the start of every bar in seconds.
-- `turn` (the five newer story cues): the second at which the warm half begins.
+- `turn` (all story cues but `story-tender`): the second at which the warm half begins.
 
-A told story turns quiet at 60 to 75 % of its length. `python -B cuts.py st-05` finds the parts of a cue for a reel, from
-bar to bar, so that the warm half begins on the line after the story's longest pause and the last chord rings at the
+A told story turns quiet at 55 to 80 % of its length. `python -B cuts.py st-05` finds the parts of a cue for a reel, from
+bar to bar, so that the warm half begins on the line after the longest pause in that span and the last chord rings at the
 end. Which story has which cue, and why, is in [STORIES.md](STORIES.md).
 
 The spans in `voice_room` are thinner between 1 and 4 kHz, so a speaking voice stays clear there. Put the music about
@@ -50,6 +54,10 @@ seam; an editor or ffmpeg (which reads the encoder's gap information) does not.
 - FESTIVE: D G B A G B, D B G. A jump and a turn, answered one step lower and at home again. No folk tune is quoted.
 - HURRY: G C D Eb D C, D G. Five quick steps and a look back; slow and in E flat it is the answer.
 - ROMANCE: F# E D A F#, G F# E B A. Three steps down and a shy look up, every line in the same rhythm.
+- HOME: C E D, C E D G, F E D C D. Three notes, a pause, four notes, like somebody who counts keys. It gets home only after the turn.
+- CLIMB: E F# G#, F# G# A#, G# A# B, D#. Three steps up, again from one step higher, and it never reaches the high E.
+- LULLABY: Eb D Db Bb, C B Bb. In three, and it nods off in half steps.
+- STRAIGHT-FACE: Bb Bb Bb, F E F, Eb D C D Bb. Three stamps, a nose in the air, back to the desk.
 - SEVENTYFIVE: A E D C B C A G#. A leap up, a sneaking walk down, a last note that wants an answer.
 - DAKSHA: D G A D C A G E. It has no third, so it can be lonely, bright or dark without changing a note. The missing
   third (F#) arrives in the big moment of `daksha-wonder` and is the last note of `daksha-farewell`. `daksha-dark`
@@ -77,6 +85,7 @@ code gives the same music every time.
 | `stage.py` | the hall (computed early reflections for each seat and a decaying tail), mix, bus compression, limiter |
 | `cues/` | one file for each cue, plus the shared melodies (`themes.py`), seats (`kit.py`) and computed sounds (`made.py`) |
 | `cuts.py` | the parts of a cue for a told story |
+| `test_cuts.py` | about a minute: the four newest cues have a cut for every length from 48 to 62 s with a turn at 55 to 80 % |
 
 ## The recordings and their licences
 
@@ -114,6 +123,10 @@ These libraries have no recording of the following instruments, so another one p
 | tumbi | a strumstick, bent up and damped at once |
 | santoor, guitar | the same strumstick, picked, with small tremolos |
 | small cymbals | a triangle, damped |
+| fingers on a table (`story-home`), side drum (`story-straight-face`) | a cajon, tuned up and damped |
+| the counter bell of `story-straight-face` | the glockenspiel |
+| the snoring of `story-lullaby` | a bassoon that slides and a cello tremolo |
+| brushes | a shaker, short and soft |
 | the one string of `story-festive`, the second voice of `story-night` | the solo violin, recorded higher and bent down |
 | one cello | the cello section, narrowed |
 | the clock of `story-hurry` | a wood block in two pitches |

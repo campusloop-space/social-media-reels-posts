@@ -20,6 +20,7 @@ import stage  # noqa: E402
 from engine import SR  # noqa: E402
 
 CUES = ['story-tender', 'story-mischief', 'story-night', 'story-festive', 'story-hurry', 'story-romance',
+        'story-home', 'story-climb', 'story-lullaby', 'story-straight-face',
         'seventyfive-comedy', 'seventyfive-love', 'daksha-lonely', 'daksha-wonder', 'daksha-dark', 'daksha-battle', 'daksha-farewell']
 
 

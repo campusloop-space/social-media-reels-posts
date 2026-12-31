@@ -1,4 +1,4 @@
-"""The three melodies of the score. Every cue quotes its project's melody from here.
+"""The melodies of the score. Every cue quotes its project's melody from here.
 
 STORY, 8 notes: C F A G F# G D C. A cheeky climb, a wrong note that is put right, a leap that sighs back down.
 SEVENTYFIVE, 8 notes: A E D C B C A G#. A leap up, a sneaking walk down, and a last note that wants an answer.
@@ -39,3 +39,34 @@ HURRY = 'r:.5 G4:.5. C5:.5. D5:.5. Eb5:1. D5:.5. C5:.5. | D5:1. G4:1. r:2'
 # ROMANCE: F# E D A F#, G F# E B A. Three steps down and a shy look up; every line has the same rhythm.
 ROMANCE_A = 'F#4:1.5 E4:.5 D4:1 A4:1 | F#4:3 r:1 | G4:1.5 F#4:.5 E4:1 B4:1 | A4:3 r:1'
 ROMANCE_B = 'F#4:1.5 G4:.5 A4:1 D5:1 | B4:1.5 A4:.5 G4:2 | E4:1.5 F#4:.5 G4:1 C#4:1 | D4:3 r:1'
+
+# ---- four more told stories (story-home to story-straight-face) ----
+# HOME: C E D, C E D G, F E D C D. Three notes, then four, then the whole line, like somebody who has it only in the fingers.
+HOME_A = 'C4:1 E4:1 D4:2 | C4:1 E4:1 D4:1 G4:1 | F4:1.5 E4:.5 D4:1 C4:1 | D4:2.5 r:1.5'
+HOME_B = 'C4:1 E4:1 D4:1 G4:1 | A4:1.5 G4:.5 E4:2 | F4:1.5 E4:.5 D4:1 B3:1 | C4:3 r:1'
+HOME_C = 'A4:1 C5:1 B4:2 | G4:1 B4:1 A4:1 G4:1 | F4:1 A4:1 G4:1 C5:1 | B4:1.5 A4:.5 G4:2'
+HOME_WARM = ('C4:1 E4:1 D4:1 G4:1 | A4:1.5 G4:.5 E4:2 | F4:1 A4:1 G4:1 C5:1 | B4:1.5 A4:.5 G4:2 | '
+             'C5:1 E5:1 D5:1 G5:1 | F5:1.5 E5:.5 C5:2 | D5:1.5 C5:.5 B4:1 D5:1')
+
+# CLIMB: E F# G#, F# G# A#, G# A# B, D#. Three stairs at a time, and the last one, the E, is missing until the last chord.
+CLIMB_STEPS = 'E4:.5 F#4:.5 G#4:1 F#4:.5 G#4:.5 A#4:1 | G#4:.5 A#4:.5 B4:1 D#5:2'
+CLIMB_FALL = 'C#5:.5 B4:.5 G#4:.5 E4:.5 F#4:1 C#5:1 | B4:2.5 r:1.5'
+CLIMB_FAR = 'E4:.5 F#4:.5 G#4:1 F#4:.5 G#4:.5 A#4:1 | G#4:.5 A#4:.5 B4:1 A#4:.5 B4:.5 C#5:1 | B4:.5 C#5:.5 D#5:3 | r:4'
+CLIMB_LOW = 'C#4:.5 D#4:.5 E4:1 D#4:.5 E4:.5 F#4:1 | E4:.5 F#4:.5 G#4:1 B4:2 | A4:.5 G#4:.5 E4:.5 C#4:.5 F#4:1 A4:1 | G#4:1 F#4:2 r:1'
+CLIMB_FLOAT = ('E4:1~ F#4:1~ G#4:2 | F#4:1~ G#4:1~ B4:2 | G#4:1~ A4:1~ C#5:2 | B4:3~ F#4:1 | '
+               'E4:1~ G#4:1~ C#5:2 | B4:1~ C#5:1~ D#5:2 | C#5:2~ D#5:2~ | E5:5')
+
+# LULLABY: Eb D Db Bb, C B Bb. Eyelids: they sink in half steps, every second one is late. In three.
+LULLABY_A = 'Eb5:2 D5:1 | Db5:2 Bb4:1 | C5:2 B4:1 | Bb4:3'
+LULLABY_B = 'Ab4:1 C5:1 F5:1 | Eb5:2 C5:1 | Db5:1 Bb4:1 G4:1 | Ab4:3'
+LULLABY_C = 'Eb5:2 F5:1 | Ab5:2 F5:1 | Eb5:2 C5:1 | Db5:2 Bb4:1'
+
+# STRAIGHT_FACE: Bb Bb Bb, F E F, Eb D C D Bb. Three stamps on a form, a nose in the air, five steps down.
+STRAIGHT_A = 'Bb3:.5. Bb3:.5. Bb3:.5. r:.5 F4:.75 E4:.25 F4:1. | Eb4:.5. D4:.5. C4:.5. D4:.5. Bb3:1. r:1'
+STRAIGHT_B = 'C4:.5. C4:.5. C4:.5. r:.5 G4:.75 F#4:.25 G4:1. | F4:.5. Eb4:.5. D4:.5. C4:.5. F3:1. r:1'
+STRAIGHT_C = 'Bb3:.5. Bb3:.5. Bb3:.5. r:.5 F4:.75 E4:.25 F4:1. | D4:.5. Eb4:.5. F4:.5. D4:.5. G4:1. r:1'
+STRAIGHT_D = 'G4:.5. F4:.5. Eb4:.5. C4:.5. F4:.5. Eb4:.5. D4:.5. Bb3:.5. | C4:.5. A3:.5. F3:.5. A3:.5. Bb3:1. r:1'
+STRAIGHT_E = 'G4:.5. G4:.5. G4:.5. r:.5 D5:.75 C#5:.25 D5:1. | C5:.5. Bb4:.5. A4:.5. G4:.5. F4:1. r:1'
+STRAIGHT_F = 'Eb4:.5. Eb4:.5. Eb4:.5. r:.5 Bb4:.75 A4:.25 Bb4:1. | A4:.5. G4:.5. F4:.5. E4:.5. F4:1. r:1'
+STRAIGHT_WARM = ('Bb3:.5 Bb3:.5 Bb3:1~ F4:1.5~ Eb4:.5~ | D4:1.5~ C4:.5~ D4:2 | Eb4:.5 Eb4:.5 Eb4:1~ G4:1.5~ F4:.5~ | F4:1.5~ Eb4:.5~ C4:2 | '
+                 'D4:.5 D4:.5 D4:1~ F4:1~ Bb4:1~ | Bb4:.5~ G4:1.5~ Eb4:1~ G4:1 | F4:.5~ Eb4:.5~ D4:1~ C4:1~ A3:1~ | Bb3:5')
