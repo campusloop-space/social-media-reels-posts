@@ -456,5 +456,23 @@
    "until": 53.883
   }
  ],
- "duration": 57.875
+ "duration": 57.875,
+ "song": {
+  "file": "daksha-wonder.mp3",
+  "parts": [
+   [
+    11.711,
+    58.349
+   ],
+   [
+    52.624,
+    63.881
+   ]
+  ],
+  "files": [
+   "daksha-wonder.mp3",
+   "daksha-dark.mp3"
+  ],
+  "level": 0.85
+ }
 }

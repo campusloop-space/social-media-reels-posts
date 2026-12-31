@@ -460,5 +460,33 @@
    "until": 55.567
   }
  ],
- "duration": 59.541666666666664
+ "duration": 59.541666666666664,
+ "song": {
+  "file": "daksha-lonely.mp3",
+  "parts": [
+   [
+    5.184,
+    38.185
+   ],
+   [
+    2.4,
+    7.818
+   ],
+   [
+    43.057,
+    53.266
+   ],
+   [
+    79.086,
+    90.02
+   ]
+  ],
+  "files": [
+   "daksha-lonely.mp3",
+   "daksha-dark.mp3",
+   "daksha-farewell.mp3",
+   "daksha-farewell.mp3"
+  ],
+  "level": 0.85
+ }
 }

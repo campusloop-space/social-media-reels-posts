@@ -446,5 +446,38 @@
    "until": 60.552
   }
  ],
- "duration": 64.54166666666667
+ "duration": 64.54166666666667,
+ "song": {
+  "file": "daksha-dark.mp3",
+  "parts": [
+   [
+    15,
+    44.31
+   ],
+   [
+    17.319,
+    34.642
+   ],
+   [
+    0,
+    0.9
+   ],
+   [
+    39.738,
+    50.85
+   ],
+   [
+    57.963,
+    63.88
+   ]
+  ],
+  "files": [
+   "daksha-dark.mp3",
+   "daksha-lonely.mp3",
+   "silence",
+   "daksha-wonder.mp3",
+   "daksha-dark.mp3"
+  ],
+  "level": 0.85
+ }
 }

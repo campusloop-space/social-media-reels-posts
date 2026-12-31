@@ -443,5 +443,28 @@
    "until": 55.035
   }
  ],
- "duration": 59.0
+ "duration": 59.0,
+ "song": {
+  "file": "daksha-dark.mp3",
+  "parts": [
+   [
+    44.624,
+    67.613
+   ],
+   [
+    28.674,
+    55.244
+   ],
+   [
+    80.559,
+    90.02
+   ]
+  ],
+  "files": [
+   "daksha-dark.mp3",
+   "daksha-farewell.mp3",
+   "daksha-farewell.mp3"
+  ],
+  "level": 0.85
+ }
 }
