@@ -1,0 +1,49 @@
+name: Stills
+run-name: Stills ${{ inputs.reel }} ${{ inputs.times }}
+
+# Single full-size pictures of a reel, drawn by the same machine as the film. The computer at home uses another Mesa: a fault can show here only.
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: Folder name under video-production/reels
+        required: true
+      times:
+        description: Seconds, with commas between them
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  GL_FLAGS: --use-gl=angle --use-angle=gl-egl
+  LIBGL_ALWAYS_SOFTWARE: '1'
+  GALLIUM_DRIVER: llvmpipe
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: video-production/engine
+    env:
+      REEL: ${{ inputs.reel }}
+      TIMES: ${{ inputs.times }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video-production/engine/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: sudo apt-get install -y -q libegl1 libegl-mesa0 libgl1-mesa-dri libgles2 > /dev/null || (sudo apt-get update -q && sudo apt-get install -y -q libegl1 libegl-mesa0 libgl1-mesa-dri libgles2)
+      - run: node render.mjs "$REEL" --workers 2 --stills "$TIMES"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: video-production/reels/${{ inputs.reel }}/build/stills/*.jpg
+          if-no-files-found: error
+          retention-days: 3
