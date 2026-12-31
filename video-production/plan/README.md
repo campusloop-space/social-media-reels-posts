@@ -72,7 +72,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 63 | Tue 26 Jan | 09:35 | [Every room has its own constitution](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-14-article-nine.mp4) | story | ready |
 | 64 | Wed 27 Jan | 18:05 | [This machine copies everything](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-30-photocopy.mp4) | score | in the making |
 | 65 | Fri 29 Jan | 18:05 | [Even the sunrise needs a sponsor](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-36-forty-rupees-of-night.mp4) | score | in the making |
-| 66 | Sat 30 Jan | 21:05 | [Placement hua? And you shrink](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-21-placement-hua.mp4) | story | in the making |
+| 66 | Sat 30 Jan | 21:05 | [Placement hua? And you shrink](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-21-placement-hua.mp4) | story | ready |
 | 67 | Sun 31 Jan | 21:05 | [Your sleep arrives at eleven](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-37-sleep-delivery.mp4) | score | in the making |
 | 68 | Tue 02 Feb | 21:05 | [Nobody can sleep until somebody snores](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-29-snore.mp4) | score | in the making |
 | 69 | Fri 05 Feb | 18:05 | [This gate asks before it opens](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-22-gate-question.mp4) | story | in the making |
