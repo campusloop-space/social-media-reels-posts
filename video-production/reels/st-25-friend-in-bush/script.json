@@ -44,8 +44,8 @@
    "text": "He holds the speaker, the petals, the phone. And sometimes, a *bee.*",
    "gap": 0.3,
    "at": 4.483,
-   "secs": 4.894,
-   "max": 4.914
+   "secs": 4.413,
+   "max": 4.433
   },
   {
    "id": "n3",
@@ -53,7 +53,7 @@
    "text": "Dev tried it alone. He threw the phone, and recorded the *petals.*",
    "gap": 0.35,
    "say": "Dave tried it alone. He threw the phone, and recorded the petals.",
-   "at": 9.676,
+   "at": 9.196,
    "secs": 3.873,
    "max": 3.893
   },
@@ -62,7 +62,7 @@
    "who": "n",
    "text": "The best was Aarav. Eleven proposals. Eleven times *yes.*",
    "gap": 0.35,
-   "at": 13.9,
+   "at": 13.419,
    "secs": 4.13,
    "max": 4.15
   },
@@ -71,7 +71,7 @@
    "who": "n",
    "text": "But sit in a bush that often, and it starts to *like* you.",
    "gap": 0.3,
-   "at": 18.38,
+   "at": 17.899,
    "secs": 2.687,
    "max": 2.707
   },
@@ -80,7 +80,7 @@
    "who": "n",
    "text": "After the fourth, he had leaves. After the ninth, a *pigeon.*",
    "gap": 0.4,
-   "at": 21.367,
+   "at": 20.886,
    "secs": 4.282,
    "max": 4.302
   },
@@ -89,7 +89,7 @@
    "who": "n",
    "text": "They all said: bro, your turn will *come.*",
    "gap": 0.45,
-   "at": 26.048,
+   "at": 25.568,
    "secs": 2.69,
    "max": 2.71
   },
@@ -99,7 +99,7 @@
    "text": "On Valentine’s evening, eleven couples went out. Nobody needed a *bush.*",
    "gap": 0.45,
    "say": "On Valentine's evening, eleven couples went out. Nobody needed a bush.",
-   "at": 29.188,
+   "at": 28.707,
    "secs": 4.313,
    "max": 4.333
   },
@@ -108,7 +108,7 @@
    "who": "n",
    "text": "He went and sat in it *anyway.*",
    "gap": 0.6,
-   "at": 33.952,
+   "at": 33.471,
    "secs": 1.932,
    "max": 1.952
   },
@@ -117,7 +117,7 @@
    "who": "aarav",
    "text": "Just us, *pigeon.*",
    "gap": 1.1,
-   "at": 36.484,
+   "at": 36.003,
    "secs": 1.324,
    "max": 1.344
   },
@@ -127,7 +127,7 @@
    "text": "At nine o’clock, the next bush *coughed.*",
    "gap": 0.5,
    "say": "At nine o'clock, the next bush coughed.",
-   "at": 38.908,
+   "at": 38.427,
    "secs": 2.097,
    "max": 2.117
   },
@@ -137,7 +137,7 @@
    "text": "And the one after that said: *“shh.”*",
    "gap": 0.6,
    "say": "And the one after that said: shush.",
-   "at": 41.505,
+   "at": 41.025,
    "secs": 2.035,
    "max": 2.055
   },
@@ -146,7 +146,7 @@
    "who": "n",
    "text": "Out came eleven couples. One speaker. Petals. *His* song.",
    "gap": 0.45,
-   "at": 44.141,
+   "at": 43.66,
    "secs": 4.199,
    "max": 4.219
   },
@@ -156,7 +156,7 @@
    "text": "Bro. Will you eat momos with *us?*",
    "gap": 0.7,
    "say": "Bro. Will you eat moe-moze with us?",
-   "at": 48.789,
+   "at": 48.309,
    "secs": 1.955,
    "max": 1.975
   },
@@ -165,7 +165,7 @@
    "who": "n",
    "text": "Twelve proposals. Twelve times *yes.*",
    "gap": 0.2,
-   "at": 51.444,
+   "at": 50.963,
    "secs": 2.969,
    "max": 2.989
   }
@@ -193,175 +193,175 @@
   {
    "text": "He holds the speaker,",
    "at": 4.483,
-   "until": 6.004
+   "until": 5.854
   },
   {
    "text": "the petals,",
-   "at": 6.004,
-   "until": 6.863
+   "at": 5.854,
+   "until": 6.629
   },
   {
    "text": "the phone.",
-   "at": 6.863,
-   "until": 7.657
+   "at": 6.629,
+   "until": 7.345
   },
   {
    "text": "And sometimes,",
-   "at": 7.657,
-   "until": 8.715
+   "at": 7.345,
+   "until": 8.299
   },
   {
    "text": "a *bee.*",
-   "at": 8.715,
-   "until": 9.596
+   "at": 8.299,
+   "until": 9.116
   },
   {
    "text": "Dev tried it alone.",
-   "at": 9.676,
-   "until": 10.838
+   "at": 9.196,
+   "until": 10.358
   },
   {
    "text": "He threw the phone,",
-   "at": 10.838,
-   "until": 12.0
+   "at": 10.358,
+   "until": 11.52
   },
   {
    "text": "and recorded the *petals.*",
-   "at": 12.0,
-   "until": 13.77
+   "at": 11.52,
+   "until": 13.289
   },
   {
    "text": "The best was Aarav.",
-   "at": 13.9,
-   "until": 15.321
+   "at": 13.419,
+   "until": 14.841
   },
   {
    "text": "Eleven proposals.",
-   "at": 15.321,
-   "until": 16.608
+   "at": 14.841,
+   "until": 16.127
   },
   {
    "text": "Eleven times *yes.*",
-   "at": 16.608,
-   "until": 18.25
+   "at": 16.127,
+   "until": 17.769
   },
   {
    "text": "But sit in a bush that often,",
-   "at": 18.38,
-   "until": 19.745
+   "at": 17.899,
+   "until": 19.264
   },
   {
    "text": "and it starts to *like* you.",
-   "at": 19.745,
-   "until": 21.287
+   "at": 19.264,
+   "until": 20.806
   },
   {
    "text": "After the fourth,",
-   "at": 21.367,
-   "until": 22.599
+   "at": 20.886,
+   "until": 22.118
   },
   {
    "text": "he had leaves.",
-   "at": 22.599,
-   "until": 23.637
+   "at": 22.118,
+   "until": 23.156
   },
   {
    "text": "After the ninth,",
-   "at": 23.637,
-   "until": 24.805
+   "at": 23.156,
+   "until": 24.324
   },
   {
    "text": "a *pigeon.*",
-   "at": 24.805,
-   "until": 25.868
+   "at": 24.324,
+   "until": 25.388
   },
   {
    "text": "They all said: bro,",
-   "at": 26.048,
-   "until": 27.304
+   "at": 25.568,
+   "until": 26.823
   },
   {
    "text": "your turn will *come.*",
-   "at": 27.304,
-   "until": 28.958
+   "at": 26.823,
+   "until": 28.477
   },
   {
    "text": "On Valentine’s evening,",
-   "at": 29.188,
-   "until": 30.607
+   "at": 28.707,
+   "until": 30.126
   },
   {
    "text": "eleven couples went out.",
-   "at": 30.607,
-   "until": 32.083
+   "at": 30.126,
+   "until": 31.602
   },
   {
    "text": "Nobody needed a *bush.*",
-   "at": 32.083,
-   "until": 33.722
+   "at": 31.602,
+   "until": 33.241
   },
   {
    "text": "He went and sat in it *anyway.*",
-   "at": 33.952,
-   "until": 36.104
+   "at": 33.471,
+   "until": 35.623
   },
   {
    "text": "Just us, *pigeon.*",
-   "at": 36.484,
-   "until": 38.028
+   "at": 36.003,
+   "until": 37.547
   },
   {
    "text": "At nine o’clock,",
-   "at": 38.908,
-   "until": 39.766
+   "at": 38.427,
+   "until": 39.285
   },
   {
    "text": "the next bush *coughed.*",
-   "at": 39.766,
-   "until": 41.225
+   "at": 39.285,
+   "until": 40.745
   },
   {
    "text": "And the one after that said:",
-   "at": 41.505,
-   "until": 43.032
+   "at": 41.025,
+   "until": 42.551
   },
   {
    "text": "*“shh.”*",
-   "at": 43.032,
-   "until": 43.761
+   "at": 42.551,
+   "until": 43.28
   },
   {
    "text": "Out came eleven couples.",
-   "at": 44.141,
-   "until": 45.93
+   "at": 43.66,
+   "until": 45.449
   },
   {
    "text": "One speaker. Petals.",
-   "at": 45.93,
-   "until": 47.445
+   "at": 45.449,
+   "until": 46.964
   },
   {
    "text": "*His* song.",
-   "at": 47.445,
-   "until": 48.559
+   "at": 46.964,
+   "until": 48.079
   },
   {
    "text": "Bro. Will you eat momos with *us?*",
-   "at": 48.789,
-   "until": 50.964
+   "at": 48.309,
+   "until": 50.483
   },
   {
    "text": "Twelve proposals.",
-   "at": 51.444,
-   "until": 52.854
+   "at": 50.963,
+   "until": 52.374
   },
   {
    "text": "Twelve times *yes.*",
-   "at": 52.854,
-   "until": 54.613
+   "at": 52.374,
+   "until": 54.132
   }
  ],
- "duration": 57.8,
+ "duration": 57.333333333333336,
  "song": {
   "file": "story-tender.mp3",
   "parts": [

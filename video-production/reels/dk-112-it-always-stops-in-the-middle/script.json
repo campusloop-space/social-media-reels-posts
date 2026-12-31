@@ -145,8 +145,8 @@
    "gap": 0.4,
    "act": 0.45,
    "at": 18.245,
-   "secs": 4.912,
-   "max": 4.932
+   "secs": 4.693,
+   "max": 4.713
   },
   {
    "id": "n5",
@@ -154,7 +154,7 @@
    "text": "Tonight I cried on it. It lit up. It was *listening.*",
    "gap": 0.6,
    "act": 0.45,
-   "at": 23.557,
+   "at": 23.338,
    "secs": 3.379,
    "max": 3.399
   },
@@ -164,7 +164,7 @@
    "text": "A voice, telling a story. That is how you knew my *name.*",
    "gap": 0.5,
    "act": 0.45,
-   "at": 27.536,
+   "at": 27.318,
    "secs": 4.001,
    "max": 4.021
   },
@@ -174,7 +174,7 @@
    "text": "If I say nothing, you never hear it. You never come. You *live.*",
    "gap": 0.6,
    "act": 0.45,
-   "at": 32.037,
+   "at": 31.818,
    "secs": 3.994,
    "max": 4.014
   },
@@ -184,7 +184,7 @@
    "text": "You told me it always stops in the middle. You *lied.* You knew the end.",
    "gap": 0.6,
    "act": 0.45,
-   "at": 36.631,
+   "at": 36.412,
    "secs": 4.609,
    "max": 4.629
   },
@@ -194,7 +194,7 @@
    "text": "And you *came.*",
    "gap": 1.2,
    "act": 0.45,
-   "at": 41.84,
+   "at": 41.621,
    "secs": 1.192,
    "max": 1.212
   },
@@ -204,7 +204,7 @@
    "text": "So listen. This is how it *begins.*",
    "gap": 0.6,
    "act": 0.45,
-   "at": 44.232,
+   "at": 44.014,
    "secs": 2.048,
    "max": 2.068
   },
@@ -214,7 +214,7 @@
    "text": "The parrot told me my own *name.* I had not said it.",
    "gap": 1.1,
    "act": 0.45,
-   "at": 46.88,
+   "at": 46.662,
    "secs": 2.924,
    "max": 2.944
   },
@@ -224,12 +224,12 @@
    "text": "Question. Why is she still *breathing?*",
    "gap": 1.2,
    "act": 0.25,
-   "at": 50.904,
+   "at": 50.685,
    "secs": 2.455,
    "max": 2.475
   }
  ],
- "endAt": 56.058,
+ "endAt": 55.85,
  "captions": [
   {
    "text": "Every morning,",
@@ -299,141 +299,141 @@
   {
    "text": "One year.",
    "at": 18.245,
-   "until": 18.965
+   "until": 18.933
   },
   {
    "text": "Only I remember you.",
-   "at": 18.965,
-   "until": 20.406
+   "at": 18.933,
+   "until": 20.31
   },
   {
    "text": "All I have is",
-   "at": 20.406,
-   "until": 21.388
+   "at": 20.31,
+   "until": 21.249
   },
   {
    "text": "this small green *stone.*",
-   "at": 21.388,
-   "until": 23.377
+   "at": 21.249,
+   "until": 23.158
   },
   {
    "text": "Tonight I cried on it.",
-   "at": 23.557,
-   "until": 24.979
+   "at": 23.338,
+   "until": 24.761
   },
   {
    "text": "It lit up.",
-   "at": 24.979,
-   "until": 25.691
+   "at": 24.761,
+   "until": 25.473
   },
   {
    "text": "It was *listening.*",
-   "at": 25.691,
-   "until": 27.156
+   "at": 25.473,
+   "until": 26.938
   },
   {
    "text": "A voice,",
-   "at": 27.536,
-   "until": 28.192
+   "at": 27.318,
+   "until": 27.973
   },
   {
    "text": "telling a story.",
-   "at": 28.192,
-   "until": 29.372
+   "at": 27.973,
+   "until": 29.154
   },
   {
    "text": "That is how you knew my *name.*",
-   "at": 29.372,
-   "until": 31.757
+   "at": 29.154,
+   "until": 31.538
   },
   {
    "text": "If I say nothing,",
-   "at": 32.037,
-   "until": 33.136
+   "at": 31.818,
+   "until": 32.918
   },
   {
    "text": "you never hear it.",
-   "at": 33.136,
-   "until": 34.294
+   "at": 32.918,
+   "until": 34.076
   },
   {
    "text": "You never come.",
-   "at": 34.294,
-   "until": 35.278
+   "at": 34.076,
+   "until": 35.06
   },
   {
    "text": "You *live.*",
-   "at": 35.278,
-   "until": 36.251
+   "at": 35.06,
+   "until": 36.032
   },
   {
    "text": "You told me it always",
-   "at": 36.631,
-   "until": 38.007
+   "at": 36.412,
+   "until": 37.789
   },
   {
    "text": "stops in the middle.",
-   "at": 38.007,
-   "until": 39.324
+   "at": 37.789,
+   "until": 39.106
   },
   {
    "text": "You *lied.*",
-   "at": 39.324,
-   "until": 40.102
+   "at": 39.106,
+   "until": 39.884
   },
   {
    "text": "You knew the end.",
-   "at": 40.102,
-   "until": 41.46
+   "at": 39.884,
+   "until": 41.241
   },
   {
    "text": "And you *came.*",
-   "at": 41.84,
-   "until": 43.252
+   "at": 41.621,
+   "until": 43.034
   },
   {
    "text": "So listen.",
-   "at": 44.232,
-   "until": 44.879
+   "at": 44.014,
+   "until": 44.66
   },
   {
    "text": "This is how it *begins.*",
-   "at": 44.879,
-   "until": 46.5
+   "at": 44.66,
+   "until": 46.282
   },
   {
    "text": "The parrot told me",
-   "at": 46.88,
-   "until": 47.924
+   "at": 46.662,
+   "until": 47.706
   },
   {
    "text": "my own *name.*",
-   "at": 47.924,
-   "until": 48.759
+   "at": 47.706,
+   "until": 48.541
   },
   {
    "text": "I had not said it.",
-   "at": 48.759,
-   "until": 50.024
+   "at": 48.541,
+   "until": 49.805
   },
   {
    "text": "Question.",
-   "at": 50.904,
-   "until": 51.547
+   "at": 50.685,
+   "until": 51.328
   },
   {
    "text": "Why is she still *breathing?*",
-   "at": 51.547,
-   "until": 53.579
+   "at": 51.328,
+   "until": 53.361
   }
  ],
- "duration": 57.958333333333336,
+ "duration": 57.75,
  "song": {
   "file": "daksha-lonely.mp3",
   "parts": [
    [
     6.755,
-    47.995
+    47.776
    ],
    [
     44.45,
@@ -441,7 +441,7 @@
    ],
    [
     56.895,
-    64.269
+    64.28
    ]
   ],
   "files": [

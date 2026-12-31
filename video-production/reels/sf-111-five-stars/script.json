@@ -149,8 +149,8 @@
    "say": "Today, inspectors want to see it. Meh-her is one class short of seventy-five. It starts in six minutes.",
    "act": 0.4,
    "at": 5.986,
-   "secs": 4.865,
-   "max": 4.885
+   "secs": 7.223,
+   "max": 7.243
   },
   {
    "id": "t1",
@@ -159,7 +159,7 @@
    "mood": "stern",
    "who": "t",
    "say": "कबीर, आवाज़. मेहर, गरम पानी. Vicky... तू *रोहन* है.",
-   "at": 11.101,
+   "at": 13.459,
    "secs": 4.516,
    "max": 4.536
   },
@@ -170,7 +170,7 @@
    "mood": "excited",
    "who": "k",
    "say": "घर्रर्रर्र... *टिंग*!",
-   "at": 15.917,
+   "at": 18.275,
    "secs": 1.377,
    "max": 1.397
   },
@@ -182,7 +182,7 @@
    "who": "inspector",
    "as": "x",
    "say": "और यह है *रोहन*?",
-   "at": 17.644,
+   "at": 20.002,
    "secs": 1.426,
    "max": 1.446
   },
@@ -193,7 +193,7 @@
    "mood": "plain",
    "who": "v",
    "say": "हंड्रेड परसेंट *अटेंडेंस*, सर.",
-   "at": 19.219,
+   "at": 21.578,
    "secs": 2.122,
    "max": 2.142
   },
@@ -204,9 +204,9 @@
    "gap": 0.45,
    "say": "The geyser got a certificate. Rohan, who does not exist, got a scholarship.",
    "act": 0.4,
-   "at": 21.691,
-   "secs": 4.749,
-   "max": 4.769
+   "at": 24.05,
+   "secs": 4.615,
+   "max": 4.635
   },
   {
    "id": "m1",
@@ -215,7 +215,7 @@
    "mood": "tired",
    "who": "m",
    "say": "प्रेज़ेंट, सर. *दोनों*.",
-   "at": 26.891,
+   "at": 29.115,
    "secs": 1.903,
    "max": 1.923
   },
@@ -226,7 +226,7 @@
    "mood": "plain",
    "who": "p",
    "say": "मेहर. सेवेंटी-फ़ाइव पॉइंट *ज़ीरो*.",
-   "at": 29.094,
+   "at": 31.318,
    "secs": 2.303,
    "max": 2.323
   },
@@ -237,7 +237,7 @@
    "mood": "tender",
    "who": "p",
    "say": "लाइन बंद. आप *फ़्री* हैं.",
-   "at": 31.997,
+   "at": 34.221,
    "secs": 1.778,
    "max": 1.798
   },
@@ -248,7 +248,7 @@
    "gap": 1.6,
    "say": "She could sit anywhere now. She could stay in bed.",
    "act": 0.55,
-   "at": 34.375,
+   "at": 36.599,
    "secs": 2.79,
    "max": 2.81
   },
@@ -259,7 +259,7 @@
    "gap": 0.5,
    "say": "She sat down again. In the same place.",
    "act": 0.3,
-   "at": 38.765,
+   "at": 40.989,
    "secs": 2.584,
    "max": 2.604
   },
@@ -270,7 +270,7 @@
    "mood": "deadpan",
    "who": "p",
    "say": "कबीर. सेवेंटी-फ़ोर पॉइंट सिक्स. कल आख़री लैब. *दोनों*.",
-   "at": 41.849,
+   "at": 44.073,
    "secs": 4.029,
    "max": 4.049
   },
@@ -281,7 +281,7 @@
    "mood": "tender",
    "who": "m",
    "say": "मैं *आऊँगी*.",
-   "at": 46.228,
+   "at": 48.452,
    "secs": 0.725,
    "max": 0.745
   },
@@ -292,7 +292,7 @@
    "gap": 0.5,
    "say": "Then her phone said a word it had never said before. Eligible.",
    "act": 0.4,
-   "at": 47.552,
+   "at": 49.777,
    "secs": 3.661,
    "max": 3.681
   },
@@ -303,7 +303,7 @@
    "gap": 0.5,
    "say": "Her scholarship is back. One interview. Tomorrow, in the city.",
    "act": 0.55,
-   "at": 51.714,
+   "at": 53.938,
    "secs": 4.612,
    "max": 4.632
   },
@@ -314,12 +314,12 @@
    "gap": 0.9,
    "say": "Her interview. His lab. Both at nine.",
    "act": 0.4,
-   "at": 56.826,
+   "at": 59.05,
    "secs": 2.749,
    "max": 2.769
   }
  ],
- "endAt": 61.967,
+ "endAt": 64.2,
  "captions": [
   {
    "text": "This geyser has five stars and",
@@ -339,183 +339,183 @@
   {
    "text": "Today, inspectors want to see it.",
    "at": 5.986,
-   "until": 7.563
+   "until": 8.327
   },
   {
    "text": "Meher is one class",
-   "at": 7.563,
-   "until": 8.464
+   "at": 8.327,
+   "until": 9.665
   },
   {
    "text": "short of seventy-five.",
-   "at": 8.464,
-   "until": 9.545
+   "at": 9.665,
+   "until": 11.27
   },
   {
    "text": "It starts in six *minutes.*",
-   "at": 9.545,
-   "until": 11.071
+   "at": 11.27,
+   "until": 13.429
   },
   {
    "text": "Kabir, awaaz. Meher,",
-   "at": 11.101,
-   "until": 12.703
+   "at": 13.459,
+   "until": 15.062
   },
   {
    "text": "garam paani. Vicky...",
-   "at": 12.703,
-   "until": 14.379
+   "at": 15.062,
+   "until": 16.737
   },
   {
    "text": "tu *Rohan* hai.",
-   "at": 14.379,
-   "until": 15.837
+   "at": 16.737,
+   "until": 18.195
   },
   {
    "text": "Ghrrrrr... *ting!*",
-   "at": 15.917,
-   "until": 17.514
+   "at": 18.275,
+   "until": 19.872
   },
   {
    "text": "Aur yeh hai *Rohan?*",
-   "at": 17.644,
-   "until": 19.219
+   "at": 20.002,
+   "until": 21.578
   },
   {
    "text": "Hundred percent *attendance,* sir.",
-   "at": 19.219,
-   "until": 21.561
+   "at": 21.578,
+   "until": 23.92
   },
   {
    "text": "The geyser got a certificate. Rohan,",
-   "at": 21.691,
-   "until": 23.919
+   "at": 24.05,
+   "until": 26.215
   },
   {
    "text": "who does not exist,",
-   "at": 23.919,
-   "until": 25.151
+   "at": 26.215,
+   "until": 27.411
   },
   {
    "text": "got a *scholarship.*",
-   "at": 25.151,
-   "until": 26.661
+   "at": 27.411,
+   "until": 28.885
   },
   {
    "text": "Present, sir. *Dono.*",
-   "at": 26.891,
-   "until": 29.014
+   "at": 29.115,
+   "until": 31.238
   },
   {
    "text": "Meher. Seventy-five point *zero.*",
-   "at": 29.094,
-   "until": 31.617
+   "at": 31.318,
+   "until": 33.841
   },
   {
    "text": "Line band.",
-   "at": 31.997,
-   "until": 32.708
+   "at": 34.221,
+   "until": 34.932
   },
   {
    "text": "Aap *free* hain.",
-   "at": 32.708,
-   "until": 33.995
+   "at": 34.932,
+   "until": 36.219
   },
   {
    "text": "She could sit anywhere now.",
-   "at": 34.375,
-   "until": 35.846
+   "at": 36.599,
+   "until": 38.07
   },
   {
    "text": "She could stay in *bed.*",
-   "at": 35.846,
-   "until": 37.385
+   "at": 38.07,
+   "until": 39.609
   },
   {
    "text": "She sat down again.",
-   "at": 38.765,
-   "until": 40.027
+   "at": 40.989,
+   "until": 42.251
   },
   {
    "text": "In the same *place.*",
-   "at": 40.027,
-   "until": 41.569
+   "at": 42.251,
+   "until": 43.793
   },
   {
    "text": "Kabir. Seventy-four point six.",
-   "at": 41.849,
-   "until": 44.111
+   "at": 44.073,
+   "until": 46.335
   },
   {
    "text": "Kal aakhri lab. *Dono.*",
-   "at": 44.111,
-   "until": 46.098
+   "at": 46.335,
+   "until": 48.322
   },
   {
    "text": "Main *aaungi.*",
-   "at": 46.228,
-   "until": 47.172
+   "at": 48.452,
+   "until": 49.397
   },
   {
    "text": "Then her phone said a word",
-   "at": 47.552,
-   "until": 49.083
+   "at": 49.777,
+   "until": 51.307
   },
   {
    "text": "it had never said before. *Eligible.*",
-   "at": 49.083,
-   "until": 51.434
+   "at": 51.307,
+   "until": 53.658
   },
   {
    "text": "Her scholarship is back.",
-   "at": 51.714,
-   "until": 53.477
+   "at": 53.938,
+   "until": 55.701
   },
   {
    "text": "One interview. Tomorrow,",
-   "at": 53.477,
-   "until": 55.24
+   "at": 55.701,
+   "until": 57.465
   },
   {
    "text": "in the *city.*",
-   "at": 55.24,
-   "until": 56.546
+   "at": 57.465,
+   "until": 58.77
   },
   {
    "text": "Her interview.",
-   "at": 56.826,
-   "until": 57.848
+   "at": 59.05,
+   "until": 60.073
   },
   {
    "text": "His lab.",
-   "at": 57.848,
-   "until": 58.488
+   "at": 60.073,
+   "until": 60.712
   },
   {
    "text": "Both at *nine.*",
-   "at": 58.488,
-   "until": 59.795
+   "at": 60.712,
+   "until": 62.019
   }
  ],
- "duration": 63.86666666666667,
+ "duration": 66.1,
  "song": {
   "file": "seventyfive-comedy.mp3",
   "parts": [
    [
-    9.375,
-    43.5
+    7.5,
+    43.849
    ],
    [
     6.734,
-    15.255
+    18.933
    ],
    [
     36.556,
-    44.433
+    40.947
    ],
    [
     61.634,
-    74.998
+    74.815
    ]
   ],
   "files": [

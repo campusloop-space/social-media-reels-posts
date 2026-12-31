@@ -188,15 +188,15 @@
    "gap": 0.6,
    "say": "In Meera's pocket, the card was changing. Fifty. Thirty. Twenty.",
    "at": 50.795,
-   "secs": 4.843,
-   "max": 4.863
+   "secs": 4.517,
+   "max": 4.537
   },
   {
    "id": "n13",
    "who": "n",
    "text": "She was running too fast to *look.*",
    "gap": 0.2,
-   "at": 56.238,
+   "at": 55.912,
    "secs": 1.977,
    "max": 1.997
   }
@@ -379,30 +379,30 @@
   {
    "text": "In Meera’s pocket,",
    "at": 50.795,
-   "until": 52.179
+   "until": 52.086
   },
   {
    "text": "the card was changing. Fifty.",
-   "at": 52.179,
-   "until": 54.324
+   "at": 52.086,
+   "until": 54.086
   },
   {
    "text": "Thirty. *Twenty.*",
-   "at": 54.324,
-   "until": 55.858
+   "at": 54.086,
+   "until": 55.532
   },
   {
    "text": "She was running too",
-   "at": 56.238,
-   "until": 57.331
+   "at": 55.912,
+   "until": 57.005
   },
   {
    "text": "fast to *look.*",
-   "at": 57.331,
-   "until": 58.416
+   "at": 57.005,
+   "until": 58.089
   }
  ],
- "duration": 61.6,
+ "duration": 61.3,
  "song": {
   "file": "story-tender.mp3",
   "parts": [

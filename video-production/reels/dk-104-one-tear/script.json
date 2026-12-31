@@ -10,7 +10,626 @@
    60
   ]
  },
- "fx": [],
+ "fx": [
+  {
+   "fx": "amb_room",
+   "line": "n1",
+   "plus": -0.15,
+   "gain": 1.0,
+   "secs": 49.9,
+   "at": 0.0
+  },
+  {
+   "fx": "rain",
+   "line": "n1",
+   "plus": -0.15,
+   "gain": 0.34,
+   "secs": 32.9,
+   "at": 0.0
+  },
+  {
+   "fx": "rain",
+   "line": "n6",
+   "plus": -0.35,
+   "gain": 0.3,
+   "secs": 13.2,
+   "at": 33.897
+  },
+  {
+   "fx": "amb_night",
+   "line": "p7",
+   "plus": -0.1,
+   "gain": 0.45,
+   "secs": 3.4,
+   "at": 46.416
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n7",
+   "plus": -0.25,
+   "gain": 0.55,
+   "secs": 11.4,
+   "at": 49.433
+  },
+  {
+   "fx": "amb_room",
+   "line": "n7",
+   "plus": -0.25,
+   "gain": 0.4,
+   "secs": 11.4,
+   "at": 49.433
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": -0.12,
+   "gain": 0.1,
+   "at": 0.03
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 0.72,
+   "gain": 0.09,
+   "freq": 2900,
+   "at": 0.87
+  },
+  {
+   "fx": "tick",
+   "line": "n1",
+   "plus": 1.38,
+   "gain": 0.09,
+   "freq": 2500,
+   "at": 1.53
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 0.35,
+   "gain": 0.05,
+   "freq": 3600,
+   "at": 2.456
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 0.47,
+   "gain": 0.05,
+   "freq": 3500,
+   "at": 2.576
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 0.59,
+   "gain": 0.05,
+   "freq": 3650,
+   "at": 2.696
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 0.98,
+   "gain": 0.04,
+   "freq": 3600,
+   "at": 3.086
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 1.1,
+   "gain": 0.04,
+   "freq": 3500,
+   "at": 3.206
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 0.2,
+   "gain": 0.1,
+   "secs": 0.6,
+   "at": 2.306
+  },
+  {
+   "fx": "splash",
+   "line": "n2",
+   "plus": 1.75,
+   "gain": 0.06,
+   "pan": -0.3,
+   "at": 3.856
+  },
+  {
+   "fx": "buzz",
+   "line": "n2",
+   "plus": 3.14,
+   "gain": 0.16,
+   "secs": 0.35,
+   "at": 5.246
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 0.17,
+   "gain": 0.1,
+   "freq": 2100,
+   "at": 7.254
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 0.66,
+   "gain": 0.1,
+   "freq": 2200,
+   "at": 7.744
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 1.1,
+   "gain": 0.1,
+   "freq": 2100,
+   "at": 8.184
+  },
+  {
+   "fx": "tick",
+   "line": "p1",
+   "plus": 1.46,
+   "gain": 0.1,
+   "freq": 2300,
+   "at": 8.544
+  },
+  {
+   "fx": "whoosh",
+   "line": "p1",
+   "plus": 1.5,
+   "gain": 0.07,
+   "at": 8.584
+  },
+  {
+   "fx": "pop",
+   "line": "p1",
+   "plus": 1.92,
+   "gain": 0.13,
+   "at": 9.004
+  },
+  {
+   "fx": "rustle",
+   "line": "a1",
+   "plus": -0.08,
+   "gain": 0.18,
+   "secs": 0.5,
+   "at": 11.079
+  },
+  {
+   "fx": "tick",
+   "line": "a1",
+   "plus": 0.25,
+   "gain": 0.05,
+   "freq": 1500,
+   "at": 11.409
+  },
+  {
+   "fx": "tick",
+   "line": "a1",
+   "plus": 0.58,
+   "gain": 0.05,
+   "freq": 1500,
+   "at": 11.739
+  },
+  {
+   "fx": "click",
+   "line": "p2",
+   "plus": 0.4,
+   "gain": 0.18,
+   "at": 13.012
+  },
+  {
+   "fx": "boom",
+   "line": "p2",
+   "plus": 2.1,
+   "gain": 0.1,
+   "secs": 0.5,
+   "freq": 90,
+   "at": 14.712
+  },
+  {
+   "fx": "tick",
+   "line": "p2",
+   "plus": 2.02,
+   "gain": 0.09,
+   "freq": 1900,
+   "at": 14.632
+  },
+  {
+   "fx": "tick",
+   "line": "p3",
+   "plus": 0.45,
+   "gain": 0.06,
+   "freq": 1900,
+   "at": 15.466
+  },
+  {
+   "fx": "tick",
+   "line": "p3",
+   "plus": 0.95,
+   "gain": 0.06,
+   "freq": 1700,
+   "at": 15.966
+  },
+  {
+   "fx": "rustle",
+   "line": "p3",
+   "plus": 1.75,
+   "gain": 0.18,
+   "secs": 0.35,
+   "at": 16.766
+  },
+  {
+   "fx": "tick",
+   "line": "p3",
+   "plus": 1.86,
+   "gain": 0.09,
+   "freq": 1500,
+   "at": 16.876
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 0.2,
+   "gain": 0.08,
+   "secs": 0.7,
+   "at": 18.703
+  },
+  {
+   "fx": "boom",
+   "line": "n3",
+   "plus": 1.5,
+   "gain": 0.14,
+   "secs": 1.4,
+   "freq": 52,
+   "at": 20.003
+  },
+  {
+   "fx": "shimmer",
+   "line": "n3",
+   "plus": 2.95,
+   "gain": 0.13,
+   "secs": 1.4,
+   "at": 21.453
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 3.05,
+   "gain": 0.07,
+   "at": 21.553
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 2.45,
+   "gain": 0.07,
+   "at": 20.953
+  },
+  {
+   "fx": "tick",
+   "line": "p4",
+   "plus": 0.62,
+   "gain": 0.12,
+   "freq": 1300,
+   "at": 23.768
+  },
+  {
+   "fx": "tick",
+   "line": "p4",
+   "plus": 1.27,
+   "gain": 0.13,
+   "freq": 1250,
+   "at": 24.418
+  },
+  {
+   "fx": "rustle",
+   "line": "p4",
+   "plus": 1.62,
+   "gain": 0.12,
+   "secs": 0.4,
+   "at": 24.768
+  },
+  {
+   "fx": "heart",
+   "line": "p4",
+   "plus": 1.85,
+   "gain": 0.34,
+   "at": 24.998
+  },
+  {
+   "fx": "heart",
+   "line": "p4",
+   "plus": 2.85,
+   "gain": 0.3,
+   "at": 25.998
+  },
+  {
+   "fx": "heart",
+   "line": "p4",
+   "plus": 3.75,
+   "gain": 0.26,
+   "at": 26.898
+  },
+  {
+   "fx": "shimmer",
+   "line": "n4",
+   "plus": 0.9,
+   "gain": 0.1,
+   "secs": 1.7,
+   "at": 27.936
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 1.6,
+   "gain": 0.05,
+   "freq": 1319,
+   "at": 28.636
+  },
+  {
+   "fx": "splash",
+   "line": "n4",
+   "plus": 3.02,
+   "gain": 0.07,
+   "at": 30.056
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 3.03,
+   "gain": 0.16,
+   "freq": 196,
+   "at": 30.066
+  },
+  {
+   "fx": "chime",
+   "line": "n4",
+   "plus": 3.05,
+   "gain": 0.08,
+   "freq": 784,
+   "at": 30.086
+  },
+  {
+   "fx": "shimmer",
+   "line": "n4",
+   "plus": 3.1,
+   "gain": 0.14,
+   "secs": 1.6,
+   "at": 30.136
+  },
+  {
+   "fx": "boom",
+   "line": "n5",
+   "plus": -0.08,
+   "gain": 0.2,
+   "secs": 1.3,
+   "freq": 58,
+   "at": 32.181
+  },
+  {
+   "fx": "whoosh",
+   "line": "n5",
+   "plus": 0.25,
+   "gain": 0.13,
+   "pan": 0.3,
+   "at": 32.511
+  },
+  {
+   "fx": "shimmer",
+   "line": "n5",
+   "plus": 0.05,
+   "gain": 0.13,
+   "secs": 1.2,
+   "at": 32.311
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": 0.85,
+   "gain": 0.06,
+   "freq": 1568,
+   "at": 33.111
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": -0.08,
+   "gain": 0.3,
+   "secs": 0.5,
+   "at": 34.167
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 0.7,
+   "gain": 0.13,
+   "secs": 0.6,
+   "at": 34.947
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 1.6,
+   "gain": 0.13,
+   "secs": 0.6,
+   "at": 35.847
+  },
+  {
+   "fx": "pop",
+   "line": "n6",
+   "plus": -0.02,
+   "gain": 0.08,
+   "at": 34.227
+  },
+  {
+   "fx": "steps",
+   "line": "p5",
+   "plus": 0.0,
+   "gain": 0.1,
+   "at": 36.91
+  },
+  {
+   "fx": "rustle",
+   "line": "p5",
+   "plus": 1.75,
+   "gain": 0.12,
+   "secs": 0.9,
+   "at": 38.66
+  },
+  {
+   "fx": "rustle",
+   "line": "a2",
+   "plus": -0.05,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 40.962
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 0.45,
+   "gain": 0.06,
+   "freq": 1175,
+   "at": 41.462
+  },
+  {
+   "fx": "chime",
+   "line": "p6",
+   "plus": 0.05,
+   "gain": 0.05,
+   "freq": 523,
+   "at": 42.665
+  },
+  {
+   "fx": "boom",
+   "line": "p6",
+   "plus": 0.9,
+   "gain": 0.1,
+   "secs": 1.6,
+   "freq": 49,
+   "at": 43.515
+  },
+  {
+   "fx": "rustle",
+   "line": "a3",
+   "plus": -0.1,
+   "gain": 0.2,
+   "secs": 0.5,
+   "at": 45.14
+  },
+  {
+   "fx": "tick",
+   "line": "p7",
+   "plus": 0.75,
+   "gain": 0.05,
+   "freq": 1800,
+   "pan": 0.4,
+   "at": 47.266
+  },
+  {
+   "fx": "tick",
+   "line": "p7",
+   "plus": 1.7,
+   "gain": 0.05,
+   "freq": 1700,
+   "pan": 0.4,
+   "at": 48.216
+  },
+  {
+   "fx": "tick",
+   "line": "p7",
+   "plus": 2.55,
+   "gain": 0.05,
+   "freq": 1800,
+   "pan": 0.4,
+   "at": 49.066
+  },
+  {
+   "fx": "bird",
+   "line": "n7",
+   "plus": -0.1,
+   "gain": 0.14,
+   "pan": -0.3,
+   "at": 49.583
+  },
+  {
+   "fx": "bird",
+   "line": "n7",
+   "plus": 1.9,
+   "gain": 0.1,
+   "pan": 0.4,
+   "at": 51.583
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 2.95,
+   "gain": 0.16,
+   "secs": 0.6,
+   "at": 52.633
+  },
+  {
+   "fx": "splash",
+   "line": "n7",
+   "plus": 3.25,
+   "gain": 0.04,
+   "at": 52.933
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 3.4,
+   "gain": 0.05,
+   "freq": 1500,
+   "at": 53.083
+  },
+  {
+   "fx": "bird",
+   "line": "n8",
+   "plus": -0.5,
+   "gain": 0.08,
+   "pan": 0.3,
+   "at": 54.44
+  },
+  {
+   "fx": "shimmer",
+   "line": "n8",
+   "plus": 0.1,
+   "gain": 0.08,
+   "secs": 2.4,
+   "at": 55.04
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 2.62,
+   "gain": 0.16,
+   "secs": 1.1,
+   "freq": 55,
+   "at": 57.56
+  },
+  {
+   "fx": "whoosh",
+   "line": "n8",
+   "plus": 2.55,
+   "gain": 0.1,
+   "at": 57.49
+  },
+  {
+   "fx": "chime",
+   "line": "n8",
+   "plus": 2.68,
+   "gain": 0.06,
+   "freq": 440,
+   "at": 57.62
+  }
+ ],
  "plain": true,
  "handle": "@campusloop.space",
  "tail": 3.4,
@@ -93,8 +712,8 @@
    "gap": 0.3,
    "act": 0.35,
    "at": 2.106,
-   "secs": 4.911,
-   "max": 4.931
+   "secs": 4.678,
+   "max": 4.698
   },
   {
    "id": "p1",
@@ -102,7 +721,7 @@
    "text": "Your family group says, put an *onion* in your socks.",
    "gap": 0.25,
    "act": 0.35,
-   "at": 7.318,
+   "at": 7.084,
    "secs": 3.824,
    "max": 3.844
   },
@@ -112,7 +731,7 @@
    "text": "That is not *medicine.*",
    "gap": 0.25,
    "act": 0.55,
-   "at": 11.392,
+   "at": 11.159,
    "secs": 1.204,
    "max": 1.224
   },
@@ -122,7 +741,7 @@
    "text": "It was forwarded many *times.*",
    "gap": 0.8,
    "act": 0.35,
-   "at": 12.846,
+   "at": 12.612,
    "secs": 1.604,
    "max": 1.624
   },
@@ -132,7 +751,7 @@
    "text": "You are still sick. Now you also *smell.*",
    "gap": 0.5,
    "act": 0.35,
-   "at": 15.25,
+   "at": 15.016,
    "secs": 2.986,
    "max": 3.006
   },
@@ -142,7 +761,7 @@
    "text": "I wanted to laugh. But my eyes closed, and I could not *open* them.",
    "gap": 0.4,
    "act": 0.45,
-   "at": 18.736,
+   "at": 18.503,
    "secs": 4.245,
    "max": 4.265
   },
@@ -152,7 +771,7 @@
    "text": "Prince. This is not *funny.* Prince?",
    "gap": 0.9,
    "act": 0.35,
-   "at": 23.381,
+   "at": 23.148,
    "secs": 2.988,
    "max": 3.008
   },
@@ -162,7 +781,7 @@
    "text": "Something warm fell on my forehead. She was *crying.* And the tear was shining.",
    "gap": 0.4,
    "act": 0.45,
-   "at": 27.269,
+   "at": 27.036,
    "secs": 4.826,
    "max": 4.846
   },
@@ -172,7 +791,7 @@
    "text": "The fever just *left.*",
    "gap": 0.6,
    "act": 0.45,
-   "at": 32.495,
+   "at": 32.261,
    "secs": 1.386,
    "max": 1.406
   },
@@ -182,7 +801,7 @@
    "text": "You were so angry. I mean, *she* was so angry.",
    "gap": 0.3,
    "act": 0.45,
-   "at": 34.48,
+   "at": 34.247,
    "secs": 2.363,
    "max": 2.383
   },
@@ -192,7 +811,7 @@
    "text": "You were right here, and you were *absent.* I did not like it.",
    "gap": 0.5,
    "act": 0.25,
-   "at": 37.143,
+   "at": 36.91,
    "secs": 3.602,
    "max": 3.622
   },
@@ -202,7 +821,7 @@
    "text": "Your tears can *heal?*",
    "gap": 0.25,
    "act": 0.55,
-   "at": 41.245,
+   "at": 41.012,
    "secs": 1.353,
    "max": 1.373
   },
@@ -212,7 +831,7 @@
    "text": "Each tear takes one *memory* from me.",
    "gap": 0.4,
    "act": 0.35,
-   "at": 42.848,
+   "at": 42.615,
    "secs": 2.225,
    "max": 2.245
   },
@@ -222,7 +841,7 @@
    "text": "What did you *forget?*",
    "gap": 0.4,
    "act": 0.55,
-   "at": 45.473,
+   "at": 45.24,
    "secs": 0.876,
    "max": 0.896
   },
@@ -232,7 +851,7 @@
    "text": "I do not know. That is how *forgetting* works.",
    "gap": 0.5,
    "act": 0.25,
-   "at": 46.749,
+   "at": 46.516,
    "secs": 2.668,
    "max": 2.688
   },
@@ -242,7 +861,7 @@
    "text": "In the morning, there was a wet cloth on my forehead. Folded *neatly.*",
    "gap": 1.1,
    "act": 0.35,
-   "at": 49.917,
+   "at": 49.683,
    "secs": 4.157,
    "max": 4.177
   },
@@ -252,12 +871,12 @@
    "text": "*Parrots* do not have hands.",
    "gap": 0.8,
    "act": 0.35,
-   "at": 55.173,
+   "at": 54.94,
    "secs": 1.62,
    "max": 1.64
   }
  ],
- "endAt": 59.1,
+ "endAt": 58.85,
  "captions": [
   {
    "text": "My doctor that night",
@@ -272,178 +891,201 @@
   {
    "text": "I had a very high fever.",
    "at": 2.106,
-   "until": 3.591
+   "until": 3.521
   },
   {
    "text": "My uncle was on night duty.",
-   "at": 3.591,
-   "until": 5.247
+   "at": 3.521,
+   "until": 5.098
   },
   {
    "text": "The clinic opens on *Monday.*",
-   "at": 5.247,
-   "until": 7.238
+   "at": 5.098,
+   "until": 7.004
   },
   {
    "text": "Your family group says,",
-   "at": 7.318,
-   "until": 9.025
+   "at": 7.084,
+   "until": 8.792
   },
   {
    "text": "put an *onion* in your socks.",
-   "at": 9.025,
-   "until": 11.362
+   "at": 8.792,
+   "until": 11.129
   },
   {
    "text": "That is not *medicine.*",
-   "at": 11.392,
-   "until": 12.816
+   "at": 11.159,
+   "until": 12.582
   },
   {
    "text": "It was forwarded many *times.*",
-   "at": 12.846,
-   "until": 14.67
+   "at": 12.612,
+   "until": 14.436
   },
   {
    "text": "You are still sick.",
-   "at": 15.25,
-   "until": 16.675
+   "at": 15.016,
+   "until": 16.442
   },
   {
    "text": "Now you also *smell.*",
-   "at": 16.675,
-   "until": 18.456
+   "at": 16.442,
+   "until": 18.223
   },
   {
    "text": "I wanted to laugh.",
-   "at": 18.736,
-   "until": 19.932
+   "at": 18.503,
+   "until": 19.699
   },
   {
    "text": "But my eyes closed,",
-   "at": 19.932,
-   "until": 21.188
+   "at": 19.699,
+   "until": 20.954
   },
   {
    "text": "and I could not *open* them.",
-   "at": 21.188,
-   "until": 23.201
+   "at": 20.954,
+   "until": 22.968
   },
   {
    "text": "Prince. This is not *funny.* Prince?",
-   "at": 23.381,
-   "until": 26.589
+   "at": 23.148,
+   "until": 26.356
   },
   {
    "text": "Something warm fell",
-   "at": 27.269,
-   "until": 28.475
+   "at": 27.036,
+   "until": 28.242
   },
   {
    "text": "on my forehead.",
-   "at": 28.475,
-   "until": 29.452
+   "at": 28.242,
+   "until": 29.219
   },
   {
    "text": "She was *crying.*",
-   "at": 29.452,
-   "until": 30.544
+   "at": 29.219,
+   "until": 30.31
   },
   {
    "text": "And the tear was shining.",
-   "at": 30.544,
-   "until": 32.315
+   "at": 30.31,
+   "until": 32.081
   },
   {
    "text": "The fever just *left.*",
-   "at": 32.495,
-   "until": 34.1
+   "at": 32.261,
+   "until": 33.867
   },
   {
    "text": "You were so angry.",
-   "at": 34.48,
-   "until": 35.425
+   "at": 34.247,
+   "until": 35.192
   },
   {
    "text": "I mean,",
-   "at": 35.425,
-   "until": 35.851
+   "at": 35.192,
+   "until": 35.617
   },
   {
    "text": "*she* was so angry.",
-   "at": 35.851,
-   "until": 37.063
+   "at": 35.617,
+   "until": 36.83
   },
   {
    "text": "You were right here,",
-   "at": 37.143,
-   "until": 38.344
+   "at": 36.91,
+   "until": 38.11
   },
   {
    "text": "and you were *absent.*",
-   "at": 38.344,
-   "until": 39.653
+   "at": 38.11,
+   "until": 39.42
   },
   {
    "text": "I did not like it.",
-   "at": 39.653,
-   "until": 40.965
+   "at": 39.42,
+   "until": 40.732
   },
   {
    "text": "Your tears can *heal?*",
-   "at": 41.245,
-   "until": 42.818
+   "at": 41.012,
+   "until": 42.585
   },
   {
    "text": "Each tear takes one",
-   "at": 42.848,
-   "until": 44.016
+   "at": 42.615,
+   "until": 43.783
   },
   {
    "text": "*memory* from me.",
-   "at": 44.016,
-   "until": 45.293
+   "at": 43.783,
+   "until": 45.06
   },
   {
    "text": "What did you *forget?*",
-   "at": 45.473,
-   "until": 46.569
+   "at": 45.24,
+   "until": 46.336
   },
   {
    "text": "I do not know.",
-   "at": 46.749,
-   "until": 47.62
+   "at": 46.516,
+   "until": 47.387
   },
   {
    "text": "That is how *forgetting* works.",
-   "at": 47.62,
-   "until": 49.637
+   "at": 47.387,
+   "until": 49.403
   },
   {
    "text": "In the morning,",
-   "at": 49.917,
-   "until": 50.859
+   "at": 49.683,
+   "until": 50.626
   },
   {
    "text": "there was a wet",
-   "at": 50.859,
-   "until": 51.801
+   "at": 50.626,
+   "until": 51.568
   },
   {
    "text": "cloth on my forehead.",
-   "at": 51.801,
-   "until": 53.076
+   "at": 51.568,
+   "until": 52.842
   },
   {
    "text": "Folded *neatly.*",
-   "at": 53.076,
-   "until": 54.293
+   "at": 52.842,
+   "until": 54.06
   },
   {
    "text": "*Parrots* do not have hands.",
-   "at": 55.173,
-   "until": 57.013
+   "at": 54.94,
+   "until": 56.78
   }
  ],
- "duration": 61.0
+ "duration": 60.75,
+ "song": {
+  "file": "story-mischief.mp3",
+  "parts": [
+   [
+    1.948,
+    21.051
+   ],
+   [
+    17.067,
+    52.604
+   ],
+   [
+    73.89,
+    80.02
+   ]
+  ],
+  "files": [
+   "story-mischief.mp3",
+   "daksha-lonely.mp3",
+   "daksha-lonely.mp3"
+  ],
+  "level": 0.85
+ }
 }

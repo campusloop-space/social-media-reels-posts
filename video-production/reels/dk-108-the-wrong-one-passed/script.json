@@ -235,8 +235,8 @@
    "say": "No. I am Zin. When she cries for you, she forgets. We keep what she forgets. I am made of it.",
    "act": 0.25,
    "at": 42.008,
-   "secs": 4.9,
-   "max": 4.92
+   "secs": 7.302,
+   "max": 7.322
   },
   {
    "id": "z4",
@@ -244,7 +244,7 @@
    "text": "I remember you better than she does. I feel *nothing.*",
    "gap": 1.0,
    "act": 0.25,
-   "at": 47.308,
+   "at": 49.71,
    "secs": 2.935,
    "max": 2.955
   },
@@ -254,12 +254,12 @@
    "text": "Then why are you *crying?*",
    "gap": 0.8,
    "act": 0.6,
-   "at": 51.243,
+   "at": 53.645,
    "secs": 1.234,
    "max": 1.254
   }
  ],
- "endAt": 54.767,
+ "endAt": 57.183,
  "captions": [
   {
    "text": "Two girls told me they",
@@ -404,50 +404,50 @@
   {
    "text": "No. I am *Zyn.*",
    "at": 42.008,
-   "until": 42.832
+   "until": 43.237
   },
   {
    "text": "When she cries for you,",
-   "at": 42.832,
-   "until": 44.045
+   "at": 43.237,
+   "until": 45.044
   },
   {
    "text": "she forgets.",
-   "at": 44.045,
-   "until": 44.724
+   "at": 45.044,
+   "until": 46.056
   },
   {
    "text": "We keep what she forgets.",
-   "at": 44.724,
-   "until": 46.034
+   "at": 46.056,
+   "until": 48.008
   },
   {
    "text": "I am made of it.",
-   "at": 46.034,
-   "until": 47.128
+   "at": 48.008,
+   "until": 49.53
   },
   {
    "text": "I remember you better",
-   "at": 47.308,
-   "until": 48.472
+   "at": 49.71,
+   "until": 50.874
   },
   {
    "text": "than she does.",
-   "at": 48.472,
-   "until": 49.281
+   "at": 50.874,
+   "until": 51.683
   },
   {
    "text": "I feel *nothing.*",
-   "at": 49.281,
-   "until": 50.463
+   "at": 51.683,
+   "until": 52.865
   },
   {
    "text": "Then why are you *crying?*",
-   "at": 51.243,
-   "until": 52.697
+   "at": 53.645,
+   "until": 55.099
   }
  ],
- "duration": 56.666666666666664,
+ "duration": 59.083333333333336,
  "song": {
   "file": "story-mischief.mp3",
   "parts": [
@@ -465,10 +465,10 @@
    ],
    [
     28.597,
-    35.2
+    37.602
    ],
    [
-    70.541,
+    70.527,
     80.02
    ]
   ],

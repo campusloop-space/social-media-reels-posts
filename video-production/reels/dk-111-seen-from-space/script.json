@@ -93,8 +93,8 @@
    "gap": 0.3,
    "act": 0.35,
    "at": 3.118,
-   "secs": 4.915,
-   "max": 4.935
+   "secs": 5.9,
+   "max": 5.92
   },
   {
    "id": "n3",
@@ -102,7 +102,7 @@
    "text": "I ran to the jungle. My uncle came behind me, with two covered *plates.*",
    "gap": 0.2,
    "act": 0.45,
-   "at": 8.333,
+   "at": 9.319,
    "secs": 4.466,
    "max": 4.486
   },
@@ -112,7 +112,7 @@
    "text": "The sky can wait. *Eat.*",
    "gap": 0.4,
    "act": 0.4,
-   "at": 12.999,
+   "at": 13.984,
    "secs": 1.978,
    "max": 1.998
   },
@@ -123,7 +123,7 @@
    "gap": 0.3,
    "say": "Then Duksha came. Her cold copy was holding her hand.",
    "act": 0.45,
-   "at": 15.376,
+   "at": 16.362,
    "secs": 4.046,
    "max": 4.066
   },
@@ -133,7 +133,7 @@
    "text": "I stole her. One memory of you is *left.*",
    "gap": 0.5,
    "act": 0.25,
-   "at": 19.723,
+   "at": 20.708,
    "secs": 2.867,
    "max": 2.887
   },
@@ -143,7 +143,7 @@
    "text": "Question. Do I *know* you?",
    "gap": 0.7,
    "act": 0.45,
-   "at": 23.089,
+   "at": 24.075,
    "secs": 1.738,
    "max": 1.758
   },
@@ -153,7 +153,7 @@
    "text": "I had no answer. Then she looked *down.*",
    "gap": 0.4,
    "act": 0.35,
-   "at": 25.528,
+   "at": 26.513,
    "secs": 2.274,
    "max": 2.294
   },
@@ -163,7 +163,7 @@
    "text": "Your shoelace is *open.*",
    "gap": 0.9,
    "act": 0.45,
-   "at": 28.202,
+   "at": 29.188,
    "secs": 1.379,
    "max": 1.399
   },
@@ -173,7 +173,7 @@
    "text": "Of everything, she had kept *that.*",
    "gap": 0.5,
    "act": 0.6,
-   "at": 30.481,
+   "at": 31.466,
    "secs": 2.001,
    "max": 2.021
   },
@@ -183,7 +183,7 @@
    "text": "If I kiss you, my whole world will *feel* it. They will stop.",
    "gap": 0.3,
    "act": 0.45,
-   "at": 32.982,
+   "at": 33.968,
    "secs": 3.629,
    "max": 3.649
   },
@@ -193,7 +193,7 @@
    "text": "And *you?*",
    "gap": 0.3,
    "act": 0.55,
-   "at": 36.911,
+   "at": 37.897,
    "secs": 0.58,
    "max": 0.6
   },
@@ -203,7 +203,7 @@
    "text": "If I am absent, will anyone *notice?*",
    "gap": 0.5,
    "act": 0.45,
-   "at": 37.792,
+   "at": 38.777,
    "secs": 2.156,
    "max": 2.176
   },
@@ -213,7 +213,7 @@
    "text": "*I* would notice.",
    "gap": 0.6,
    "act": 0.55,
-   "at": 40.448,
+   "at": 41.434,
    "secs": 1.267,
    "max": 1.287
   },
@@ -223,7 +223,7 @@
    "text": "So she *kissed* me.",
    "gap": 1.2,
    "act": 0.45,
-   "at": 42.315,
+   "at": 43.301,
    "secs": 1.068,
    "max": 1.088
   },
@@ -233,7 +233,7 @@
    "text": "The sky closed. My arms were around *light.* My tears were gold.",
    "gap": 0.4,
    "act": 0.35,
-   "at": 44.583,
+   "at": 45.568,
    "secs": 4.676,
    "max": 4.696
   },
@@ -244,7 +244,7 @@
    "gap": 1.0,
    "say": "Meera found me. I said, Duksha is gone.",
    "act": 0.45,
-   "at": 49.659,
+   "at": 50.645,
    "secs": 3.104,
    "max": 3.124
   },
@@ -255,12 +255,12 @@
    "gap": 0.8,
    "say": "Who is Duksha?",
    "act": 0.6,
-   "at": 53.763,
+   "at": 54.748,
    "secs": 1.053,
    "max": 1.073
   }
  ],
- "endAt": 57.1,
+ "endAt": 58.1,
  "captions": [
   {
    "text": "Our first kiss was",
@@ -275,180 +275,180 @@
   {
    "text": "That night,",
    "at": 3.118,
-   "until": 3.879
+   "until": 4.032
   },
   {
    "text": "a golden face filled the sky.",
-   "at": 3.879,
-   "until": 5.693
+   "at": 4.032,
+   "until": 6.209
   },
   {
    "text": "At *sunrise* he would",
-   "at": 5.693,
-   "until": 7.038
+   "at": 6.209,
+   "until": 7.825
   },
   {
    "text": "empty our town.",
-   "at": 7.038,
-   "until": 8.253
+   "at": 7.825,
+   "until": 9.239
   },
   {
    "text": "I ran to the jungle.",
-   "at": 8.333,
-   "until": 9.626
+   "at": 9.319,
+   "until": 10.611
   },
   {
    "text": "My uncle came behind me,",
-   "at": 9.626,
-   "until": 11.153
+   "at": 10.611,
+   "until": 12.139
   },
   {
    "text": "with two covered *plates.*",
-   "at": 11.153,
-   "until": 12.999
+   "at": 12.139,
+   "until": 13.984
   },
   {
    "text": "The sky can wait. *Eat.*",
-   "at": 12.999,
-   "until": 15.196
+   "at": 13.984,
+   "until": 16.182
   },
   {
    "text": "Then Daksha came.",
-   "at": 15.376,
-   "until": 16.679
+   "at": 16.362,
+   "until": 17.665
   },
   {
    "text": "Her cold *copy* was",
-   "at": 16.679,
-   "until": 18.119
+   "at": 17.665,
+   "until": 19.105
   },
   {
    "text": "holding her hand.",
-   "at": 18.119,
-   "until": 19.642
+   "at": 19.105,
+   "until": 20.628
   },
   {
    "text": "I stole her.",
-   "at": 19.723,
-   "until": 20.635
+   "at": 20.708,
+   "until": 21.62
   },
   {
    "text": "One memory of you is *left.*",
-   "at": 20.635,
-   "until": 22.809
+   "at": 21.62,
+   "until": 23.795
   },
   {
    "text": "Question. Do I *know* you?",
-   "at": 23.089,
-   "until": 25.048
+   "at": 24.075,
+   "until": 26.033
   },
   {
    "text": "I had no answer.",
-   "at": 25.528,
-   "until": 26.48
+   "at": 26.513,
+   "until": 27.466
   },
   {
    "text": "Then she looked *down.*",
-   "at": 26.48,
-   "until": 28.022
+   "at": 27.466,
+   "until": 29.008
   },
   {
    "text": "Your shoelace is *open.*",
-   "at": 28.202,
-   "until": 29.801
+   "at": 29.188,
+   "until": 30.786
   },
   {
    "text": "Of everything,",
-   "at": 30.481,
-   "until": 31.323
+   "at": 31.466,
+   "until": 32.309
   },
   {
    "text": "she had kept *that.*",
-   "at": 31.323,
-   "until": 32.702
+   "at": 32.309,
+   "until": 33.688
   },
   {
    "text": "If I kiss you,",
-   "at": 32.982,
-   "until": 33.875
+   "at": 33.968,
+   "until": 34.861
   },
   {
    "text": "my whole world will *feel* it.",
-   "at": 33.875,
-   "until": 35.662
+   "at": 34.861,
+   "until": 36.648
   },
   {
    "text": "They will stop.",
-   "at": 35.662,
-   "until": 36.831
+   "at": 36.648,
+   "until": 37.817
   },
   {
    "text": "And *you?*",
-   "at": 36.911,
-   "until": 37.712
+   "at": 37.897,
+   "until": 38.697
   },
   {
    "text": "If I am absent,",
-   "at": 37.792,
-   "until": 38.708
+   "at": 38.777,
+   "until": 39.694
   },
   {
    "text": "will anyone *notice?*",
-   "at": 38.708,
-   "until": 40.168
+   "at": 39.694,
+   "until": 41.154
   },
   {
    "text": "*I* would notice.",
-   "at": 40.448,
-   "until": 41.935
+   "at": 41.434,
+   "until": 42.921
   },
   {
    "text": "So she *kissed* me.",
-   "at": 42.315,
-   "until": 43.603
+   "at": 43.301,
+   "until": 44.588
   },
   {
    "text": "The sky closed.",
-   "at": 44.583,
-   "until": 45.752
+   "at": 45.568,
+   "until": 46.737
   },
   {
    "text": "My arms were around *light.*",
-   "at": 45.752,
-   "until": 47.815
+   "at": 46.737,
+   "until": 48.801
   },
   {
    "text": "My tears were gold.",
-   "at": 47.815,
-   "until": 49.479
+   "at": 48.801,
+   "until": 50.465
   },
   {
    "text": "Meera found me.",
-   "at": 49.659,
-   "until": 50.831
+   "at": 50.645,
+   "until": 51.817
   },
   {
    "text": "I said,",
-   "at": 50.831,
-   "until": 51.452
+   "at": 51.817,
+   "until": 52.438
   },
   {
    "text": "Daksha is *gone.*",
-   "at": 51.452,
-   "until": 52.983
+   "at": 52.438,
+   "until": 53.968
   },
   {
    "text": "Who is *Daksha?*",
-   "at": 53.763,
-   "until": 55.035
+   "at": 54.748,
+   "until": 56.021
   }
  ],
- "duration": 59.0,
+ "duration": 60.0,
  "song": {
   "file": "daksha-dark.mp3",
   "parts": [
    [
-    44.624,
+    43.638,
     67.613
    ],
    [
@@ -456,7 +456,7 @@
     55.244
    ],
    [
-    80.559,
+    80.545,
     90.02
    ]
   ],

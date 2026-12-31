@@ -35,8 +35,8 @@
    "text": "In this college, in Valentine week, single people turn *invisible.*",
    "gap": 0.3,
    "at": 0.15,
-   "secs": 4.767,
-   "max": 4.787
+   "secs": 4.413,
+   "max": 4.433
   },
   {
    "id": "n2",
@@ -44,7 +44,7 @@
    "text": "On Rose Day, a couple sat down on *Dev.*",
    "gap": 0.3,
    "say": "On Rose Day, a couple sat down on Dave.",
-   "at": 5.217,
+   "at": 4.863,
    "secs": 2.511,
    "max": 2.531
   },
@@ -54,7 +54,7 @@
    "text": "On Propose Day, a boy went down on one knee. On Dev’s *foot.*",
    "gap": 0.35,
    "say": "On Propose Day, a boy went down on one knee. On Dave's foot.",
-   "at": 8.028,
+   "at": 7.674,
    "secs": 4.563,
    "max": 4.583
   },
@@ -63,7 +63,7 @@
    "who": "n",
    "text": "On Chocolate Day, he found the good *side.*",
    "gap": 0.3,
-   "at": 12.941,
+   "at": 12.586,
    "secs": 2.921,
    "max": 2.941
   },
@@ -73,7 +73,7 @@
    "text": "The mess gives one gulab jamun per *person.*",
    "gap": 0.2,
    "say": "The mess gives one goo-lahb jah-moon per person.",
-   "at": 16.162,
+   "at": 15.808,
    "secs": 2.989,
    "max": 3.009
   },
@@ -82,7 +82,7 @@
    "who": "n",
    "text": "An invisible man is not a *person.*",
    "gap": 0.4,
-   "at": 19.351,
+   "at": 18.997,
    "secs": 2.27,
    "max": 2.29
   },
@@ -91,7 +91,7 @@
    "who": "n",
    "text": "On Promise Day, he promised to *stop.* At sixty-two.",
    "gap": 0.45,
-   "at": 22.022,
+   "at": 21.667,
    "secs": 3.758,
    "max": 3.778
   },
@@ -100,7 +100,7 @@
    "who": "n",
    "text": "On the fourteenth, everybody went out. The mess was *empty.*",
    "gap": 0.6,
-   "at": 26.23,
+   "at": 25.876,
    "secs": 4.002,
    "max": 4.022
   },
@@ -109,7 +109,7 @@
    "who": "n",
    "text": "Only a hundred and forty *spoons,* in the air.",
    "gap": 1.0,
-   "at": 30.832,
+   "at": 30.478,
    "secs": 2.548,
    "max": 2.568
   },
@@ -118,7 +118,7 @@
    "who": "n",
    "text": "Nobody said a *word.*",
    "gap": 0.5,
-   "at": 34.381,
+   "at": 34.026,
    "secs": 1.266,
    "max": 1.286
   },
@@ -128,7 +128,7 @@
    "text": "In the tray, there was one last gulab *jamun.*",
    "gap": 0.25,
    "say": "In the tray, there was one last goo-lahb jah-moon.",
-   "at": 36.147,
+   "at": 35.793,
    "secs": 3.134,
    "max": 3.154
   },
@@ -138,7 +138,7 @@
    "text": "Dev pulled. It pulled *back.*",
    "gap": 0.45,
    "say": "Dave pulled. It pulled back.",
-   "at": 39.531,
+   "at": 39.177,
    "secs": 1.928,
    "max": 1.948
   },
@@ -148,7 +148,7 @@
    "text": "Who’s *there?*",
    "gap": 0.4,
    "say": "Who's there?",
-   "at": 41.91,
+   "at": 41.555,
    "secs": 0.613,
    "max": 0.633
   },
@@ -157,7 +157,7 @@
    "who": "girl",
    "text": "Nobody. *You?*",
    "gap": 0.5,
-   "at": 42.922,
+   "at": 42.568,
    "secs": 1.207,
    "max": 1.227
   },
@@ -166,7 +166,7 @@
    "who": "dev",
    "text": "Also *nobody.*",
    "gap": 0.9,
-   "at": 44.63,
+   "at": 44.275,
    "secs": 1.098,
    "max": 1.118
   },
@@ -175,7 +175,7 @@
    "who": "n",
    "text": "And slowly, two hands began to *show.*",
    "gap": 0.5,
-   "at": 46.628,
+   "at": 46.274,
    "secs": 2.502,
    "max": 2.522
   },
@@ -184,7 +184,7 @@
    "who": "n",
    "text": "They looked at each other for a long, long *time.*",
    "gap": 0.7,
-   "at": 49.63,
+   "at": 49.275,
    "secs": 2.925,
    "max": 2.945
   },
@@ -193,7 +193,7 @@
    "who": "n",
    "text": "Long enough for a *third* hand.",
    "gap": 0.2,
-   "at": 53.255,
+   "at": 52.901,
    "secs": 1.981,
    "max": 2.001
   }
@@ -206,195 +206,195 @@
   {
    "text": "In this college,",
    "at": 0.15,
-   "until": 1.359
+   "until": 1.269
   },
   {
    "text": "in Valentine week,",
-   "at": 1.359,
-   "until": 2.701
+   "at": 1.269,
+   "until": 2.512
   },
   {
    "text": "single people turn *invisible.*",
-   "at": 2.701,
-   "until": 5.137
+   "at": 2.512,
+   "until": 4.783
   },
   {
    "text": "On Rose Day,",
-   "at": 5.217,
-   "until": 6.035
+   "at": 4.863,
+   "until": 5.68
   },
   {
    "text": "a couple sat down on *Dev.*",
-   "at": 6.035,
-   "until": 7.948
+   "at": 5.68,
+   "until": 7.594
   },
   {
    "text": "On Propose Day,",
-   "at": 8.028,
-   "until": 9.221
+   "at": 7.674,
+   "until": 8.867
   },
   {
    "text": "a boy went down on one knee.",
-   "at": 9.221,
-   "until": 11.327
+   "at": 8.867,
+   "until": 10.973
   },
   {
    "text": "On Dev’s *foot.*",
-   "at": 11.327,
-   "until": 12.811
+   "at": 10.973,
+   "until": 12.456
   },
   {
    "text": "On Chocolate Day,",
-   "at": 12.941,
-   "until": 14.147
+   "at": 12.586,
+   "until": 13.793
   },
   {
    "text": "he found the good *side.*",
-   "at": 14.147,
-   "until": 16.082
+   "at": 13.793,
+   "until": 15.728
   },
   {
    "text": "The mess gives one",
-   "at": 16.162,
-   "until": 17.434
+   "at": 15.808,
+   "until": 17.08
   },
   {
    "text": "gulab jamun per *person.*",
-   "at": 17.434,
-   "until": 19.351
+   "at": 17.08,
+   "until": 18.997
   },
   {
    "text": "An invisible man is",
-   "at": 19.351,
-   "until": 20.606
+   "at": 18.997,
+   "until": 20.252
   },
   {
    "text": "not a *person.*",
-   "at": 20.606,
-   "until": 21.842
+   "at": 20.252,
+   "until": 21.487
   },
   {
    "text": "On Promise Day,",
-   "at": 22.022,
-   "until": 23.163
+   "at": 21.667,
+   "until": 22.808
   },
   {
    "text": "he promised to *stop.*",
-   "at": 23.163,
-   "until": 24.773
+   "at": 22.808,
+   "until": 24.419
   },
   {
    "text": "At sixty-two.",
-   "at": 24.773,
-   "until": 26.0
+   "at": 24.419,
+   "until": 25.646
   },
   {
    "text": "On the fourteenth,",
-   "at": 26.23,
-   "until": 27.481
+   "at": 25.876,
+   "until": 27.127
   },
   {
    "text": "everybody went out.",
-   "at": 27.481,
-   "until": 28.794
+   "at": 27.127,
+   "until": 28.44
   },
   {
    "text": "The mess was *empty.*",
-   "at": 28.794,
-   "until": 30.452
+   "at": 28.44,
+   "until": 30.098
   },
   {
    "text": "Only a hundred",
-   "at": 30.832,
-   "until": 31.648
+   "at": 30.478,
+   "until": 31.294
   },
   {
    "text": "and forty *spoons,*",
-   "at": 31.648,
-   "until": 32.718
+   "at": 31.294,
+   "until": 32.364
   },
   {
    "text": "in the air.",
-   "at": 32.718,
-   "until": 33.601
+   "at": 32.364,
+   "until": 33.246
   },
   {
    "text": "Nobody said a *word.*",
-   "at": 34.381,
-   "until": 35.867
+   "at": 34.026,
+   "until": 35.513
   },
   {
    "text": "In the tray,",
-   "at": 36.147,
-   "until": 37.025
+   "at": 35.793,
+   "until": 36.67
   },
   {
    "text": "there was one",
-   "at": 37.025,
-   "until": 37.965
+   "at": 36.67,
+   "until": 37.611
   },
   {
    "text": "last gulab *jamun.*",
-   "at": 37.965,
-   "until": 39.501
+   "at": 37.611,
+   "until": 39.147
   },
   {
    "text": "Dev pulled.",
-   "at": 39.531,
-   "until": 40.315
+   "at": 39.177,
+   "until": 39.96
   },
   {
    "text": "It pulled *back.*",
-   "at": 40.315,
-   "until": 41.68
+   "at": 39.96,
+   "until": 41.325
   },
   {
    "text": "Who’s *there?*",
-   "at": 41.91,
-   "until": 42.742
+   "at": 41.555,
+   "until": 42.388
   },
   {
    "text": "Nobody. *You?*",
-   "at": 42.922,
-   "until": 44.35
+   "at": 42.568,
+   "until": 43.995
   },
   {
    "text": "Also *nobody.*",
-   "at": 44.63,
-   "until": 45.948
+   "at": 44.275,
+   "until": 45.594
   },
   {
    "text": "And slowly,",
-   "at": 46.628,
-   "until": 47.421
+   "at": 46.274,
+   "until": 47.067
   },
   {
    "text": "two hands began to *show.*",
-   "at": 47.421,
-   "until": 49.35
+   "at": 47.067,
+   "until": 48.995
   },
   {
    "text": "They looked at each",
-   "at": 49.63,
-   "until": 50.767
+   "at": 49.275,
+   "until": 50.413
   },
   {
    "text": "other for a long,",
-   "at": 50.767,
-   "until": 51.797
+   "at": 50.413,
+   "until": 51.442
   },
   {
    "text": "long *time.*",
-   "at": 51.797,
-   "until": 52.775
+   "at": 51.442,
+   "until": 52.421
   },
   {
    "text": "Long enough for a *third* hand.",
-   "at": 53.255,
-   "until": 55.436
+   "at": 52.901,
+   "until": 55.081
   }
  ],
- "duration": 58.63333333333333,
+ "duration": 58.266666666666666,
  "song": {
   "file": "story-mischief.mp3",
   "parts": [

@@ -243,8 +243,8 @@
    "gap": 0.5,
    "act": 0.45,
    "at": 43.362,
-   "secs": 4.866,
-   "max": 4.886
+   "secs": 5.29,
+   "max": 5.31
   },
   {
    "id": "n6",
@@ -252,7 +252,7 @@
    "text": "On the floor lay one more *leaf.* Her handwriting.",
    "gap": 1.0,
    "act": 0.35,
-   "at": 48.728,
+   "at": 49.152,
    "secs": 3.268,
    "max": 3.288
   },
@@ -262,12 +262,12 @@
    "text": "If he asks me to stay, I *lie.*",
    "gap": 0.8,
    "act": 0.45,
-   "at": 52.995,
+   "at": 53.42,
    "secs": 2.352,
    "max": 2.372
   }
  ],
- "endAt": 57.642,
+ "endAt": 58.058,
  "captions": [
   {
    "text": "The girl I love had to",
@@ -422,45 +422,45 @@
   {
    "text": "She walked into the light.",
    "at": 43.362,
-   "until": 45.109
+   "until": 45.261
   },
   {
    "text": "For one minute I hated *you.* Her.",
-   "at": 45.109,
-   "until": 47.354
+   "at": 45.261,
+   "until": 47.703
   },
   {
    "text": "I hated her.",
-   "at": 47.354,
-   "until": 48.448
+   "at": 47.703,
+   "until": 48.872
   },
   {
    "text": "On the floor lay",
-   "at": 48.728,
-   "until": 49.817
+   "at": 49.152,
+   "until": 50.241
   },
   {
    "text": "one more *leaf.*",
-   "at": 49.817,
-   "until": 50.906
+   "at": 50.241,
+   "until": 51.33
   },
   {
    "text": "Her handwriting.",
-   "at": 50.906,
-   "until": 52.215
+   "at": 51.33,
+   "until": 52.64
   },
   {
    "text": "If he asks me to stay,",
-   "at": 52.995,
-   "until": 54.655
+   "at": 53.42,
+   "until": 55.08
   },
   {
    "text": "I *lie.*",
-   "at": 54.655,
-   "until": 55.567
+   "at": 55.08,
+   "until": 55.991
   }
  ],
- "duration": 59.541666666666664,
+ "duration": 59.958333333333336,
  "song": {
   "file": "daksha-lonely.mp3",
   "parts": [
@@ -474,10 +474,10 @@
    ],
    [
     43.057,
-    53.266
+    53.69
    ],
    [
-    79.086,
+    79.094,
     90.02
    ]
   ],
