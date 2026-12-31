@@ -57,4 +57,4 @@ ready() {
   git add plan "$@"; for cover in reels/{dk,sf}-*/cover-540.jpg; do [ -f "$cover" ] && git add "$cover"; done
   git commit -qm "$subject"${TRAILER:+$'\n\n'"$TRAILER"}; push && echo "pushed $(git rev-parse --short HEAD)"
 }
-case ${1:-} in after) shift; for one in "$@"; do after "$one" & sleep 3; done; wait;; render|look|hear|heard|heard_one|ready) "$@";; *) sed -n '2,9p' "$self"; exit 2;; esac
+case ${1:-} in after) shift; for one in "$@"; do after "$one" & sleep 3; done; wait;; render|look|hear|heard|heard_one|ready) "$@";; *) sed -n '2,9p' "$self"; exit 2;; esac; exit  # nothing after this line is read, so an edit during a long wait does no harm

@@ -60,9 +60,9 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 51 | Wed 13 Jan | 18:05 | [Seventy-Five S1 E12: Present](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-112-present.mp4) | seventyfive | ready |
 | 52 | Thu 14 Jan | 18:05 | [The kite that says it for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-04-kite.mp4) | story | ready |
 | 53 | Fri 15 Jan | 09:35 | [The train stops where someone waits for you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-18-train-home.mp4) | story | ready |
-| 54 | Sat 16 Jan | 21:05 | [Not in the photo? They forget you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-26-camera-girl.mp4) | story | in the making |
+| 54 | Sat 16 Jan | 21:05 | [Not in the photo? They forget you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-26-camera-girl.mp4) | story | ready |
 | 55 | Tue 19 Jan | 21:05 | [Hang up your fear before the exam](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-19-fear-coat.mp4) | story | ready |
-| 56 | Sun 24 Jan | 18:05 | [Sunday ends when you say Monday](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-20-endless-sunday.mp4) | story | in the making |
+| 56 | Sun 24 Jan | 18:05 | [Sunday ends when you say Monday](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-20-endless-sunday.mp4) | story | ready |
 | 57 | Tue 26 Jan | 09:35 | [Every room has its own constitution](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-14-article-nine.mp4) | story | in the making |
 | 58 | Sat 30 Jan | 21:05 | [Placement hua? And you shrink](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-21-placement-hua.mp4) | story | in the making |
 | 59 | Fri 05 Feb | 18:05 | [This gate asks before it opens](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-22-gate-question.mp4) | story | in the making |
