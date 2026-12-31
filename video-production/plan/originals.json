@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T05:50:26+05:30",
+ "updated": "2026-12-31T06:19:33+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -44,8 +44,8 @@
      "text": "Locked on the roof with one attendance missing, Prince hears his own voice answer the roll call from a tree.",
      "at": "2027-01-03T21:05:00+05:30",
      "seconds": 67,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-103-present-sir/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-103.mp4",
      "instagram": null
     },
     {
@@ -103,7 +103,7 @@
      "hook": "Which one is real?",
      "text": "Two voices claim to be the girl he loves, he has four minutes to find the liar, and the real one fails the test.",
      "at": "2027-01-08T21:05:00+05:30",
-     "seconds": 57,
+     "seconds": 59,
      "cover": null,
      "video": null,
      "instagram": null
@@ -139,7 +139,7 @@
      "hook": "The kiss space saw",
      "text": "She comes back with a single memory left, and one kiss can save the town if she is ready to be used up by it.",
      "at": "2027-01-11T21:05:00+05:30",
-     "seconds": 59,
+     "seconds": 60,
      "cover": null,
      "video": null,
      "instagram": null
@@ -175,9 +175,9 @@
      "hook": "This boy is five people",
      "text": "Kabir answers for the whole class and never for himself. Sir ties his attendance to Meher, who sleeps through mornings, and somebody has to wake her.",
      "at": "2027-01-02T18:05:00+05:30",
-     "seconds": 67,
-     "cover": null,
-     "video": null,
+     "seconds": 68,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-101-one-roll-number/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-101.mp4",
      "instagram": null
     },
     {
@@ -247,7 +247,7 @@
      "hook": "200 uncles. One road.",
      "text": "A wedding procession blocks the road to an evening class. Kabir clears it with one sentence, and then somebody asks him his name on a microphone.",
      "at": "2027-01-08T18:05:00+05:30",
-     "seconds": 62,
+     "seconds": 63,
      "cover": null,
      "video": null,
      "instagram": null
@@ -259,7 +259,7 @@
      "hook": "You can read through it",
      "text": "The hostel cook goes on strike over a bad review written by a student who does not exist. Kabir has to be that student, and then he has to answer Meher.",
      "at": "2027-01-09T18:05:00+05:30",
-     "seconds": 69,
+     "seconds": 71,
      "cover": null,
      "video": null,
      "instagram": null
@@ -295,7 +295,7 @@
      "hook": "Five stars. No geyser.",
      "text": "Inspectors want to see the geyser from the website six minutes before Meher's last class. Then the red line is drawn, and she is free to go.",
      "at": "2027-01-12T18:05:00+05:30",
-     "seconds": 64,
+     "seconds": 66,
      "cover": null,
      "video": null,
      "instagram": null
@@ -307,7 +307,7 @@
      "hook": "She did not come",
      "text": "The last lab. He needs it, she is not there, and everybody waits for the best proxy in the college to do her voice.",
      "at": "2027-01-13T18:05:00+05:30",
-     "seconds": 65,
+     "seconds": 66,
      "cover": null,
      "video": null,
      "instagram": null

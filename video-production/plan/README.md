@@ -20,16 +20,16 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 11 | Fri 01 Jan | 21:05 | [Daksha S1 E1: The Parrot Who Knew My Name](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-101-the-parrot-who-knew-my-name.mp4) | daksha | ready |
 | 12 | Sat 02 Jan | 09:35 | [Dal again? Achaar.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-03-dal.mp4) | phonk | ready |
 | 13 | Sat 02 Jan | 13:05 | [Whatever you tell Maa comes true](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-06-tell-maa.mp4) | story | ready |
-| 14 | Sat 02 Jan | 18:05 | [Seventy-Five S1 E1: One Roll Number](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-101-one-roll-number.mp4) | seventyfive | in the making |
+| 14 | Sat 02 Jan | 18:05 | [Seventy-Five S1 E1: One Roll Number](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-101-one-roll-number.mp4) | seventyfive | ready |
 | 15 | Sat 02 Jan | 21:05 | [Daksha S1 E2: Do Not Laugh](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-102-do-not-laugh.mp4) | story | ready |
 | 16 | Sun 03 Jan | 09:35 | [WiFi died.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-08-wifi.mp4) | phonk | ready |
 | 17 | Sun 03 Jan | 13:05 | [Your backlogs live with you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-10-backlogs.mp4) | story | ready |
 | 18 | Sun 03 Jan | 18:05 | [Seventy-Five S1 E2: Rohan](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-102-rohan.mp4) | seventyfive | in the making |
-| 19 | Sun 03 Jan | 21:05 | [Daksha S1 E3: Present, Sir](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-103-present-sir.mp4) | story | in the making |
+| 19 | Sun 03 Jan | 21:05 | [Daksha S1 E3: Present, Sir](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-103-present-sir.mp4) | story | ready |
 | 20 | Mon 04 Jan | 09:35 | [Who did the work?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-04-git-blame.mp4) | phonk | ready |
 | 21 | Mon 04 Jan | 13:05 | [The chairs take the attendance](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-11-chairs.mp4) | story | ready |
 | 22 | Mon 04 Jan | 18:05 | [Seventy-Five S1 E3: The Swimming Pool](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-103-the-swimming-pool.mp4) | seventyfive | in the making |
-| 23 | Mon 04 Jan | 21:05 | [Daksha S1 E4: One Tear](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-104-one-tear.mp4) | score | in the making |
+| 23 | Mon 04 Jan | 21:05 | [Daksha S1 E4: One Tear](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-104-one-tear.mp4) | story | in the making |
 | 24 | Tue 05 Jan | 09:35 | [Viva? Checkmate.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-06-viva-chess.mp4) | aura | ready |
 | 25 | Tue 05 Jan | 13:05 | [The bill has one extra line](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-12-extra-line.mp4) | story | ready |
 | 26 | Tue 05 Jan | 18:05 | [Seventy-Five S1 E4: Exhibit Plus Four](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-104-exhibit-plus-four.mp4) | seventyfive | in the making |
