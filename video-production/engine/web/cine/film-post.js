@@ -30,7 +30,12 @@ const CLEAN = `uniform sampler2D tQz, tRaw; layout(location = 1) out vec4 near4;
   for (int y = -1; y < 2; y++) for (int x = -1; x < 2; x++) { ivec2 q = clamp(p + ivec2(x, y), ivec2(0), top); float k = 1.0/(1.0 + 30.0*abs(texelFetch(tQz, q, 0).r - z)/z); s += texelFetch(tRaw, q, 0)*k; w += k; }
   gl_FragColor = s/w; near4 = vec4(z, texelFetch(tQz, min(p + ivec2(1, 0), top), 0).r, texelFetch(tQz, min(p + ivec2(0, 1), top), 0).r, texelFetch(tQz, min(p + 1, top), 0).r); }`;
 
-const HALF = `uniform sampler2D tC, tZ; uniform vec2 uFocus; ${MIST} void main(){ float z = deep(texelFetch(tZ, min(ivec2(gl_FragCoord.xy)*2, textureSize(tZ, 0) - 1), 0).r); vec4 m = mist(vUv, z); gl_FragColor = vec4(min(texture2D(tC, vUv).rgb, 40.0)*m.a + m.rgb, clamp((z - uFocus.x)/z*uFocus.y, -1.0, 1.0)); }`;
+// A thin plane seen from its edge can hand a shader numbers from outside the plane; one bad number (NaN) there would grow into a white spot with a black core.
+// So every read of the scene is checked, and a bad pixel takes the colour of its good neighbours.
+const SAFE = `bool bad(vec3 c){ return !(min(c.r, min(c.g, c.b)) > -1e3 && max(c.r, max(c.g, c.b)) < 6e4); }
+  vec3 seen(sampler2D s, vec2 uv){ vec3 c = texture2D(s, uv).rgb; if (!bad(c)) return max(c, 0.0); vec2 e = 1.0/vec2(textureSize(s, 0)); vec3 sum = vec3(0.0); float n = 0.0; for (int r = 2; r < 7 && n < 1.0; r += 2) for (int i = 0; i < 8; i++) { float a = float(i)*0.7854; vec3 q = texture2D(s, uv + vec2(cos(a), sin(a))*e*float(r)).rgb; if (!bad(q)) { sum += max(q, 0.0); n += 1.0; } } return sum/max(n, 1.0); }`;
+
+const HALF = `uniform sampler2D tC, tZ; uniform vec2 uFocus; ${MIST} ${SAFE} void main(){ float z = deep(texelFetch(tZ, min(ivec2(gl_FragCoord.xy)*2, textureSize(tZ, 0) - 1), 0).r); vec4 m = mist(vUv, z); gl_FragColor = vec4(min(seen(tC, vUv), 40.0)*m.a + m.rgb, clamp((z - uFocus.x)/z*uFocus.y, -1.0, 1.0)); }`;
 // Bokeh: a neighbour spreads over this pixel only as far as its own blur reaches, so sharp things do not bleed into the soft ground behind them.
 const BOKEH = `uniform sampler2D tH; uniform vec2 uH2; uniform float uR; void main(){ vec4 c = texture2D(tH, vUv); float turn = 6.2832*fract(52.9829189*fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715)))), w = 0.35, near = 0.0; vec3 s = c.rgb*w;
   for (int i = 0; i < 16; i++) { float f = float(i) + 0.5, a = f*2.39996 + turn, r = sqrt(f/16.0)*uR; vec4 q = texture2D(tH, vUv + vec2(cos(a), sin(a))*r*uH2); float own = q.a > 0.0 ? min(q.a, abs(c.a) + 0.02) : -q.a, k = clamp(own*uR - r + 1.0, 0.0, 1.0); s += q.rgb*k; w += k; if (q.a < 0.0) near += k/16.0*-q.a; }
@@ -40,9 +45,9 @@ const DOWN = 'uniform sampler2D tI; uniform vec2 uI; void main(){ vec3 c = textu
 const UP = 'uniform sampler2D tI; uniform vec2 uI; uniform float uK; void main(){ vec3 c = vec3(0.0); for (int i = 0; i < 4; i++) { vec2 o = vec2(i & 1, i >> 1)*2.0 - 1.0; c += texture2D(tI, vUv + o*uI*0.75).rgb*2.0 + texture2D(tI, vUv + vec2(o.x + o.y, o.y - o.x)*uI).rgb; } gl_FragColor = vec4(c/12.0*uK, 1.0); }';
 const LONG = 'uniform sampler2D tI; uniform vec2 uI; uniform float uK; void main(){ vec3 c = vec3(0.0); for (int i = -6; i < 7; i++) c += texture2D(tI, vUv + vec2(float(i)*uK, float((i & 1)*2 - 1)*1.4)*uI).rgb*exp(-float(i*i)*0.07); gl_FragColor = vec4(c*c/(c + 1.2)/6.6, 1.0); }';
 
-const LAST = `uniform sampler2D tC, tZ, tB, tD, tL; uniform float exposure, sat, mono, flash, dark, vig, ab, grain, time, uBloom, uDof, uStreak; uniform vec3 tint, cLow, cHigh; ${MIST}
+const LAST = `uniform sampler2D tC, tZ, tB, tD, tL; uniform float exposure, sat, mono, flash, dark, vig, ab, grain, time, uBloom, uDof, uStreak; uniform vec3 tint, cLow, cHigh; ${MIST} ${SAFE}
   vec3 film(vec3 x){ vec3 toe = 0.22*pow(x/0.22, vec3(1.16)), top = 1.0 - 0.585*exp(-1.709*(x - 0.415)), w = smoothstep(0.0, 0.22, x); return mix(mix(toe, x, w), top, step(0.415, x)); } // straight middle, soft shoulder: painted colours stay clean
-  void main(){ vec2 d = vUv - 0.5; vec3 c = texture2D(tC, vUv).rgb; if (ab > 0.0) { c.r = texture2D(tC, vUv - d*ab).r; c.b = texture2D(tC, vUv + d*ab).b; }
+  void main(){ vec2 d = vUv - 0.5; vec3 c = seen(tC, vUv); if (ab > 0.0) { c.r = seen(tC, vUv - d*ab).r; c.b = seen(tC, vUv + d*ab).b; }
     vec4 m = mist(vUv, deep(texelFetch(tZ, ivec2(gl_FragCoord.xy), 0).r)); c = c*m.a + m.rgb; if (uDof > 0.0) { vec2 e = 0.75/uQ/2.0; vec4 f = (texture2D(tD, vUv + e) + texture2D(tD, vUv - e) + texture2D(tD, vUv + vec2(e.x, -e.y)) + texture2D(tD, vUv + vec2(-e.x, e.y)))*0.25; c = mix(c, f.rgb, f.a); }
     c += texture2D(tB, vUv).rgb*uBloom; if (uStreak > 0.0) c += texture2D(tL, vUv).rgb*vec3(0.55, 0.85, 1.25)*uStreak;
     c = film(c*exposure*tint*1.2); c = pow(c, vec3(0.4545)); float l = dot(c, vec3(0.299, 0.587, 0.114)), hi = max(c.r, max(c.g, c.b)), lo = min(c.r, min(c.g, c.b));

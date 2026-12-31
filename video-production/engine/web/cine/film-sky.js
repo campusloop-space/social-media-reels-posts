@@ -97,7 +97,7 @@ void main(){ float per = 2.2 + a.y*3.6, s = uT/per + a.z, n = floor(s), age = fr
   float az = 6.2832*h(id), al = 0.16 + 0.95*h(id + 1.3); vec3 o = vec3(sin(az)*cos(al), sin(al), -cos(az)*cos(al)), side = normalize(cross(vec3(0.0, 1.0, 0.0), o)), up = cross(o, side); vec3 dir = normalize(side*(0.72 + 0.3*h(id + 5.0)) - up*0.75);
   float go = 0.10 + 0.34*k*(0.6 + 0.8*h(id + 9.0)), len = 0.16*sin(3.1416*min(k*1.1, 1.0))*(0.5 + h(id + 2.0)); vec3 p = normalize(o + dir*(go - (1.0 - uv.x)*len) + cross(o, dir)*(uv.y - 0.5)*0.014*(0.5 + h(id + 4.0)));
   vU = uv; vC = on*sin(3.1416*k)*mix(vec3(0.55, 0.95, 1.0), vec3(1.0, 0.80, 0.55), step(0.6, h(id + 6.0))); ${TO_FAR} if (on < 0.5) gl_Position = vec4(2.0, 2.0, 2.0, 1.0); }`;
-const METEOR_F = 'varying vec2 vU; varying vec3 vC; void main(){ float y = abs(vU.y - 0.5)*2.0, x = vU.x/0.9, w = exp(-y*y*(16.0 + 60.0*max(1.0 - x, 0.0))); float head = exp(-pow((1.0 - x)*22.0, 2.0) - y*y*9.0); gl_FragColor = vec4(vC*(pow(min(x, 1.0), 2.6)*w*step(x, 1.0)*1.4 + head*3.2)*(1.0 - smoothstep(0.8, 1.0, y)), 1.0); }';
+const METEOR_F = 'varying vec2 vU; varying vec3 vC; void main(){ float y = min(abs(vU.y - 0.5)*2.0, 1.0), x = clamp(vU.x, 0.0, 1.0)/0.9, w = exp(-y*y*(16.0 + 60.0*max(1.0 - x, 0.0))); float head = exp(-pow((1.0 - x)*22.0, 2.0) - y*y*9.0); gl_FragColor = vec4(vC*(pow(min(x, 1.0), 2.6)*w*step(x, 1.0)*1.4 + head*3.2)*(1.0 - smoothstep(0.8, 1.0, y)), 1.0); }';
 
 const flat = (o) => Object.assign(o, { frustumCulled: false, castShadow: false, receiveShadow: false });
 const additive = { transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, fog: false };
