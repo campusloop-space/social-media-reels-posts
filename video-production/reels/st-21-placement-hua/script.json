@@ -2,7 +2,7 @@
  "title": "“Placement *hua?*”/And you shrink",
  "slug": "placement-hua",
  "fps": 30,
- "coverAt": 2.0,
+ "coverAt": 23.5,
  "beat": {
   "first": 0,
   "interval": 0.5,
@@ -190,26 +190,1685 @@
  "plain": true,
  "handle": "@campusloop.space",
  "tail": 3.2,
- "fx": [],
+ "fx": [
+  {
+   "fx": "amb_cafe",
+   "line": "n1",
+   "plus": -0.13,
+   "gain": 0.62,
+   "secs": 8.421,
+   "at": 0.02
+  },
+  {
+   "fx": "whoosh",
+   "line": "n1",
+   "plus": -0.13,
+   "gain": 0.063,
+   "at": 0.02
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": -0.11,
+   "gain": 0.1,
+   "at": 0.04
+  },
+  {
+   "fx": "boom",
+   "line": "n1",
+   "plus": -0.01,
+   "gain": 0.081,
+   "secs": 0.45,
+   "freq": 70,
+   "at": 0.14
+  },
+  {
+   "fx": "crowd",
+   "line": "n1",
+   "plus": 0.15,
+   "gain": 0.06,
+   "at": 0.3
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 0.39,
+   "gain": 0.099,
+   "at": 0.54
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 0.47,
+   "gain": 0.014,
+   "freq": 3100,
+   "at": 0.62
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 0.6,
+   "gain": 0.014,
+   "freq": 3700,
+   "at": 0.75
+  },
+  {
+   "fx": "glass",
+   "line": "n1",
+   "plus": 0.6,
+   "gain": 0.025,
+   "at": 0.75
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 0.73,
+   "gain": 0.014,
+   "freq": 3400,
+   "at": 0.88
+  },
+  {
+   "fx": "glass",
+   "line": "n1",
+   "plus": 1.0,
+   "gain": 0.025,
+   "at": 1.15
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 1.12,
+   "gain": 0.12,
+   "at": 1.27
+  },
+  {
+   "fx": "whoosh",
+   "line": "n1",
+   "plus": 1.35,
+   "gain": 0.07,
+   "at": 1.5
+  },
+  {
+   "fx": "boom",
+   "line": "n1",
+   "plus": 1.47,
+   "gain": 0.09,
+   "secs": 0.45,
+   "freq": 70,
+   "at": 1.62
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 1.87,
+   "gain": 0.11,
+   "at": 2.02
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 1.95,
+   "gain": 0.016,
+   "freq": 3100,
+   "at": 2.1
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 2.08,
+   "gain": 0.016,
+   "freq": 3700,
+   "at": 2.23
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 2.21,
+   "gain": 0.016,
+   "freq": 3400,
+   "at": 2.36
+  },
+  {
+   "fx": "rustle",
+   "line": "n1",
+   "plus": 2.458,
+   "gain": 0.06,
+   "secs": 0.3,
+   "at": 2.608
+  },
+  {
+   "fx": "crowd",
+   "line": "n1",
+   "plus": 2.55,
+   "gain": 0.05,
+   "at": 2.7
+  },
+  {
+   "fx": "glass",
+   "line": "n1",
+   "plus": 2.6,
+   "gain": 0.025,
+   "at": 2.75
+  },
+  {
+   "fx": "glass",
+   "line": "n1",
+   "plus": 3.15,
+   "gain": 0.025,
+   "at": 3.3
+  },
+  {
+   "fx": "pop",
+   "line": "n1",
+   "plus": 3.222,
+   "gain": 0.14,
+   "at": 3.372
+  },
+  {
+   "fx": "whoosh",
+   "line": "n1",
+   "plus": 3.802,
+   "gain": 0.084,
+   "at": 3.952
+  },
+  {
+   "fx": "boom",
+   "line": "n1",
+   "plus": 3.922,
+   "gain": 0.108,
+   "secs": 0.45,
+   "freq": 70,
+   "at": 4.072
+  },
+  {
+   "fx": "ding",
+   "line": "n1",
+   "plus": 4.322,
+   "gain": 0.132,
+   "at": 4.472
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 4.402,
+   "gain": 0.019,
+   "freq": 3100,
+   "at": 4.552
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 4.532,
+   "gain": 0.019,
+   "freq": 3700,
+   "at": 4.682
+  },
+  {
+   "fx": "chime",
+   "line": "n1",
+   "plus": 4.662,
+   "gain": 0.019,
+   "freq": 3400,
+   "at": 4.812
+  },
+  {
+   "fx": "whoosh",
+   "line": "n2",
+   "plus": 0.0,
+   "gain": 0.05,
+   "at": 5.192
+  },
+  {
+   "fx": "crowd",
+   "line": "n2",
+   "plus": 0.38,
+   "gain": 0.04,
+   "at": 5.572
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 0.6,
+   "gain": 0.2,
+   "secs": 0.42,
+   "at": 5.792
+  },
+  {
+   "fx": "tick",
+   "line": "n2",
+   "plus": 1.04,
+   "gain": 0.1,
+   "freq": 1700,
+   "at": 6.232
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 1.813,
+   "gain": 0.12,
+   "at": 7.005
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 1.843,
+   "gain": 0.09,
+   "secs": 0.22,
+   "at": 7.035
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 2.233,
+   "gain": 0.12,
+   "at": 7.425
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 2.263,
+   "gain": 0.09,
+   "secs": 0.22,
+   "at": 7.455
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 2.613,
+   "gain": 0.12,
+   "at": 7.805
+  },
+  {
+   "fx": "rustle",
+   "line": "n2",
+   "plus": 2.643,
+   "gain": 0.09,
+   "secs": 0.22,
+   "at": 7.835
+  },
+  {
+   "fx": "click",
+   "line": "n2",
+   "plus": 2.923,
+   "gain": 0.24,
+   "at": 8.115
+  },
+  {
+   "fx": "shimmer",
+   "line": "n2",
+   "plus": 2.963,
+   "gain": 0.08,
+   "secs": 0.4,
+   "at": 8.155
+  },
+  {
+   "fx": "amb_room",
+   "line": "n3",
+   "plus": -0.12,
+   "gain": 0.6,
+   "secs": 3.616,
+   "at": 8.441
+  },
+  {
+   "fx": "rain",
+   "line": "n3",
+   "plus": -0.07,
+   "gain": 0.045,
+   "secs": 3.486,
+   "at": 8.491
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 0.13,
+   "gain": 0.03,
+   "at": 8.691
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 0.26,
+   "gain": 0.12,
+   "at": 8.821
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 0.78,
+   "gain": 0.03,
+   "at": 9.341
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 1.23,
+   "gain": 0.03,
+   "at": 9.791
+  },
+  {
+   "fx": "tick",
+   "line": "n3",
+   "plus": 1.738,
+   "gain": 0.06,
+   "freq": 2600,
+   "at": 10.299
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 1.98,
+   "gain": 0.03,
+   "at": 10.541
+  },
+  {
+   "fx": "whoosh",
+   "line": "n3",
+   "plus": 1.988,
+   "gain": 0.063,
+   "at": 10.549
+  },
+  {
+   "fx": "rustle",
+   "line": "n3",
+   "plus": 2.018,
+   "gain": 0.2,
+   "secs": 0.4,
+   "at": 10.579
+  },
+  {
+   "fx": "boom",
+   "line": "n3",
+   "plus": 2.108,
+   "gain": 0.081,
+   "secs": 0.45,
+   "freq": 70,
+   "at": 10.669
+  },
+  {
+   "fx": "ding",
+   "line": "n3",
+   "plus": 2.508,
+   "gain": 0.099,
+   "at": 11.069
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 2.588,
+   "gain": 0.014,
+   "freq": 3100,
+   "at": 11.149
+  },
+  {
+   "fx": "pop",
+   "line": "n3",
+   "plus": 2.658,
+   "gain": 0.12,
+   "at": 11.219
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 2.718,
+   "gain": 0.014,
+   "freq": 3700,
+   "at": 11.279
+  },
+  {
+   "fx": "glass",
+   "line": "n3",
+   "plus": 2.78,
+   "gain": 0.03,
+   "at": 11.341
+  },
+  {
+   "fx": "chime",
+   "line": "n3",
+   "plus": 2.848,
+   "gain": 0.014,
+   "freq": 3400,
+   "at": 11.409
+  },
+  {
+   "fx": "amb_quad",
+   "line": "n4",
+   "plus": -0.12,
+   "gain": 0.5,
+   "secs": 3.325,
+   "at": 12.057
+  },
+  {
+   "fx": "whoosh",
+   "line": "n4",
+   "plus": -0.1,
+   "gain": 0.16,
+   "at": 12.077
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 0.28,
+   "gain": 0.24,
+   "secs": 0.5,
+   "at": 12.457
+  },
+  {
+   "fx": "boom",
+   "line": "n4",
+   "plus": 0.3,
+   "gain": 0.28,
+   "secs": 0.7,
+   "freq": 58,
+   "at": 12.477
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 0.93,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 13.107
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 1.713,
+   "gain": 0.09,
+   "freq": 1100,
+   "at": 13.89
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 1.913,
+   "gain": 0.1,
+   "secs": 0.5,
+   "at": 14.09
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 2.043,
+   "gain": 0.09,
+   "freq": 1260,
+   "at": 14.22
+  },
+  {
+   "fx": "bird",
+   "line": "n4",
+   "plus": 2.113,
+   "gain": 0.05,
+   "at": 14.29
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 2.373,
+   "gain": 0.09,
+   "freq": 1100,
+   "at": 14.55
+  },
+  {
+   "fx": "rustle",
+   "line": "n4",
+   "plus": 2.613,
+   "gain": 0.09,
+   "secs": 0.4,
+   "at": 14.79
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 2.703,
+   "gain": 0.09,
+   "freq": 1260,
+   "at": 14.88
+  },
+  {
+   "fx": "tick",
+   "line": "n4",
+   "plus": 3.033,
+   "gain": 0.09,
+   "freq": 1100,
+   "at": 15.21
+  },
+  {
+   "fx": "amb_night",
+   "line": "n5",
+   "plus": -0.12,
+   "gain": 0.5,
+   "secs": 3.05,
+   "at": 15.382
+  },
+  {
+   "fx": "chime",
+   "line": "n5",
+   "plus": -0.07,
+   "gain": 0.03,
+   "freq": 1568,
+   "at": 15.432
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.08,
+   "gain": 0.09,
+   "freq": 1900,
+   "at": 15.582
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 0.58,
+   "gain": 0.07,
+   "freq": 1500,
+   "at": 16.082
+  },
+  {
+   "fx": "shimmer",
+   "line": "n5",
+   "plus": 1.038,
+   "gain": 0.05,
+   "secs": 1.0,
+   "at": 16.54
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 1.08,
+   "gain": 0.09,
+   "freq": 1900,
+   "at": 16.582
+  },
+  {
+   "fx": "rustle",
+   "line": "n5",
+   "plus": 1.238,
+   "gain": 0.09,
+   "secs": 0.4,
+   "at": 16.74
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 1.58,
+   "gain": 0.07,
+   "freq": 1500,
+   "at": 17.082
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 2.08,
+   "gain": 0.09,
+   "freq": 1900,
+   "at": 17.582
+  },
+  {
+   "fx": "tick",
+   "line": "n5",
+   "plus": 2.58,
+   "gain": 0.07,
+   "freq": 1500,
+   "at": 18.082
+  },
+  {
+   "fx": "amb_room",
+   "line": "n6",
+   "plus": -0.12,
+   "gain": 0.6,
+   "secs": 8.896,
+   "at": 18.432
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 0.03,
+   "gain": 0.05,
+   "freq": 1300,
+   "at": 18.582
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 0.83,
+   "gain": 0.1,
+   "secs": 0.3,
+   "at": 19.382
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 1.03,
+   "gain": 0.05,
+   "freq": 1300,
+   "at": 19.582
+  },
+  {
+   "fx": "whoosh",
+   "line": "n6",
+   "plus": 1.373,
+   "gain": 0.12,
+   "at": 19.925
+  },
+  {
+   "fx": "boom",
+   "line": "n6",
+   "plus": 1.613,
+   "gain": 0.3,
+   "secs": 0.7,
+   "freq": 52,
+   "at": 20.165
+  },
+  {
+   "fx": "glass",
+   "line": "n6",
+   "plus": 1.623,
+   "gain": 0.06,
+   "at": 20.175
+  },
+  {
+   "fx": "glass",
+   "line": "n6",
+   "plus": 1.813,
+   "gain": 0.03,
+   "at": 20.365
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 2.03,
+   "gain": 0.05,
+   "freq": 1300,
+   "at": 20.582
+  },
+  {
+   "fx": "rustle",
+   "line": "n6",
+   "plus": 2.594,
+   "gain": 0.09,
+   "secs": 0.35,
+   "at": 21.146
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 3.024,
+   "gain": 0.08,
+   "freq": 700,
+   "at": 21.576
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 3.03,
+   "gain": 0.05,
+   "freq": 1300,
+   "at": 21.582
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 3.084,
+   "gain": 0.08,
+   "freq": 760,
+   "at": 21.636
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 3.444,
+   "gain": 0.06,
+   "freq": 1500,
+   "at": 21.996
+  },
+  {
+   "fx": "tick",
+   "line": "n6",
+   "plus": 4.03,
+   "gain": 0.05,
+   "freq": 1300,
+   "at": 22.582
+  },
+  {
+   "fx": "tick",
+   "line": "a1",
+   "plus": 0.83,
+   "gain": 0.05,
+   "freq": 2400,
+   "at": 23.765
+  },
+  {
+   "fx": "tick",
+   "line": "a1",
+   "plus": 1.28,
+   "gain": 0.07,
+   "freq": 1500,
+   "at": 24.215
+  },
+  {
+   "fx": "chime",
+   "line": "a1",
+   "plus": 1.5,
+   "gain": 0.035,
+   "freq": 2093,
+   "at": 24.435
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 0.02,
+   "gain": 0.07,
+   "secs": 0.16,
+   "at": 25.344
+  },
+  {
+   "fx": "boom",
+   "line": "n7",
+   "plus": 0.04,
+   "gain": 0.1,
+   "secs": 0.25,
+   "freq": 95,
+   "at": 25.364
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 0.46,
+   "gain": 0.07,
+   "secs": 0.16,
+   "at": 25.784
+  },
+  {
+   "fx": "boom",
+   "line": "n7",
+   "plus": 0.48,
+   "gain": 0.1,
+   "secs": 0.25,
+   "freq": 95,
+   "at": 25.804
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 0.9,
+   "gain": 0.07,
+   "secs": 0.16,
+   "at": 26.224
+  },
+  {
+   "fx": "boom",
+   "line": "n7",
+   "plus": 0.92,
+   "gain": 0.1,
+   "secs": 0.25,
+   "freq": 95,
+   "at": 26.244
+  },
+  {
+   "fx": "boom",
+   "line": "n7",
+   "plus": 1.126,
+   "gain": 0.3,
+   "secs": 0.6,
+   "freq": 64,
+   "at": 26.45
+  },
+  {
+   "fx": "knock",
+   "line": "n7",
+   "plus": 1.126,
+   "gain": 0.16,
+   "at": 26.45
+  },
+  {
+   "fx": "whoosh",
+   "line": "n7",
+   "plus": 1.146,
+   "gain": 0.2,
+   "at": 26.47
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 1.166,
+   "gain": 0.14,
+   "secs": 0.2,
+   "at": 26.49
+  },
+  {
+   "fx": "rain",
+   "line": "n7",
+   "plus": 1.186,
+   "gain": 0.08,
+   "secs": 0.7,
+   "at": 26.51
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 1.286,
+   "gain": 0.07,
+   "freq": 500,
+   "at": 26.61
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 1.366,
+   "gain": 0.14,
+   "secs": 0.2,
+   "at": 26.69
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 1.456,
+   "gain": 0.07,
+   "freq": 660,
+   "at": 26.78
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 1.566,
+   "gain": 0.14,
+   "secs": 0.2,
+   "at": 26.89
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 1.626,
+   "gain": 0.07,
+   "freq": 500,
+   "at": 26.95
+  },
+  {
+   "fx": "rustle",
+   "line": "n7",
+   "plus": 1.766,
+   "gain": 0.14,
+   "secs": 0.2,
+   "at": 27.09
+  },
+  {
+   "fx": "tick",
+   "line": "n7",
+   "plus": 1.796,
+   "gain": 0.07,
+   "freq": 660,
+   "at": 27.12
+  },
+  {
+   "fx": "amb_night",
+   "line": "n8",
+   "plus": -0.12,
+   "gain": 0.42,
+   "secs": 4.134,
+   "at": 27.328
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 0.0,
+   "gain": 0.075,
+   "at": 27.448
+  },
+  {
+   "fx": "chime",
+   "line": "n8",
+   "plus": 0.02,
+   "gain": 0.045,
+   "freq": 1175,
+   "at": 27.468
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 0.42,
+   "gain": 0.075,
+   "at": 27.868
+  },
+  {
+   "fx": "chime",
+   "line": "n8",
+   "plus": 0.44,
+   "gain": 0.045,
+   "freq": 1319,
+   "at": 27.888
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 0.63,
+   "gain": 0.12,
+   "secs": 0.4,
+   "at": 28.078
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 0.84,
+   "gain": 0.075,
+   "at": 28.288
+  },
+  {
+   "fx": "chime",
+   "line": "n8",
+   "plus": 0.86,
+   "gain": 0.045,
+   "freq": 1568,
+   "at": 28.308
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 1.26,
+   "gain": 0.075,
+   "at": 28.708
+  },
+  {
+   "fx": "chime",
+   "line": "n8",
+   "plus": 1.28,
+   "gain": 0.045,
+   "freq": 1760,
+   "at": 28.728
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 1.674,
+   "gain": 0.09,
+   "at": 29.122
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 1.704,
+   "gain": 0.1,
+   "secs": 0.3,
+   "freq": 80,
+   "at": 29.152
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 1.714,
+   "gain": 0.09,
+   "secs": 0.16,
+   "at": 29.162
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 2.044,
+   "gain": 0.09,
+   "at": 29.492
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 2.074,
+   "gain": 0.1,
+   "secs": 0.3,
+   "freq": 80,
+   "at": 29.522
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 2.084,
+   "gain": 0.09,
+   "secs": 0.16,
+   "at": 29.532
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 2.424,
+   "gain": 0.09,
+   "at": 29.872
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 2.454,
+   "gain": 0.1,
+   "secs": 0.3,
+   "freq": 80,
+   "at": 29.902
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 2.464,
+   "gain": 0.09,
+   "secs": 0.16,
+   "at": 29.912
+  },
+  {
+   "fx": "buzz",
+   "line": "n8",
+   "plus": 2.804,
+   "gain": 0.09,
+   "at": 30.252
+  },
+  {
+   "fx": "boom",
+   "line": "n8",
+   "plus": 2.834,
+   "gain": 0.1,
+   "secs": 0.3,
+   "freq": 80,
+   "at": 30.282
+  },
+  {
+   "fx": "rustle",
+   "line": "n8",
+   "plus": 2.844,
+   "gain": 0.09,
+   "secs": 0.16,
+   "at": 30.292
+  },
+  {
+   "fx": "click",
+   "line": "n8",
+   "plus": 3.374,
+   "gain": 0.1,
+   "at": 30.822
+  },
+  {
+   "fx": "tick",
+   "line": "n8",
+   "plus": 3.724,
+   "gain": 0.06,
+   "freq": 1900,
+   "at": 31.172
+  },
+  {
+   "fx": "amb_room",
+   "line": "n9",
+   "plus": -0.12,
+   "gain": 0.42,
+   "secs": 11.724,
+   "at": 31.462
+  },
+  {
+   "fx": "knock",
+   "line": "n9",
+   "plus": -0.1,
+   "gain": 0.06,
+   "at": 31.482
+  },
+  {
+   "fx": "rain",
+   "line": "n9",
+   "plus": 0.02,
+   "gain": 0.06,
+   "secs": 0.6,
+   "at": 31.602
+  },
+  {
+   "fx": "boom",
+   "line": "n9",
+   "plus": 0.02,
+   "gain": 0.12,
+   "secs": 0.9,
+   "freq": 58,
+   "at": 31.602
+  },
+  {
+   "fx": "shimmer",
+   "line": "n9",
+   "plus": 0.28,
+   "gain": 0.1,
+   "secs": 1.2,
+   "at": 31.862
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 0.98,
+   "gain": 0.06,
+   "secs": 0.4,
+   "at": 32.562
+  },
+  {
+   "fx": "rustle",
+   "line": "n9",
+   "plus": 1.742,
+   "gain": 0.07,
+   "secs": 0.4,
+   "at": 33.324
+  },
+  {
+   "fx": "tick",
+   "line": "n9",
+   "plus": 2.392,
+   "gain": 0.04,
+   "freq": 1900,
+   "at": 33.974
+  },
+  {
+   "fx": "rustle",
+   "line": "m1",
+   "plus": 0.48,
+   "gain": 0.045,
+   "secs": 0.5,
+   "at": 35.68
+  },
+  {
+   "fx": "tick",
+   "line": "m1",
+   "plus": 3.678,
+   "gain": 0.035,
+   "freq": 1500,
+   "at": 38.878
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 0.0,
+   "gain": 0.05,
+   "secs": 0.3,
+   "at": 39.558
+  },
+  {
+   "fx": "tick",
+   "line": "n10",
+   "plus": 0.63,
+   "gain": 0.03,
+   "freq": 1900,
+   "at": 40.188
+  },
+  {
+   "fx": "tick",
+   "line": "n10",
+   "plus": 1.13,
+   "gain": 0.03,
+   "freq": 1500,
+   "at": 40.688
+  },
+  {
+   "fx": "rustle",
+   "line": "n10",
+   "plus": 2.02,
+   "gain": 0.07,
+   "secs": 0.3,
+   "at": 41.578
+  },
+  {
+   "fx": "glass",
+   "line": "n10",
+   "plus": 2.4,
+   "gain": 0.03,
+   "at": 41.958
+  },
+  {
+   "fx": "chime",
+   "line": "n10",
+   "plus": 2.7,
+   "gain": 0.04,
+   "freq": 1568,
+   "at": 42.258
+  },
+  {
+   "fx": "chime",
+   "line": "n10",
+   "plus": 2.85,
+   "gain": 0.035,
+   "freq": 2093,
+   "at": 42.408
+  },
+  {
+   "fx": "amb_night",
+   "line": "n11",
+   "plus": -0.12,
+   "gain": 0.8,
+   "secs": 19.414,
+   "at": 43.186
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 0.23,
+   "gain": 0.08,
+   "secs": 0.14,
+   "at": 43.536
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 0.88,
+   "gain": 0.04,
+   "secs": 0.3,
+   "at": 44.186
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 0.89,
+   "gain": 0.08,
+   "secs": 0.14,
+   "at": 44.196
+  },
+  {
+   "fx": "rain",
+   "line": "n11",
+   "plus": 1.138,
+   "gain": 0.07,
+   "secs": 1.0,
+   "at": 44.444
+  },
+  {
+   "fx": "rustle",
+   "line": "n11",
+   "plus": 1.55,
+   "gain": 0.08,
+   "secs": 0.14,
+   "at": 44.856
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": -0.04,
+   "gain": 0.026,
+   "freq": 1760,
+   "at": 45.581
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 0.16,
+   "gain": 0.026,
+   "freq": 2093,
+   "at": 45.781
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 0.36,
+   "gain": 0.026,
+   "freq": 1976,
+   "at": 45.981
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 0.5,
+   "gain": 0.1,
+   "secs": 0.3,
+   "at": 46.121
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 0.56,
+   "gain": 0.026,
+   "freq": 2349,
+   "at": 46.181
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 0.76,
+   "gain": 0.026,
+   "freq": 2093,
+   "at": 46.381
+  },
+  {
+   "fx": "pop",
+   "line": "n12",
+   "plus": 0.8,
+   "gain": 0.06,
+   "at": 46.421
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 0.96,
+   "gain": 0.026,
+   "freq": 2637,
+   "at": 46.581
+  },
+  {
+   "fx": "boom",
+   "line": "n12",
+   "plus": 1.494,
+   "gain": 0.1,
+   "secs": 0.25,
+   "freq": 130,
+   "at": 47.115
+  },
+  {
+   "fx": "knock",
+   "line": "n12",
+   "plus": 1.504,
+   "gain": 0.06,
+   "at": 47.125
+  },
+  {
+   "fx": "rustle",
+   "line": "n12",
+   "plus": 1.714,
+   "gain": 0.08,
+   "secs": 0.5,
+   "at": 47.335
+  },
+  {
+   "fx": "shimmer",
+   "line": "n12",
+   "plus": 1.794,
+   "gain": 0.1,
+   "secs": 1.2,
+   "at": 47.415
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 1.814,
+   "gain": 0.035,
+   "freq": 784,
+   "at": 47.435
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 2.084,
+   "gain": 0.035,
+   "freq": 988,
+   "at": 47.705
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 2.354,
+   "gain": 0.035,
+   "freq": 1175,
+   "at": 47.975
+  },
+  {
+   "fx": "chime",
+   "line": "n12",
+   "plus": 2.624,
+   "gain": 0.035,
+   "freq": 1568,
+   "at": 48.245
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 2.874,
+   "gain": 0.08,
+   "freq": 420,
+   "at": 48.495
+  },
+  {
+   "fx": "tick",
+   "line": "n12",
+   "plus": 3.074,
+   "gain": 0.08,
+   "freq": 580,
+   "at": 48.695
+  },
+  {
+   "fx": "click",
+   "line": "n13",
+   "plus": 0.0,
+   "gain": 0.12,
+   "at": 49.68
+  },
+  {
+   "fx": "tick",
+   "line": "n13",
+   "plus": 0.5,
+   "gain": 0.05,
+   "freq": 1000,
+   "at": 50.18
+  },
+  {
+   "fx": "rustle",
+   "line": "n13",
+   "plus": 1.307,
+   "gain": 0.18,
+   "secs": 0.5,
+   "at": 50.987
+  },
+  {
+   "fx": "chime",
+   "line": "n13",
+   "plus": 1.657,
+   "gain": 0.035,
+   "freq": 1047,
+   "at": 51.337
+  },
+  {
+   "fx": "chime",
+   "line": "n13",
+   "plus": 1.777,
+   "gain": 0.035,
+   "freq": 1319,
+   "at": 51.457
+  },
+  {
+   "fx": "chime",
+   "line": "n13",
+   "plus": 1.897,
+   "gain": 0.035,
+   "freq": 1568,
+   "at": 51.577
+  },
+  {
+   "fx": "buzz",
+   "line": "n14",
+   "plus": -0.09,
+   "gain": 0.1,
+   "at": 52.625
+  },
+  {
+   "fx": "chime",
+   "line": "n14",
+   "plus": -0.07,
+   "gain": 0.03,
+   "freq": 1319,
+   "at": 52.645
+  },
+  {
+   "fx": "chime",
+   "line": "n14",
+   "plus": 0.1,
+   "gain": 0.03,
+   "freq": 1760,
+   "at": 52.815
+  },
+  {
+   "fx": "buzz",
+   "line": "n14",
+   "plus": 0.81,
+   "gain": 0.1,
+   "at": 53.525
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 0.81,
+   "gain": 0.09,
+   "at": 53.525
+  },
+  {
+   "fx": "chime",
+   "line": "n14",
+   "plus": 0.83,
+   "gain": 0.03,
+   "freq": 1319,
+   "at": 53.545
+  },
+  {
+   "fx": "chime",
+   "line": "n14",
+   "plus": 1.0,
+   "gain": 0.03,
+   "freq": 1760,
+   "at": 53.715
+  },
+  {
+   "fx": "pop",
+   "line": "n14",
+   "plus": 1.564,
+   "gain": 0.14,
+   "at": 54.279
+  },
+  {
+   "fx": "heart",
+   "line": "n14",
+   "plus": 2.274,
+   "gain": 0.09,
+   "at": 54.989
+  },
+  {
+   "fx": "rain",
+   "line": "a2",
+   "plus": 0.334,
+   "gain": 0.05,
+   "secs": 1.0,
+   "at": 56.667
+  },
+  {
+   "fx": "rustle",
+   "line": "a2",
+   "plus": 1.03,
+   "gain": 0.1,
+   "secs": 0.25,
+   "at": 57.363
+  },
+  {
+   "fx": "pop",
+   "line": "a2",
+   "plus": 1.5,
+   "gain": 0.05,
+   "at": 57.833
+  },
+  {
+   "fx": "crowd",
+   "line": "a2",
+   "plus": 1.6,
+   "gain": 0.09,
+   "at": 57.933
+  },
+  {
+   "fx": "crowd",
+   "line": "a2",
+   "plus": 2.15,
+   "gain": 0.12,
+   "at": 58.483
+  },
+  {
+   "fx": "shimmer",
+   "line": "a2",
+   "plus": 3.145,
+   "gain": 0.07,
+   "secs": 1.6,
+   "at": 59.478
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 3.145,
+   "gain": 0.02,
+   "freq": 2093,
+   "at": 59.478
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 3.345,
+   "gain": 0.02,
+   "freq": 1760,
+   "at": 59.678
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 3.545,
+   "gain": 0.02,
+   "freq": 2349,
+   "at": 59.878
+  },
+  {
+   "fx": "chime",
+   "line": "a2",
+   "plus": 3.745,
+   "gain": 0.02,
+   "freq": 1976,
+   "at": 60.078
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 3.795,
+   "gain": 0.035,
+   "secs": 0.16,
+   "freq": 150,
+   "at": 60.128
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 4.244,
+   "gain": 0.035,
+   "secs": 0.16,
+   "freq": 150,
+   "at": 60.577
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 4.693,
+   "gain": 0.035,
+   "secs": 0.16,
+   "freq": 150,
+   "at": 61.026
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 5.142,
+   "gain": 0.035,
+   "secs": 0.16,
+   "freq": 150,
+   "at": 61.475
+  },
+  {
+   "fx": "boom",
+   "line": "a2",
+   "plus": 5.591,
+   "gain": 0.035,
+   "secs": 0.16,
+   "freq": 150,
+   "at": 61.924
+  }
+ ],
  "captions": [
   {
    "text": "In this college,",
    "at": 0.15,
-   "until": 1.244
+   "until": 1.258
   },
   {
    "text": "you shrink every",
-   "at": 1.244,
-   "until": 2.338
+   "at": 1.258,
+   "until": 2.367
   },
   {
    "text": "time somebody asks:",
-   "at": 2.338,
-   "until": 3.615
+   "at": 2.367,
+   "until": 3.66
   },
   {
-   "text": "“Placement *hua?* ”",
-   "at": 3.615,
+   "text": "“Placement *hua?*”",
+   "at": 3.66,
    "until": 5.112
   },
   {
@@ -360,16 +2019,16 @@
   {
    "text": "The phone rang.",
    "at": 52.715,
-   "until": 53.814
+   "until": 53.837
   },
   {
    "text": "An uncle.",
-   "at": 53.814,
-   "until": 54.525
+   "at": 53.837,
+   "until": 54.563
   },
   {
-   "text": "“Placement *hua?* ”",
-   "at": 54.525,
+   "text": "“Placement *hua?*”",
+   "at": 54.563,
    "until": 56.103
   },
   {
