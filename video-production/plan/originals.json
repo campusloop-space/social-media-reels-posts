@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T08:14:58+05:30",
+ "updated": "2026-12-31T08:41:54+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -80,8 +80,8 @@
      "text": "On the night of the falling stars the parrot gets her own shape back for a few hours, and tells him what her crime was.",
      "at": "2027-01-06T21:05:00+05:30",
      "seconds": 61,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-106-elbows/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-106.mp4",
      "instagram": null
     },
     {
@@ -236,8 +236,8 @@
      "text": "A power cut stops the lift with Kabir, Meher and sir inside. It is nine o'clock, so for sir the class has begun.",
      "at": "2027-01-07T18:05:00+05:30",
      "seconds": 66,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-106-out-of-order/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-106.mp4",
      "instagram": null
     },
     {
@@ -260,8 +260,8 @@
      "text": "The hostel cook goes on strike over a bad review written by a student who does not exist. Kabir has to be that student, and then he has to answer Meher.",
      "at": "2027-01-09T18:05:00+05:30",
      "seconds": 71,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/sf-108-one-star/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/sf-108.mp4",
      "instagram": null
     },
     {
