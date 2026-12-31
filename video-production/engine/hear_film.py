@@ -57,7 +57,7 @@ def understood(model, wave, line, hindi):
     wanted = [text.replace("*", "") for text in (line.get("say") or line["text"], line["text"])]
     parts, _ = model.transcribe(wave, language="hi" if hindi else "en", beam_size=5, condition_on_previous_text=False)
     heard = " ".join(part.text.strip() for part in parts)
-    return (hear_hi.judge(heard, wanted, line["secs"]) if hindi else hear.likeness(spelled(heard), [spelled(text) for text in wanted])), heard
+    return (hear_hi.judge(spelled(heard), wanted, line["secs"]) if hindi else hear.likeness(spelled(heard), [spelled(text) for text in wanted])), heard
 
 
 def main(script_path, film):
