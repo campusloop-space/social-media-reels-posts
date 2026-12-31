@@ -1,0 +1,138 @@
+{
+ "title": "They laugh at you./Your stairs *grow*",
+ "slug": "moon-stairs",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "juhi": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, every time they laugh at you, your stairs get one more *step.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev slipped at breakfast. He reached his room at *dinner.*",
+   "gap": 0.3,
+   "say": "Dave slipped at breakfast. He reached his room at dinner."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The boy who sang at the fest now lives on the ninth *floor.*",
+   "gap": 0.2
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The building has *two.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "So everybody became very *careful.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Only Juhi had a *plan.*",
+   "gap": 0.3,
+   "say": "Only Joo-hee had a plan."
+  },
+  {
+   "id": "j1",
+   "who": "juhi",
+   "text": "The moon has stains. I will *clean* it.",
+   "gap": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "They laughed for a week. Her stairs went through the *roof.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "So she said it again. On stage. With a *microphone.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "At full moon, she took her bucket, and *climbed.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Past the water tank. Past the *clouds.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "At the top, one step was *missing.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Nobody was laughing *now.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Her friend Pia had never laughed at her. Not *once.*",
+   "gap": 0.5,
+   "say": "Her friend Pee-ah had never laughed at her. Not once."
+  },
+  {
+   "id": "j2",
+   "who": "juhi",
+   "text": "Please, Pia. *Laugh.*",
+   "gap": 0.8,
+   "say": "Please, Pee-ah. Laugh."
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "So Pia laughed. With her whole face *wet.*",
+   "gap": 0.8,
+   "say": "So Pee-ah laughed. With her whole face wet."
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "Look up tonight. She missed a *spot.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

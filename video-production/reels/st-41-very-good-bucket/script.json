@@ -1,0 +1,149 @@
+{
+ "title": "Your bucket has/the same *rights*",
+ "slug": "very-good-bucket",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "fresher": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, your bucket has the same rights as *you.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "At six, it waits for hot water. You are *asleep.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "It can vote, too. Our hostel secretary is *green.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "So Dev sent his everywhere. To maths. To a birthday. To a *date.*",
+   "gap": 0.3,
+   "say": "So Dave sent his everywhere. To maths. To a birthday. To a date."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She wants to see it *again.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "After one month, the bucket had friends. Dev had a *bed.*",
+   "gap": 0.5,
+   "say": "After one month, the bucket had friends. Dave had a bed."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then a first year stopped *him.*",
+   "gap": 0.3
+  },
+  {
+   "id": "f1",
+   "who": "fresher",
+   "text": "Thank you for yesterday. You really *listen.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Yesterday, Dev was *asleep.*",
+   "gap": 0.45,
+   "say": "Yesterday, Dave was asleep."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "So he followed the *bucket.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "On the roof, the boy talked to it for two *hours.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "It did not look at its phone *once.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "It was empty. So there was *room.*",
+   "gap": 1.2
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "The next evening, Dev went *himself.*",
+   "gap": 0.4,
+   "say": "The next evening, Dave went himself."
+  },
+  {
+   "id": "f2",
+   "who": "fresher",
+   "text": "Where is the *bucket?*",
+   "gap": 0.35
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "It sent *me.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Dev said nothing, for two *hours.*",
+   "gap": 0.5,
+   "say": "Dave said nothing, for two hours."
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "He was a very good *bucket.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

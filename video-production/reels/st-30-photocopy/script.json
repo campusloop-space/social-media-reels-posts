@@ -1,0 +1,138 @@
+{
+ "title": "This machine/copies *everything*",
+ "slug": "photocopy",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "mohan": {
+   "ref": "am_michael.wav",
+   "act": 0.45,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, the photocopy machine copies *everything.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev copied his last samosa. It came out *grey.*",
+   "gap": 0.3,
+   "say": "Dave copied his last samosa. It came out grey."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Kabir copied himself, and sent the copy to *class.*",
+   "gap": 0.25,
+   "say": "Kabeer copied himself, and sent the copy to class."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The copy got better *marks.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "By March, there were nine Kabirs. Still nobody washed the *plates.*",
+   "gap": 0.45,
+   "say": "By March, there were nine Kabeers. Still nobody washed the plates."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Mohan uncle had run that machine for twenty-six *years.*",
+   "gap": 0.35,
+   "say": "Moe-hun uncle had run that machine for twenty-six years."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "We said: two copies, uncle. We never said *hello.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "Above it hung the sea. A photocopy. Also *grey.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "He had never seen it in *colour.*",
+   "gap": 0.5
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Uncle, copy yourself. Then you can *go.*",
+   "gap": 0.4
+  },
+  {
+   "id": "m1",
+   "who": "mohan",
+   "text": "And which one of us gets the *sea?*",
+   "gap": 1.0
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "For the first time, nine Kabirs had the same *idea.*",
+   "gap": 0.4,
+   "say": "For the first time, nine Kabeers had the same idea."
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "On Friday, eight grey boys opened the *shop.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "And Mohan uncle had a window *seat.*",
+   "gap": 0.6,
+   "say": "And Moe-hun uncle had a window seat."
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "The sea was not *grey.*",
+   "gap": 1.2
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "On Monday, everybody said hello to him. *Twice.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

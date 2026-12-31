@@ -1,0 +1,141 @@
+{
+ "title": "Even the *sunrise*/needs a sponsor",
+ "slug": "forty-rupees-of-night",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "chai": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  },
+  "nikhil": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, in fest week, even the sunrise needs a *sponsor.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "No sponsor, and it does not *happen.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The silence in the library is presented by a brass *band.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "One breakup had two sponsors, and a lucky *draw.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Maths did not find *one.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Nikhil had to find them. Two hundred shops a *day.*",
+   "gap": 0.35,
+   "say": "Nick-hill had to find them. Two hundred shops a day."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "In three years, he had never seen the *stage.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "On the last evening, the big sponsor did not *pay.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "So the sun stopped, halfway *down.*",
+   "gap": 1.2
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nikhil sat down at the tea *stall.*",
+   "gap": 0.3,
+   "say": "Nick-hill sat down at the tea stall."
+  },
+  {
+   "id": "c1",
+   "who": "chai",
+   "text": "What does one night *cost?*",
+   "gap": 0.25
+  },
+  {
+   "id": "k1",
+   "who": "nikhil",
+   "text": "Fifty *thousand.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The tea man opened his box. Forty *rupees.*",
+   "gap": 0.4
+  },
+  {
+   "id": "c2",
+   "who": "chai",
+   "text": "Then give us forty rupees of *night.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "It was four minutes. One *song.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "And Nikhil stood in the first *row.*",
+   "gap": 1.0,
+   "say": "And Nick-hill stood in the first row."
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "This night was presented by one tea *stall.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

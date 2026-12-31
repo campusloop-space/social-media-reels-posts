@@ -1,0 +1,133 @@
+{
+ "title": "A promise ties you/until you *keep* it",
+ "slug": "goa-string",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, a promise ties you together until you *keep* it.",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev said: I will pay you tomorrow. That was in *July.*",
+   "gap": 0.3,
+   "say": "Dave said: I will pay you tomorrow. That was in July."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The warden promised hot water. He walks with two hundred *boys.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "And five of us told the biggest lie in *India.*",
+   "gap": 0.35
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Next month, we all go to *Goa.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Four years. One string. One fell, all *fell.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Somebody had an exam. Somebody had no money. Somebody had a *mother.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then, the last day. Five jobs. Five *cities.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "So we finally bought the *tickets.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "The train came. And everybody looked at the *string.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "If we went, it would *open.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The train left without *us.*",
+   "gap": 0.5
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "So. Next *month?*",
+   "gap": 0.8
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Now it goes across the whole *country.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Some nights, one of us pulls. And four of us pull *back.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "We have still not seen *Goa.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

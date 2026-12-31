@@ -1,0 +1,125 @@
+{
+ "title": "Forget to call home?/It comes to *you*",
+ "slug": "home-walks",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "maa": {
+   "ref": "af_bella.wav",
+   "act": 0.4,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, if you don't call home, your home comes to *you.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev forgot for nine days. It was standing in the *parking.*",
+   "gap": 0.3,
+   "say": "Dave forgot for nine days. It was standing in the parking."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One boy has forty cousins. We ate for a *week.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Only Roshni called every evening. What a good *daughter.*",
+   "gap": 0.45,
+   "say": "Only Rosh-nee called every evening. What a good daughter."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "She called so that it would never *come.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "She had told us about a garden. And a *piano.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then her phone fell into a *bucket.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "On the tenth night, she heard small *steps.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "One room. A tin roof. It walked *under* the gate.",
+   "gap": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "She ran to hide it. We were already *inside.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The garden was one chilli plant, in a *tin.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "The piano was painted on the *table.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "Nobody said anything. Dev sat down, and *played.*",
+   "gap": 1.2,
+   "say": "Nobody said anything. Dave sat down, and played."
+  },
+  {
+   "id": "m1",
+   "who": "maa",
+   "text": "You said the food is bad. I brought the *kitchen.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Now Roshni forgets to call. On *purpose.*",
+   "gap": 0.2,
+   "say": "Now Rosh-nee forgets to call. On purpose."
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

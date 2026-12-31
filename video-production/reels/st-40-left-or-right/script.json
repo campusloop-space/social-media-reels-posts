@@ -1,0 +1,148 @@
+{
+ "title": "You cannot *leave*/an argument",
+ "slug": "left-or-right",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "sana": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "neel": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, you cannot leave an argument until it is *finished.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Two seniors began with cricket. We dry our *towels* on them now.",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One boy asked: are you angry? That was last *year.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Somebody is arguing with a wall. The wall is *winning.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Then Sana said, the fan in room four turns *left.*",
+   "gap": 0.25,
+   "say": "Then Sah-nah said, the fan in room four turns left."
+  },
+  {
+   "id": "k1",
+   "who": "neel",
+   "text": "It turns *right.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "That was in *September.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "They had lunch there. And Diwali, with one *candle.*",
+   "gap": 0.35,
+   "say": "They had lunch there. And Dee-wah-lee, with one candle."
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "By January, it was mostly *tea.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "One night, while he slept, Sana opened the physics *book.*",
+   "gap": 0.35,
+   "say": "One night, while he slept, Sah-nah opened the physics book."
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Seen from below, it turns left. Seen from above, *right.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Both of them were right. They were *free.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "But between the pages, there was a bus ticket. *His.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "From *September.*",
+   "gap": 1.2
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Sana closed the *book.*",
+   "gap": 0.6,
+   "say": "Sah-nah closed the book."
+  },
+  {
+   "id": "k2",
+   "who": "neel",
+   "text": "Did you find *anything?*",
+   "gap": 0.35
+  },
+  {
+   "id": "s1",
+   "who": "sana",
+   "text": "No. Did *you?*",
+   "gap": 0.6
+  },
+  {
+   "id": "k3",
+   "who": "neel",
+   "text": "Not *yet.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

@@ -1,0 +1,141 @@
+{
+ "title": "When will I *need* this?/Sir knows the day",
+ "slug": "exact-date",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "sir": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  },
+  "naina": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, sir knows the exact day you will need his *maths.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Fractions? Your birthday. One cake. Sixty *people.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Triangles? Next June. On a *roof.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Matrices? Sir looked for a long time. *Never.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Kabir has never been so *happy.*",
+   "gap": 0.45,
+   "say": "Kabeer has never been so happy."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Naina asked about the lever. Long stick, small *stone.*",
+   "gap": 0.35,
+   "say": "Nay-nah asked about the lever. Long stick, small stone."
+  },
+  {
+   "id": "s1",
+   "who": "sir",
+   "text": "Twelfth of February. Four forty. Good *shoes.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She laughed, and wrote it *down.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The day came. Four forty. *Nothing.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then, a crash. Thirty years of answer papers had fallen on *somebody.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Two shoes looked *out.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The cupboard, three hundred kilos. Naina, *fifty.*",
+   "gap": 0.4,
+   "say": "The cupboard, three hundred kilos. Nay-nah, fifty."
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "A long bench. A small *stone.*",
+   "gap": 1.6
+  },
+  {
+   "id": "a1",
+   "who": "naina",
+   "text": "Sir, you *knew?*",
+   "gap": 0.35
+  },
+  {
+   "id": "s2",
+   "who": "sir",
+   "text": "I knew the day. I did not know if you were *listening.*",
+   "gap": 0.9
+  },
+  {
+   "id": "a2",
+   "who": "naina",
+   "text": "And when will I need it *again?*",
+   "gap": 0.4
+  },
+  {
+   "id": "s3",
+   "who": "sir",
+   "text": "When somebody asks you: *when?*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

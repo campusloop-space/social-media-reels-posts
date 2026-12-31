@@ -1,0 +1,128 @@
+{
+ "title": "Say the same words/and the world *stops*",
+ "slug": "same-words",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "maya": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, if two people say the same words together, the world *stops.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Forty of us said: good morning, sir. He turned round to an empty *class.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The twins do it all day. This year, they had three *birthdays.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "At the tea stall, Rishi said: one tea, extra *ginger.*",
+   "gap": 0.3,
+   "say": "At the tea stall, Ree-shee said: one tea, extra ginger."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And so did *Maya.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The rain stood still. In the *air.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "For one minute. Only for them. They looked at their *shoes.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "They came every day for two years. Neither of them liked *ginger.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Then, her last evening. Her bus was already *there.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "One last minute. Somebody had to say *it.*",
+   "gap": 0.7
+  },
+  {
+   "id": "y1",
+   "who": "maya",
+   "text": "You *first.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "He had said it *too.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "So the minute began again. And *again.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "They talked for eleven *hours.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "For the tea man, it was one *blink.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "And the tea was still *hot.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

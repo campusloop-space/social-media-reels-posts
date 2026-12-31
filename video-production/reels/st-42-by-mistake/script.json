@@ -1,0 +1,140 @@
+{
+ "title": "One of us is here/by *mistake*",
+ "slug": "by-mistake",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "aisha": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "clerk": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, one person in every class got in by *mistake.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "A letter tells you on day one. It does not say *who.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So everybody is friendly, and nobody turns their *back.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "We all thought it was Dev. He came with a *tent.*",
+   "gap": 0.35,
+   "say": "We all thought it was Dave. He came with a tent."
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "There was a vote. Dev voted for *Dev.*",
+   "gap": 0.45,
+   "say": "There was a vote. Dave voted for Dave."
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Nobody thought of Aisha. First bench. Nine point *eight.*",
+   "gap": 0.35,
+   "say": "Nobody thought of Eye-sha. First bench. Nine point eight."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "She never asked a question. Somebody might *notice.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "She knew who it was. It was *her.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "One morning, she went to the office, to *confess.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "There was a *queue.*",
+   "gap": 1.4
+  },
+  {
+   "id": "a1",
+   "who": "aisha",
+   "text": "What are you *doing* here?",
+   "gap": 0.35
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "I think it is *me.*",
+   "gap": 0.55
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "The whole class. Even the girl with the gold *medal.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "And at the end stood sir. Twenty years, and nobody had *noticed.*",
+   "gap": 0.7
+  },
+  {
+   "id": "c1",
+   "who": "clerk",
+   "text": "Oh. That is a printing *error.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "The only mistake was the *letter.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

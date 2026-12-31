@@ -1,0 +1,134 @@
+{
+ "title": "Every hug leaves/one *habit* behind",
+ "slug": "hug-habit",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "aarav": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "maa": {
+   "ref": "af_bella.wav",
+   "act": 0.4,
+   "semitones": -0.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, when you hug somebody, you keep one of their *habits.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Dev hugged the cricket captain. Now he appeals for *everything.*",
+   "gap": 0.3,
+   "say": "Dave hugged the cricket captain. Now he appeals for everything."
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The topper hugged Kabir. She has been asleep since *Tuesday.*",
+   "gap": 0.3,
+   "say": "The topper hugged Kabeer. She has been asleep since Tuesday."
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "After the farewell, forty people had the same *laugh.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "But Aarav did not hug. In his family, you get two *pats.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "And still, he switched off every light. He checked the gas three *times.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "We have no *gas.*",
+   "gap": 0.5
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "Bro, who did you *hug?*",
+   "gap": 0.3
+  },
+  {
+   "id": "a1",
+   "who": "aarav",
+   "text": "Nobody. I *swear.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "That weekend, at home, his father checked the gas. Once. Twice. Three *times.*",
+   "gap": 0.9
+  },
+  {
+   "id": "a2",
+   "who": "aarav",
+   "text": "Maa, Papa never *hugged* me.",
+   "gap": 0.5,
+   "say": "Mah, Papa never hugged me."
+  },
+  {
+   "id": "m1",
+   "who": "maa",
+   "text": "Every night, beta. After you fell *asleep.*",
+   "gap": 1.3
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "At the station, Papa lifted his hand, for the two *pats.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "And Aarav hugged *him.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "Next day, Papa slept till *noon.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

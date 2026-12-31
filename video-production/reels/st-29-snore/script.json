@@ -1,0 +1,132 @@
+{
+ "title": "Nobody can sleep/until somebody *snores*",
+ "slug": "snore",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "jay": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "bunty": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, nobody can sleep until somebody *snores.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "So good snorers eat for *free.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "Floor two has nobody. They have learned *French.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "The warden faked it once. We all *heard.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "But nobody snored like Bunty. When he breathed in, the curtains came *too.*",
+   "gap": 0.4
+  },
+  {
+   "id": "j1",
+   "who": "jay",
+   "text": "Bro, you sound like a *tractor.*",
+   "gap": 0.3
+  },
+  {
+   "id": "b1",
+   "who": "bunty",
+   "text": "And how did you *sleep?*",
+   "gap": 0.5
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Jay himself had never snored in his *life.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then college was over. He got a quiet room, in a quiet *street.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "He tried rain sounds. He tried warm milk. He tried a real *tractor.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "On the twelfth night, his phone *rang.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "Nobody said hello. Somebody *snored.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "And Jay fell *asleep.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "Six hundred kilometres away, Bunty was sitting on his bed. Wide *awake.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "He was faking it, as well as he *could.*",
+   "gap": 1.2
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "And then, very softly, Jay snored *back.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

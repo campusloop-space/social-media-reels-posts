@@ -1,0 +1,167 @@
+{
+ "title": "Your CV *talks*/And it cannot lie",
+ "slug": "honest-cv",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "kabir": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "cv": {
+   "ref": "am_puck.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "hr": {
+   "ref": "af_bella.wav",
+   "act": 0.5,
+   "semitones": 0
+  },
+  "letter": {
+   "ref": "bm_george.wav",
+   "act": 0.45,
+   "semitones": -1
+  },
+  "riya": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, your CV talks in the interview. And it cannot *lie.*",
+   "gap": 0.35,
+   "say": "In this college, your C V talks in the interview. And it cannot lie."
+  },
+  {
+   "id": "k1",
+   "who": "kabir",
+   "text": "I am a team *player.*",
+   "gap": 0.2
+  },
+  {
+   "id": "c1",
+   "who": "cv",
+   "text": "He left the *group.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "Hobby: reading. It laughed so much, it needed *water.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "So now, people put tape on its *mouth.*",
+   "gap": 0.4
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Riya had no tape. Her CV was half a page. All *true.*",
+   "gap": 0.4,
+   "say": "Ree-yah had no tape. Her C V was half a page. All true."
+  },
+  {
+   "id": "h1",
+   "who": "hr",
+   "text": "We are like a *family* here.",
+   "gap": 0.5
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "And on the other side of the table, the offer letter *coughed.*",
+   "gap": 0.5
+  },
+  {
+   "id": "l1",
+   "who": "letter",
+   "text": "They *shout.*",
+   "gap": 0.4
+  },
+  {
+   "id": "r1",
+   "who": "riya",
+   "text": "And the *hours?*",
+   "gap": 0.2
+  },
+  {
+   "id": "l2",
+   "who": "letter",
+   "text": "Flexible. You will *bend.*",
+   "gap": 0.4
+  },
+  {
+   "id": "r2",
+   "who": "riya",
+   "text": "And the *money?*",
+   "gap": 0.3
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "The letter looked out of the *window.*",
+   "gap": 1.0
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Then it said, very *softly:*",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "letter",
+   "text": "She asked them to pay you. Four *times.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "The interviewer looked into her *cup.*",
+   "gap": 1.1
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "So the half page shook hands with the *letter.*",
+   "gap": 0.45
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "And together, they took the lift to the *boss.*",
+   "gap": 0.7
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "They came back with a *number.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

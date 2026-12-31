@@ -1,0 +1,129 @@
+{
+ "title": "Today, the letters/have a *holiday*",
+ "slug": "first-letter",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dadu": {
+   "ref": "bm_george.wav",
+   "act": 0.4,
+   "semitones": -1.5
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, on Saraswati Puja, all the letters take a *holiday.*",
+   "gap": 0.35,
+   "say": "In this college, on Suh-russ-wuh-tee Poo-jah, all the letters take a holiday."
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "They climb out of the books, and lie in the *sun.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "The silent ones will not stop *talking.*",
+   "gap": 0.3
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Nobody could read the menu. We had to *trust* the cook.",
+   "gap": 0.3
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Nobody could text. So people walked over, and *said* it.",
+   "gap": 0.45
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "Then came Tuli. Four years old. New slate. New *chalk.*",
+   "gap": 0.4,
+   "say": "Then came Too-lee. Four years old. New slate. New chalk."
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Today she would write her first *letter.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "And not one of them was at *work.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "Her grandfather held her hand. They *waited.*",
+   "gap": 0.5
+  },
+  {
+   "id": "d1",
+   "who": "dadu",
+   "text": "He is old. But he *comes.*",
+   "gap": 0.8
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "On the grass, the very first letter got *up.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "He had just sat *down.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "He walked to her slate, lay down, and kept *still.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "She made him crooked. He did not *complain.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n14",
+   "who": "n",
+   "text": "Behind her stood nine more *children.*",
+   "gap": 0.9
+  },
+  {
+   "id": "n15",
+   "who": "n",
+   "text": "He has never had a *holiday.*",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}

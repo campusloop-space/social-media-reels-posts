@@ -1,0 +1,134 @@
+{
+ "title": "One person works/Three fall *asleep*",
+ "slug": "one-awake",
+ "fps": 30,
+ "coverAt": 2.0,
+ "beat": {
+  "first": 0,
+  "interval": 0.5,
+  "drops": [
+   0,
+   60
+  ]
+ },
+ "voices": {
+  "n": {
+   "ref": "narrator.wav",
+   "act": 0.45,
+   "semitones": 0
+  },
+  "dev": {
+   "ref": "am_fenrir.wav",
+   "act": 0.55,
+   "semitones": 0
+  },
+  "priya": {
+   "ref": "af_heart.wav",
+   "act": 0.5,
+   "semitones": 0
+  }
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "n",
+   "text": "In this college, when one person does the group project, the other three fall *asleep.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n2",
+   "who": "n",
+   "text": "If she stops, they wake *up.*",
+   "gap": 0.2
+  },
+  {
+   "id": "d1",
+   "who": "dev",
+   "text": "Great *teamwork,* guys.",
+   "gap": 0.4
+  },
+  {
+   "id": "n3",
+   "who": "n",
+   "text": "One group leader has been asleep since *August.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n4",
+   "who": "n",
+   "text": "Four in the photo. Three with the table still on their *face.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n5",
+   "who": "n",
+   "text": "Priya was the one awake. For three *nights* now.",
+   "gap": 0.5
+  },
+  {
+   "id": "n6",
+   "who": "n",
+   "text": "At four in the morning, she stopped to rub her *eyes.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n7",
+   "who": "n",
+   "text": "Dev woke up. He saw the screen. Then he saw *her.*",
+   "gap": 0.35,
+   "say": "Dave woke up. He saw the screen. Then he saw her."
+  },
+  {
+   "id": "d2",
+   "who": "dev",
+   "text": "When did you last *sleep?*",
+   "gap": 0.35
+  },
+  {
+   "id": "p1",
+   "who": "priya",
+   "text": "Is it still *Tuesday?*",
+   "gap": 0.8
+  },
+  {
+   "id": "n8",
+   "who": "n",
+   "text": "She reached for the keys. Dev was *faster.*",
+   "gap": 1.2,
+   "say": "She reached for the keys. Dave was faster."
+  },
+  {
+   "id": "n9",
+   "who": "n",
+   "text": "He did not know the topic. Or the *subject.*",
+   "gap": 0.35
+  },
+  {
+   "id": "n10",
+   "who": "n",
+   "text": "But if he stopped, she would wake *up.*",
+   "gap": 0.5
+  },
+  {
+   "id": "n11",
+   "who": "n",
+   "text": "So he typed until the *sun* came.",
+   "gap": 0.6
+  },
+  {
+   "id": "n12",
+   "who": "n",
+   "text": "They lost eleven marks. Chapter nine was about *samosas.*",
+   "gap": 0.6
+  },
+  {
+   "id": "n13",
+   "who": "n",
+   "text": "This time, the table was on *her* face.",
+   "gap": 0.2
+  }
+ ],
+ "plain": true,
+ "handle": "@campusloop.space",
+ "tail": 3.2
+}
