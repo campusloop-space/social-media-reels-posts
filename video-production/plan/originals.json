@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T09:39:41+05:30",
+ "updated": "2026-12-31T10:08:29+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -104,8 +104,8 @@
      "text": "Two voices claim to be the girl he loves, he has four minutes to find the liar, and the real one fails the test.",
      "at": "2027-01-08T21:05:00+05:30",
      "seconds": 59,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-108-the-wrong-one-passed/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-108.mp4",
      "instagram": null
     },
     {
