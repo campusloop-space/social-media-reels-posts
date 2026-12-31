@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T06:19:33+05:30",
+ "updated": "2026-12-31T06:32:35+05:30",
  "shows": [
   {
    "slug": "daksha",
@@ -56,8 +56,8 @@
      "text": "A night fever, no doctor, and a parrot who has only a family group full of forwarded advice, until she does something parrots cannot do.",
      "at": "2027-01-04T21:05:00+05:30",
      "seconds": 61,
-     "cover": null,
-     "video": null,
+     "cover": "https://raw.githubusercontent.com/campusloop-space/social-media-reels-posts/main/video-production/reels/dk-104-one-tear/cover-540.jpg",
+     "video": "https://github.com/campusloop-space/social-media-reels-posts/releases/download/originals-web/dk-104.mp4",
      "instagram": null
     },
     {
@@ -79,7 +79,7 @@
      "hook": "Then it held my hand",
      "text": "On the night of the falling stars the parrot gets her own shape back for a few hours, and tells him what her crime was.",
      "at": "2027-01-06T21:05:00+05:30",
-     "seconds": 58,
+     "seconds": 61,
      "cover": null,
      "video": null,
      "instagram": null
@@ -223,7 +223,7 @@
      "hook": "His highest score: 102",
      "text": "Kabir has a fever and a two-hour lab. Meher pushes him to class on the warden's chair until she finds out why he is ill.",
      "at": "2027-01-06T18:05:00+05:30",
-     "seconds": 64,
+     "seconds": 63,
      "cover": null,
      "video": null,
      "instagram": null
