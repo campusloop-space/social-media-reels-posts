@@ -27,7 +27,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 18 | Sun 03 Jan | 18:05 | [Seventy-Five S1 E2: Rohan](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-102-rohan.mp4) | seventyfive | in the making |
 | 19 | Sun 03 Jan | 21:05 | [Daksha S1 E3: Present, Sir](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-103-present-sir.mp4) | story | ready |
 | 20 | Mon 04 Jan | 09:35 | [Who did the work?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-04-git-blame.mp4) | phonk | ready |
-| 21 | Mon 04 Jan | 13:05 | [The chairs take the attendance](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-11-chairs.mp4) | story | ready |
+| 21 | Mon 04 Jan | 13:05 | [The chairs take the attendance](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-11-chairs.mp4) | story | in the making |
 | 22 | Mon 04 Jan | 18:05 | [Seventy-Five S1 E3: The Swimming Pool](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-103-the-swimming-pool.mp4) | seventyfive | in the making |
 | 23 | Mon 04 Jan | 21:05 | [Daksha S1 E4: One Tear](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-104-one-tear.mp4) | story | in the making |
 | 24 | Tue 05 Jan | 09:35 | [Viva? Checkmate.](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-06-viva-chess.mp4) | aura | ready |
@@ -39,7 +39,7 @@ Made by `python plan/schedule.py` from `order.txt`. Change the order there, not 
 | 30 | Wed 06 Jan | 18:05 | [Seventy-Five S1 E5: One Hundred and Two](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-105-one-hundred-and-two.mp4) | seventyfive | in the making |
 | 31 | Wed 06 Jan | 21:05 | [Daksha S1 E6: Elbows](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-106-elbows.mp4) | score | in the making |
 | 32 | Thu 07 Jan | 09:35 | [Your weakness?](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/au-10-weakness.mp4) | aura | ready |
-| 33 | Thu 07 Jan | 13:05 | [The dal knows who misses you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-08-dal.mp4) | story | in the making |
+| 33 | Thu 07 Jan | 13:05 | [The dal knows who misses you](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-08-dal.mp4) | story | ready |
 | 34 | Thu 07 Jan | 18:05 | [Seventy-Five S1 E6: Out of Order](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/sf-106-out-of-order.mp4) | seventyfive | in the making |
 | 35 | Thu 07 Jan | 21:05 | [Daksha S1 E7: Four Minutes at Sunset](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/dk-107-four-minutes-at-sunset.mp4) | daksha | in the making |
 | 36 | Fri 08 Jan | 13:05 | [The guard writes down every lie](https://github.com/campusloop-space/social-media-reels-posts/releases/download/aura-01/st-05-gate-lies.mp4) | story | in the making |
